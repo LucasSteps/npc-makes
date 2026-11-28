@@ -1,0 +1,14 @@
+{
+  "model": "Helsinki-NLP/opus-mt-tc-big-en-pt",
+  "license": "CC BY 4.0",
+  "target": "pt-BR (>>pob<<)",
+  "entries": 1413,
+  "segments": 10818,
+  "cached": 10818,
+  "missing": [],
+  "reviewed_segments": 207,
+  "reviewed_entries": 12,
+  "reviewed_titles": 151,
+  "header_glossary": 59,
+  "note": "Tradução automática local com glossário e proteção de números; revisão semântica pontual, não integral."
+}

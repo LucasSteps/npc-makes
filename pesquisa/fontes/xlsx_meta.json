@@ -1,0 +1,294 @@
+{
+  "sheets": [
+    {
+      "sheet": "Front Page",
+      "slug": "front_page",
+      "state": "visible",
+      "cells": 199,
+      "formulas": 199,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "Build advice & Toggles",
+      "slug": "build_advice_toggles",
+      "state": "visible",
+      "cells": 383,
+      "formulas": 166,
+      "errors": [],
+      "validations": 2
+    },
+    {
+      "sheet": "Encounter Tracker",
+      "slug": "encounter_tracker",
+      "state": "visible",
+      "cells": 3979,
+      "formulas": 1820,
+      "errors": [],
+      "validations": 20
+    },
+    {
+      "sheet": "Adversary",
+      "slug": "adversary",
+      "state": "visible",
+      "cells": 3496,
+      "formulas": 2549,
+      "errors": [],
+      "validations": 51
+    },
+    {
+      "sheet": "CustomTraits",
+      "slug": "customtraits",
+      "state": "visible",
+      "cells": 205,
+      "formulas": 0,
+      "errors": [],
+      "validations": 2
+    },
+    {
+      "sheet": "CustomJutsu",
+      "slug": "customjutsu",
+      "state": "hidden",
+      "cells": 33,
+      "formulas": 0,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "CustomAtks&Clans",
+      "slug": "customatks_clans",
+      "state": "visible",
+      "cells": 19,
+      "formulas": 1,
+      "errors": [],
+      "validations": 1
+    },
+    {
+      "sheet": "CustomOpen",
+      "slug": "customopen",
+      "state": "hidden",
+      "cells": 60,
+      "formulas": 0,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "TraitsMain",
+      "slug": "traitsmain",
+      "state": "visible",
+      "cells": 6843,
+      "formulas": 6831,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "JutsuMain",
+      "slug": "jutsumain",
+      "state": "visible",
+      "cells": 20003,
+      "formulas": 20003,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "ChartsMain",
+      "slug": "chartsmain",
+      "state": "visible",
+      "cells": 1444,
+      "formulas": 1444,
+      "errors": [],
+      "validations": 0
+    },
+    {
+      "sheet": "WeapMain",
+      "slug": "weapmain",
+      "state": "hidden",
+      "cells": 719,
+      "formulas": 443,
+      "errors": [],
+      "validations": 1
+    },
+    {
+      "sheet": "Jutsu Lookup",
+      "slug": "jutsu_lookup",
+      "state": "visible",
+      "cells": 14217,
+      "formulas": 7514,
+      "errors": [],
+      "validations": 2
+    },
+    {
+      "sheet": "Jutsu Randomizer",
+      "slug": "jutsu_randomizer",
+      "state": "visible",
+      "cells": 1333,
+      "formulas": 1099,
+      "errors": [],
+      "validations": 2
+    },
+    {
+      "sheet": "Scratch Sheet",
+      "slug": "scratch_sheet",
+      "state": "hidden",
+      "cells": 45,
+      "formulas": 4,
+      "errors": [],
+      "validations": 0
+    }
+  ],
+  "defined_names": [
+    {
+      "name": "TraitsAmount",
+      "reference": "ChartsMain!$X$3:$AA$36"
+    },
+    {
+      "name": "Prof",
+      "reference": "Adversary!$N$9"
+    },
+    {
+      "name": "EliteStatChart",
+      "reference": "ChartsMain!$P$3:$U$36"
+    },
+    {
+      "name": "AdvrLevelChart",
+      "reference": "ChartsMain!$B$3:$H$36"
+    },
+    {
+      "name": "Str",
+      "reference": "Adversary!$BY$5"
+    },
+    {
+      "name": "WeaponsTable",
+      "reference": "WeapMain!$A$5:$F$1000"
+    },
+    {
+      "name": "Con",
+      "reference": "Adversary!$BY$7"
+    },
+    {
+      "name": "MAddMath",
+      "reference": "'Build advice & Toggles'!$E$44:$L$46"
+    },
+    {
+      "name": "Int",
+      "reference": "Adversary!$BY$8"
+    },
+    {
+      "name": "JutsuList",
+      "reference": "JutsuMain!$A:$K"
+    },
+    {
+      "name": "PCount",
+      "reference": "Adversary!$AE$4"
+    },
+    {
+      "name": "Class",
+      "reference": "Adversary!$K$4"
+    },
+    {
+      "name": "Rank",
+      "reference": "Adversary!$S$4"
+    },
+    {
+      "name": "CMTable",
+      "reference": "ChartsMain!$BL$3:$BL$96"
+    },
+    {
+      "name": "Role",
+      "reference": "Adversary!$W$4"
+    },
+    {
+      "name": "Adversary2",
+      "reference": "'Encounter Tracker'!$Q$3"
+    },
+    {
+      "name": "MasterGame",
+      "reference": "'Build advice & Toggles'!$Q$54"
+    },
+    {
+      "name": "Adversary3",
+      "reference": "'Encounter Tracker'!$AD$3"
+    },
+    {
+      "name": "Dex",
+      "reference": "Adversary!$BY$6"
+    },
+    {
+      "name": "Wis",
+      "reference": "Adversary!$BY$9"
+    },
+    {
+      "name": "SkillsChart",
+      "reference": "WeapMain!$N$4:$O$24"
+    },
+    {
+      "name": "StandardStatChart",
+      "reference": "ChartsMain!$I$3:$N$36"
+    },
+    {
+      "name": "AdvrClassChart",
+      "reference": "ChartsMain!$AK$3:$AP$13"
+    },
+    {
+      "name": "AdvrRankMods",
+      "reference": "ChartsMain!$AQ$2:$BB$8"
+    },
+    {
+      "name": "MasterMaths",
+      "reference": "'Build advice & Toggles'!$E$54"
+    },
+    {
+      "name": "Skills",
+      "reference": "WeapMain!$N$4:$N$24"
+    },
+    {
+      "name": "Roles",
+      "reference": "ChartsMain!$AB$3:$AB$36"
+    },
+    {
+      "name": "AdversarySheetList",
+      "reference": "'Encounter Tracker'!$BA:$BA"
+    },
+    {
+      "name": "FullChart",
+      "reference": "ChartsMain!$BN:$DC"
+    },
+    {
+      "name": "Lvl",
+      "reference": "Adversary!$AA$4"
+    },
+    {
+      "name": "AdvrLevel",
+      "reference": "ChartsMain!$B$3:$B$36"
+    },
+    {
+      "name": "RolesChart",
+      "reference": "ChartsMain!$AB$3:$AJ$36"
+    },
+    {
+      "name": "Weapons",
+      "reference": "WeapMain!$A$5:$A$1000"
+    },
+    {
+      "name": "Cha",
+      "reference": "Adversary!$BY$10"
+    },
+    {
+      "name": "AdvrAffilChart",
+      "reference": "ChartsMain!$BC$2:$BK$201"
+    },
+    {
+      "name": "Adversary4",
+      "reference": "'Encounter Tracker'!$AP$3"
+    },
+    {
+      "name": "AdvrClasses",
+      "reference": "ChartsMain!$AK$3:$AK$13"
+    },
+    {
+      "name": "MAddGame",
+      "reference": "'Build advice & Toggles'!$Q$44:$X$46"
+    }
+  ],
+  "core_properties": null
+}

@@ -1,0 +1,383 @@
+A1	"Version Number:"
+D1	"1.0.7"
+F1	"Current Version:"
+I1	"1.0.7"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("importrange(""https://docs.google.com/spreadsheets/d/1Z3rKOI6uk6EEdPvJYnkX6gf1tq90VTsYL37A54EfvMo/"",""'Build advice & Toggles'!D1"")"),"1.0.7")
+K1	"Up to Date"	FORMULA: if(I1<>D1,"https://docs.google.com/spreadsheets/d/1Z3rKOI6uk6EEdPvJYnkX6gf1tq90VTsYL37A54EfvMo/edit?gid=821403294#gid=821403294","Up to Date")
+A2	"Broad Adversary Creation Advice"
+A4	"Advice Title"
+D4	"Advice Details"
+M4	"Alternate Rule"
+Q4	"Description"
+W4	"Activate?"
+A5	"Trait Selection Advice"
+D5	"When deciding on traits for an adversary, try to spread out their focus a bit. Adversaries generally have a role to play which is informed by their actual role you provide them.\n\n- Generalist: Jack of all Trades. No specialization. Can occupy any position in team.\n- Caster: Primary ranged damage dealer using Jutsu. Often has low mobility and lackluster defensive options.\n- Striker: Primary melee damage dealer using weapons. Often focuses on a single target. moderate mobility, no ranged options, lackluster control or self sustain.\n- Lurker: Primary burst damage dealer using stealth and hit and run tactics. High mobility. High Damage. No defensive options. No self sustain.\netc.\n\nWhen designing adversaries, they do not need any more than 1 or 2 traits to fulfill their primary goal. Additional trait slots should focus on their secondary purpose, such as mobility, self sustain, control, etc."
+M5	"Max Adversary Hit Points"
+Q5	"Adversary hit points are calculated using their full hit die, and not the average."
+W5	"0"
+M9	"Max Adversary Chakra Points"
+Q9	"Adversary chakra points are calculated using their full chakra, and not the average."
+W9	"0"
+M13	"Hyper-Optimised Players"
+Q13	"Adversary hit points are calculated using their full hit die, and not the average.Your players are armed to the teeth with the most optimized builds they can muster. They don't plan on combats lasting longer than the end of their turns.\n- +6 Ability score points to distribute.\n- +50 Hit points for each player.\n- +5 Damage reduction."
+W13	"0"
+A20	"Weapon Advice"
+D20	"When deciding on a weapon for an adversary, try to keep to the Adversaries theme, and keep in mind their Role.  The following will act as a form of soft guide towards Role based weapons.\nStriker - Heavy and Versatile Weapons.\nLurker - Light and Critical Weapons.\nDefender - Blocking and Trip Weapons.\nGeneralist - Any Weapon.\nSupport/Caster/Controller - Ranged weapons."
+M20	"West March: Single Combat Mission"
+Q20	"You are hosting a West March mission in which you do not plan on the players having more than 1 combat with an Elite or Solo, with no other combats leading up to it.\n- +100 Hit points for each Player.\n- +2 Damage reduction for each player.\n- +1 Tenacity die for each player.\n(This is not recommended for low-level play)"
+W20	"0"
+A26	"Jutsu Choice Advice"
+D26	"When deciding on the jutsu you will give to your Adversaries, ask yourself the following questions before finalizing your choice, and after reviewing your answers, you are satisfied, continue and enjoy!\n\n1. Does this jutsu help accomplish this Adversaries goals mechanically?\n2. Does this jutsu help accomplish this Adversaries goals narratively?\n3. Does this jutsu seem like it fits well with the concept of the adversaries fighting style?\n4. Does it make sense for this Adversary to know this jutsu or a variant of this jutsu?\n5. Could this jutsu be replaced with something Freeform?"
+M26	"Book Maths"
+Q26	"Change between different versions of maths used to calculate the power and strength of your adversaries. This mainly impacts hp/cp calculation & traits"
+W26	"V3.11 Bingo Book"
+M33	"Game Version"
+Q33	"Change between different versions of the game. This mainly impacts jutsu."
+W33	"N5e V3.10 (Supported)"
+A34	"Combat Tactics Advice (Hover)"
+D34	"Build your Adversaries, in Teams, with a specific \"Win\" condition in mind. And if not a win condition, then a general idea of how they fight together. Adversary teams should function like a specialized group of NPC's working together to do a specific thing.\n\nAs a simple example. If you were to create an Adversary Ino-Shika-Cho team, you would have a Caster Nara, Controller Yamanaka, Striker Akimichi. With both the Caster and Controllers primary job being to single out an enemy and let their Akimichi go to town on them. In practice, this team would randomly or strategically pick one player character, and aggressively attempt to lock them down with crowd control and mind body transfer, and then allow the Akimichi to abuse the the now weakened party."
+A39	"Custom MasterAdd sheets"
+A42	"Blank Advarsary MasterAdd sheet:"
+E42	"https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=872189546#gid=872189546"
+M42	"Blank Jutsu MasterAdd Sheet:"
+E43	"Advarsary MasterAdd sheets"
+Q43	"Jutsu MasterAdd Sheets"
+E44	"https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=1363611253#gid=1363611253"
+A54	"Book Maths"
+E54	"https://docs.google.com/spreadsheets/d/1tKKjVmCA9sQS1-RthayVqmo5kXBwbwxVq3pGo737Gzg"	FORMULA: _xlfn.xlookup(W26,A56:A77,E56:E77)
+M54	"Game Version"
+Q54	"https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246"	FORMULA: _xlfn.xlookup(W33,M56:M77,Q56:Q77)
+E55	"Links"
+Q55	"Links"
+A56	"V3.00 Bingo Book"
+E56	"https://docs.google.com/spreadsheets/d/1VQoOFT-lUXmr70c4oA1qpFOdWJi8IAeruYyNY72b2Kg/edit?gid=1990476206#gid=1990476206"
+M56	"N5e January 2024 (Supported)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("importrange(""https://docs.google.com/spreadsheets/d/1O2fjZqWUl3Bk4gDDqx4CsbYCwXgqUsm1cAkVknPbXy8/"",""MS Collection!A2:A7"")"),"N5e January 2024 (Supported)")
+Q56	"https://docs.google.com/spreadsheets/d/1Iw2mN4OnPMM1kUq8exCw6k6tB5oSWRS6j8e--eoaF0w"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("importrange(""https://docs.google.com/spreadsheets/d/1O2fjZqWUl3Bk4gDDqx4CsbYCwXgqUsm1cAkVknPbXy8/"",""MS Collection!B2:B7"")"),"https://docs.google.com/spreadsheets/d/1Iw2mN4OnPMM1kUq8exCw6k6tB5oSWRS6j8e--eoaF0w")
+A57	"V3.11 Bingo Book"
+E57	"https://docs.google.com/spreadsheets/d/1tKKjVmCA9sQS1-RthayVqmo5kXBwbwxVq3pGo737Gzg"
+M57	"Playtest Jan-2024 Bukijutsu"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Playtest Jan-2024 Bukijutsu")
+Q57	"https://docs.google.com/spreadsheets/d/16xa_M50CP0-x7pII9W6qie-_U06_SU2WjJ5T4dXKP_g/"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"https://docs.google.com/spreadsheets/d/16xa_M50CP0-x7pII9W6qie-_U06_SU2WjJ5T4dXKP_g/")
+A58	"V4.0 Test Material"
+E58	"https://docs.google.com/spreadsheets/d/1_kCpwu_xe8YZ7FkWjPvwhQVN2_DQkLjJHnVyhCxlYuU/edit?usp=sharing"
+M58	"N5e V3.00 (Supported)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"N5e V3.00 (Supported)")
+Q58	"https://docs.google.com/spreadsheets/d/15iUhlHP_jRJqHaP7rSEvRmbnQYQkoc4QHEy0xXOnOGA/"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"https://docs.google.com/spreadsheets/d/15iUhlHP_jRJqHaP7rSEvRmbnQYQkoc4QHEy0xXOnOGA/")
+M59	"N5e V3.10 (Supported)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"N5e V3.10 (Supported)")
+Q59	"https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246")
+M60	"V3.10 Bukijutsu Condensed Playtest"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"V3.10 Bukijutsu Condensed Playtest")
+Q60	"https://docs.google.com/spreadsheets/d/1l8a_uePwfxGnhW_L-nb6hWQOH0Qj3lAhA3x7FVF2qKs/edit?gid=0#gid=0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"https://docs.google.com/spreadsheets/d/1l8a_uePwfxGnhW_L-nb6hWQOH0Qj3lAhA3x7FVF2qKs/edit?gid=0#gid=0")
+M61	"N5e V1.9"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"N5e V1.9")
+Q61	"https://docs.google.com/spreadsheets/d/1j7motBrZ1HW9eUCaOrNAeUmVBXFmATyf91wN1by0Mko/edit?gid=982926246#gid=982926246"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"https://docs.google.com/spreadsheets/d/1j7motBrZ1HW9eUCaOrNAeUmVBXFmATyf91wN1by0Mko/edit?gid=982926246#gid=982926246")
+A83	"Exp Calculation Charts (WIP)"
+A87	"Experience to reach this level"
+B87	"Level"
+C87	"Expected Downtime gained per level"
+D87	"Assumed Ryo per level gained"
+E87	"Expected Experience Per mission at this level"
+F87	"Expected Ryo Per mission at this level"
+G87	"Expected DT Per mission at this level"
+H87	"Amount of missions to Level up to this level"
+I87	"Amount of Ryo Per level From missions"
+J87	"Cummulative Ryo Per level From missions"
+K87	"Amount of DT Per level From missions"
+L87	"Cumulative DT Per level From missions"
+M87	"Maximum number of Feats Per Level "
+N87	"Amount of Feats Per Level (Presuming 50% of DT & Ryo spent on shopping/research/jutsu creation)"
+O87	"Amount of DT Spent to optimise feats"
+P87	"Amount of Feats Per Level (Presuming 50% spent, but optimised spending of DT)"
+A88	"0.0"
+B88	"1.0"
+C88	"3.0"
+D88	"125.0"
+E88	"75.0"
+F88	"125"	FORMULA: 125
+G88	"3.5"
+H88	"0.0"
+I88	"0.0"
+J88	"0"	FORMULA: I88
+K88	"0.0"
+L88	"0"	FORMULA: K88
+M88	"0.0"
+N88	"0.0"
+A89	"50.0"
+B89	"2"	FORMULA: B88+1
+C89	"6.0"
+D89	"250.0"
+E89	"75.0"
+F89	"125"	FORMULA: 
+G89	"3.5"
+H89	"0.6666666667"	FORMULA: A89/E88
+I89	"83.33333333"	FORMULA: F89*H89
+J89	"83.33333333"	FORMULA: J88+I89
+K89	"2.333333333"	FORMULA: G89*H89
+L89	"2.333333333"	FORMULA: L88+K89
+M89	"0.0"
+N89	"0.0"
+A90	"75.0"
+B90	"3"	FORMULA: 
+C90	"9.0"
+D90	"375.0"
+E90	"75.0"
+F90	"125"	FORMULA: 
+G90	"3.5"
+H90	"1"	FORMULA: 
+I90	"125"	FORMULA: 
+J90	"208.3333333"	FORMULA: 
+K90	"3.5"	FORMULA: 
+L90	"5.833333333"	FORMULA: 
+M90	"0.0"
+N90	"0.0"
+A91	"100.0"
+B91	"4"	FORMULA: 
+C91	"14.0"
+D91	"700.0"
+E91	"75.0"
+F91	"125"	FORMULA: 
+G91	"3.5"
+H91	"1.333333333"	FORMULA: 
+I91	"166.6666667"	FORMULA: 
+J91	"375"	FORMULA: 
+K91	"4.666666667"	FORMULA: 
+L91	"10.5"	FORMULA: 
+M91	"0.0"
+N91	"0.0"
+A92	"150.0"
+B92	"5"	FORMULA: 
+C92	"19.0"
+D92	"1050.0"
+E92	"150.0"
+F92	"350.0"
+G92	"5.5"
+H92	"2"	FORMULA: 
+I92	"700"	FORMULA: 
+J92	"1075"	FORMULA: 
+K92	"11"	FORMULA: 
+L92	"21.5"	FORMULA: 
+M92	"0.0"
+N92	"0.0"
+A93	"200.0"
+B93	"6"	FORMULA: 
+C93	"24.0"
+D93	"2000.0"
+E93	"150.0"
+F93	"350.0"
+G93	"5.5"
+H93	"1.333333333"	FORMULA: 
+I93	"466.6666667"	FORMULA: 
+J93	"1541.666667"	FORMULA: 
+K93	"7.333333333"	FORMULA: 
+L93	"28.83333333"	FORMULA: 
+M93	"0.0"
+N93	"0.0"
+A94	"350.0"
+B94	"7"	FORMULA: 
+C94	"29.0"
+D94	"3000.0"
+E94	"150.0"
+F94	"350.0"
+G94	"5.5"
+H94	"2.333333333"	FORMULA: 
+I94	"816.6666667"	FORMULA: 
+J94	"2358.333333"	FORMULA: 
+K94	"12.83333333"	FORMULA: 
+L94	"41.66666667"	FORMULA: 
+M94	"1.0"
+N94	"0.0"
+A95	"475.0"
+B95	"8"	FORMULA: 
+C95	"34.0"
+D95	"4000.0"
+E95	"150.0"
+F95	"350.0"
+G95	"5.5"
+H95	"3.166666667"	FORMULA: 
+I95	"1108.333333"	FORMULA: 
+J95	"3466.666667"	FORMULA: 
+K95	"17.41666667"	FORMULA: 
+L95	"59.08333333"	FORMULA: 
+M95	"1.0"
+N95	"0.0"
+A96	"600.0"
+B96	"9"	FORMULA: 
+C96	"44.0"
+D96	"7000.0"
+E96	"225.0"
+F96	"1000.0"
+G96	"8.0"
+H96	"4"	FORMULA: 
+I96	"4000"	FORMULA: 
+J96	"7466.666667"	FORMULA: 
+K96	"32"	FORMULA: 
+L96	"91.08333333"	FORMULA: 
+M96	"2.0"
+N96	"1.0"
+A97	"725.0"
+B97	"10"	FORMULA: 
+C97	"54.0"
+D97	"8500"	FORMULA: D96+1500
+E97	"225.0"
+F97	"1000.0"
+G97	"8.0"
+H97	"3.222222222"	FORMULA: 
+I97	"3222.222222"	FORMULA: 
+J97	"10688.88889"	FORMULA: 
+K97	"25.77777778"	FORMULA: 
+L97	"116.8611111"	FORMULA: 
+M97	"5.0"
+N97	"2.0"
+A98	"850.0"
+B98	"11"	FORMULA: 
+C98	"64.0"
+D98	"10000"	FORMULA: 
+E98	"225.0"
+F98	"1000.0"
+G98	"8.0"
+H98	"3.777777778"	FORMULA: 
+I98	"3777.777778"	FORMULA: 
+J98	"14466.66667"	FORMULA: 
+K98	"30.22222222"	FORMULA: 
+L98	"147.0833333"	FORMULA: 
+M98	"7.0"
+N98	"3.0"
+A99	"1000.0"
+B99	"12"	FORMULA: 
+C99	"79.0"
+D99	"13250"	FORMULA: D98+3250
+E99	"225.0"
+F99	"1000.0"
+G99	"8.0"
+H99	"4.444444444"	FORMULA: 
+I99	"4444.444444"	FORMULA: 
+J99	"18911.11111"	FORMULA: 
+K99	"35.55555556"	FORMULA: 
+L99	"182.6388889"	FORMULA: 
+M99	"9.0"
+N99	"4.0"
+A100	"1200.0"
+B100	"13"	FORMULA: 
+C100	"94"	FORMULA: C99+15
+D100	"25750"	FORMULA: D99+12500
+E100	"300.0"
+F100	"3250.0"
+G100	"11.5"
+H100	"5.333333333"	FORMULA: 
+I100	"17333.33333"	FORMULA: 
+J100	"36244.44444"	FORMULA: 
+K100	"61.33333333"	FORMULA: 
+L100	"243.9722222"	FORMULA: 
+M100	"12.0"
+N100	"6.0"
+A101	"1400.0"
+B101	"14"	FORMULA: 
+C101	"109"	FORMULA: 
+D101	"29250"	FORMULA: D100+3500
+E101	"300.0"
+F101	"3250.0"
+G101	"11.5"
+H101	"4.666666667"	FORMULA: 
+I101	"15166.66667"	FORMULA: 
+J101	"51411.11111"	FORMULA: 
+K101	"53.66666667"	FORMULA: 
+L101	"297.6388889"	FORMULA: 
+M101	"14.0"
+N101	"7.0"
+A102	"1600.0"
+B102	"15"	FORMULA: 
+C102	"124"	FORMULA: 
+D102	"32750"	FORMULA: 
+E102	"300.0"
+F102	"3250.0"
+G102	"11.5"
+H102	"5.333333333"	FORMULA: 
+I102	"17333.33333"	FORMULA: 
+J102	"68744.44444"	FORMULA: 
+K102	"61.33333333"	FORMULA: 
+L102	"358.9722222"	FORMULA: 
+M102	"17.0"
+N102	"8.0"
+A103	"1800.0"
+B103	"16"	FORMULA: 
+C103	"141"	FORMULA: C102+17
+D103	"36250"	FORMULA: 
+E103	"300.0"
+F103	"3250.0"
+G103	"11.5"
+H103	"6"	FORMULA: 
+I103	"19500"	FORMULA: 
+J103	"88244.44444"	FORMULA: 
+K103	"69"	FORMULA: 
+L103	"427.9722222"	FORMULA: 
+M103	"21.0"
+N103	"10.0"
+A104	"2100.0"
+B104	"17"	FORMULA: 
+C104	"158"	FORMULA: 
+D104	"39750"	FORMULA: 
+E104	"375.0"
+F104	"7500.0"
+G104	"15.0"
+H104	"7"	FORMULA: 
+I104	"52500"	FORMULA: 
+J104	"140744.4444"	FORMULA: 
+K104	"105"	FORMULA: 
+L104	"532.9722222"	FORMULA: 
+M104	"26.0"
+N104	"13.0"
+A105	"2400.0"
+B105	"18"	FORMULA: 
+C105	"175"	FORMULA: 
+D105	"43250"	FORMULA: 
+E105	"375.0"
+F105	"7500.0"
+G105	"15.0"
+H105	"6.4"	FORMULA: 
+I105	"48000"	FORMULA: 
+J105	"188744.4444"	FORMULA: 
+K105	"96"	FORMULA: 
+L105	"628.9722222"	FORMULA: 
+M105	"31.45"
+N105	"15.0"
+A106	"2700.0"
+B106	"19"	FORMULA: 
+C106	"192"	FORMULA: 
+D106	"46750"	FORMULA: 
+E106	"375.0"
+F106	"7500.0"
+G106	"15.0"
+H106	"7.2"	FORMULA: 
+I106	"54000"	FORMULA: 
+J106	"242744.4444"	FORMULA: 
+K106	"108"	FORMULA: 
+L106	"736.9722222"	FORMULA: 
+M106	"36.0"
+N106	"18.0"
+A107	"3000.0"
+B107	"20"	FORMULA: 
+C107	"209"	FORMULA: 
+D107	"50250"	FORMULA: 
+E107	"375.0"
+F107	"7500.0"
+G107	"15.0"
+H107	"8"	FORMULA: 
+I107	"60000"	FORMULA: 
+J107	"302744.4444"	FORMULA: 
+K107	"120"	FORMULA: 
+L107	"856.9722222"	FORMULA: 
+M107	"42.0"
+N107	"21.0"
+A108	"Total Exp = 20775"	FORMULA:  "Total Exp = " & SUM(A88:A107)
+B108	"Total accumulated DT from 1-20"
+C108	"1581"	FORMULA: SUM(C88:C107)
+D108	"354250"	FORMULA: 
+E108	"Total XP = "	FORMULA:  "Total XP = " 
+H108	"Total Missions = 77."	FORMULA:  "Total Missions = " & SUM(H88:H107)-0.2111111111111
+I108	"Total Ryo = 302744."	FORMULA: "Total Ryo = " & SUM(I88:I107) -0.444444444
+J108	"Total Ryo = 302744."	FORMULA: "Total Ryo = " & J107 -0.444444444
+K108	"Total DT = 856."	FORMULA: "Total DT = " &SUM(K88:K107) -0.972222222222
+L108	"Total DT = 856."	FORMULA: "Total DT = " & L107-0.972222222222
+M108	"Total Feats = 42"	FORMULA:  "Total Feats = " & M107
+N108	"Total Feats = 21"	FORMULA: 
+A109	"Please note: This amount of DT is gained per level."
+A110	"**Assumption 1: You only take level appropriate missions. Please adjust accordingly if you go above/below your ranking in missions."
+A111	"**Assumption 2: Multiple missions are being run per level achieved for players, that follow XP Rules."
+A112	"**Assumption 3: Expected that 40% of your DT would be spent on things like Money, Jobs, Narrative tasks, Jutsu creation and Customisation, Crafting, Skills, etc"
+A113	"**Assumption 4: That you are utilising Mission building rules to determine XP of a given mission"
+A114	"**Assumption 5: DT Payout per mission is average"

@@ -1,0 +1,2848 @@
+{
+  "sheet": "Build advice & Toggles",
+  "state": "visible",
+  "cells": [
+    {
+      "cell": "A1",
+      "type": "s",
+      "value": "Version Number:"
+    },
+    {
+      "cell": "D1",
+      "type": "s",
+      "value": "1.0.7"
+    },
+    {
+      "cell": "F1",
+      "type": "s",
+      "value": "Current Version:"
+    },
+    {
+      "cell": "I1",
+      "type": "str",
+      "value": "1.0.7",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"importrange(\"\"https://docs.google.com/spreadsheets/d/1Z3rKOI6uk6EEdPvJYnkX6gf1tq90VTsYL37A54EfvMo/\"\",\"\"'Build advice & Toggles'!D1\"\")\"),\"1.0.7\")"
+    },
+    {
+      "cell": "K1",
+      "type": "str",
+      "value": "Up to Date",
+      "formula": "if(I1<>D1,\"https://docs.google.com/spreadsheets/d/1Z3rKOI6uk6EEdPvJYnkX6gf1tq90VTsYL37A54EfvMo/edit?gid=821403294#gid=821403294\",\"Up to Date\")"
+    },
+    {
+      "cell": "A2",
+      "type": "s",
+      "value": "Broad Adversary Creation Advice"
+    },
+    {
+      "cell": "A4",
+      "type": "s",
+      "value": "Advice Title"
+    },
+    {
+      "cell": "D4",
+      "type": "s",
+      "value": "Advice Details"
+    },
+    {
+      "cell": "M4",
+      "type": "s",
+      "value": "Alternate Rule"
+    },
+    {
+      "cell": "Q4",
+      "type": "s",
+      "value": "Description"
+    },
+    {
+      "cell": "W4",
+      "type": "s",
+      "value": "Activate?"
+    },
+    {
+      "cell": "A5",
+      "type": "s",
+      "value": "Trait Selection Advice"
+    },
+    {
+      "cell": "D5",
+      "type": "s",
+      "value": "When deciding on traits for an adversary, try to spread out their focus a bit. Adversaries generally have a role to play which is informed by their actual role you provide them.\n\n- Generalist: Jack of all Trades. No specialization. Can occupy any position in team.\n- Caster: Primary ranged damage dealer using Jutsu. Often has low mobility and lackluster defensive options.\n- Striker: Primary melee damage dealer using weapons. Often focuses on a single target. moderate mobility, no ranged options, lackluster control or self sustain.\n- Lurker: Primary burst damage dealer using stealth and hit and run tactics. High mobility. High Damage. No defensive options. No self sustain.\netc.\n\nWhen designing adversaries, they do not need any more than 1 or 2 traits to fulfill their primary goal. Additional trait slots should focus on their secondary purpose, such as mobility, self sustain, control, etc."
+    },
+    {
+      "cell": "M5",
+      "type": "s",
+      "value": "Max Adversary Hit Points"
+    },
+    {
+      "cell": "Q5",
+      "type": "s",
+      "value": "Adversary hit points are calculated using their full hit die, and not the average."
+    },
+    {
+      "cell": "W5",
+      "type": "b",
+      "value": "0"
+    },
+    {
+      "cell": "M9",
+      "type": "s",
+      "value": "Max Adversary Chakra Points"
+    },
+    {
+      "cell": "Q9",
+      "type": "s",
+      "value": "Adversary chakra points are calculated using their full chakra, and not the average."
+    },
+    {
+      "cell": "W9",
+      "type": "b",
+      "value": "0"
+    },
+    {
+      "cell": "M13",
+      "type": "s",
+      "value": "Hyper-Optimised Players"
+    },
+    {
+      "cell": "Q13",
+      "type": "s",
+      "value": "Adversary hit points are calculated using their full hit die, and not the average.Your players are armed to the teeth with the most optimized builds they can muster. They don't plan on combats lasting longer than the end of their turns.\n- +6 Ability score points to distribute.\n- +50 Hit points for each player.\n- +5 Damage reduction."
+    },
+    {
+      "cell": "W13",
+      "type": "b",
+      "value": "0"
+    },
+    {
+      "cell": "A20",
+      "type": "s",
+      "value": "Weapon Advice"
+    },
+    {
+      "cell": "D20",
+      "type": "s",
+      "value": "When deciding on a weapon for an adversary, try to keep to the Adversaries theme, and keep in mind their Role.  The following will act as a form of soft guide towards Role based weapons.\nStriker - Heavy and Versatile Weapons.\nLurker - Light and Critical Weapons.\nDefender - Blocking and Trip Weapons.\nGeneralist - Any Weapon.\nSupport/Caster/Controller - Ranged weapons."
+    },
+    {
+      "cell": "M20",
+      "type": "s",
+      "value": "West March: Single Combat Mission"
+    },
+    {
+      "cell": "Q20",
+      "type": "s",
+      "value": "You are hosting a West March mission in which you do not plan on the players having more than 1 combat with an Elite or Solo, with no other combats leading up to it.\n- +100 Hit points for each Player.\n- +2 Damage reduction for each player.\n- +1 Tenacity die for each player.\n(This is not recommended for low-level play)"
+    },
+    {
+      "cell": "W20",
+      "type": "b",
+      "value": "0"
+    },
+    {
+      "cell": "A26",
+      "type": "s",
+      "value": "Jutsu Choice Advice"
+    },
+    {
+      "cell": "D26",
+      "type": "s",
+      "value": "When deciding on the jutsu you will give to your Adversaries, ask yourself the following questions before finalizing your choice, and after reviewing your answers, you are satisfied, continue and enjoy!\n\n1. Does this jutsu help accomplish this Adversaries goals mechanically?\n2. Does this jutsu help accomplish this Adversaries goals narratively?\n3. Does this jutsu seem like it fits well with the concept of the adversaries fighting style?\n4. Does it make sense for this Adversary to know this jutsu or a variant of this jutsu?\n5. Could this jutsu be replaced with something Freeform?"
+    },
+    {
+      "cell": "M26",
+      "type": "s",
+      "value": "Book Maths"
+    },
+    {
+      "cell": "Q26",
+      "type": "s",
+      "value": "Change between different versions of maths used to calculate the power and strength of your adversaries. This mainly impacts hp/cp calculation & traits"
+    },
+    {
+      "cell": "W26",
+      "type": "s",
+      "value": "V3.11 Bingo Book"
+    },
+    {
+      "cell": "M33",
+      "type": "s",
+      "value": "Game Version"
+    },
+    {
+      "cell": "Q33",
+      "type": "s",
+      "value": "Change between different versions of the game. This mainly impacts jutsu."
+    },
+    {
+      "cell": "W33",
+      "type": "s",
+      "value": "N5e V3.10 (Supported)"
+    },
+    {
+      "cell": "A34",
+      "type": "s",
+      "value": "Combat Tactics Advice (Hover)"
+    },
+    {
+      "cell": "D34",
+      "type": "s",
+      "value": "Build your Adversaries, in Teams, with a specific \"Win\" condition in mind. And if not a win condition, then a general idea of how they fight together. Adversary teams should function like a specialized group of NPC's working together to do a specific thing.\n\nAs a simple example. If you were to create an Adversary Ino-Shika-Cho team, you would have a Caster Nara, Controller Yamanaka, Striker Akimichi. With both the Caster and Controllers primary job being to single out an enemy and let their Akimichi go to town on them. In practice, this team would randomly or strategically pick one player character, and aggressively attempt to lock them down with crowd control and mind body transfer, and then allow the Akimichi to abuse the the now weakened party."
+    },
+    {
+      "cell": "A39",
+      "type": "s",
+      "value": "Custom MasterAdd sheets"
+    },
+    {
+      "cell": "A42",
+      "type": "s",
+      "value": "Blank Advarsary MasterAdd sheet:"
+    },
+    {
+      "cell": "E42",
+      "type": "s",
+      "value": "https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=872189546#gid=872189546"
+    },
+    {
+      "cell": "M42",
+      "type": "s",
+      "value": "Blank Jutsu MasterAdd Sheet:"
+    },
+    {
+      "cell": "E43",
+      "type": "s",
+      "value": "Advarsary MasterAdd sheets"
+    },
+    {
+      "cell": "Q43",
+      "type": "s",
+      "value": "Jutsu MasterAdd Sheets"
+    },
+    {
+      "cell": "E44",
+      "type": "s",
+      "value": "https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=1363611253#gid=1363611253"
+    },
+    {
+      "cell": "A54",
+      "type": "s",
+      "value": "Book Maths"
+    },
+    {
+      "cell": "E54",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1tKKjVmCA9sQS1-RthayVqmo5kXBwbwxVq3pGo737Gzg",
+      "formula": "_xlfn.xlookup(W26,A56:A77,E56:E77)",
+      "formula_attributes": {
+        "t": "array",
+        "ref": "E54"
+      }
+    },
+    {
+      "cell": "M54",
+      "type": "s",
+      "value": "Game Version"
+    },
+    {
+      "cell": "Q54",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246",
+      "formula": "_xlfn.xlookup(W33,M56:M77,Q56:Q77)",
+      "formula_attributes": {
+        "t": "array",
+        "ref": "Q54"
+      }
+    },
+    {
+      "cell": "E55",
+      "type": "s",
+      "value": "Links"
+    },
+    {
+      "cell": "Q55",
+      "type": "s",
+      "value": "Links"
+    },
+    {
+      "cell": "A56",
+      "type": "s",
+      "value": "V3.00 Bingo Book"
+    },
+    {
+      "cell": "E56",
+      "type": "s",
+      "value": "https://docs.google.com/spreadsheets/d/1VQoOFT-lUXmr70c4oA1qpFOdWJi8IAeruYyNY72b2Kg/edit?gid=1990476206#gid=1990476206"
+    },
+    {
+      "cell": "M56",
+      "type": "str",
+      "value": "N5e January 2024 (Supported)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"importrange(\"\"https://docs.google.com/spreadsheets/d/1O2fjZqWUl3Bk4gDDqx4CsbYCwXgqUsm1cAkVknPbXy8/\"\",\"\"MS Collection!A2:A7\"\")\"),\"N5e January 2024 (Supported)\")"
+    },
+    {
+      "cell": "Q56",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1Iw2mN4OnPMM1kUq8exCw6k6tB5oSWRS6j8e--eoaF0w",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"importrange(\"\"https://docs.google.com/spreadsheets/d/1O2fjZqWUl3Bk4gDDqx4CsbYCwXgqUsm1cAkVknPbXy8/\"\",\"\"MS Collection!B2:B7\"\")\"),\"https://docs.google.com/spreadsheets/d/1Iw2mN4OnPMM1kUq8exCw6k6tB5oSWRS6j8e--eoaF0w\")"
+    },
+    {
+      "cell": "A57",
+      "type": "s",
+      "value": "V3.11 Bingo Book"
+    },
+    {
+      "cell": "E57",
+      "type": "s",
+      "value": "https://docs.google.com/spreadsheets/d/1tKKjVmCA9sQS1-RthayVqmo5kXBwbwxVq3pGo737Gzg"
+    },
+    {
+      "cell": "M57",
+      "type": "str",
+      "value": "Playtest Jan-2024 Bukijutsu",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Playtest Jan-2024 Bukijutsu\")"
+    },
+    {
+      "cell": "Q57",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/16xa_M50CP0-x7pII9W6qie-_U06_SU2WjJ5T4dXKP_g/",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"https://docs.google.com/spreadsheets/d/16xa_M50CP0-x7pII9W6qie-_U06_SU2WjJ5T4dXKP_g/\")"
+    },
+    {
+      "cell": "A58",
+      "type": "s",
+      "value": "V4.0 Test Material"
+    },
+    {
+      "cell": "E58",
+      "type": "s",
+      "value": "https://docs.google.com/spreadsheets/d/1_kCpwu_xe8YZ7FkWjPvwhQVN2_DQkLjJHnVyhCxlYuU/edit?usp=sharing"
+    },
+    {
+      "cell": "M58",
+      "type": "str",
+      "value": "N5e V3.00 (Supported)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"N5e V3.00 (Supported)\")"
+    },
+    {
+      "cell": "Q58",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/15iUhlHP_jRJqHaP7rSEvRmbnQYQkoc4QHEy0xXOnOGA/",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"https://docs.google.com/spreadsheets/d/15iUhlHP_jRJqHaP7rSEvRmbnQYQkoc4QHEy0xXOnOGA/\")"
+    },
+    {
+      "cell": "M59",
+      "type": "str",
+      "value": "N5e V3.10 (Supported)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"N5e V3.10 (Supported)\")"
+    },
+    {
+      "cell": "Q59",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246#gid=982926246\")"
+    },
+    {
+      "cell": "M60",
+      "type": "str",
+      "value": "V3.10 Bukijutsu Condensed Playtest",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"V3.10 Bukijutsu Condensed Playtest\")"
+    },
+    {
+      "cell": "Q60",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1l8a_uePwfxGnhW_L-nb6hWQOH0Qj3lAhA3x7FVF2qKs/edit?gid=0#gid=0",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"https://docs.google.com/spreadsheets/d/1l8a_uePwfxGnhW_L-nb6hWQOH0Qj3lAhA3x7FVF2qKs/edit?gid=0#gid=0\")"
+    },
+    {
+      "cell": "M61",
+      "type": "str",
+      "value": "N5e V1.9",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"N5e V1.9\")"
+    },
+    {
+      "cell": "Q61",
+      "type": "str",
+      "value": "https://docs.google.com/spreadsheets/d/1j7motBrZ1HW9eUCaOrNAeUmVBXFmATyf91wN1by0Mko/edit?gid=982926246#gid=982926246",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"https://docs.google.com/spreadsheets/d/1j7motBrZ1HW9eUCaOrNAeUmVBXFmATyf91wN1by0Mko/edit?gid=982926246#gid=982926246\")"
+    },
+    {
+      "cell": "A83",
+      "type": "s",
+      "value": "Exp Calculation Charts (WIP)"
+    },
+    {
+      "cell": "A87",
+      "type": "s",
+      "value": "Experience to reach this level"
+    },
+    {
+      "cell": "B87",
+      "type": "s",
+      "value": "Level"
+    },
+    {
+      "cell": "C87",
+      "type": "s",
+      "value": "Expected Downtime gained per level"
+    },
+    {
+      "cell": "D87",
+      "type": "s",
+      "value": "Assumed Ryo per level gained"
+    },
+    {
+      "cell": "E87",
+      "type": "s",
+      "value": "Expected Experience Per mission at this level"
+    },
+    {
+      "cell": "F87",
+      "type": "s",
+      "value": "Expected Ryo Per mission at this level"
+    },
+    {
+      "cell": "G87",
+      "type": "s",
+      "value": "Expected DT Per mission at this level"
+    },
+    {
+      "cell": "H87",
+      "type": "s",
+      "value": "Amount of missions to Level up to this level"
+    },
+    {
+      "cell": "I87",
+      "type": "s",
+      "value": "Amount of Ryo Per level From missions"
+    },
+    {
+      "cell": "J87",
+      "type": "s",
+      "value": "Cummulative Ryo Per level From missions"
+    },
+    {
+      "cell": "K87",
+      "type": "s",
+      "value": "Amount of DT Per level From missions"
+    },
+    {
+      "cell": "L87",
+      "type": "s",
+      "value": "Cumulative DT Per level From missions"
+    },
+    {
+      "cell": "M87",
+      "type": "s",
+      "value": "Maximum number of Feats Per Level "
+    },
+    {
+      "cell": "N87",
+      "type": "s",
+      "value": "Amount of Feats Per Level (Presuming 50% of DT & Ryo spent on shopping/research/jutsu creation)"
+    },
+    {
+      "cell": "O87",
+      "type": "s",
+      "value": "Amount of DT Spent to optimise feats"
+    },
+    {
+      "cell": "P87",
+      "type": "s",
+      "value": "Amount of Feats Per Level (Presuming 50% spent, but optimised spending of DT)"
+    },
+    {
+      "cell": "A88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "B88",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "C88",
+      "type": "n",
+      "value": "3.0"
+    },
+    {
+      "cell": "D88",
+      "type": "n",
+      "value": "125.0"
+    },
+    {
+      "cell": "E88",
+      "type": "n",
+      "value": "75.0"
+    },
+    {
+      "cell": "F88",
+      "type": "n",
+      "value": "125",
+      "formula": "125",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "F88:F91",
+        "si": "1"
+      }
+    },
+    {
+      "cell": "G88",
+      "type": "n",
+      "value": "3.5"
+    },
+    {
+      "cell": "H88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "I88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "J88",
+      "type": "n",
+      "value": "0",
+      "formula": "I88"
+    },
+    {
+      "cell": "K88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "L88",
+      "type": "n",
+      "value": "0",
+      "formula": "K88"
+    },
+    {
+      "cell": "M88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N88",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A89",
+      "type": "n",
+      "value": "50.0"
+    },
+    {
+      "cell": "B89",
+      "type": "n",
+      "value": "2",
+      "formula": "B88+1",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "B89:B107",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C89",
+      "type": "n",
+      "value": "6.0"
+    },
+    {
+      "cell": "D89",
+      "type": "n",
+      "value": "250.0"
+    },
+    {
+      "cell": "E89",
+      "type": "n",
+      "value": "75.0"
+    },
+    {
+      "cell": "F89",
+      "type": "n",
+      "value": "125",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "1"
+      }
+    },
+    {
+      "cell": "G89",
+      "type": "n",
+      "value": "3.5"
+    },
+    {
+      "cell": "H89",
+      "type": "n",
+      "value": "0.6666666667",
+      "formula": "A89/E88",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "H89:H107",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I89",
+      "type": "n",
+      "value": "83.33333333",
+      "formula": "F89*H89",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "I89:I107",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J89",
+      "type": "n",
+      "value": "83.33333333",
+      "formula": "J88+I89",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "J89:J107",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K89",
+      "type": "n",
+      "value": "2.333333333",
+      "formula": "G89*H89",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "K89:K107",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L89",
+      "type": "n",
+      "value": "2.333333333",
+      "formula": "L88+K89",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "L89:L107",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M89",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N89",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A90",
+      "type": "n",
+      "value": "75.0"
+    },
+    {
+      "cell": "B90",
+      "type": "n",
+      "value": "3",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C90",
+      "type": "n",
+      "value": "9.0"
+    },
+    {
+      "cell": "D90",
+      "type": "n",
+      "value": "375.0"
+    },
+    {
+      "cell": "E90",
+      "type": "n",
+      "value": "75.0"
+    },
+    {
+      "cell": "F90",
+      "type": "n",
+      "value": "125",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "1"
+      }
+    },
+    {
+      "cell": "G90",
+      "type": "n",
+      "value": "3.5"
+    },
+    {
+      "cell": "H90",
+      "type": "n",
+      "value": "1",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I90",
+      "type": "n",
+      "value": "125",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J90",
+      "type": "n",
+      "value": "208.3333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K90",
+      "type": "n",
+      "value": "3.5",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L90",
+      "type": "n",
+      "value": "5.833333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M90",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N90",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A91",
+      "type": "n",
+      "value": "100.0"
+    },
+    {
+      "cell": "B91",
+      "type": "n",
+      "value": "4",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C91",
+      "type": "n",
+      "value": "14.0"
+    },
+    {
+      "cell": "D91",
+      "type": "n",
+      "value": "700.0"
+    },
+    {
+      "cell": "E91",
+      "type": "n",
+      "value": "75.0"
+    },
+    {
+      "cell": "F91",
+      "type": "n",
+      "value": "125",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "1"
+      }
+    },
+    {
+      "cell": "G91",
+      "type": "n",
+      "value": "3.5"
+    },
+    {
+      "cell": "H91",
+      "type": "n",
+      "value": "1.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I91",
+      "type": "n",
+      "value": "166.6666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J91",
+      "type": "n",
+      "value": "375",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K91",
+      "type": "n",
+      "value": "4.666666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L91",
+      "type": "n",
+      "value": "10.5",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M91",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N91",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A92",
+      "type": "n",
+      "value": "150.0"
+    },
+    {
+      "cell": "B92",
+      "type": "n",
+      "value": "5",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C92",
+      "type": "n",
+      "value": "19.0"
+    },
+    {
+      "cell": "D92",
+      "type": "n",
+      "value": "1050.0"
+    },
+    {
+      "cell": "E92",
+      "type": "n",
+      "value": "150.0"
+    },
+    {
+      "cell": "F92",
+      "type": "n",
+      "value": "350.0"
+    },
+    {
+      "cell": "G92",
+      "type": "n",
+      "value": "5.5"
+    },
+    {
+      "cell": "H92",
+      "type": "n",
+      "value": "2",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I92",
+      "type": "n",
+      "value": "700",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J92",
+      "type": "n",
+      "value": "1075",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K92",
+      "type": "n",
+      "value": "11",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L92",
+      "type": "n",
+      "value": "21.5",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M92",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N92",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A93",
+      "type": "n",
+      "value": "200.0"
+    },
+    {
+      "cell": "B93",
+      "type": "n",
+      "value": "6",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C93",
+      "type": "n",
+      "value": "24.0"
+    },
+    {
+      "cell": "D93",
+      "type": "n",
+      "value": "2000.0"
+    },
+    {
+      "cell": "E93",
+      "type": "n",
+      "value": "150.0"
+    },
+    {
+      "cell": "F93",
+      "type": "n",
+      "value": "350.0"
+    },
+    {
+      "cell": "G93",
+      "type": "n",
+      "value": "5.5"
+    },
+    {
+      "cell": "H93",
+      "type": "n",
+      "value": "1.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I93",
+      "type": "n",
+      "value": "466.6666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J93",
+      "type": "n",
+      "value": "1541.666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K93",
+      "type": "n",
+      "value": "7.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L93",
+      "type": "n",
+      "value": "28.83333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M93",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "N93",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A94",
+      "type": "n",
+      "value": "350.0"
+    },
+    {
+      "cell": "B94",
+      "type": "n",
+      "value": "7",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C94",
+      "type": "n",
+      "value": "29.0"
+    },
+    {
+      "cell": "D94",
+      "type": "n",
+      "value": "3000.0"
+    },
+    {
+      "cell": "E94",
+      "type": "n",
+      "value": "150.0"
+    },
+    {
+      "cell": "F94",
+      "type": "n",
+      "value": "350.0"
+    },
+    {
+      "cell": "G94",
+      "type": "n",
+      "value": "5.5"
+    },
+    {
+      "cell": "H94",
+      "type": "n",
+      "value": "2.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I94",
+      "type": "n",
+      "value": "816.6666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J94",
+      "type": "n",
+      "value": "2358.333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K94",
+      "type": "n",
+      "value": "12.83333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L94",
+      "type": "n",
+      "value": "41.66666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M94",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "N94",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A95",
+      "type": "n",
+      "value": "475.0"
+    },
+    {
+      "cell": "B95",
+      "type": "n",
+      "value": "8",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C95",
+      "type": "n",
+      "value": "34.0"
+    },
+    {
+      "cell": "D95",
+      "type": "n",
+      "value": "4000.0"
+    },
+    {
+      "cell": "E95",
+      "type": "n",
+      "value": "150.0"
+    },
+    {
+      "cell": "F95",
+      "type": "n",
+      "value": "350.0"
+    },
+    {
+      "cell": "G95",
+      "type": "n",
+      "value": "5.5"
+    },
+    {
+      "cell": "H95",
+      "type": "n",
+      "value": "3.166666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I95",
+      "type": "n",
+      "value": "1108.333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J95",
+      "type": "n",
+      "value": "3466.666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K95",
+      "type": "n",
+      "value": "17.41666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L95",
+      "type": "n",
+      "value": "59.08333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M95",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "N95",
+      "type": "n",
+      "value": "0.0"
+    },
+    {
+      "cell": "A96",
+      "type": "n",
+      "value": "600.0"
+    },
+    {
+      "cell": "B96",
+      "type": "n",
+      "value": "9",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C96",
+      "type": "n",
+      "value": "44.0"
+    },
+    {
+      "cell": "D96",
+      "type": "n",
+      "value": "7000.0"
+    },
+    {
+      "cell": "E96",
+      "type": "n",
+      "value": "225.0"
+    },
+    {
+      "cell": "F96",
+      "type": "n",
+      "value": "1000.0"
+    },
+    {
+      "cell": "G96",
+      "type": "n",
+      "value": "8.0"
+    },
+    {
+      "cell": "H96",
+      "type": "n",
+      "value": "4",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I96",
+      "type": "n",
+      "value": "4000",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J96",
+      "type": "n",
+      "value": "7466.666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K96",
+      "type": "n",
+      "value": "32",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L96",
+      "type": "n",
+      "value": "91.08333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M96",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "N96",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "A97",
+      "type": "n",
+      "value": "725.0"
+    },
+    {
+      "cell": "B97",
+      "type": "n",
+      "value": "10",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C97",
+      "type": "n",
+      "value": "54.0"
+    },
+    {
+      "cell": "D97",
+      "type": "n",
+      "value": "8500",
+      "formula": "D96+1500",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "D97:D98",
+        "si": "8"
+      }
+    },
+    {
+      "cell": "E97",
+      "type": "n",
+      "value": "225.0"
+    },
+    {
+      "cell": "F97",
+      "type": "n",
+      "value": "1000.0"
+    },
+    {
+      "cell": "G97",
+      "type": "n",
+      "value": "8.0"
+    },
+    {
+      "cell": "H97",
+      "type": "n",
+      "value": "3.222222222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I97",
+      "type": "n",
+      "value": "3222.222222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J97",
+      "type": "n",
+      "value": "10688.88889",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K97",
+      "type": "n",
+      "value": "25.77777778",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L97",
+      "type": "n",
+      "value": "116.8611111",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M97",
+      "type": "n",
+      "value": "5.0"
+    },
+    {
+      "cell": "N97",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "A98",
+      "type": "n",
+      "value": "850.0"
+    },
+    {
+      "cell": "B98",
+      "type": "n",
+      "value": "11",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C98",
+      "type": "n",
+      "value": "64.0"
+    },
+    {
+      "cell": "D98",
+      "type": "n",
+      "value": "10000",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "8"
+      }
+    },
+    {
+      "cell": "E98",
+      "type": "n",
+      "value": "225.0"
+    },
+    {
+      "cell": "F98",
+      "type": "n",
+      "value": "1000.0"
+    },
+    {
+      "cell": "G98",
+      "type": "n",
+      "value": "8.0"
+    },
+    {
+      "cell": "H98",
+      "type": "n",
+      "value": "3.777777778",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I98",
+      "type": "n",
+      "value": "3777.777778",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J98",
+      "type": "n",
+      "value": "14466.66667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K98",
+      "type": "n",
+      "value": "30.22222222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L98",
+      "type": "n",
+      "value": "147.0833333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M98",
+      "type": "n",
+      "value": "7.0"
+    },
+    {
+      "cell": "N98",
+      "type": "n",
+      "value": "3.0"
+    },
+    {
+      "cell": "A99",
+      "type": "n",
+      "value": "1000.0"
+    },
+    {
+      "cell": "B99",
+      "type": "n",
+      "value": "12",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C99",
+      "type": "n",
+      "value": "79.0"
+    },
+    {
+      "cell": "D99",
+      "type": "n",
+      "value": "13250",
+      "formula": "D98+3250"
+    },
+    {
+      "cell": "E99",
+      "type": "n",
+      "value": "225.0"
+    },
+    {
+      "cell": "F99",
+      "type": "n",
+      "value": "1000.0"
+    },
+    {
+      "cell": "G99",
+      "type": "n",
+      "value": "8.0"
+    },
+    {
+      "cell": "H99",
+      "type": "n",
+      "value": "4.444444444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I99",
+      "type": "n",
+      "value": "4444.444444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J99",
+      "type": "n",
+      "value": "18911.11111",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K99",
+      "type": "n",
+      "value": "35.55555556",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L99",
+      "type": "n",
+      "value": "182.6388889",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M99",
+      "type": "n",
+      "value": "9.0"
+    },
+    {
+      "cell": "N99",
+      "type": "n",
+      "value": "4.0"
+    },
+    {
+      "cell": "A100",
+      "type": "n",
+      "value": "1200.0"
+    },
+    {
+      "cell": "B100",
+      "type": "n",
+      "value": "13",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C100",
+      "type": "n",
+      "value": "94",
+      "formula": "C99+15",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "C100:C102",
+        "si": "9"
+      }
+    },
+    {
+      "cell": "D100",
+      "type": "n",
+      "value": "25750",
+      "formula": "D99+12500"
+    },
+    {
+      "cell": "E100",
+      "type": "n",
+      "value": "300.0"
+    },
+    {
+      "cell": "F100",
+      "type": "n",
+      "value": "3250.0"
+    },
+    {
+      "cell": "G100",
+      "type": "n",
+      "value": "11.5"
+    },
+    {
+      "cell": "H100",
+      "type": "n",
+      "value": "5.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I100",
+      "type": "n",
+      "value": "17333.33333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J100",
+      "type": "n",
+      "value": "36244.44444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K100",
+      "type": "n",
+      "value": "61.33333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L100",
+      "type": "n",
+      "value": "243.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M100",
+      "type": "n",
+      "value": "12.0"
+    },
+    {
+      "cell": "N100",
+      "type": "n",
+      "value": "6.0"
+    },
+    {
+      "cell": "A101",
+      "type": "n",
+      "value": "1400.0"
+    },
+    {
+      "cell": "B101",
+      "type": "n",
+      "value": "14",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C101",
+      "type": "n",
+      "value": "109",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "9"
+      }
+    },
+    {
+      "cell": "D101",
+      "type": "n",
+      "value": "29250",
+      "formula": "D100+3500",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "D101:D107",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E101",
+      "type": "n",
+      "value": "300.0"
+    },
+    {
+      "cell": "F101",
+      "type": "n",
+      "value": "3250.0"
+    },
+    {
+      "cell": "G101",
+      "type": "n",
+      "value": "11.5"
+    },
+    {
+      "cell": "H101",
+      "type": "n",
+      "value": "4.666666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I101",
+      "type": "n",
+      "value": "15166.66667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J101",
+      "type": "n",
+      "value": "51411.11111",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K101",
+      "type": "n",
+      "value": "53.66666667",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L101",
+      "type": "n",
+      "value": "297.6388889",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M101",
+      "type": "n",
+      "value": "14.0"
+    },
+    {
+      "cell": "N101",
+      "type": "n",
+      "value": "7.0"
+    },
+    {
+      "cell": "A102",
+      "type": "n",
+      "value": "1600.0"
+    },
+    {
+      "cell": "B102",
+      "type": "n",
+      "value": "15",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C102",
+      "type": "n",
+      "value": "124",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "9"
+      }
+    },
+    {
+      "cell": "D102",
+      "type": "n",
+      "value": "32750",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E102",
+      "type": "n",
+      "value": "300.0"
+    },
+    {
+      "cell": "F102",
+      "type": "n",
+      "value": "3250.0"
+    },
+    {
+      "cell": "G102",
+      "type": "n",
+      "value": "11.5"
+    },
+    {
+      "cell": "H102",
+      "type": "n",
+      "value": "5.333333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I102",
+      "type": "n",
+      "value": "17333.33333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J102",
+      "type": "n",
+      "value": "68744.44444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K102",
+      "type": "n",
+      "value": "61.33333333",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L102",
+      "type": "n",
+      "value": "358.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M102",
+      "type": "n",
+      "value": "17.0"
+    },
+    {
+      "cell": "N102",
+      "type": "n",
+      "value": "8.0"
+    },
+    {
+      "cell": "A103",
+      "type": "n",
+      "value": "1800.0"
+    },
+    {
+      "cell": "B103",
+      "type": "n",
+      "value": "16",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C103",
+      "type": "n",
+      "value": "141",
+      "formula": "C102+17",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "C103:C107",
+        "si": "11"
+      }
+    },
+    {
+      "cell": "D103",
+      "type": "n",
+      "value": "36250",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E103",
+      "type": "n",
+      "value": "300.0"
+    },
+    {
+      "cell": "F103",
+      "type": "n",
+      "value": "3250.0"
+    },
+    {
+      "cell": "G103",
+      "type": "n",
+      "value": "11.5"
+    },
+    {
+      "cell": "H103",
+      "type": "n",
+      "value": "6",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I103",
+      "type": "n",
+      "value": "19500",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J103",
+      "type": "n",
+      "value": "88244.44444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K103",
+      "type": "n",
+      "value": "69",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L103",
+      "type": "n",
+      "value": "427.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M103",
+      "type": "n",
+      "value": "21.0"
+    },
+    {
+      "cell": "N103",
+      "type": "n",
+      "value": "10.0"
+    },
+    {
+      "cell": "A104",
+      "type": "n",
+      "value": "2100.0"
+    },
+    {
+      "cell": "B104",
+      "type": "n",
+      "value": "17",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C104",
+      "type": "n",
+      "value": "158",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "11"
+      }
+    },
+    {
+      "cell": "D104",
+      "type": "n",
+      "value": "39750",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E104",
+      "type": "n",
+      "value": "375.0"
+    },
+    {
+      "cell": "F104",
+      "type": "n",
+      "value": "7500.0"
+    },
+    {
+      "cell": "G104",
+      "type": "n",
+      "value": "15.0"
+    },
+    {
+      "cell": "H104",
+      "type": "n",
+      "value": "7",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I104",
+      "type": "n",
+      "value": "52500",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J104",
+      "type": "n",
+      "value": "140744.4444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K104",
+      "type": "n",
+      "value": "105",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L104",
+      "type": "n",
+      "value": "532.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M104",
+      "type": "n",
+      "value": "26.0"
+    },
+    {
+      "cell": "N104",
+      "type": "n",
+      "value": "13.0"
+    },
+    {
+      "cell": "A105",
+      "type": "n",
+      "value": "2400.0"
+    },
+    {
+      "cell": "B105",
+      "type": "n",
+      "value": "18",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C105",
+      "type": "n",
+      "value": "175",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "11"
+      }
+    },
+    {
+      "cell": "D105",
+      "type": "n",
+      "value": "43250",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E105",
+      "type": "n",
+      "value": "375.0"
+    },
+    {
+      "cell": "F105",
+      "type": "n",
+      "value": "7500.0"
+    },
+    {
+      "cell": "G105",
+      "type": "n",
+      "value": "15.0"
+    },
+    {
+      "cell": "H105",
+      "type": "n",
+      "value": "6.4",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I105",
+      "type": "n",
+      "value": "48000",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J105",
+      "type": "n",
+      "value": "188744.4444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K105",
+      "type": "n",
+      "value": "96",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L105",
+      "type": "n",
+      "value": "628.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M105",
+      "type": "n",
+      "value": "31.45"
+    },
+    {
+      "cell": "N105",
+      "type": "n",
+      "value": "15.0"
+    },
+    {
+      "cell": "A106",
+      "type": "n",
+      "value": "2700.0"
+    },
+    {
+      "cell": "B106",
+      "type": "n",
+      "value": "19",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C106",
+      "type": "n",
+      "value": "192",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "11"
+      }
+    },
+    {
+      "cell": "D106",
+      "type": "n",
+      "value": "46750",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E106",
+      "type": "n",
+      "value": "375.0"
+    },
+    {
+      "cell": "F106",
+      "type": "n",
+      "value": "7500.0"
+    },
+    {
+      "cell": "G106",
+      "type": "n",
+      "value": "15.0"
+    },
+    {
+      "cell": "H106",
+      "type": "n",
+      "value": "7.2",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I106",
+      "type": "n",
+      "value": "54000",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J106",
+      "type": "n",
+      "value": "242744.4444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K106",
+      "type": "n",
+      "value": "108",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L106",
+      "type": "n",
+      "value": "736.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M106",
+      "type": "n",
+      "value": "36.0"
+    },
+    {
+      "cell": "N106",
+      "type": "n",
+      "value": "18.0"
+    },
+    {
+      "cell": "A107",
+      "type": "n",
+      "value": "3000.0"
+    },
+    {
+      "cell": "B107",
+      "type": "n",
+      "value": "20",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "2"
+      }
+    },
+    {
+      "cell": "C107",
+      "type": "n",
+      "value": "209",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "11"
+      }
+    },
+    {
+      "cell": "D107",
+      "type": "n",
+      "value": "50250",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "10"
+      }
+    },
+    {
+      "cell": "E107",
+      "type": "n",
+      "value": "375.0"
+    },
+    {
+      "cell": "F107",
+      "type": "n",
+      "value": "7500.0"
+    },
+    {
+      "cell": "G107",
+      "type": "n",
+      "value": "15.0"
+    },
+    {
+      "cell": "H107",
+      "type": "n",
+      "value": "8",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "3"
+      }
+    },
+    {
+      "cell": "I107",
+      "type": "n",
+      "value": "60000",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "4"
+      }
+    },
+    {
+      "cell": "J107",
+      "type": "n",
+      "value": "302744.4444",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "5"
+      }
+    },
+    {
+      "cell": "K107",
+      "type": "n",
+      "value": "120",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "6"
+      }
+    },
+    {
+      "cell": "L107",
+      "type": "n",
+      "value": "856.9722222",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "7"
+      }
+    },
+    {
+      "cell": "M107",
+      "type": "n",
+      "value": "42.0"
+    },
+    {
+      "cell": "N107",
+      "type": "n",
+      "value": "21.0"
+    },
+    {
+      "cell": "A108",
+      "type": "str",
+      "value": "Total Exp = 20775",
+      "formula": " \"Total Exp = \" & SUM(A88:A107)"
+    },
+    {
+      "cell": "B108",
+      "type": "s",
+      "value": "Total accumulated DT from 1-20"
+    },
+    {
+      "cell": "C108",
+      "type": "n",
+      "value": "1581",
+      "formula": "SUM(C88:C107)",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "C108:D108",
+        "si": "12"
+      }
+    },
+    {
+      "cell": "D108",
+      "type": "n",
+      "value": "354250",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "12"
+      }
+    },
+    {
+      "cell": "E108",
+      "type": "str",
+      "value": "Total XP = ",
+      "formula": " \"Total XP = \" "
+    },
+    {
+      "cell": "H108",
+      "type": "str",
+      "value": "Total Missions = 77.",
+      "formula": " \"Total Missions = \" & SUM(H88:H107)-0.2111111111111"
+    },
+    {
+      "cell": "I108",
+      "type": "str",
+      "value": "Total Ryo = 302744.",
+      "formula": "\"Total Ryo = \" & SUM(I88:I107) -0.444444444"
+    },
+    {
+      "cell": "J108",
+      "type": "str",
+      "value": "Total Ryo = 302744.",
+      "formula": "\"Total Ryo = \" & J107 -0.444444444"
+    },
+    {
+      "cell": "K108",
+      "type": "str",
+      "value": "Total DT = 856.",
+      "formula": "\"Total DT = \" &SUM(K88:K107) -0.972222222222"
+    },
+    {
+      "cell": "L108",
+      "type": "str",
+      "value": "Total DT = 856.",
+      "formula": "\"Total DT = \" & L107-0.972222222222"
+    },
+    {
+      "cell": "M108",
+      "type": "str",
+      "value": "Total Feats = 42",
+      "formula": " \"Total Feats = \" & M107",
+      "formula_attributes": {
+        "t": "shared",
+        "ref": "M108:N108",
+        "si": "13"
+      }
+    },
+    {
+      "cell": "N108",
+      "type": "str",
+      "value": "Total Feats = 21",
+      "formula": "",
+      "formula_attributes": {
+        "t": "shared",
+        "si": "13"
+      }
+    },
+    {
+      "cell": "A109",
+      "type": "s",
+      "value": "Please note: This amount of DT is gained per level."
+    },
+    {
+      "cell": "A110",
+      "type": "s",
+      "value": "**Assumption 1: You only take level appropriate missions. Please adjust accordingly if you go above/below your ranking in missions."
+    },
+    {
+      "cell": "A111",
+      "type": "s",
+      "value": "**Assumption 2: Multiple missions are being run per level achieved for players, that follow XP Rules."
+    },
+    {
+      "cell": "A112",
+      "type": "s",
+      "value": "**Assumption 3: Expected that 40% of your DT would be spent on things like Money, Jobs, Narrative tasks, Jutsu creation and Customisation, Crafting, Skills, etc"
+    },
+    {
+      "cell": "A113",
+      "type": "s",
+      "value": "**Assumption 4: That you are utilising Mission building rules to determine XP of a given mission"
+    },
+    {
+      "cell": "A114",
+      "type": "s",
+      "value": "**Assumption 5: DT Payout per mission is average"
+    }
+  ],
+  "validations": [
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showErrorMessage": "1",
+        "sqref": "W26"
+      },
+      "formula1": "'Build advice & Toggles'!$A$56:$D$77",
+      "formula2": ""
+    },
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showErrorMessage": "1",
+        "sqref": "W33"
+      },
+      "formula1": "'Build advice & Toggles'!$M$56:$P$77",
+      "formula2": ""
+    }
+  ],
+  "merged_cells": [
+    "M43:P43",
+    "Q43:X43",
+    "A39:Z41",
+    "A42:D42",
+    "E42:L42",
+    "M42:P42",
+    "Q42:X42",
+    "A43:D43",
+    "E43:L43",
+    "Q4:V4",
+    "W4:Z4",
+    "Q5:V8",
+    "W5:Z8",
+    "Q9:V12",
+    "W9:Z12",
+    "Q13:V19",
+    "W13:Z19",
+    "A1:C1",
+    "D1:E1",
+    "F1:H1",
+    "I1:J1",
+    "K1:Z1",
+    "A2:Z3",
+    "A4:C4",
+    "D4:L4",
+    "M4:P4",
+    "A5:C19",
+    "D5:L19",
+    "M5:P8",
+    "M9:P12",
+    "M13:P19",
+    "M26:P32",
+    "Q26:V32",
+    "M33:P38",
+    "Q33:V38",
+    "W33:Z38",
+    "A26:C33",
+    "A34:C38",
+    "D34:L38",
+    "A20:C25",
+    "D20:L25",
+    "M20:P25",
+    "Q20:V25",
+    "W20:Z25",
+    "D26:L33",
+    "W26:Z32",
+    "M54:P54",
+    "Q54:X54",
+    "Q61:X61",
+    "Q62:X62",
+    "M57:P57",
+    "Q57:X57",
+    "M58:P58",
+    "Q58:X58",
+    "M59:P59",
+    "Q59:X59",
+    "Q60:X60",
+    "A60:D60",
+    "A61:D61",
+    "A62:D62",
+    "A63:D63",
+    "A64:D64",
+    "A65:D65",
+    "A66:D66",
+    "A67:D67",
+    "A68:D68",
+    "A69:D69",
+    "A70:D70",
+    "A71:D71",
+    "A72:D72",
+    "A73:D73",
+    "A112:G112",
+    "A113:G113",
+    "A114:G114",
+    "A74:D74",
+    "A75:D75",
+    "A76:D76",
+    "A77:D77",
+    "E109:G109",
+    "A110:G110",
+    "A111:G111",
+    "Q68:X68",
+    "Q69:X69",
+    "M65:P65",
+    "Q65:X65",
+    "M66:P66",
+    "Q66:X66",
+    "M67:P67",
+    "Q67:X67",
+    "M68:P68",
+    "M71:P71",
+    "Q71:X71",
+    "E68:L68",
+    "E69:L69",
+    "M69:P69",
+    "E70:L70",
+    "M70:P70",
+    "Q70:X70",
+    "E71:L71",
+    "M74:P74",
+    "Q74:X74",
+    "E72:L72",
+    "M72:P72",
+    "Q72:X72",
+    "E73:L73",
+    "M73:P73",
+    "Q73:X73",
+    "E74:L74",
+    "A44:D44",
+    "E44:L44",
+    "M44:P44",
+    "Q44:X44",
+    "E45:L45",
+    "M45:P45",
+    "Q45:X45",
+    "A45:D45",
+    "A46:D46",
+    "E46:L46",
+    "M46:P46",
+    "Q46:X46",
+    "A54:D54",
+    "E54:L54",
+    "A55:D55",
+    "E55:L55",
+    "M55:P55",
+    "Q55:X55",
+    "E56:L56",
+    "M56:P56",
+    "Q56:X56",
+    "A56:D56",
+    "A57:D57",
+    "A58:D58",
+    "E58:L58",
+    "A59:D59",
+    "E59:L59",
+    "E60:L60",
+    "M60:P60",
+    "M61:P61",
+    "M62:P62",
+    "M63:P63",
+    "Q63:X63",
+    "M64:P64",
+    "Q64:X64",
+    "E61:L61",
+    "E62:L62",
+    "E63:L63",
+    "E64:L64",
+    "E65:L65",
+    "E66:L66",
+    "E67:L67",
+    "M77:P77",
+    "Q77:X77",
+    "A83:Z83",
+    "E75:L75",
+    "M75:P75",
+    "Q75:X75",
+    "E76:L76",
+    "M76:P76",
+    "Q76:X76",
+    "E77:L77"
+  ]
+}

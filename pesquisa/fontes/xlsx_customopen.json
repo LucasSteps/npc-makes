@@ -1,0 +1,310 @@
+{
+  "sheet": "CustomOpen",
+  "state": "hidden",
+  "cells": [
+    {
+      "cell": "A1",
+      "type": "s",
+      "value": "Add Classmods"
+    },
+    {
+      "cell": "D1",
+      "type": "s",
+      "value": "Bonuses For"
+    },
+    {
+      "cell": "E1",
+      "type": "s",
+      "value": "Max HP"
+    },
+    {
+      "cell": "F1",
+      "type": "s",
+      "value": "Max Chakra"
+    },
+    {
+      "cell": "G1",
+      "type": "s",
+      "value": "HP Adjust"
+    },
+    {
+      "cell": "H1",
+      "type": "s",
+      "value": "CP Adjust"
+    },
+    {
+      "cell": "I1",
+      "type": "s",
+      "value": "AC"
+    },
+    {
+      "cell": "J1",
+      "type": "s",
+      "value": "Init"
+    },
+    {
+      "cell": "K1",
+      "type": "s",
+      "value": "Speed (flat)"
+    },
+    {
+      "cell": "L1",
+      "type": "s",
+      "value": "Prof"
+    },
+    {
+      "cell": "M1",
+      "type": "s",
+      "value": "STR"
+    },
+    {
+      "cell": "N1",
+      "type": "s",
+      "value": "STR set"
+    },
+    {
+      "cell": "O1",
+      "type": "s",
+      "value": "DEX"
+    },
+    {
+      "cell": "P1",
+      "type": "s",
+      "value": "DEX set"
+    },
+    {
+      "cell": "Q1",
+      "type": "s",
+      "value": "CON"
+    },
+    {
+      "cell": "R1",
+      "type": "s",
+      "value": "CON set"
+    },
+    {
+      "cell": "S1",
+      "type": "s",
+      "value": "INT"
+    },
+    {
+      "cell": "T1",
+      "type": "s",
+      "value": "INT set"
+    },
+    {
+      "cell": "U1",
+      "type": "s",
+      "value": "WIS"
+    },
+    {
+      "cell": "V1",
+      "type": "s",
+      "value": "WIS set"
+    },
+    {
+      "cell": "W1",
+      "type": "s",
+      "value": "CHA"
+    },
+    {
+      "cell": "X1",
+      "type": "s",
+      "value": "CHA set"
+    },
+    {
+      "cell": "Y1",
+      "type": "s",
+      "value": "STR save"
+    },
+    {
+      "cell": "Z1",
+      "type": "s",
+      "value": "DEX save"
+    },
+    {
+      "cell": "AA1",
+      "type": "s",
+      "value": "CON save"
+    },
+    {
+      "cell": "AB1",
+      "type": "s",
+      "value": "INT save"
+    },
+    {
+      "cell": "AC1",
+      "type": "s",
+      "value": "WIS save"
+    },
+    {
+      "cell": "AD1",
+      "type": "s",
+      "value": "CHA save"
+    },
+    {
+      "cell": "AE1",
+      "type": "s",
+      "value": "All Saves"
+    },
+    {
+      "cell": "AF1",
+      "type": "s",
+      "value": "Weapon Attack"
+    },
+    {
+      "cell": "AG1",
+      "type": "s",
+      "value": "Weapon DMG"
+    },
+    {
+      "cell": "AH1",
+      "type": "s",
+      "value": "Unarmed Attack"
+    },
+    {
+      "cell": "AI1",
+      "type": "s",
+      "value": "Unarmed DMG f"
+    },
+    {
+      "cell": "AJ1",
+      "type": "s",
+      "value": "Ninjutsu Atk"
+    },
+    {
+      "cell": "AK1",
+      "type": "s",
+      "value": "Ninjutsu DC"
+    },
+    {
+      "cell": "AL1",
+      "type": "s",
+      "value": "Genjutsu Atk"
+    },
+    {
+      "cell": "AM1",
+      "type": "s",
+      "value": "Genjutsu DC"
+    },
+    {
+      "cell": "AN1",
+      "type": "s",
+      "value": "Taijutsu Atk"
+    },
+    {
+      "cell": "AO1",
+      "type": "s",
+      "value": "Taijutsu DC"
+    },
+    {
+      "cell": "AP1",
+      "type": "s",
+      "value": "DR"
+    },
+    {
+      "cell": "AQ1",
+      "type": "s",
+      "value": "All Skills"
+    },
+    {
+      "cell": "AR1",
+      "type": "s",
+      "value": "Bonus Stats"
+    },
+    {
+      "cell": "AS1",
+      "type": "s",
+      "value": "Role Display"
+    },
+    {
+      "cell": "A2",
+      "type": "s",
+      "value": "Testing God"
+    },
+    {
+      "cell": "D2",
+      "type": "s",
+      "value": "Testing God"
+    },
+    {
+      "cell": "G2",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "H2",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "I2",
+      "type": "n",
+      "value": "3.0"
+    },
+    {
+      "cell": "M2",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "O2",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "Q2",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "AG2",
+      "type": "n",
+      "value": "4.0"
+    },
+    {
+      "cell": "AI2",
+      "type": "n",
+      "value": "4.0"
+    },
+    {
+      "cell": "AK2",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "AM2",
+      "type": "n",
+      "value": "2.0"
+    },
+    {
+      "cell": "AO2",
+      "type": "n",
+      "value": "3.0"
+    },
+    {
+      "cell": "AP2",
+      "type": "n",
+      "value": "5.0"
+    },
+    {
+      "cell": "AQ2",
+      "type": "n",
+      "value": "1.0"
+    },
+    {
+      "cell": "AR2",
+      "type": "n",
+      "value": "3.0"
+    },
+    {
+      "cell": "AS2",
+      "type": "s",
+      "value": "Testingtest"
+    }
+  ],
+  "validations": [],
+  "merged_cells": [
+    "A1:B1"
+  ]
+}

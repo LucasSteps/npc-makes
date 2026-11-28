@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "profile": "mesa-1.0",
+  "seed": "IA-KAORI-001",
+  "config": {
+    "profile": "mesa-1.0",
+    "level": 8,
+    "rank": "C",
+    "class": "Standard",
+    "role": "Controller",
+    "clan": "Uchiha",
+    "faction": "Leaf Shinobi",
+    "element": "Fogo",
+    "armor": "Leve",
+    "attitude": "Neutro",
+    "kind": "combat",
+    "players": 4,
+    "complexity": 2,
+    "name": "Kaori Uchiha",
+    "iconic": false,
+    "jutsuSource": "jiraya",
+    "jutsuStyle": "Ninjutsu",
+    "jutsuCount": 4,
+    "jutsuMedical": false,
+    "jutsuSealing": false,
+    "jutsuWeapons": false,
+    "jutsuTools": false,
+    "jutsuAdvanced": false
+  },
+  "name": "Kaori Uchiha",
+  "title": "A vigia das brasas",
+  "occupation": "Investigadora do posto de fronteira",
+  "appearance": "Capa cinza, cabelos presos e marcas de fuligem nas luvas. Carrega um caderno impermeável.",
+  "voice": "Fala baixo e pede detalhes concretos antes de aceitar uma explicação. Conta devagar até três quando perde a paciência.",
+  "goal": "Recuperar os registros roubados de uma missão antes que sejam usados para provocar um conflito entre vilas.",
+  "bond": "Deve a vida à curandeira do posto e protege sua identidade durante a investigação.",
+  "secret": "Encontrou provas de que o roubo foi ordenado por alguém da própria cadeia de comando.",
+  "fear": "Acusar a pessoa errada e condenar outra equipe a uma missão sem volta.",
+  "quote": "Uma história bem contada ainda precisa deixar pegadas.",
+  "hook": "Intercepta o grupo na travessia do rio: um dos selos que transportam coincide com o documento roubado.",
+  "tactics": "Tenta esclarecer o mal-entendido antes de lutar. No confronto, usa Deslocamento Instantâneo conforme suas restrições para reposicionar-se, Tentáculos de Chakra para controlar uma passagem e Projétil de Chamas contra um alvo exposto. Só usa Bola de Fogo quando a área não atingir aliados ou civis. Aplica Distração quando um alvo falha na resistência contra seu jutsu.",
+  "retreat": "Oferece uma trégua se alguém apresentar prova verificável. Recua se ficar sem apoio e abaixo de um terço dos HP máximos.",
+  "notes": "NPC fictícia da mesa. A escolha do clã Uchiha não concede automaticamente Sharingan nem outras habilidades de clã. Conferir selos manuais, moldagem de chakra, mobilidade, alcance e concentração nos textos das técnicas. As escolhas de jutsus são manuais.",
+  "campaign": "Fronteira das Cinzas",
+  "tags": "investigação, fronteira, negociável",
+  "favorite": false,
+  "combat": {},
+  "actions": [
+    {
+      "id": "strike",
+      "name": "Ataque básico (perfil do adversário)",
+      "type": "Strike",
+      "rank": null,
+      "activation": "Ação",
+      "cost": 0,
+      "range": "60 pés",
+      "damage": "1d10+2",
+      "damageType": "Cortante",
+      "attacks": 2,
+      "attack": 8,
+      "dc": null,
+      "description": "Faça 2 ataque(s), cada um causando 1d10+2 de dano cortante. Sem rider. Os dados são por acerto; não multiplique novamente.",
+      "source": "Pack 1, PDF 7 • Freeform Strike",
+      "sourcePage": 7,
+      "review": "profile",
+      "sourceKind": "basic",
+      "sourceId": "pack"
+    },
+    {
+      "catalogId": "jiraya-0027",
+      "sourceKind": "book",
+      "review": "manual",
+      "name": "Deslocamento Instantâneo",
+      "description": "Carregar o texto canônico do catálogo Jiraya."
+    },
+    {
+      "catalogId": "jiraya-0084",
+      "sourceKind": "book",
+      "review": "manual",
+      "name": "Tentáculos de Chakra",
+      "description": "Carregar o texto canônico do catálogo Jiraya."
+    },
+    {
+      "catalogId": "jiraya-0360",
+      "sourceKind": "book",
+      "review": "manual",
+      "name": "Liberação de Fogo: Bola de Fogo",
+      "description": "Carregar o texto canônico do catálogo Jiraya."
+    },
+    {
+      "catalogId": "jiraya-0361",
+      "sourceKind": "book",
+      "review": "manual",
+      "name": "Liberação de Fogo: Projétil de Chamas",
+      "description": "Carregar o texto canônico do catálogo Jiraya."
+    }
+  ],
+  "traits": [
+    {
+      "id": "pack1-trait-095",
+      "name": "Distração",
+      "originalName": "DISTRACTION",
+      "rank": "D",
+      "role": "Controller",
+      "description": "Uma criatura que falha no save contra seu jutsu sofre −1d4 nos ataques que fizer no próximo turno dela.",
+      "originalDescription": "When a creature fails a saving throw against a Jutsu this \nAdversary casts, attacks that creature makes on their next \nturn suffer a 1d4 penalty.",
+      "source": "Pack 1, PDF 26",
+      "sourceId": "pack",
+      "sourcePage": 26,
+      "review": "manual"
+    }
+  ]
+}

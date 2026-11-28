@@ -1,0 +1,133 @@
+{
+  "sheet": "CustomAtks&Clans",
+  "state": "visible",
+  "cells": [
+    {
+      "cell": "A1",
+      "type": "s",
+      "value": "WEAPONS & ATTACKS"
+    },
+    {
+      "cell": "A3",
+      "type": "s",
+      "value": "Attack/Weapon Name"
+    },
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "Damage Dice"
+    },
+    {
+      "cell": "C3",
+      "type": "s",
+      "value": "Dmg. Type"
+    },
+    {
+      "cell": "D3",
+      "type": "s",
+      "value": "Qualities"
+    },
+    {
+      "cell": "E3",
+      "type": "s",
+      "value": "Weapon Group"
+    },
+    {
+      "cell": "F3",
+      "type": "s",
+      "value": "Ability Mod"
+    },
+    {
+      "cell": "I3",
+      "type": "s",
+      "value": "Unassigned Clans"
+    },
+    {
+      "cell": "J3",
+      "type": "s",
+      "value": "Custom Clan"
+    },
+    {
+      "cell": "K3",
+      "type": "s",
+      "value": "Hit Points"
+    },
+    {
+      "cell": "L3",
+      "type": "s",
+      "value": "Chakra Points"
+    },
+    {
+      "cell": "M3",
+      "type": "s",
+      "value": "Ninjutsu Attack Bonus"
+    },
+    {
+      "cell": "N3",
+      "type": "s",
+      "value": "Ninjutsu Save DC"
+    },
+    {
+      "cell": "O3",
+      "type": "s",
+      "value": "Genjutsu Attack Bonus"
+    },
+    {
+      "cell": "P3",
+      "type": "s",
+      "value": "Genjutsu Save DC"
+    },
+    {
+      "cell": "Q3",
+      "type": "s",
+      "value": "Taijutsu Attack Bonus"
+    },
+    {
+      "cell": "R3",
+      "type": "s",
+      "value": "Taijutsu Save DC"
+    },
+    {
+      "cell": "I5",
+      "type": "str",
+      "value": null,
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"iferror(filter(TraitsMain!J3:J1000,not(regexmatch(Textjoin(\"\"@\"\",true,ChartsMain!BC2:BC1000),TraitsMain!J3:J1000))))\"),\"\")"
+    },
+    {
+      "cell": "J5",
+      "type": "s",
+      "value": "Test"
+    }
+  ],
+  "validations": [
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showErrorMessage": "1",
+        "sqref": "F5:F243"
+      },
+      "formula1": "\"STR,DEX,CON,INT,WIS,CHA\"",
+      "formula2": ""
+    }
+  ],
+  "merged_cells": [
+    "A1:F2",
+    "A3:A4",
+    "B3:B4",
+    "C3:C4",
+    "D3:D4",
+    "E3:E4",
+    "F3:F4",
+    "P3:P4",
+    "Q3:Q4",
+    "R3:R4",
+    "I3:I4",
+    "J3:J4",
+    "K3:K4",
+    "L3:L4",
+    "M3:M4",
+    "N3:N4",
+    "O3:O4"
+  ]
+}

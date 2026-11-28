@@ -1,0 +1,4068 @@
+{
+  "sheet": "WeapMain",
+  "state": "hidden",
+  "cells": [
+    {
+      "cell": "A1",
+      "type": "s",
+      "value": "WEAPONS & ATTACKS"
+    },
+    {
+      "cell": "N2",
+      "type": "s",
+      "value": "Skills"
+    },
+    {
+      "cell": "O2",
+      "type": "s",
+      "value": "Stats"
+    },
+    {
+      "cell": "A3",
+      "type": "s",
+      "value": "Attack/Weapon Name"
+    },
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "Damage Dice"
+    },
+    {
+      "cell": "C3",
+      "type": "s",
+      "value": "Dmg. Type"
+    },
+    {
+      "cell": "D3",
+      "type": "s",
+      "value": "Qualities"
+    },
+    {
+      "cell": "E3",
+      "type": "s",
+      "value": "Weapon Group"
+    },
+    {
+      "cell": "F3",
+      "type": "s",
+      "value": "Ability Mod"
+    },
+    {
+      "cell": "G4",
+      "type": "s",
+      "value": "Weapon Attack Type"
+    },
+    {
+      "cell": "H4",
+      "type": "s",
+      "value": "Range"
+    },
+    {
+      "cell": "I4",
+      "type": "s",
+      "value": "# Targets"
+    },
+    {
+      "cell": "N4",
+      "type": "s",
+      "value": "Acrobatics"
+    },
+    {
+      "cell": "O4",
+      "type": "s",
+      "value": "Dex"
+    },
+    {
+      "cell": "A5",
+      "type": "str",
+      "value": "Kunai",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"Filter(\n{importrange(MasterMaths,\"\"MastersheetCharts!A229:F\"\");\n'CustomAtks&Clans'!A5:F1000;\niferror(importrange(\"\"https://docs.google.com/spreadsheets/d/1scYi433oSxLJpuKootpGc6ZTfn9Y-C2Z-9t2rUarmxM/\"\",\"\"Atks!A5:F\"\"),{\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\"});\nif(i\"&\"ndex(MAddMath,1,1)<>\"\"\"\",importrange(index(MAddMath,1,1),\"\"AddAtksClans!A5:F\"\"),{\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\"});\nif(index(MAddMath,2,1)<>\"\"\"\",importrange(index(MAddMath,2,1),\"\"AddAtksClans!A5:F\"\"),{\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\"});\nif(index(MAddMath,3,1)<\"&\">\"\"\"\",importrange(index(MAddMath,3,1),\"\"AddAtksClans!A5:F\"\"),{\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\",\"\"\"\"})},\n{importrange(MasterMaths,\"\"MastersheetCharts!A229:A\"\");\n'CustomAtks&Clans'!A5:A1000;\niferror(importrange(\"\"https://docs.google.com/spreadsheets/d/1scYi433oSxLJ\"&\"puKootpGc6ZTfn9Y-C2Z-9t2rUarmxM/\"\",\"\"Atks!A5:A\"\"),{\"\"\"\"});\nif(index(MAddMath,1,1)<>\"\"\"\",importrange(index(MAddMath,1,1),\"\"AddAtksClans!A5:A\"\"),{\"\"\"\"});\nif(index(MAddMath,2,1)<>\"\"\"\",importrange(index(MAddMath,2,1),\"\"AddAtksClans!A5:A\"\"),{\"\"\"\"});\nif(index(M\"&\"AddMath,3,1)<>\"\"\"\",importrange(index(MAddMath,3,1),\"\"AddAtksClans!A5:A\"\"),{\"\"\"\"})}<>\"\"\"\")\"),\"Kunai\")"
+    },
+    {
+      "cell": "B5",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C5",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D5",
+      "type": "str",
+      "value": "Thrown (30/60), Light, Finesse, Multiattack, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (30/60), Light, Finesse, Multiattack, ammunition\")"
+    },
+    {
+      "cell": "E5",
+      "type": "str",
+      "value": "Thrown/ Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown/ Ammunition\")"
+    },
+    {
+      "cell": "F5",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G5",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H5",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I5",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N5",
+      "type": "s",
+      "value": "Animal Handling"
+    },
+    {
+      "cell": "O5",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A6",
+      "type": "str",
+      "value": "Hand Axe",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Hand Axe\")"
+    },
+    {
+      "cell": "B6",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C6",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D6",
+      "type": "str",
+      "value": "Light, thrown (20/60)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, thrown (20/60)\")"
+    },
+    {
+      "cell": "E6",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F6",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G6",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H6",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I6",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N6",
+      "type": "s",
+      "value": "Athletics"
+    },
+    {
+      "cell": "O6",
+      "type": "s",
+      "value": "Str"
+    },
+    {
+      "cell": "A7",
+      "type": "str",
+      "value": "Sai",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Sai\")"
+    },
+    {
+      "cell": "B7",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C7",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D7",
+      "type": "str",
+      "value": "Thrown (20/60), Light, Finesse, Disarm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (20/60), Light, Finesse, Disarm\")"
+    },
+    {
+      "cell": "E7",
+      "type": "str",
+      "value": "Blade/ Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade/ Thrown\")"
+    },
+    {
+      "cell": "F7",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G7",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H7",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I7",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N7",
+      "type": "s",
+      "value": "Chakra Control"
+    },
+    {
+      "cell": "O7",
+      "type": "s",
+      "value": "Con"
+    },
+    {
+      "cell": "A8",
+      "type": "str",
+      "value": "Tanto",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tanto\")"
+    },
+    {
+      "cell": "B8",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C8",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D8",
+      "type": "str",
+      "value": "Light, Finesse, Deadly, Flexible (Slashing d4)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Finesse, Deadly, Flexible (Slashing d4)\")"
+    },
+    {
+      "cell": "E8",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F8",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G8",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H8",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I8",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N8",
+      "type": "s",
+      "value": "Crafting"
+    },
+    {
+      "cell": "O8",
+      "type": "s",
+      "value": "Int"
+    },
+    {
+      "cell": "A9",
+      "type": "str",
+      "value": "Kama",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kama\")"
+    },
+    {
+      "cell": "B9",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C9",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D9",
+      "type": "str",
+      "value": "Light, Finesse, Critical, Tactical, Multiattack",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Finesse, Critical, Tactical, Multiattack\")"
+    },
+    {
+      "cell": "E9",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F9",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G9",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H9",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I9",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N9",
+      "type": "s",
+      "value": "Deception"
+    },
+    {
+      "cell": "O9",
+      "type": "s",
+      "value": "Cha"
+    },
+    {
+      "cell": "A10",
+      "type": "str",
+      "value": "Gunsen",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Gunsen\")"
+    },
+    {
+      "cell": "B10",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C10",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D10",
+      "type": "str",
+      "value": "Deadly, Light, Finesse, Hidden",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly, Light, Finesse, Hidden\")"
+    },
+    {
+      "cell": "E10",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F10",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G10",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H10",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I10",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N10",
+      "type": "s",
+      "value": "History"
+    },
+    {
+      "cell": "O10",
+      "type": "s",
+      "value": "Int"
+    },
+    {
+      "cell": "A11",
+      "type": "str",
+      "value": "Quarterstaff",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Quarterstaff\")"
+    },
+    {
+      "cell": "B11",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C11",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D11",
+      "type": "str",
+      "value": "Versatile (1d8), Blocking",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Versatile (1d8), Blocking\")"
+    },
+    {
+      "cell": "E11",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F11",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G11",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H11",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I11",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N11",
+      "type": "s",
+      "value": "Illusions"
+    },
+    {
+      "cell": "O11",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A12",
+      "type": "str",
+      "value": "Spear",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Spear\")"
+    },
+    {
+      "cell": "B12",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C12",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D12",
+      "type": "str",
+      "value": "Versatile (1d8), Reach 1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Versatile (1d8), Reach 1\")"
+    },
+    {
+      "cell": "E12",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F12",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G12",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H12",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I12",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N12",
+      "type": "s",
+      "value": "Insight"
+    },
+    {
+      "cell": "O12",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A13",
+      "type": "str",
+      "value": "Weighted Chain",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Weighted Chain\")"
+    },
+    {
+      "cell": "B13",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C13",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D13",
+      "type": "str",
+      "value": "Reach 2, Grapple, Trip, Two-handed, Multiattack",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 2, Grapple, Trip, Two-handed, Multiattack\")"
+    },
+    {
+      "cell": "E13",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F13",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G13",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H13",
+      "type": "s",
+      "value": "15 ft"
+    },
+    {
+      "cell": "I13",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N13",
+      "type": "s",
+      "value": "Intimidation"
+    },
+    {
+      "cell": "O13",
+      "type": "s",
+      "value": "Cha"
+    },
+    {
+      "cell": "A14",
+      "type": "str",
+      "value": "Kusarigama ",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kusarigama \")"
+    },
+    {
+      "cell": "B14",
+      "type": "str",
+      "value": "2d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"2d4\")"
+    },
+    {
+      "cell": "C14",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D14",
+      "type": "str",
+      "value": "Reach 1, Grapple, Finesse, Tactical, Two-Handed, Double, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Grapple, Finesse, Tactical, Two-Handed, Double, Winding\")"
+    },
+    {
+      "cell": "E14",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F14",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G14",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H14",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I14",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N14",
+      "type": "s",
+      "value": "Investigation"
+    },
+    {
+      "cell": "O14",
+      "type": "s",
+      "value": "Int"
+    },
+    {
+      "cell": "A15",
+      "type": "str",
+      "value": "Tekko (D4)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (D4)\")"
+    },
+    {
+      "cell": "B15",
+      "type": "str",
+      "value": "1D4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1D4\")"
+    },
+    {
+      "cell": "C15",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D15",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E15",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F15",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G15",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H15",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I15",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N15",
+      "type": "s",
+      "value": "Martial Arts"
+    },
+    {
+      "cell": "O15",
+      "type": "s",
+      "value": "Str"
+    },
+    {
+      "cell": "A16",
+      "type": "str",
+      "value": "Tekko (D6)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (D6)\")"
+    },
+    {
+      "cell": "B16",
+      "type": "str",
+      "value": "1D6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1D6\")"
+    },
+    {
+      "cell": "C16",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D16",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E16",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F16",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G16",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H16",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I16",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N16",
+      "type": "s",
+      "value": "Medicine"
+    },
+    {
+      "cell": "O16",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A17",
+      "type": "str",
+      "value": "Tekko (D8)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (D8)\")"
+    },
+    {
+      "cell": "B17",
+      "type": "str",
+      "value": "1D8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1D8\")"
+    },
+    {
+      "cell": "C17",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D17",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E17",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F17",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G17",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H17",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I17",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N17",
+      "type": "s",
+      "value": "Nature"
+    },
+    {
+      "cell": "O17",
+      "type": "s",
+      "value": "Int"
+    },
+    {
+      "cell": "A18",
+      "type": "str",
+      "value": "Tekko (D10)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (D10)\")"
+    },
+    {
+      "cell": "B18",
+      "type": "str",
+      "value": "1D10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1D10\")"
+    },
+    {
+      "cell": "C18",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D18",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E18",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F18",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G18",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H18",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I18",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N18",
+      "type": "s",
+      "value": "Ninshou"
+    },
+    {
+      "cell": "O18",
+      "type": "s",
+      "value": "Int"
+    },
+    {
+      "cell": "A19",
+      "type": "str",
+      "value": "Tekko (D12)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (D12)\")"
+    },
+    {
+      "cell": "B19",
+      "type": "str",
+      "value": "1D12",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1D12\")"
+    },
+    {
+      "cell": "C19",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D19",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E19",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F19",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G19",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H19",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I19",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N19",
+      "type": "s",
+      "value": "Perception"
+    },
+    {
+      "cell": "O19",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A20",
+      "type": "str",
+      "value": "Tekko (2D6)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tekko (2D6)\")"
+    },
+    {
+      "cell": "B20",
+      "type": "str",
+      "value": "2D6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"2D6\")"
+    },
+    {
+      "cell": "C20",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D20",
+      "type": "str",
+      "value": "Unarmed, Grapple, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Grapple, Double\")"
+    },
+    {
+      "cell": "E20",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F20",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G20",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H20",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I20",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N20",
+      "type": "s",
+      "value": "Performance"
+    },
+    {
+      "cell": "O20",
+      "type": "s",
+      "value": "Cha"
+    },
+    {
+      "cell": "A21",
+      "type": "str",
+      "value": "Senbon",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Senbon\")"
+    },
+    {
+      "cell": "B21",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C21",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D21",
+      "type": "str",
+      "value": "Thrown (30/60), Multiattack, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (30/60), Multiattack, ammunition\")"
+    },
+    {
+      "cell": "E21",
+      "type": "str",
+      "value": "Thrown/ Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown/ Ammunition\")"
+    },
+    {
+      "cell": "F21",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G21",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H21",
+      "type": "s",
+      "value": "30/60 ft"
+    },
+    {
+      "cell": "I21",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N21",
+      "type": "s",
+      "value": "Persuasion"
+    },
+    {
+      "cell": "O21",
+      "type": "s",
+      "value": "Cha"
+    },
+    {
+      "cell": "A22",
+      "type": "str",
+      "value": "Short Bow",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Short Bow\")"
+    },
+    {
+      "cell": "B22",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C22",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D22",
+      "type": "str",
+      "value": "Range (60/180), Two-Handed, Finesse, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (60/180), Two-Handed, Finesse, ammunition\")"
+    },
+    {
+      "cell": "E22",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F22",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G22",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H22",
+      "type": "s",
+      "value": "60/180 ft"
+    },
+    {
+      "cell": "I22",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N22",
+      "type": "s",
+      "value": "Sleight of Hand"
+    },
+    {
+      "cell": "O22",
+      "type": "s",
+      "value": "Dex"
+    },
+    {
+      "cell": "A23",
+      "type": "str",
+      "value": "Shuriken",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Shuriken\")"
+    },
+    {
+      "cell": "B23",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C23",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D23",
+      "type": "str",
+      "value": "Thrown (30/120), Multiattack, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (30/120), Multiattack, ammunition\")"
+    },
+    {
+      "cell": "E23",
+      "type": "str",
+      "value": "Thrown/ Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown/ Ammunition\")"
+    },
+    {
+      "cell": "F23",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G23",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H23",
+      "type": "s",
+      "value": "30/120 ft"
+    },
+    {
+      "cell": "I23",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N23",
+      "type": "s",
+      "value": "Stealth"
+    },
+    {
+      "cell": "O23",
+      "type": "s",
+      "value": "Dex"
+    },
+    {
+      "cell": "A24",
+      "type": "str",
+      "value": "Sling",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Sling\")"
+    },
+    {
+      "cell": "B24",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C24",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D24",
+      "type": "str",
+      "value": "Range (30/120), ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (30/120), ammunition\")"
+    },
+    {
+      "cell": "E24",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F24",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G24",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H24",
+      "type": "s",
+      "value": "30/120 ft"
+    },
+    {
+      "cell": "I24",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "N24",
+      "type": "s",
+      "value": "Survival"
+    },
+    {
+      "cell": "O24",
+      "type": "s",
+      "value": "Wis"
+    },
+    {
+      "cell": "A25",
+      "type": "str",
+      "value": "Light Crossbow",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light Crossbow\")"
+    },
+    {
+      "cell": "B25",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C25",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D25",
+      "type": "str",
+      "value": "Range (60/120), Two-Handed, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (60/120), Two-Handed, ammunition\")"
+    },
+    {
+      "cell": "E25",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F25",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G25",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H25",
+      "type": "s",
+      "value": "60/120 ft"
+    },
+    {
+      "cell": "I25",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A26",
+      "type": "str",
+      "value": "Bola",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bola\")"
+    },
+    {
+      "cell": "B26",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C26",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D26",
+      "type": "str",
+      "value": "Thrown, Range (30/60), Trip, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown, Range (30/60), Trip, ammunition\")"
+    },
+    {
+      "cell": "E26",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F26",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G26",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H26",
+      "type": "s",
+      "value": "30/60 ft"
+    },
+    {
+      "cell": "I26",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A27",
+      "type": "str",
+      "value": "Broadsword",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Broadsword\")"
+    },
+    {
+      "cell": "B27",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C27",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D27",
+      "type": "str",
+      "value": "Light, Finesse, Disarming",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Finesse, Disarming\")"
+    },
+    {
+      "cell": "E27",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F27",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G27",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H27",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I27",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A28",
+      "type": "str",
+      "value": "Iron Claw",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Iron Claw\")"
+    },
+    {
+      "cell": "B28",
+      "type": "str",
+      "value": "-",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"-\")"
+    },
+    {
+      "cell": "C28",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D28",
+      "type": "str",
+      "value": "Unarmed, Finesse, Critical, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Finesse, Critical, Double\")"
+    },
+    {
+      "cell": "E28",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F28",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G28",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H28",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I28",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A29",
+      "type": "str",
+      "value": "Tachi",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tachi\")"
+    },
+    {
+      "cell": "B29",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C29",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D29",
+      "type": "str",
+      "value": "Versatile (1d10), Deadly",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Versatile (1d10), Deadly\")"
+    },
+    {
+      "cell": "E29",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F29",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G29",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H29",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I29",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A30",
+      "type": "str",
+      "value": "Katana",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Katana\")"
+    },
+    {
+      "cell": "B30",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C30",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D30",
+      "type": "str",
+      "value": "Deadly, Finesse",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly, Finesse\")"
+    },
+    {
+      "cell": "E30",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F30",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G30",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H30",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I30",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A31",
+      "type": "str",
+      "value": "Katana (d10)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Katana (d10)\")"
+    },
+    {
+      "cell": "B31",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C31",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D31",
+      "type": "str",
+      "value": "Deadly, Finesse",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly, Finesse\")"
+    },
+    {
+      "cell": "E31",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "G31",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H31",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I31",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A32",
+      "type": "str",
+      "value": "Odachi",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Odachi\")"
+    },
+    {
+      "cell": "B32",
+      "type": "str",
+      "value": "2d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"2d6\")"
+    },
+    {
+      "cell": "C32",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D32",
+      "type": "str",
+      "value": "Critical, Heavy, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Critical, Heavy, Two-Handed\")"
+    },
+    {
+      "cell": "E32",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F32",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G32",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H32",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I32",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A33",
+      "type": "str",
+      "value": "Knuckle Blades",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Knuckle Blades\")"
+    },
+    {
+      "cell": "B33",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C33",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D33",
+      "type": "str",
+      "value": "Light, Finesse, Hidden",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Finesse, Hidden\")"
+    },
+    {
+      "cell": "E33",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F33",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G33",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H33",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I33",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A34",
+      "type": "str",
+      "value": "Hidden Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Hidden Blade\")"
+    },
+    {
+      "cell": "B34",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C34",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D34",
+      "type": "str",
+      "value": "Deadly, Lethal 5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly, Lethal 5\")"
+    },
+    {
+      "cell": "E34",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F34",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G34",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H34",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I34",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A35",
+      "type": "str",
+      "value": "Chained Spear",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Chained Spear\")"
+    },
+    {
+      "cell": "B35",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C35",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D35",
+      "type": "str",
+      "value": "Reach 1, Trip, Grapple",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Trip, Grapple\")"
+    },
+    {
+      "cell": "E35",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F35",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G35",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H35",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I35",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A36",
+      "type": "str",
+      "value": "Chigiriki",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Chigiriki\")"
+    },
+    {
+      "cell": "B36",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C36",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D36",
+      "type": "str",
+      "value": "Reach 1, Trip, Disarm, Finesse",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Trip, Disarm, Finesse\")"
+    },
+    {
+      "cell": "E36",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F36",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G36",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H36",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I36",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A37",
+      "type": "str",
+      "value": "Whip",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Whip\")"
+    },
+    {
+      "cell": "B37",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C37",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D37",
+      "type": "str",
+      "value": "Reach 2, Trip, Finesse, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 2, Trip, Finesse, Winding\")"
+    },
+    {
+      "cell": "E37",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F37",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G37",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H37",
+      "type": "s",
+      "value": "15 ft"
+    },
+    {
+      "cell": "I37",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A38",
+      "type": "str",
+      "value": "Battle Wire",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Battle Wire\")"
+    },
+    {
+      "cell": "B38",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C38",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D38",
+      "type": "str",
+      "value": "Reach 2, Trip, Grapple, Finesse, Special*",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 2, Trip, Grapple, Finesse, Special*\")"
+    },
+    {
+      "cell": "E38",
+      "type": "str",
+      "value": "Flail",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Flail\")"
+    },
+    {
+      "cell": "F38",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G38",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H38",
+      "type": "s",
+      "value": "15 ft"
+    },
+    {
+      "cell": "I38",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A39",
+      "type": "str",
+      "value": "Naginata",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Naginata\")"
+    },
+    {
+      "cell": "B39",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C39",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D39",
+      "type": "str",
+      "value": "Reach 1, Heavy, Trip, Two-Handed, Flexible (Bludgeoning d8)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Heavy, Trip, Two-Handed, Flexible (Bludgeoning d8)\")"
+    },
+    {
+      "cell": "E39",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F39",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G39",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H39",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I39",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A40",
+      "type": "str",
+      "value": "Sasumata",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Sasumata\")"
+    },
+    {
+      "cell": "B40",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C40",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D40",
+      "type": "str",
+      "value": "Reach 1, Grapple, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Grapple, Two-Handed\")"
+    },
+    {
+      "cell": "E40",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F40",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G40",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H40",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I40",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A41",
+      "type": "str",
+      "value": "Great Axe",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Great Axe\")"
+    },
+    {
+      "cell": "B41",
+      "type": "str",
+      "value": "1d12",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d12\")"
+    },
+    {
+      "cell": "C41",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D41",
+      "type": "str",
+      "value": "Deadly, Heavy, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly, Heavy, Two-Handed\")"
+    },
+    {
+      "cell": "E41",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F41",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G41",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H41",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I41",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A42",
+      "type": "str",
+      "value": "Scythe",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Scythe\")"
+    },
+    {
+      "cell": "B42",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C42",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D42",
+      "type": "str",
+      "value": "Reach 1, Deadly, Heavy, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Deadly, Heavy, Two-Handed\")"
+    },
+    {
+      "cell": "E42",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F42",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G42",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H42",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I42",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A43",
+      "type": "str",
+      "value": "Tinbe Rochin",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tinbe Rochin\")"
+    },
+    {
+      "cell": "B43",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C43",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D43",
+      "type": "str",
+      "value": "Blocking, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blocking, Two-Handed\")"
+    },
+    {
+      "cell": "E43",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F43",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G43",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H43",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I43",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A44",
+      "type": "str",
+      "value": "Yari",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Yari\")"
+    },
+    {
+      "cell": "B44",
+      "type": "str",
+      "value": "3d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d4\")"
+    },
+    {
+      "cell": "C44",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D44",
+      "type": "str",
+      "value": "Reach 1, Heavy, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Heavy, Two-Handed\")"
+    },
+    {
+      "cell": "E44",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F44",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G44",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H44",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I44",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A45",
+      "type": "str",
+      "value": "Hooked Lance",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Hooked Lance\")"
+    },
+    {
+      "cell": "B45",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C45",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D45",
+      "type": "str",
+      "value": "Reach 1, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Two-Handed\")"
+    },
+    {
+      "cell": "E45",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F45",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G45",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H45",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I45",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A46",
+      "type": "str",
+      "value": "Tetsubo",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tetsubo\")"
+    },
+    {
+      "cell": "B46",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C46",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D46",
+      "type": "str",
+      "value": "Deadly 2, Heavy, Versatile (1d12)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Deadly 2, Heavy, Versatile (1d12)\")"
+    },
+    {
+      "cell": "E46",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F46",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G46",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H46",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I46",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A47",
+      "type": "str",
+      "value": "Tonfa",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Tonfa\")"
+    },
+    {
+      "cell": "B47",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C47",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D47",
+      "type": "str",
+      "value": "Light, Blocking, Hidden, Trip, Multiattack",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Blocking, Hidden, Trip, Multiattack\")"
+    },
+    {
+      "cell": "E47",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F47",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G47",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H47",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I47",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A48",
+      "type": "str",
+      "value": "War Club",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"War Club\")"
+    },
+    {
+      "cell": "B48",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C48",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D48",
+      "type": "str",
+      "value": "Reach 1, Heavy",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Heavy\")"
+    },
+    {
+      "cell": "E48",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F48",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G48",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H48",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I48",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A49",
+      "type": "str",
+      "value": "Nunchaku",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nunchaku\")"
+    },
+    {
+      "cell": "B49",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C49",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D49",
+      "type": "str",
+      "value": "Light, Disarm, Multiattack, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Disarm, Multiattack, Winding\")"
+    },
+    {
+      "cell": "E49",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F49",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G49",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H49",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I49",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A50",
+      "type": "str",
+      "value": "Combat Bracers",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Combat Bracers\")"
+    },
+    {
+      "cell": "B50",
+      "type": "str",
+      "value": "-",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"-\")"
+    },
+    {
+      "cell": "C50",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D50",
+      "type": "str",
+      "value": "Unarmed, Disarm, Double",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Disarm, Double\")"
+    },
+    {
+      "cell": "E50",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F50",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G50",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H50",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I50",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A51",
+      "type": "str",
+      "value": "Jitte",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Jitte\")"
+    },
+    {
+      "cell": "B51",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C51",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D51",
+      "type": "str",
+      "value": "Light, Blocking, Disarm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Light, Blocking, Disarm\")"
+    },
+    {
+      "cell": "E51",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F51",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G51",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H51",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I51",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A52",
+      "type": "str",
+      "value": "Gunbai Fan",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Gunbai Fan\")"
+    },
+    {
+      "cell": "B52",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C52",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D52",
+      "type": "str",
+      "value": "Blocking 2, Trip, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blocking 2, Trip, Two-Handed\")"
+    },
+    {
+      "cell": "E52",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F52",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G52",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H52",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I52",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A53",
+      "type": "str",
+      "value": "Kanabo",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kanabo\")"
+    },
+    {
+      "cell": "B53",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C53",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D53",
+      "type": "str",
+      "value": "Critical, Heavy, Two Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Critical, Heavy, Two Handed\")"
+    },
+    {
+      "cell": "E53",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F53",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G53",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H53",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I53",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A54",
+      "type": "str",
+      "value": "Otsuchi Hammer",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Otsuchi Hammer\")"
+    },
+    {
+      "cell": "B54",
+      "type": "str",
+      "value": "3d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d4\")"
+    },
+    {
+      "cell": "C54",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D54",
+      "type": "str",
+      "value": "Heavy, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Heavy, Two-Handed\")"
+    },
+    {
+      "cell": "E54",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F54",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G54",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H54",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I54",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A55",
+      "type": "str",
+      "value": "Chakram",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Chakram\")"
+    },
+    {
+      "cell": "B55",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C55",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D55",
+      "type": "str",
+      "value": "Thrown, (30/60), Light, Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown, (30/60), Light, Returning\")"
+    },
+    {
+      "cell": "E55",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F55",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G55",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H55",
+      "type": "s",
+      "value": "30/60 ft"
+    },
+    {
+      "cell": "I55",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A56",
+      "type": "str",
+      "value": "Monster Chakram",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Monster Chakram\")"
+    },
+    {
+      "cell": "B56",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C56",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D56",
+      "type": "str",
+      "value": "Thrown, (60/120), Two-Handed, Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown, (60/120), Two-Handed, Returning\")"
+    },
+    {
+      "cell": "E56",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F56",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G56",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H56",
+      "type": "s",
+      "value": "60/120 ft"
+    },
+    {
+      "cell": "I56",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A57",
+      "type": "str",
+      "value": "Fuma-Shuriken",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fuma-Shuriken\")"
+    },
+    {
+      "cell": "B57",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C57",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D57",
+      "type": "str",
+      "value": "Thrown, (60/120), Hidden, Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown, (60/120), Hidden, Returning\")"
+    },
+    {
+      "cell": "E57",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F57",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G57",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H57",
+      "type": "s",
+      "value": "60/120 ft"
+    },
+    {
+      "cell": "I57",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A58",
+      "type": "str",
+      "value": "Monster Shuriken",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Monster Shuriken\")"
+    },
+    {
+      "cell": "B58",
+      "type": "str",
+      "value": "1d12",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d12\")"
+    },
+    {
+      "cell": "C58",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D58",
+      "type": "str",
+      "value": "Thrown, (40/80), Heavy, Two-Handed, Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown, (40/80), Heavy, Two-Handed, Returning\")"
+    },
+    {
+      "cell": "E58",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F58",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G58",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H58",
+      "type": "s",
+      "value": "40/80 ft"
+    },
+    {
+      "cell": "I58",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A59",
+      "type": "str",
+      "value": "Torinawa",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Torinawa\")"
+    },
+    {
+      "cell": "B59",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C59",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D59",
+      "type": "str",
+      "value": "Thrown (20/40), Grapple",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (20/40), Grapple\")"
+    },
+    {
+      "cell": "E59",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F59",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G59",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H59",
+      "type": "s",
+      "value": "20/40 ft"
+    },
+    {
+      "cell": "I59",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A60",
+      "type": "str",
+      "value": "Boomerang",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Boomerang\")"
+    },
+    {
+      "cell": "B60",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C60",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D60",
+      "type": "str",
+      "value": "Thrown (60/90), Versatile (1d8), Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (60/90), Versatile (1d8), Returning\")"
+    },
+    {
+      "cell": "E60",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F60",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G60",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H60",
+      "type": "s",
+      "value": "60/90 ft"
+    },
+    {
+      "cell": "I60",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A61",
+      "type": "str",
+      "value": "Monster Boomerang",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Monster Boomerang\")"
+    },
+    {
+      "cell": "B61",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C61",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D61",
+      "type": "str",
+      "value": "Thrown (90/120), Two-Handed, Heavy, Returning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown (90/120), Two-Handed, Heavy, Returning\")"
+    },
+    {
+      "cell": "E61",
+      "type": "str",
+      "value": "Thrown",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thrown\")"
+    },
+    {
+      "cell": "F61",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G61",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H61",
+      "type": "s",
+      "value": "90/120 ft"
+    },
+    {
+      "cell": "I61",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A62",
+      "type": "str",
+      "value": "Longbow",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Longbow\")"
+    },
+    {
+      "cell": "B62",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C62",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D62",
+      "type": "str",
+      "value": "Range (120/180), Finesse, Two-Handed, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (120/180), Finesse, Two-Handed, ammunition\")"
+    },
+    {
+      "cell": "E62",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F62",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G62",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H62",
+      "type": "s",
+      "value": "120/180 ft"
+    },
+    {
+      "cell": "I62",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A63",
+      "type": "str",
+      "value": "Crossbow, Hand",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Crossbow, Hand\")"
+    },
+    {
+      "cell": "B63",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C63",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D63",
+      "type": "str",
+      "value": "Range (30/120), Light, Loading, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (30/120), Light, Loading, ammunition\")"
+    },
+    {
+      "cell": "E63",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F63",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G63",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H63",
+      "type": "s",
+      "value": "30/120 ft"
+    },
+    {
+      "cell": "I63",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A64",
+      "type": "str",
+      "value": "Crossbow, Heavy",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Crossbow, Heavy\")"
+    },
+    {
+      "cell": "B64",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C64",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D64",
+      "type": "str",
+      "value": "Range (30/120), Heavy, Finesse, Loading, ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (30/120), Heavy, Finesse, Loading, ammunition\")"
+    },
+    {
+      "cell": "E64",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F64",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G64",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H64",
+      "type": "s",
+      "value": "30/120 ft"
+    },
+    {
+      "cell": "I64",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A65",
+      "type": "str",
+      "value": "Blowgun",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blowgun\")"
+    },
+    {
+      "cell": "B65",
+      "type": "str",
+      "value": "1d4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d4\")"
+    },
+    {
+      "cell": "C65",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D65",
+      "type": "str",
+      "value": "Range (25/100), ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (25/100), ammunition\")"
+    },
+    {
+      "cell": "E65",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F65",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G65",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H65",
+      "type": "s",
+      "value": "25/100 ft"
+    },
+    {
+      "cell": "I65",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A66",
+      "type": "str",
+      "value": "Sansetsukon \n (3-Section Staff)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Sansetsukon \n (3-Section Staff)\")"
+    },
+    {
+      "cell": "B66",
+      "type": "str",
+      "value": "1d10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d10\")"
+    },
+    {
+      "cell": "C66",
+      "type": "str",
+      "value": "Bludgeoning",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Bludgeoning\")"
+    },
+    {
+      "cell": "D66",
+      "type": "str",
+      "value": "Reach 1, Disarm, Trip, Two-Handed, Finesse, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Disarm, Trip, Two-Handed, Finesse, Winding\")"
+    },
+    {
+      "cell": "E66",
+      "type": "str",
+      "value": "Power",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Power\")"
+    },
+    {
+      "cell": "F66",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G66",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H66",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I66",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A67",
+      "type": "str",
+      "value": "Triple-Bladed Scythe",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Triple-Bladed Scythe\")"
+    },
+    {
+      "cell": "B67",
+      "type": "str",
+      "value": "1d12",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d12\")"
+    },
+    {
+      "cell": "C67",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D67",
+      "type": "str",
+      "value": "Reach 2, Deadly 2, Two-Handed, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 2, Deadly 2, Two-Handed, Winding\")"
+    },
+    {
+      "cell": "E67",
+      "type": "str",
+      "value": "Polearm",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Polearm\")"
+    },
+    {
+      "cell": "F67",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G67",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H67",
+      "type": "s",
+      "value": "15 ft"
+    },
+    {
+      "cell": "I67",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A68",
+      "type": "str",
+      "value": "Cleaver Sword",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Cleaver Sword\")"
+    },
+    {
+      "cell": "B68",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C68",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D68",
+      "type": "str",
+      "value": "Finesse, Critical, Deadly",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Finesse, Critical, Deadly\")"
+    },
+    {
+      "cell": "E68",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F68",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G68",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H68",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I68",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A69",
+      "type": "str",
+      "value": "Triple Katar",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Triple Katar\")"
+    },
+    {
+      "cell": "B69",
+      "type": "str",
+      "value": "1d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d6\")"
+    },
+    {
+      "cell": "C69",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D69",
+      "type": "str",
+      "value": "Unarmed, Light, Blocking 2, Hidden",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Unarmed, Light, Blocking 2, Hidden\")"
+    },
+    {
+      "cell": "E69",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F69",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G69",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H69",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I69",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A70",
+      "type": "str",
+      "value": "Urumi",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Urumi\")"
+    },
+    {
+      "cell": "B70",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C70",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D70",
+      "type": "str",
+      "value": "Reach 1, Finesse, Disarm, Trip, Grapple, Winding",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reach 1, Finesse, Disarm, Trip, Grapple, Winding\")"
+    },
+    {
+      "cell": "E70",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F70",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G70",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H70",
+      "type": "s",
+      "value": "10 ft"
+    },
+    {
+      "cell": "I70",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A71",
+      "type": "str",
+      "value": "Chokuto",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Chokuto\")"
+    },
+    {
+      "cell": "B71",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C71",
+      "type": "str",
+      "value": "Slashing/Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing/Piercing\")"
+    },
+    {
+      "cell": "D71",
+      "type": "str",
+      "value": "Finesse, Critical, Lethal 2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Finesse, Critical, Lethal 2\")"
+    },
+    {
+      "cell": "E71",
+      "type": "str",
+      "value": "Blade",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blade\")"
+    },
+    {
+      "cell": "F71",
+      "type": "str",
+      "value": "STR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"STR\")"
+    },
+    {
+      "cell": "G71",
+      "type": "s",
+      "value": "Melee Weapon"
+    },
+    {
+      "cell": "H71",
+      "type": "s",
+      "value": "5 ft"
+    },
+    {
+      "cell": "I71",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A72",
+      "type": "str",
+      "value": "Matchlock Pistol",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Matchlock Pistol\")"
+    },
+    {
+      "cell": "B72",
+      "type": "str",
+      "value": "3d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d6\")"
+    },
+    {
+      "cell": "C72",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D72",
+      "type": "str",
+      "value": "Range (15/60), Light, Loading, ammunition, Volatile 3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (15/60), Light, Loading, ammunition, Volatile 3\")"
+    },
+    {
+      "cell": "E72",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F72",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G72",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H72",
+      "type": "s",
+      "value": "15/60 ft"
+    },
+    {
+      "cell": "I72",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A73",
+      "type": "str",
+      "value": "Matchlock Rifle",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Matchlock Rifle\")"
+    },
+    {
+      "cell": "B73",
+      "type": "str",
+      "value": "3d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d8\")"
+    },
+    {
+      "cell": "C73",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D73",
+      "type": "str",
+      "value": "Range (60/150), Loading, Two-Handed, ammunition, Volatile 4.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (60/150), Loading, Two-Handed, ammunition, Volatile 4.\")"
+    },
+    {
+      "cell": "E73",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F73",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G73",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H73",
+      "type": "s",
+      "value": "60/150 ft"
+    },
+    {
+      "cell": "I73",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A74",
+      "type": "str",
+      "value": "Hiya Taihou",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Hiya Taihou\")"
+    },
+    {
+      "cell": "B74",
+      "type": "str",
+      "value": "6d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"6d6\")"
+    },
+    {
+      "cell": "C74",
+      "type": "str",
+      "value": "Fire",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fire\")"
+    },
+    {
+      "cell": "D74",
+      "type": "str",
+      "value": "Range (60/150), Loading, Two-Handed ammunition, Volatile 5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (60/150), Loading, Two-Handed ammunition, Volatile 5\")"
+    },
+    {
+      "cell": "E74",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F74",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G74",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H74",
+      "type": "s",
+      "value": "60/150 ft"
+    },
+    {
+      "cell": "I74",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A75",
+      "type": "str",
+      "value": "Combat Scroll",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Combat Scroll\")"
+    },
+    {
+      "cell": "B75",
+      "type": "str",
+      "value": "1d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d8\")"
+    },
+    {
+      "cell": "C75",
+      "type": "str",
+      "value": "Variable",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Variable\")"
+    },
+    {
+      "cell": "D75",
+      "type": "str",
+      "value": "Range (30/90), Evocation",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (30/90), Evocation\")"
+    },
+    {
+      "cell": "E75",
+      "type": "str",
+      "value": "-",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"-\")"
+    },
+    {
+      "cell": "F75",
+      "type": "str",
+      "value": "VAR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"VAR\")"
+    },
+    {
+      "cell": "G75",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H75",
+      "type": "s",
+      "value": "30/90 ft"
+    },
+    {
+      "cell": "I75",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A76",
+      "type": "str",
+      "value": "Giant Combat Scroll",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Giant Combat Scroll\")"
+    },
+    {
+      "cell": "B76",
+      "type": "str",
+      "value": "1d12",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1d12\")"
+    },
+    {
+      "cell": "C76",
+      "type": "str",
+      "value": "Variable",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Variable\")"
+    },
+    {
+      "cell": "D76",
+      "type": "str",
+      "value": "Range (60/180), Evocation, Two-Handed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (60/180), Evocation, Two-Handed\")"
+    },
+    {
+      "cell": "E76",
+      "type": "str",
+      "value": "-",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"-\")"
+    },
+    {
+      "cell": "F76",
+      "type": "str",
+      "value": "VAR",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"VAR\")"
+    },
+    {
+      "cell": "G76",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H76",
+      "type": "s",
+      "value": "60/180 ft"
+    },
+    {
+      "cell": "I76",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A77",
+      "type": "str",
+      "value": "Ballistic Kunai Gun",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ballistic Kunai Gun\")"
+    },
+    {
+      "cell": "B77",
+      "type": "str",
+      "value": "3d6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d6\")"
+    },
+    {
+      "cell": "C77",
+      "type": "str",
+      "value": "Piercing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Piercing\")"
+    },
+    {
+      "cell": "D77",
+      "type": "str",
+      "value": "Range (30/60), Loading, ammunition, multiattack, Volatile 3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (30/60), Loading, ammunition, multiattack, Volatile 3\")"
+    },
+    {
+      "cell": "E77",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F77",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G77",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H77",
+      "type": "s",
+      "value": "30/60 ft"
+    },
+    {
+      "cell": "I77",
+      "type": "s",
+      "value": "one target"
+    },
+    {
+      "cell": "A78",
+      "type": "str",
+      "value": "Ballistic Shuriken Rifle",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ballistic Shuriken Rifle\")"
+    },
+    {
+      "cell": "B78",
+      "type": "str",
+      "value": "3d8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"3d8\")"
+    },
+    {
+      "cell": "C78",
+      "type": "str",
+      "value": "Slashing",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Slashing\")"
+    },
+    {
+      "cell": "D78",
+      "type": "str",
+      "value": "Range (120), Loading, Two-Handed, ammunition, multiattack, Volatile 5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Range (120), Loading, Two-Handed, ammunition, multiattack, Volatile 5\")"
+    },
+    {
+      "cell": "E78",
+      "type": "str",
+      "value": "Ammunition",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Ammunition\")"
+    },
+    {
+      "cell": "F78",
+      "type": "str",
+      "value": "DEX",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"DEX\")"
+    },
+    {
+      "cell": "G78",
+      "type": "s",
+      "value": "Ranged Weapon"
+    },
+    {
+      "cell": "H78",
+      "type": "s",
+      "value": "120 ft"
+    },
+    {
+      "cell": "I78",
+      "type": "s",
+      "value": "one target"
+    }
+  ],
+  "validations": [
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showDropDown": "1",
+        "showErrorMessage": "1",
+        "sqref": "O4:O24"
+      },
+      "formula1": "\"Str,Dex,Con,Int,Wis,Cha\"",
+      "formula2": ""
+    }
+  ],
+  "merged_cells": [
+    "E3:E4",
+    "F3:F4",
+    "A1:F2",
+    "N2:N3",
+    "O2:O3",
+    "A3:A4",
+    "B3:B4",
+    "C3:C4",
+    "D3:D4"
+  ]
+}

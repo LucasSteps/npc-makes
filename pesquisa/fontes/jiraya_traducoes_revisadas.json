@@ -1,0 +1,830 @@
+[
+  {
+    "source": "When the bird arrives, it turns back into the message when provided a scroll to be placed on and delivers any packages to the creature you described.",
+    "pt": "Quando o pássaro chega, ele volta a ser a mensagem ao receber um pergaminho no qual possa ser colocado, e entrega os pacotes à criatura que você descreveu."
+  },
+  {
+    "source": "For the duration, this [Weapons Damage] die is increased by +1.",
+    "pt": "Pela duração, esse dado de [dano da arma] aumenta em +1."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 19 (+4) 12 (+1) 16 (+3) 1 (-5) 10 (+0) 1 (-5) Condition Immunities Charmed, Chilled, Exhaustion, frightened, stunned, poisoned.",
+    "pt": "FOR DES CON INT SAB CAR: 19 (+4), 12 (+1), 16 (+3), 1 (-5), 10 (+0), 1 (-5). Imunidades a condições: Enfeitiçado (Charmed), Resfriado (Chilled), Exaustão, Amedrontado (Frightened), Atordoado (Stunned) e Envenenado (Poisoned)."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 18 (+4) 12 (+1) 16 (+3) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Necrotic, Poison Damage Resistances Bludgeoning Damage Vulnerabilities Lightning Condition Immunities Charmed, Exhaustion, frightened, stunned, poisoned.",
+    "pt": "FOR DES CON INT SAB CAR: 18 (+4), 12 (+1), 16 (+3), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: necrótico e veneno. Resistência a dano: contundente. Vulnerabilidade a dano: elétrico. Imunidades a condições: Enfeitiçado (Charmed), Exaustão, Amedrontado (Frightened), Atordoado (Stunned) e Envenenado (Poisoned)."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 18 (+4) 18 (+4) 18 (+4) 1 (-5) 10 (+0) 1 (-5) Condition Immunities Charmed, Chilled, Exhaustion, frightened, stunned, poisoned.",
+    "pt": "FOR DES CON INT SAB CAR: 18 (+4), 18 (+4), 18 (+4), 1 (-5), 10 (+0), 1 (-5). Imunidades a condições: Enfeitiçado (Charmed), Resfriado (Chilled), Exaustão, Amedrontado (Frightened), Atordoado (Stunned) e Envenenado (Poisoned)."
+  },
+  {
+    "source": "Mites Strength: The creatures muscles begin to grow weak and unable to carry weight.",
+    "pt": "Força de Ácaro: os músculos da criatura começam a enfraquecer e se tornam incapazes de carregar peso."
+  },
+  {
+    "source": "ANIMATED OBJECT STATISTICS Size HP AC DR Attack Tiny 20 21 0 +12 to hit, 1d4+5 Small 30 20 0 +11 to hit, 1d6+4 Medium 40 19 5 +10 to hit, 2d6+2 Large 50 20 8 +11 to hit, 2d8+4 Huge 75 21 10 +12 to hit, 2d10+5 An animated object is a construct with AC, hit points, attacks, DR (Damage reduction), and damage determine by its size.",
+    "pt": "ESTATÍSTICAS DOS OBJETOS ANIMADOS\nTamanho | PV | CA | RD | Ataque\nMinúsculo | 20 | 21 | 0 | +12 para acertar, 1d4+5\nPequeno | 30 | 20 | 0 | +11 para acertar, 1d6+4\nMédio | 40 | 19 | 5 | +10 para acertar, 2d6+2\nGrande | 50 | 20 | 8 | +11 para acertar, 2d8+4\nEnorme | 75 | 21 | 10 | +12 para acertar, 2d10+5\nUm objeto animado é um construto cuja CA, pontos de vida, ataques, RD (redução de dano) e dano são determinados pelo tamanho."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 24 (+7) 14 (+2) 22 (+6) 1 (-5) 10 (+0) 1 (-5) Condition Immunities Charmed, Chilled, Exhaustion, frightened, stunned, poisoned.",
+    "pt": "FOR DES CON INT SAB CAR: 24 (+7), 14 (+2), 22 (+6), 1 (-5), 10 (+0), 1 (-5). Imunidades a condições: Enfeitiçado (Charmed), Resfriado (Chilled), Exaustão, Amedrontado (Frightened), Atordoado (Stunned) e Envenenado (Poisoned)."
+  },
+  {
+    "source": "Spending this time allows you to mark as many objects, weapons, or surfaces within 30 feet of you.",
+    "pt": "Dedicar esse tempo permite marcar tantos objetos, armas ou superfícies quanto houver a até 30 pés de você."
+  },
+  {
+    "source": "Regardless of the weapon chosen, as an action, you can make two melee ninjutsu attacks using the construct weapons.",
+    "pt": "Independentemente da arma escolhida, como uma ação, você pode fazer dois ataques corpo a corpo de Ninjutsu usando as armas do construto."
+  },
+  {
+    "source": "Plants, Celestials, and Demons make this saving throw at disadvantage.",
+    "pt": "Plantas, Celestiais e Demônios fazem esse teste de resistência com desvantagem."
+  },
+  {
+    "source": "The affected area grows by 1 mile every month until this jutsu is dispelled.",
+    "pt": "A área afetada aumenta em 1 milha a cada mês até que o jutsu seja dissipado."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 26 (+8) 14 (+2) 21 (+5) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Acid, Poison, Psychic, Cold, Bludgeoning, Piercing and Slashing damage.",
+    "pt": "FOR DES CON INT SAB CAR: 26 (+8), 14 (+2), 21 (+5), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: ácido, veneno, psíquico, frio, contundente, perfurante e cortante."
+  },
+  {
+    "source": "Damage Resistance Lightning, Wind Damage Vulnerability Earth, Fire Condition Immunities Charmed, Chilled, Bleeding, Shocked, Exhaustion, frightened, stunned, poisoned Senses Darkvision 60 ft., passive Perception 10 Immutable Form.",
+    "pt": "Resistência a dano: elétrico e vento. Vulnerabilidade a dano: terra e fogo. Imunidades a condições: Enfeitiçado (Charmed), Resfriado (Chilled), Sangramento (Bleeding), Chocado (Shocked), Exaustão, Amedrontado (Frightened), Atordoado (Stunned) e Envenenado (Poisoned). Sentidos: visão no escuro 60 pés; Percepção passiva 10. Forma Imutável."
+  },
+  {
+    "source": "When the Deity is in contact with a body of water regardless of size, it turns it into poison up to 100 feet out from it.",
+    "pt": "Quando a Divindade está em contato com um corpo de água, independentemente do tamanho, transforma essa água em veneno até 100 pés de distância de si."
+  },
+  {
+    "source": "Poison Charges (Charges: 6): The Deity has a number of charges, which it can use to cast Ninjutsu with the Medical Keyword, that deals poison damage.",
+    "pt": "Cargas de Veneno (cargas: 6): a Divindade possui cargas que pode usar para conjurar Ninjutsu com a palavra-chave Medical que cause dano de veneno."
+  },
+  {
+    "source": "If the target was in a pocket dimension, they return to the standard plane of existence. 3-5 Rending Rift.",
+    "pt": "Se o alvo estava em uma dimensão de bolso, retorna ao plano de existência padrão.\n3–5: Fenda Dilacerante."
+  },
+  {
+    "source": "The target must make a Dexterity saving throw, taking 8d12 force damage on a failed save, or half as much damage on a successful save. 6-8 Wormhole.",
+    "pt": "O alvo deve fazer um teste de resistência de Destreza (REF), sofrendo 8d12 de dano de força na falha, ou metade desse dano no sucesso.\n6–8: Buraco de Minhoca."
+  },
+  {
+    "source": "The target also takes 12d10 force damage and is prone. 9-10 Chill of the Dark Void.",
+    "pt": "O alvo também sofre 12d10 de dano de força e fica Caído (Prone).\n9–10: Frio do Vazio Sombrio."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 12 (+1) 12 (+1) 12 (+1) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Acid, Poison, Psychic, Bludgeoning, Slashing, Piercing and Slashing from non-Chakra enhanced weapons.",
+    "pt": "FOR DES CON INT SAB CAR: 12 (+1), 12 (+1), 12 (+1), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: ácido, veneno, psíquico, contundente, cortante, perfurante e cortante de armas não aprimoradas por chakra. A repetição de cortante consta no original."
+  },
+  {
+    "source": "The target also makes a Strength saving throw being knocked prone and bruised.",
+    "pt": "O alvo também faz um teste de resistência de Força, ficando Caído (Prone) e Contundido (Bruised)."
+  },
+  {
+    "source": "Dust Breath (Recharge 7-8): The dragon exhales Dust in a 30- foot cone.",
+    "pt": "Sopro de Poeira (recarga 7–8): o dragão exala poeira em um cone de 30 pés."
+  },
+  {
+    "source": "(+0-1: No Change, +2: Increase the Height by +10 feet and radius to 30 feet, +3: Increase the Height by +20 feet and radius to 40 feet, +4: Increase the Height by +30 feet and radius to 50 feet, +5: Increase the Height by +40 feet and radius to 60 feet).",
+    "pt": "(+0–1: sem alteração; +2: aumente a altura em +10 pés e o raio para 30 pés; +3: aumente a altura em +20 pés e o raio para 40 pés; +4: aumente a altura em +30 pés e o raio para 50 pés; +5: aumente a altura em +40 pés e o raio para 60 pés)."
+  },
+  {
+    "source": "• Earth Release: On a failed save target cannot take reactions.",
+    "pt": "• Liberação de Terra: na falha na resistência, o alvo não pode realizar reações."
+  },
+  {
+    "source": "• Wind Release: On a failed save target gains 2 ranks of bleeding.",
+    "pt": "• Liberação de Vento: na falha na resistência, o alvo recebe 2 ranks de Sangramento (Bleeding)."
+  },
+  {
+    "source": "You generate 3 large Spheres of wind chakra.",
+    "pt": "Você gera 3 grandes esferas de chakra de vento."
+  },
+  {
+    "source": "• Earth Release: Affected creature gains 1 rank of the bruised condition.",
+    "pt": "• Liberação de Terra: a criatura afetada recebe 1 rank de Contundido (Bruised)."
+  },
+  {
+    "source": "• Fire Release: Affected creatures gains 1 rank of the Burned Condition.",
+    "pt": "• Liberação de Fogo: a criatura afetada recebe 1 rank de Queimado (Burned)."
+  },
+  {
+    "source": "• Water Release: Affected creatures gains 1 rank of the Chilled Condition.",
+    "pt": "• Liberação de Água: a criatura afetada recebe 1 rank de Resfriado (Chilled)."
+  },
+  {
+    "source": "• Lightning Release: Affected creatures gains 1 rank Shocked Condition for the next minute.",
+    "pt": "• Liberação de Relâmpago: a criatura afetada recebe 1 rank de Chocado (Shocked) pelo próximo minuto."
+  },
+  {
+    "source": "Creatures take half as much damage and no further effects on a successful save.",
+    "pt": "No sucesso na resistência, as criaturas sofrem metade do dano e nenhum outro efeito."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 14 (+2) 16 (+3) 12 (+1) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Acid, Fire, Psychic, Bludgeoning, Slashing Condition Immunities Charmed, Exhaustion, frightened, stunned, petrified, poisoned Senses passive Perception 10 Damage Vulnerability.",
+    "pt": "FOR DES CON INT SAB CAR: 14 (+2), 16 (+3), 12 (+1), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: ácido, fogo, psíquico, contundente e cortante. Imunidades a condições: Enfeitiçado (Charmed), Exaustão, Amedrontado (Frightened), Atordoado (Stunned), Petrificado (Petrified) e Envenenado (Poisoned). Sentidos: Percepção passiva 10. Vulnerabilidade a Dano."
+  },
+  {
+    "source": "When they do, they recover the result + Your Ninjutsu ability modifier.",
+    "pt": "Ao fazerem isso, recuperam o resultado + seu modificador de habilidade de Ninjutsu."
+  },
+  {
+    "source": "If used near a sufficient source of water, reduce the chakra cost of this jutsu by 2 or for the duration, if your melee Ninjutsu attack result is 10 higher than the targets AC, its treated as a critical hit, and creates a shockwave of water chakra that deals 2d6 cold damage to all creatures of your choice within 10 feet of you.",
+    "pt": "Se usado perto de uma fonte de água suficiente, reduza o custo de chakra deste jutsu em 2; ou, pela duração, se o resultado do seu ataque corpo a corpo de Ninjutsu superar a CA do alvo em 10, ele é tratado como um acerto crítico e cria uma onda de choque de chakra de água que causa 2d6 de dano de frio a todas as criaturas à sua escolha a até 10 pés de você."
+  },
+  {
+    "source": "This puddle holds no more than 10 gallons of water.",
+    "pt": "Essa poça contém no máximo 10 galões de água."
+  },
+  {
+    "source": "This mass of bubbles remains for 1 minute, or until washed away.",
+    "pt": "Essa massa de bolhas permanece por 1 minuto, ou até ser removida com água."
+  },
+  {
+    "source": "Medium Construct, unaligned Armor Class Ninjutsu Save DC Hit Points 20 Speed 40 ft fly, 80 ft swim STR DEX CON INT WIS CHA 10 (+0) 10 (+0) 10 (+0) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Cold, Psychic Damage Resistance Fire Damage Vulnerability Earth Condition Immunities All Mental, All Physical, Exhaustion, Stunned, petrified, poisoned Senses passive Perception 10 Shark Trigger.",
+    "pt": "Construto Médio, sem alinhamento. Classe de Armadura: CD de resistência de Ninjutsu. Pontos de vida: 20. Deslocamento: voo 40 pés, natação 80 pés.\nFOR DES CON INT SAB CAR: 10 (+0), 10 (+0), 10 (+0), 1 (-5), 10 (+0), 1 (-5).\nImunidades a dano: frio e psíquico. Resistência a dano: fogo. Vulnerabilidade a dano: terra. Imunidades a condições: todas as mentais, todas as físicas, Exaustão, Atordoado (Stunned), Petrificado (Petrified) e Envenenado (Poisoned). Sentidos: Percepção passiva 10. Gatilho do Tubarão."
+  },
+  {
+    "source": "This puddle holds no more than 100 gallons of water.",
+    "pt": "Essa poça contém no máximo 100 galões de água."
+  },
+  {
+    "source": "(C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5) On a success, you then spend a number of chakra casting this jutsu equal to your targets cost of casting a jutsu + the Jutsu’s Rank (D-Rank: +2, C-Rank: +5, B-Rank: +8, A-Rank: +11, S-Rank: +14.) and your mirror reflects the jutsu cast at you back onto them.",
+    "pt": "(Rank C: 2; rank B: 3; rank A: 4; rank S: 5.) No sucesso, você gasta uma quantidade de chakra para conjurar este jutsu igual ao custo de conjuração do jutsu do alvo + o rank do jutsu (rank D: +2; rank C: +5; rank B: +8; rank A: +11; rank S: +14), e seu espelho reflete de volta ao alvo o jutsu lançado contra você."
+  },
+  {
+    "source": "The bubble in a water structure that has 5d8 + Your Ninjutsu ability score hit points.",
+    "pt": "A bolha é uma estrutura de água que possui 5d8 + seu valor de habilidade de Ninjutsu em pontos de vida."
+  },
+  {
+    "source": "This projection can be used as an action to make 2 ranged ninjutsu attacks against a creature up to 120 feet away, that you can see.",
+    "pt": "Você pode usar essa projeção como uma ação para fazer 2 ataques de Ninjutsu à distância contra uma criatura que consiga ver a até 120 pés."
+  },
+  {
+    "source": "As an action, for the duration, you make two melee ninjutsu attacks with this projection.",
+    "pt": "Como uma ação, pela duração, você faz dois ataques corpo a corpo de Ninjutsu com essa projeção."
+  },
+  {
+    "source": "Creatures caught in the range of the jutsu, must make a Strength saving throw to resist being picked up by the cyclone, taking 15d10 cold damage, gaining 3 ranks of Concussed, and 3 ranks of chilled, being dragged by the vortex to the end of its path, landing prone and being Stunned until the end of their next turn on a failed saving throw, or half as much damage on a success.",
+    "pt": "As criaturas no alcance do jutsu devem fazer um teste de resistência de Força para resistir a serem erguidas pelo ciclone. Na falha, sofrem 15d10 de dano de frio, recebem 3 ranks de Concussão (Concussed) e 3 ranks de Resfriado (Chilled), são arrastadas pelo vórtice até o final de seu percurso, aterrissam Caídas (Prone) e ficam Atordoadas (Stunned) até o fim do próximo turno delas. No sucesso, sofrem metade do dano."
+  },
+  {
+    "source": "These Temporary hit points last for 1 minute.",
+    "pt": "Esses pontos de vida temporários duram 1 minuto."
+  },
+  {
+    "source": "(1 Stack: 3d8, 2 Stacks: 4d8, 3 Stacks: 5d8, 4 Stacks: 6d8, 5 Stacks: 7d8) Creatures within 10 feet of a shocked creature when this explosion happens makes a Dexterity saving throw taking half the damage on a failed save or no damage on a successful save.",
+    "pt": "(1 acúmulo: 3d8; 2 acúmulos: 4d8; 3 acúmulos: 5d8; 4 acúmulos: 6d8; 5 acúmulos: 7d8.) Quando a explosão acontece, criaturas a até 10 pés de uma criatura com Chocado (Shocked) fazem um teste de resistência de Destreza (REF), sofrendo metade do dano na falha ou nenhum dano no sucesso."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 12 (+2) 22 (+6) 10 (+0) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Acid, Lightning, Earth, Psychic Condition Immunities Charmed, Exhaustion, frightened, stunned, petrified, poisoned Senses passive Perception 10 Damage Vulnerability.",
+    "pt": "FOR DES CON INT SAB CAR: 12 (+2), 22 (+6), 10 (+0), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: ácido, elétrico, terra e psíquico. Imunidades a condições: Enfeitiçado (Charmed), Exaustão, Amedrontado (Frightened), Atordoado (Stunned), Petrificado (Petrified) e Envenenado (Poisoned). Sentidos: Percepção passiva 10. Vulnerabilidade a Dano."
+  },
+  {
+    "source": "These temporary hit points last for 1 minute.",
+    "pt": "Esses pontos de vida temporários duram 1 minuto."
+  },
+  {
+    "source": "(+0-1: No Change, +2: Increase damage by 5d12 and 5d8. +3: Increase damage by 10d12 and 10d8. +4: Increase damage by 15d12 and 15d8. +5: Increase damage by 25d12 and 25d8).",
+    "pt": "(+0–1: sem alteração; +2: aumente o dano em 5d12 e 5d8; +3: aumente o dano em 10d12 e 10d8; +4: aumente o dano em 15d12 e 15d8; +5: aumente o dano em 25d12 e 25d8)."
+  },
+  {
+    "source": "You create the illusion of a trap upon an object you touch, such as a door, a chest, or a 5-foot square area of floor.",
+    "pt": "Você cria a ilusão de uma armadilha em um objeto que toca, como uma porta, um baú ou uma área quadrada de 5 pés de lado no chão."
+  },
+  {
+    "source": "STR DEX CON INT WIS CHA 1 (-5) 18 (+4) 12 (+1) 1 (-5) 10 (+0) 1 (-5) Damage Immunities Acid, Psychic Condition Immunities Charmed, Exhaustion, frightened, stunned, petrified, poisoned Senses Darkvision 60 ft., passive Perception 10 Incorporeal Movement.",
+    "pt": "FOR DES CON INT SAB CAR: 1 (-5), 18 (+4), 12 (+1), 1 (-5), 10 (+0), 1 (-5). Imunidades a dano: ácido e psíquico. Imunidades a condições: Enfeitiçado (Charmed), Exaustão, Amedrontado (Frightened), Atordoado (Stunned), Petrificado (Petrified) e Envenenado (Poisoned). Sentidos: visão no escuro 60 pés; Percepção passiva 10. Movimento Incorpóreo."
+  },
+  {
+    "source": "If this jutsu is used as a Finisher, you instead deal your [Unarmed Damage] + 4d6 and on a failed save they are knocked back a number of feet equal to 10 x your Strength ability modifier and if they strike a solid surface that is less than 5 feet thick, they break through it if they have 10 or more feet remaining to be knocked back, taking 3d6 bludgeoning damage.",
+    "pt": "Se este jutsu for usado como Finalizador (Finisher), você causa seu [dano desarmado] + 4d6. Na falha na resistência, o alvo é empurrado por uma distância em pés igual a 10 × seu modificador de Força. Se atingir uma superfície sólida com menos de 5 pés de espessura e ainda restarem 10 pés ou mais de empurrão, ele a atravessa, sofrendo 3d6 de dano contundente."
+  },
+  {
+    "source": "Make a Taijutsu attack, dealing your [Unarmed Damage] +1d8.",
+    "pt": "Faça um ataque de Taijutsu, causando seu [dano desarmado] +1d8."
+  },
+  {
+    "source": "You first attack your opponent with a kick, which is immediately followed by a punch and another kick, striking them at 3 different angles.",
+    "pt": "Você primeiro ataca o oponente com um chute, seguido imediatamente de um soco e outro chute, atingindo-o de 3 ângulos diferentes."
+  },
+  {
+    "source": "If at least one creature fails the saving throw, you can choose to knock that creature back 30 feet.",
+    "pt": "Se ao menos uma criatura falhar no teste de resistência, você pode escolher empurrá-la 30 pés."
+  },
+  {
+    "source": "If this jutsu is cast at A-Rank, the creatures instead fails 0 death saving throws.",
+    "pt": "Se este jutsu for conjurado no rank A, a criatura passa a falhar em 0 testes de resistência contra a morte."
+  },
+  {
+    "source": "You grant one ally within 15 feet of you an additional reaction which they can only use to cast a Taijutsu with the Finisher Keyword that has a casting time of 1 action Until the end of the current turn, an allied creature within 15 feet of you, can target the triggering creature with a Taijutsu Finisher regardless of range, once per turn, using a Reaction.",
+    "pt": "Você concede a um aliado a até 15 pés uma reação adicional, que ele só pode usar para conjurar um Taijutsu com a palavra-chave Finisher e tempo de conjuração de 1 ação. Até o fim do turno atual, uma criatura aliada a até 15 pés de você pode usar uma reação para atingir a criatura que ativou o gatilho com um Taijutsu Finisher, independentemente do alcance, uma vez por turno."
+  },
+  {
+    "source": "On a hit, you deal your [Unarmed Damage] +4d6, and propel yourself up to 30 feet in any direction.",
+    "pt": "No acerto, você causa seu [dano desarmado] +4d6 e se impulsiona até 30 pés em qualquer direção."
+  },
+  {
+    "source": "Doing so increases your oxygen intake as your skin begin to turn red as your blood vessels swell as your muscles and organs begin to swell.",
+    "pt": "Isso aumenta sua absorção de oxigênio, enquanto sua pele começa a ficar vermelha e seus vasos sanguíneos, músculos e órgãos começam a inchar."
+  },
+  {
+    "source": "• +2-3: Both casters makes 1 additional initial melee taijutsu attack.",
+    "pt": "• +2–3: ambos os conjuradores fazem 1 ataque corpo a corpo inicial adicional de Taijutsu."
+  },
+  {
+    "source": "• +4-5: Both casters makes 2 additional initial melee taijutsu attacks.",
+    "pt": "• +4–5: ambos os conjuradores fazem 2 ataques corpo a corpo iniciais adicionais de Taijutsu."
+  },
+  {
+    "source": "This jutsu can only be cast if you have one other caster who is within 15 feet of you.",
+    "pt": "Este jutsu só pode ser conjurado se houver outro conjurador a até 15 pés de você."
+  },
+  {
+    "source": "If this jutsu is used as a Finisher, you instead deal your [Unarmed Damage] +2d10 on each successful hit.",
+    "pt": "Se usado como Finalizador (Finisher), este jutsu causa seu [dano desarmado] +2d10 em cada acerto."
+  },
+  {
+    "source": "Make 5 melee Taijutsu attacks.",
+    "pt": "Faça 5 ataques corpo a corpo de Taijutsu."
+  },
+  {
+    "source": "Until the beginning of your next turn, allied creatures (including yourself) who would attempt to make a melee taijutsu attack targeting a creature while both creatures are within 15 feet of you, you may add 1 die to their next attack roll, equal to the die size of your [Unarmed Damage] dice, as you support them and yourself, by bouncing around in the 15-foot radius supporting each strike and reinforcing each hit with one of your own.",
+    "pt": "Até o início do seu próximo turno, quando criaturas aliadas, incluindo você, tentarem fazer um ataque corpo a corpo de Taijutsu contra uma criatura e ambas estiverem a até 15 pés de você, você pode adicionar 1 dado à próxima rolagem de ataque delas. Esse dado tem o mesmo tamanho dos seus dados de [dano desarmado]. Você as auxilia saltando pela área de 15 pés de raio e reforçando cada golpe com um dos seus."
+  },
+  {
+    "source": "Additionally, until the beginning of your next turn, hostile creatures who would attempt to make a melee or range attack targeting any allied creatures (including yourself) within 15 feet of you, reduces any damage they do by twice your [Unarmed Damage].",
+    "pt": "Além disso, até o início do seu próximo turno, criaturas hostis que tentarem fazer um ataque corpo a corpo ou à distância contra criaturas aliadas, incluindo você, a até 15 pés de você têm o dano que causarem reduzido em duas vezes seu [dano desarmado]."
+  },
+  {
+    "source": "Make a melee taijutsu attack dealing your [Unarmed Damage] +6d6.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu, causando seu [dano desarmado] +6d6."
+  },
+  {
+    "source": "On a hit, the attacker deals their [Unarmed Damage] +2d6.",
+    "pt": "No acerto, o atacante causa seu [dano desarmado] +2d6."
+  },
+  {
+    "source": "• Succeeds by 10~14: Both casters [Unarmed Damage] +8d6.",
+    "pt": "• Sucesso por 10–14: [dano desarmado] dos dois conjuradores +8d6."
+  },
+  {
+    "source": "• +2-3: Both casters gain a +2 bonus to their taijutsu attack rolls.",
+    "pt": "• +2–3: ambos os conjuradores recebem +2 nas rolagens de ataque de Taijutsu."
+  },
+  {
+    "source": "• +4-5: Both casters gain a 1d4+1 bonus to their taijutsu attack rolls and a +1 bonus to their taijutsu save DC.",
+    "pt": "• +4–5: ambos os conjuradores recebem +1d4+1 nas rolagens de ataque de Taijutsu e +1 na CD de resistência de Taijutsu."
+  },
+  {
+    "source": "• +4-5: Both casters gain a +2 bonus to their taijutsu attack rolls, +1d4 bonus to damage rolls and a +1 bonus to their taijutsu save DC.",
+    "pt": "• +4–5: ambos os conjuradores recebem +2 nas rolagens de ataque de Taijutsu, +1d4 nas rolagens de dano e +1 na CD de resistência de Taijutsu."
+  },
+  {
+    "source": "Make two melee Taijutsu attacks using your weapon, dealing your [weapons damage].",
+    "pt": "Faça dois ataques corpo a corpo de Taijutsu usando sua arma, causando seu [dano da arma]."
+  },
+  {
+    "source": "Make two ranged Taijutsu Attacks using your weapon, dealing your [weapons damage] +1d6.",
+    "pt": "Faça dois ataques de Taijutsu à distância usando sua arma, causando seu [dano da arma] +1d6."
+  },
+  {
+    "source": "On a hit, you deal your [weapon’s damage] +2d8 and the target creature must make a Constitution saving throw, becoming Concussed on a failed save.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d8, e o alvo deve fazer um teste de resistência de Constituição, recebendo Concussão (Concussed) na falha."
+  },
+  {
+    "source": "On a hit, you deal your [weapon’s damage] +2d4 and the target creature must make a Strength Saving throw, being knocked prone on a failure.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d4, e o alvo deve fazer um teste de resistência de Força, ficando Caído (Prone) na falha."
+  },
+  {
+    "source": "On a hit, you deal your [Weapons Damage] +2 additional damage die.",
+    "pt": "No acerto, você causa seu [dano da arma] +2 dados de dano adicionais."
+  },
+  {
+    "source": "On a failed save select creatures takes Xd4+Taijutsu ability modifier of your chosen [weapons damage] type.",
+    "pt": "Na falha na resistência, as criaturas selecionadas sofrem Xd4 + modificador de habilidade de Taijutsu de dano do tipo de [dano da arma] escolhido."
+  },
+  {
+    "source": "When you would deal damage with a weapon attack, you deal an additional 1d10 damage of your [weapons damage] type.",
+    "pt": "Quando causar dano com um ataque de arma, você causa 1d10 de dano adicional do tipo de [dano da arma]."
+  },
+  {
+    "source": "After every creature has attacked the listed effects take place: If Bludgeoning Damage, they must make a Strength Saving throw with a -1 penalty for every hit with a weapon of said type against the highest Taijutsu Save DC.",
+    "pt": "Depois que todas as criaturas atacarem, aplique os efeitos indicados: se o dano for contundente, os alvos devem fazer um teste de resistência de Força contra a maior CD de resistência de Taijutsu, com penalidade de -1 para cada acerto com uma arma desse tipo."
+  },
+  {
+    "source": "• +2-3: The damage die of the jutsu increases to a d10",
+    "pt": "• +2–3: o dado de dano do jutsu aumenta para d10."
+  },
+  {
+    "source": "• +4-5: The damage die of the jutsu increases to a d12",
+    "pt": "• +4–5: o dado de dano do jutsu aumenta para d12."
+  },
+  {
+    "source": "If this is cast at S-Rank, you instead roll your [weapons damage die] 3 times.",
+    "pt": "Se conjurado no rank S, você rola seu [dado de dano da arma] 3 vezes."
+  },
+  {
+    "source": "Make a melee Taijutsu attack for each creature you pass through while moving, dealing your [weapons damage] on a hit.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu contra cada criatura pela qual passar durante o movimento, causando seu [dano da arma] no acerto."
+  },
+  {
+    "source": "Make one ranged Taijutsu attacks, dealing your [weapons damage].",
+    "pt": "Faça um ataque de Taijutsu à distância, causando seu [dano da arma]."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +1d12 and they must make a Constitution saving throw.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d12, e o alvo deve fazer um teste de resistência de Constituição."
+  },
+  {
+    "source": "On a failure you have disadvantage on the next attack roll against them this turn.",
+    "pt": "Na falha, você tem desvantagem na próxima rolagem de ataque contra essa criatura neste turno."
+  },
+  {
+    "source": "All casters make two Melee Taijutsu attacks against the target creature, dealing [weapons damage] +3d8 on a hit.",
+    "pt": "Todos os conjuradores fazem dois ataques corpo a corpo de Taijutsu contra o alvo, causando [dano da arma] +3d8 no acerto."
+  },
+  {
+    "source": "• 4: This jutsu’s damage die increases to a d10.",
+    "pt": "• 4: o dado de dano deste jutsu aumenta para d10."
+  },
+  {
+    "source": "• 6: You have advantage on this jutsu’s attack roll.",
+    "pt": "• 6: você tem vantagem na rolagem de ataque deste jutsu."
+  },
+  {
+    "source": "• 8: This jutsu’s damage die is increased to a d12.",
+    "pt": "• 8: o dado de dano deste jutsu aumenta para d12."
+  },
+  {
+    "source": "• 10: This jutsu deals an additional 2 damage die.",
+    "pt": "• 10: este jutsu causa 2 dados de dano adicionais."
+  },
+  {
+    "source": "Make a melee Taijutsu attack at, dealing [weapons damage] +3d8 on a hit and forcing the target creature to make a Constitution saving throw.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu, causando [dano da arma] +3d8 no acerto e obrigando o alvo a fazer um teste de resistência de Constituição."
+  },
+  {
+    "source": "Make one melee Taijutsu attacks using your weapon, dealing your [weapons damage] + 6d12 lightning damage.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu usando sua arma, causando seu [dano da arma] + 6d12 de dano elétrico."
+  },
+  {
+    "source": "Make one melee Taijutsu attacks using your weapon comparing the result to each targets AC.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu usando sua arma e compare o resultado à CA de cada alvo."
+  },
+  {
+    "source": "Make two Taijutsu attacks with your weapon dealing your [weapons damage] on each hit.",
+    "pt": "Faça dois ataques de Taijutsu com sua arma, causando seu [dano da arma] em cada acerto."
+  },
+  {
+    "source": "Immediately after you take the damage, you are able to cast 1 bukijutsu with the Casting time of 1 Action or Bonus Action at no additional chakra cost of B-Rank or lower.",
+    "pt": "Imediatamente após sofrer o dano, você pode conjurar 1 Bukijutsu de rank B ou inferior, com tempo de conjuração de 1 ação ou ação bônus, sem custo adicional de chakra."
+  },
+  {
+    "source": "Make a ranged Taijutsu attack, dealing twice your [weapons damage] on a hit and forcing the creature to make a Constitution Saving Throw.",
+    "pt": "Faça um ataque de Taijutsu à distância, causando duas vezes seu [dano da arma] no acerto e obrigando a criatura a fazer um teste de resistência de Constituição."
+  },
+  {
+    "source": "All creatures within your weapons range must succeed 2 Dexterity saving throws, taking your [weapon’s damage] +2d10 on a failure and gaining 1 rank of bleeding for each failure If this jutsu is cast as a Chain 2, increase the damage die by 1 step.",
+    "pt": "Todas as criaturas no alcance da sua arma devem obter sucesso em 2 testes de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] +2d10 e recebem 1 rank de Sangramento (Bleeding) por falha. Se conjurado como Chain 2, aumente o dado de dano em 1 categoria."
+  },
+  {
+    "source": "• 1-2: Target creature loses the total damage in chakra as well.",
+    "pt": "• 1–2: o alvo também perde em chakra o total de dano sofrido."
+  },
+  {
+    "source": "• 5-7: Target creature can only concentrate on one jutsu for the next minute.",
+    "pt": "• 5–7: o alvo só pode manter concentração em um jutsu pelo próximo minuto."
+  },
+  {
+    "source": "• 8: Target creature cannot concentrate on any jutsu for the next minute.",
+    "pt": "• 8: o alvo não pode manter concentração em nenhum jutsu pelo próximo minuto."
+  },
+  {
+    "source": "On a fail you take your twice your [weapons damage die] in damage as you catch the weapon incorrectly and this jutsu ends.",
+    "pt": "Na falha, você sofre dano igual a duas vezes seu [dado de dano da arma], pois pega a arma incorretamente, e o jutsu termina."
+  },
+  {
+    "source": "Make one melee Taijutsu attacks using your weapon, dealing your [weapons damage] + 5d10.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu usando sua arma, causando seu [dano da arma] + 5d10."
+  },
+  {
+    "source": "Make a number of Melee Taijutsu attacks equal to the highest die rolled against a target creature in range, dealing your [weapons damage] +1d4 on a hit.",
+    "pt": "Faça uma quantidade de ataques corpo a corpo de Taijutsu igual ao maior resultado dos dados rolados contra um alvo no alcance, causando seu [dano da arma] +1d4 no acerto."
+  },
+  {
+    "source": "All creatures within a 20-foot cube centered on the slam must make a Strength Saving throw, taking your [weapons damage] +2d10 on a fail and being knocked up 30 feet.",
+    "pt": "Todas as criaturas em um cubo de 20 pés centrado no impacto devem fazer um teste de resistência de Força. Na falha, sofrem seu [dano da arma] +2d10 e são lançadas 30 pés para cima."
+  },
+  {
+    "source": "If this jutsu is cast as a Chain 2, increase the damage die by+2, additionally, this jutsu inflicts and additional rank of bleed on failure, if this jutsu is cast as a Chain 3, increase the damage die by an additional +3, additionally, this jutsu inflicts an additional rank of bleed on a success and failure, up to 3 total.",
+    "pt": "Se conjurado como Chain 2, aumente o dado de dano em +2; além disso, o jutsu inflige um rank adicional de Sangramento na falha. Se conjurado como Chain 3, aumente o dado de dano em mais +3; além disso, ele inflige um rank adicional de Sangramento tanto no sucesso quanto na falha, até um total de 3."
+  },
+  {
+    "source": "You then can make a Melee Taijutsu attack at advantage against a creature who fails, dealing your [weapons damage] +6d10 on a success and knocking them prone and inflicting 2 ranks of weakened.",
+    "pt": "Em seguida, você pode fazer um ataque corpo a corpo de Taijutsu com vantagem contra uma criatura que falhar, causando seu [dano da arma] +6d10 no acerto, derrubando-a para a condição Caído (Prone) e infligindo 2 ranks de Enfraquecido (Weakened)."
+  },
+  {
+    "source": "On a failed save any dice-based benefits they receive from the jutsu feature or traits is reduced by 1 step (d12>d10>d8>d6>d4>0)and you gain a d4 bonus of the same benefit until the end of your next turn If this jutsu is cast as a Chain 2, increase the damage die by +5, if this jutsu is cast as a Chain 3, additionally you reduce their benefits by 2 steps and you gain a d6 bonus instead.",
+    "pt": "Na falha na resistência, quaisquer benefícios baseados em dados que o alvo receba do jutsu, característica ou traços são reduzidos em 1 categoria (d12>d10>d8>d6>d4>0), e você recebe um bônus de d4 do mesmo benefício até o fim do seu próximo turno. Se conjurado como Chain 2, aumente o dado de dano em +5. Se conjurado como Chain 3, você também reduz os benefícios do alvo em 2 categorias e recebe um bônus de d6 em vez de d4."
+  },
+  {
+    "source": "Immediately after you take the damage, you are able to cast 1 Bukijutsu with a casting time of 1 action or 1 bonus action at no additional chakra cost of B-Rank or lower.",
+    "pt": "Imediatamente após sofrer o dano, você pode conjurar 1 Bukijutsu de rank B ou inferior com tempo de conjuração de 1 ação ou 1 ação bônus, sem custo adicional de chakra."
+  },
+  {
+    "source": "On a hit, you deal your [weapons damage] +4d6 and all creatures hit must make a Strength Saving Throw.",
+    "pt": "No acerto, você causa seu [dano da arma] +4d6, e todas as criaturas atingidas devem fazer um teste de resistência de Força."
+  },
+  {
+    "source": "For the duration of the jutsu you reduce all damage you take by your [weapons damage].",
+    "pt": "Pela duração do jutsu, você reduz todo dano que sofre em seu [dano da arma]."
+  },
+  {
+    "source": "If you successful attack at least 3 times, at the end of the movement the target gains 2 ranks of bruised and you can make an additional Melee Taijutsu attack that deals your [weapons damage] +2d8 If this jutsu is cast as a Chain 2, increase the damage die by +2, if this jutsu is cast as a Chain 3 This jutsu damage becomes d10s, and the target gains 3 ranks of bruised, instead of 2, if you land 3 Melee Taijutsu attacks.",
+    "pt": "Se acertar pelo menos 3 ataques, ao fim do movimento o alvo recebe 2 ranks de Contundido (Bruised), e você pode fazer um ataque corpo a corpo adicional de Taijutsu que causa seu [dano da arma] +2d8. Se conjurado como Chain 2, aumente o dado de dano em +2. Se conjurado como Chain 3, os dados de dano deste jutsu tornam-se d10, e o alvo recebe 3 ranks de Contundido, em vez de 2, se você acertar 3 ataques corpo a corpo de Taijutsu."
+  },
+  {
+    "source": "• [1 Strike]: The Creature loses 15 feet of movement for 1 minute",
+    "pt": "• [1 ataque]: a criatura perde 15 pés de deslocamento por 1 minuto."
+  },
+  {
+    "source": "• [2 Strikes]: All previous effects, and a rank of bruised for 1 minute",
+    "pt": "• [2 ataques]: todos os efeitos anteriores, além de um rank de Contundido (Bruised) por 1 minuto."
+  },
+  {
+    "source": "• [3 Strikes]: All previous effects, The target loses 2 AC for 1 minute",
+    "pt": "• [3 ataques]: todos os efeitos anteriores; o alvo perde 2 de CA por 1 minuto."
+  },
+  {
+    "source": "• [5 Strikes]: All previous effects, The target gains 5 ranks of concussed for 1 minute",
+    "pt": "• [5 ataques]: todos os efeitos anteriores; o alvo recebe 5 ranks de Concussão (Concussed) por 1 minuto."
+  },
+  {
+    "source": "Make 3 melee Taijutsu attacks against a targeted creature.",
+    "pt": "Faça 3 ataques corpo a corpo de Taijutsu contra uma criatura-alvo."
+  },
+  {
+    "source": "Make a Melee Taijutsu attack against a creature within range, on hit, the creature takes [weapons damage] +4d10, additionally, the target must make a Constitution Saving throw versus your Taijutsu save DC.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu contra uma criatura no alcance. No acerto, ela sofre [dano da arma] +4d10; além disso, deve fazer um teste de resistência de Constituição contra sua CD de resistência de Taijutsu."
+  },
+  {
+    "source": "Make 7 melee Taijutsu attacks vs the AC of all targets in this jutsu's range.",
+    "pt": "Faça 7 ataques corpo a corpo de Taijutsu contra a CA de todos os alvos no alcance deste jutsu."
+  },
+  {
+    "source": "• 1d4: 15-foot cone, d4",
+    "pt": "• 1d4: cone de 15 pés, d4."
+  },
+  {
+    "source": "• 1d6: 30-foot cone, d6",
+    "pt": "• 1d6: cone de 30 pés, d6."
+  },
+  {
+    "source": "• 1d8: 60-foot cone, d8",
+    "pt": "• 1d8: cone de 60 pés, d8."
+  },
+  {
+    "source": "• 1d10: 120-foot cone, d10",
+    "pt": "• 1d10: cone de 120 pés, d10."
+  },
+  {
+    "source": "• 1d12: 240 Foot cone, d12",
+    "pt": "• 1d12: cone de 240 pés, d12."
+  },
+  {
+    "source": "Make 3 melee Taijutsu attacks.",
+    "pt": "Faça 3 ataques corpo a corpo de Taijutsu."
+  },
+  {
+    "source": "• 1 Full-Turn Action: When cast, this jutsu’s range becomes Self (30-f00t radius) and all creatures of your choice in range regains 3d8+5 hit points",
+    "pt": "• 1 ação de turno completo: quando conjurado, o alcance deste jutsu torna-se Pessoal (raio de 30 pés), e todas as criaturas à sua escolha no alcance recuperam 3d8+5 pontos de vida."
+  },
+  {
+    "source": "C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5) On each of your turns, you can use a bonus action to mentally command any creature you’ve created with this jutsu if the creature is within 60 feet of you.",
+    "pt": "Rank C: 2; rank B: 3; rank A: 4; rank S: 5.) Em cada um dos seus turnos, você pode usar uma ação bônus para comandar mentalmente qualquer criatura criada com este jutsu que esteja a até 60 pés de você."
+  },
+  {
+    "source": "• Creatures who start their turns inside the red mist, who have less than their max hit points lose 4 + Half of any bleed damage they take, in chakra.",
+    "pt": "• Criaturas que começarem seus turnos dentro da névoa vermelha com menos que seus pontos de vida máximos perdem, em chakra, 4 + metade de qualquer dano de Sangramento que sofrerem."
+  },
+  {
+    "source": "When you do, the first time each turn you deal damage with this jutsu, if a creature has any number of ranks of shocked, increase this jutsu’s critical threat range by +1.",
+    "pt": "Ao fazer isso, na primeira vez de cada turno em que causar dano com este jutsu, se a criatura tiver qualquer quantidade de ranks de Chocado (Shocked), aumente a margem de ameaça de crítico deste jutsu em +1."
+  },
+  {
+    "source": "On a hit lighting explodes upwards from under the target dealing lightning damage equal to 4d8, and knocking them 20 feet into the air.",
+    "pt": "No acerto, relâmpagos explodem de baixo do alvo para cima, causando 4d8 de dano elétrico e lançando-o 20 pés no ar."
+  },
+  {
+    "source": "If there is no creature within its reach, the creature does nothing this turn. 9-10 The creature can act and move normally.",
+    "pt": "Se não houver nenhuma criatura ao seu alcance, a criatura não faz nada neste turno.\n9–10: a criatura pode agir e se mover normalmente."
+  },
+  {
+    "source": "A berserked creature makes a charisma saving throw at the end of each of its turns, ending this Jutsu's effects on them on a success.",
+    "pt": "Uma criatura em Frenesi faz um teste de resistência de Carisma ao fim de cada um de seus turnos, encerrando os efeitos deste jutsu sobre ela no sucesso."
+  },
+  {
+    "source": "On a failed save, you may make an unarmed attack against the target dealing twice your [Unarmed Damage] on a hit.",
+    "pt": "Na falha na resistência, você pode fazer um ataque desarmado contra o alvo, causando duas vezes seu [dano desarmado] no acerto."
+  },
+  {
+    "source": "Make two taijutsu attacks against a creature within range dealing your [Unarmed Damage] on a hit.",
+    "pt": "Faça dois ataques de Taijutsu contra uma criatura no alcance, causando seu [dano desarmado] no acerto."
+  },
+  {
+    "source": "Make a ranged Taijutsu Attack against a creature in range On a hit, you deal your [weapon’s damage]+1d8.",
+    "pt": "Faça um ataque de Taijutsu à distância contra uma criatura no alcance. No acerto, você causa seu [dano da arma] +1d8."
+  },
+  {
+    "source": "Make a ranged taijutsu attack, on a hit you deal your [weapons damage] +1d6.",
+    "pt": "Faça um ataque de Taijutsu à distância; no acerto, você causa seu [dano da arma] +1d6."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d8 and then you can target another creature that you can draw a straight line to from the first target creature, no longer then your weapons range, as if it originated from the first target creature.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d8 e pode então escolher outra criatura até a qual possa traçar uma linha reta a partir do primeiro alvo, sem exceder o alcance da arma, como se o ataque se originasse no primeiro alvo."
+  },
+  {
+    "source": "Make a second ranged Taijutsu attack, dealing [weapons damage] +2d6 on a hit.",
+    "pt": "Faça um segundo ataque de Taijutsu à distância, causando [dano da arma] +2d6 no acerto."
+  },
+  {
+    "source": "The first time each turn you would deal damage with a melee weapon or Taijutsu attack you make with a bukijutsu with the Breath of Sound prefix, you add your level to the damage dealt.",
+    "pt": "Na primeira vez de cada turno em que causar dano com um ataque de arma corpo a corpo ou de Taijutsu feito usando um Bukijutsu com o prefixo Breath of Sound, adicione seu nível ao dano causado."
+  },
+  {
+    "source": "Make a melee Taijutsu attack against the closest enemy within range, dealing twice your [Weapon's Damage] on a hit.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu contra o inimigo mais próximo no alcance, causando duas vezes seu [dano da arma] no acerto."
+  },
+  {
+    "source": "On a success they instead take half damage",
+    "pt": "No sucesso, o alvo sofre metade do dano."
+  },
+  {
+    "source": "All creatures of your choice in a 5-foot wide, 30-foot line originating from you must make a Dexterity saving throw, taking your [weapons damage] + 3d8 force damage, being knocked prone, blinded and deafened for 1 minute on a failed save, or half as much damage and no further effects on a success.",
+    "pt": "Todas as criaturas à sua escolha em uma linha de 5 pés de largura e 30 pés de comprimento que parte de você devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] + 3d8 de dano de força e ficam Caídas (Prone), Cegas (Blinded) e Surdas (Deafened) por 1 minuto. No sucesso, sofrem metade do dano e nenhum outro efeito."
+  },
+  {
+    "source": "Yang Strike: Make a Melee Taijutsu attack, dealing your [weapons damage] on a hit.",
+    "pt": "Golpe Yang: faça um ataque corpo a corpo de Taijutsu, causando seu [dano da arma] no acerto."
+  },
+  {
+    "source": "On a success they instead take half damage Break: Select a Target creature in your Full movement speed.",
+    "pt": "No sucesso, o alvo sofre metade do dano.\nQuebra (Break): selecione uma criatura-alvo dentro de uma distância igual ao seu deslocamento completo."
+  },
+  {
+    "source": "All creatures within range of one of these lines must make a Dexterity saving throw, on a failed save they take your [weapon’s damage die] + 2d8 damage of the damage type of the jutsu that buffs your damage (This jutsu ignores restrictions that prevent damage bonuses from jutsu to apply multiple times), or half much damage on a success.",
+    "pt": "Todas as criaturas no alcance de uma dessas linhas devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dado de dano da arma] + 2d8 de dano do tipo do jutsu que aumenta seu dano. Este jutsu ignora restrições que impeçam bônus de dano de jutsus de se aplicarem várias vezes. No sucesso, sofrem metade do dano."
+  },
+  {
+    "source": "On a hit you deal your [weapon's damage die] +1d12.",
+    "pt": "No acerto, você causa seu [dado de dano da arma] +1d12."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d10 and the target creature must make a Strength Saving throw or be knockback 15 feet.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d10, e o alvo deve fazer um teste de resistência de Força ou ser empurrado 15 pés."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d4 slashing damage and the target creature must make a Dexterity Saving Throw or gain 2 ranks of bleeding",
+    "pt": "No acerto, você causa seu [dano da arma] +2d4 de dano cortante, e o alvo deve fazer um teste de resistência de Destreza (REF) ou receber 2 ranks de Sangramento (Bleeding)."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d4 and lower your opponents speed by half until the end of your next turn as you cut at their ankles.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d4 e reduz pela metade o deslocamento do oponente até o fim do seu próximo turno, cortando seus tornozelos."
+  },
+  {
+    "source": "On a hit, you deal your [weapons damage] +1d8.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d8."
+  },
+  {
+    "source": "On a hit, you deal your [weapons damage] +1d10.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d10."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d6.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d6."
+  },
+  {
+    "source": "All creatures, excluding your original target, who is in this extended range, must make a Dexterity saving throw, taking your [weapons damage] on a failed save or no damage on a success.",
+    "pt": "Todas as criaturas nesse alcance estendido, exceto o alvo original, devem fazer um teste de resistência de Destreza (REF), sofrendo seu [dano da arma] na falha ou nenhum dano no sucesso."
+  },
+  {
+    "source": "On a hit, you deal your [weapons damage] +2d4 and they rise into the air with you 30 feet.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d4, e o alvo sobe 30 pés no ar junto com você."
+  },
+  {
+    "source": "On a hit they deal their [weapons damage] +3d8.",
+    "pt": "No acerto, o atacante causa seu [dano da arma] +3d8."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +1d8 and the target creature must make a Constitution Saving throw.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d8, e o alvo deve fazer um teste de resistência de Constituição."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d10 and inflict 1 rank of bleeding.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d10 e inflige 1 rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "All creatures in the area of effect must make a Constitution Saving throw, taking twice your [weapons damage] on a failure, and gaining 1 rank of Bleeding, or half as much damage on a success.",
+    "pt": "Todas as criaturas na área devem fazer um teste de resistência de Constituição. Na falha, sofrem duas vezes seu [dano da arma] e recebem 1 rank de Sangramento (Bleeding); no sucesso, sofrem metade do dano."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +1d12.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d12."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +2d12 and the target creature is knocked prone.",
+    "pt": "No acerto, você causa seu [dano da arma] +2d12, e o alvo fica Caído (Prone)."
+  },
+  {
+    "source": "Beat AC by 15+: [weapons damage] + 8d6 poison ● damage and 3 ranks of envenomed.",
+    "pt": "Superar a CA por 15+: [dano da arma] + 8d6 de dano de veneno e 3 ranks de Intoxicado (Envenomed)."
+  },
+  {
+    "source": "For the duration, creatures who start their turn within 15 feet of you must make a Constitution Saving throw or take your [weapons damage] +2d4 and gain 1 rank of bleeding.",
+    "pt": "Pela duração, criaturas que comecem seu turno a até 15 pés de você devem fazer um teste de resistência de Constituição ou sofrer seu [dano da arma] +2d4 e receber 1 rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "Make a single ranged Taijutsu attack, dealing your [weapons damage] +6d4.",
+    "pt": "Faça um único ataque de Taijutsu à distância, causando seu [dano da arma] +6d4."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +1d6.",
+    "pt": "No acerto, você causa seu [dano da arma] +1d6."
+  },
+  {
+    "source": "All creatures in your weapon range in a sphere around you must make a Strength Saving Throw or take your [weapons damage] +2d8 and be thrown back 30 feet.",
+    "pt": "Todas as criaturas dentro do alcance da arma, em uma esfera ao seu redor, devem fazer um teste de resistência de Força ou sofrer seu [dano da arma] +2d8 e ser empurradas 30 pés."
+  },
+  {
+    "source": "Make a number melee or ranged Taijutsu attacks equal to the result dealing your [weapons damage] on a hit.",
+    "pt": "Faça uma quantidade de ataques de Taijutsu corpo a corpo ou à distância igual ao resultado, causando seu [dano da arma] no acerto."
+  },
+  {
+    "source": "On a failed save they take your [weapons damage] +2d4 and lose half their movement speed until the end of their next turn.",
+    "pt": "Na falha na resistência, os alvos sofrem seu [dano da arma] +2d4 e perdem metade do deslocamento até o fim do próximo turno deles."
+  },
+  {
+    "source": "Targets in a 30-foot line that’s 5-feet wide must make a Dexterity saving throw, taking [weapons damage] +3d4 slashing damage on a failed save, or half as much on a successful one.",
+    "pt": "Os alvos em uma linha de 30 pés de comprimento e 5 pés de largura devem fazer um teste de resistência de Destreza (REF), sofrendo [dano da arma] +3d4 de dano cortante na falha, ou metade desse dano no sucesso."
+  },
+  {
+    "source": "All hostile creatures within 5 feet of your movement path must make a Dexterity saving throw, taking your [weapons damage] +1d10 on a failed save and gaining a rank of bleeding.",
+    "pt": "Todas as criaturas hostis a até 5 pés do seu trajeto de movimento devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] +1d10 e recebem um rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "All creatures in a straight, 5-foot-wide line from you to your weapon must make a Dexterity Saving Throw, taking your [weapons damage] +2d6 on a failed save and being knocked prone, taking half as much and no further effects on a success.",
+    "pt": "Todas as criaturas em uma linha reta de 5 pés de largura entre você e sua arma devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] +2d6 e ficam Caídas (Prone). No sucesso, sofrem metade do dano e nenhum outro efeito."
+  },
+  {
+    "source": "All creatures within your weapons reach must make a Dexterity saving throw, taking your [weapons damage] +3d8 on a failed save.",
+    "pt": "Todas as criaturas no alcance da sua arma devem fazer um teste de resistência de Destreza (REF), sofrendo seu [dano da arma] +3d8 na falha."
+  },
+  {
+    "source": "All creatures within a 15-foot radius sphere centered on that point need to make Dexterity Saving throws, taking your [weapons damage] +2d4 damage and gaining a rank of bleeding.",
+    "pt": "Todas as criaturas em uma esfera de 15 pés de raio centrada nesse ponto devem fazer testes de resistência de Destreza (REF), sofrendo seu [dano da arma] +2d4 e recebendo um rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "Make a melee attack against the triggering creature, dealing your [weapons damage] on a hit and giving them one rank of Bleeding.",
+    "pt": "Faça um ataque corpo a corpo contra a criatura que ativou o gatilho, causando seu [dano da arma] no acerto e infligindo um rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "On Failure they take your [weapons damage] +2d10 and are knocked prone.",
+    "pt": "Na falha, os alvos sofrem seu [dano da arma] +2d10 e ficam Caídos (Prone)."
+  },
+  {
+    "source": "Make a Ranged Taijutsu attack Against a creature in range, dealing your [weapons damage] +5d10 and reducing the target creature's speed by 10 feet on a hit and until the end of their next turn, the target creature also has disadvantage on their next Constitution Saving Throw.",
+    "pt": "Faça um ataque de Taijutsu à distância contra uma criatura no alcance. No acerto, cause seu [dano da arma] +5d10 e reduza o deslocamento dela em 10 pés. Até o fim do próximo turno dela, o alvo também tem desvantagem no próximo teste de resistência de Constituição."
+  },
+  {
+    "source": "When a creature would damage you with a melee attack, roll your [weapons damage] +4d8 and reduce the damage by the rolled amount.",
+    "pt": "Quando uma criatura fosse causar dano a você com um ataque corpo a corpo, role seu [dano da arma] +4d8 e reduza o dano pelo resultado."
+  },
+  {
+    "source": "Make 3 Melee Taijutsu attacks against a creature in range dealing your [weapons damage die] +2d8.",
+    "pt": "Faça 3 ataques corpo a corpo de Taijutsu contra uma criatura no alcance, causando seu [dado de dano da arma] +2d8."
+  },
+  {
+    "source": "All creatures of your choice in a 5-foot wide, 60-foot line originating from you must make a Dexterity saving throw, taking your [weapons damage] + 4d6 wind damage and 1 ranks of bleeding on a failed save or half as much and no ranks of lacerated on a success.",
+    "pt": "Todas as criaturas à sua escolha em uma linha de 5 pés de largura e 60 pés de comprimento que parte de você devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] + 4d6 de dano de vento e 1 rank de Sangramento (Bleeding). No sucesso, sofrem metade do dano e nenhum rank de Lacerado (Lacerated), conforme o termo usado no original."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +5d12.",
+    "pt": "No acerto, você causa seu [dano da arma] +5d12."
+  },
+  {
+    "source": "All creatures in range must succeed a Strength saving throw taking [weapons damage] +6d8 damage, becoming prone and restrained on a failed save, and only half damage with no conditions on a success.",
+    "pt": "Todas as criaturas no alcance devem fazer um teste de resistência de Força. Na falha, sofrem [dano da arma] +6d8 e ficam Caídas (Prone) e Restritas (Restrained). No sucesso, sofrem metade do dano e nenhuma condição."
+  },
+  {
+    "source": "All creatures within twice your weapons range must make a Dexterity Saving Throw, taking your twice [weapons damage die] on a failed save and gaining a rank of bleeding, taking half damage and no effects on a success.",
+    "pt": "Todas as criaturas a até duas vezes o alcance da arma devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem duas vezes seu [dado de dano da arma] e recebem um rank de Sangramento (Bleeding). No sucesso, sofrem metade do dano e nenhum outro efeito."
+  },
+  {
+    "source": "Creatures within your normal weapons range make their save at disadvantage and instead take twice your [weapons damage] on a failed save and 3 ranks of bleeding and half damage and no ranks on a pass.",
+    "pt": "Criaturas no alcance normal da arma fazem a resistência com desvantagem. Na falha, sofrem duas vezes seu [dano da arma] e recebem 3 ranks de Sangramento (Bleeding). No sucesso, sofrem metade do dano e nenhum rank."
+  },
+  {
+    "source": "• 1 hit: [weapons damage] +6d4 damage.",
+    "pt": "• 1 acerto: [dano da arma] +6d4 de dano."
+  },
+  {
+    "source": "After, all creatures within 5 feet of you must make Constitution Saving throw as the small gale around you erupts, dealing your [weapons damage] +2d12 and being knocked prone.",
+    "pt": "Depois, todas as criaturas a até 5 pés de você devem fazer um teste de resistência de Constituição quando a pequena ventania ao seu redor explode, sofrendo seu [dano da arma] +2d12 e ficando Caídas (Prone)."
+  },
+  {
+    "source": "On a hit, you deal [weapons damage] +2d10 fire damage and the target creature must make a Constitution Saving throw, gaining a rank of Burned.",
+    "pt": "No acerto, você causa [dano da arma] +2d10 de dano de fogo, e o alvo deve fazer um teste de resistência de Constituição, recebendo um rank de Queimado (Burned)."
+  },
+  {
+    "source": "Yin Strike: Make a Melee Taijutsu attack, dealing your [weapons damage] on a hit.",
+    "pt": "Golpe Yin: faça um ataque corpo a corpo de Taijutsu, causando seu [dano da arma] no acerto."
+  },
+  {
+    "source": "They take your [weapons damage] +3d4 and gain 2 rank of bleeding.",
+    "pt": "Os alvos sofrem seu [dano da arma] +3d4 e recebem 2 ranks de Sangramento (Bleeding)."
+  },
+  {
+    "source": "A target creature in range must make a Strength Saving Throw, taking your [weapons damage] on a failure.",
+    "pt": "Uma criatura-alvo no alcance deve fazer um teste de resistência de Força, sofrendo seu [dano da arma] na falha."
+  },
+  {
+    "source": "On a hit you deal your [weapons damage] +5d8 and if the target creature is gaining any type of positive buff from a jutsu, feature or trait they must make a Constitution Saving Throw.",
+    "pt": "No acerto, você causa seu [dano da arma] +5d8. Se o alvo estiver recebendo algum benefício de um jutsu, característica ou traço, deve fazer um teste de resistência de Constituição."
+  },
+  {
+    "source": "Make a ranged Taijutsu attack against the target, dealing your [weapons damage] +4d10 and all creatures in a 20-foot cone behind the target takes damage equal to half of the result.",
+    "pt": "Faça um ataque de Taijutsu à distância contra o alvo, causando seu [dano da arma] +4d10. Todas as criaturas em um cone de 20 pés atrás do alvo sofrem dano igual à metade do resultado."
+  },
+  {
+    "source": "• 1: On a hit you deal your [weapons damage] +6d4 and inflict 1 rank of bruised.",
+    "pt": "• 1: no acerto, você causa seu [dano da arma] +6d4 e inflige 1 rank de Contundido (Bruised)."
+  },
+  {
+    "source": "• 2: On 2 hits you deal your [weapons damage] +6d8 and inflict 3 ranks of bruised.",
+    "pt": "• 2: com 2 acertos, você causa seu [dano da arma] +6d8 e inflige 3 ranks de Contundido (Bruised)."
+  },
+  {
+    "source": "Also, make a melee weapon attack against the triggering creature, dealing three times your [weapons damage die] on a successful hit",
+    "pt": "Além disso, faça um ataque de arma corpo a corpo contra a criatura que ativou o gatilho, causando três vezes seu [dado de dano da arma] no acerto."
+  },
+  {
+    "source": "Make a Melee Taijutsu attack against a creature in range, dealing twice your [weapons damage] +4d12 and they become Bruised on a hit.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu contra uma criatura no alcance, causando duas vezes seu [dano da arma] +4d12 no acerto e deixando-a Contundida (Bruised)."
+  },
+  {
+    "source": "Arrow: All creatures within a 10-foot wide and 60-foot line your weapons reach must make a Dexterity saving throw, taking your [weapons damage] +6d8 on a failed save and gaining 1 rank of bleeding.",
+    "pt": "Flecha: todas as criaturas em uma linha de 10 pés de largura e 60 pés de comprimento, dentro do alcance da arma, devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] +6d8 e recebem 1 rank de Sangramento (Bleeding)."
+  },
+  {
+    "source": "Make a Melee Taijutsu attack, dealing your [weapons damage] 5d10 on a hit and causing 3 ranks of bleeding.",
+    "pt": "Faça um ataque corpo a corpo de Taijutsu, causando seu [dano da arma] 5d10 no acerto e infligindo 3 ranks de Sangramento (Bleeding). O original não explicita o operador entre o dano da arma e 5d10."
+  },
+  {
+    "source": "Each creature inside one of the cones must make a Strength Saving Throw, on a failed save they are thrown back 20 feet and suffer [weapons damage] +1d12 and take a rank of concussed.",
+    "pt": "Cada criatura dentro de um dos cones deve fazer um teste de resistência de Força. Na falha, é empurrada 20 pés, sofre [dano da arma] +1d12 e recebe um rank de Concussão (Concussed)."
+  },
+  {
+    "source": "On hit, deal your [weapons damage] +2d10.",
+    "pt": "No acerto, cause seu [dano da arma] +2d10."
+  },
+  {
+    "source": "If all 3 of these attacks hit you can spend 1 Fury to make an additional attack dealing your [weapons damage die] against the same creature.",
+    "pt": "Se todos os 3 ataques acertarem, você pode gastar 1 Fúria (Fury) para fazer um ataque adicional contra a mesma criatura, causando seu [dado de dano da arma]."
+  },
+  {
+    "source": "On hit, targets take your [weapons damage die] +1d4.",
+    "pt": "No acerto, os alvos sofrem seu [dado de dano da arma] +1d4."
+  },
+  {
+    "source": "Creatures that fail take damage equal to your [weapons damage die] +3d8 and are pulled 15 feet toward you, or half as much damage on success with no additional effects.",
+    "pt": "As criaturas que falharem sofrem seu [dado de dano da arma] +3d8 e são puxadas 15 pés na sua direção. No sucesso, sofrem metade do dano e nenhum efeito adicional."
+  },
+  {
+    "source": "On hit they take your [weapons damage] +5d8.",
+    "pt": "No acerto, os alvos sofrem seu [dano da arma] +5d8."
+  },
+  {
+    "source": "All creatures of your choice within the area of this jutsu must make a Dexterity Saving Throw or take your [weapons damage] +3d6 and gain 3 ranks of Lacerated as you rain down violet swords made of your sword aura.",
+    "pt": "Todas as criaturas à sua escolha na área deste jutsu devem fazer um teste de resistência de Destreza (REF) ou sofrer seu [dano da arma] +3d6 e receber 3 ranks de Lacerado (Lacerated), enquanto você faz chover espadas violetas criadas pela aura de sua espada."
+  },
+  {
+    "source": "If a creature is reduced to less than ½ of their hit points by this damage the user decides on which appendage the target creature lost.",
+    "pt": "Se esse dano reduzir uma criatura a menos da metade de seus pontos de vida, o usuário decide qual membro ela perde."
+  },
+  {
+    "source": "If a creature is reduced to less than ½ of their hit points by this damage, the user decides on which appendage the target creature lost.",
+    "pt": "Se esse dano reduzir uma criatura a menos da metade de seus pontos de vida, o usuário decide qual membro ela perde."
+  },
+  {
+    "source": "If a creature would take 0 damage from passing this Justus save, they instead take ¼ of the damage.",
+    "pt": "Se uma criatura fosse sofrer 0 de dano por passar na resistência deste jutsu, ela sofre um quarto do dano em vez disso."
+  },
+  {
+    "source": "Make a melee Taijutsu attack against the triggering creature: If this in reaction to you taking damage, you deal [weapons damage] plus ¼ of the damage you took on a hit as you use the momentum of your enemy and use it to fuel your attack If this is in reaction to an ally taking damage, you reduce the damage they take by your [weapons damage] on a hit as you disrupt their attack, lessening the power.",
+    "pt": "Faça um ataque de Taijutsu corpo a corpo contra a criatura que desencadeou a reação. Se você estiver reagindo a dano sofrido por você, no acerto cause [dano da arma] mais um quarto do dano que sofreu, usando o impulso do inimigo para fortalecer seu ataque. Se estiver reagindo a dano sofrido por um aliado, no acerto reduza esse dano pelo seu [dano da arma], interrompendo o ataque inimigo e diminuindo sua força."
+  }
+]

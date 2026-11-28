@@ -1,0 +1,3995 @@
+BA1	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("unique(filter({BC:BC;BD:BD},countif(BB:BB,{BC:BC;BD:BD})<1))"),"")
+BB1	"Front Page"
+BC1	null	FORMULA: if(AY2,getAllSheetNames(),"")
+BD1	"Adversary"	FORMULA: if(AY2,"",Sort(getAllSheetNames(),1,1))
+AY2	"0"
+BA2	"Adversary"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Adversary")
+BB2	"Build advice & Toggles"
+BD2	"Build advice & Toggles"
+C3	"Adversary 1"
+E3	"Adversary"
+K3	"HP"
+L3	"CP"
+M3	"TD"
+O3	"Adversary 2"
+Q3	"Adversary"
+W3	"HP"
+X3	"CP"
+Y3	"TD"
+AB3	"Adversary 3"
+AD3	"Adversary"
+AJ3	"HP"
+AK3	"CP"
+AL3	"TD"
+AN3	"Adversary 4"
+AP3	"Adversary"
+AV3	"HP"
+AW3	"CP"
+AX3	"TD"
+BA3	"CustomAtks&Clans"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"CustomAtks&Clans")
+BB3	"Encounter Tracker"
+BD3	"ChartsMain"
+BF3	null	FORMULA: INDIRECT(E3 & "!BV139:BV170")
+BG3	null	FORMULA: INDIRECT(Q3 & "!BV139:BV170")
+BH3	null	FORMULA: INDIRECT(AD3 & "!BV139:BV170")
+BI3	null	FORMULA: INDIRECT(AP3 & "!BV139:BV170")
+C4	"Health:"
+E4	"334"	FORMULA: IFERROR(INDIRECT(E3 & "!S9"), "Sheet or cell not found")
+G4	"Stats"
+I4	"Mod"
+J4	"Save"
+K4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E4,{""charttype"",""column"";""ymax"",INDIRECT(E3 & ""!U8"");""ymin"",0;""color"",IF((E4>(ROUND(INDIRECT(E3 & ""!U8"")*0.6))),""green"",IF((E4<(ROUND(INDIRECT(E3 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+L4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E7,{""charttype"",""column"";""ymax"",INDIRECT(E3 & ""!AA8"");""ymin"",0;""color"",IF((E7>(ROUND(INDIRECT(E3 & ""!AA8"")*0.6))),""blue"",IF((E7<(ROUND(INDIRECT(E3 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+M4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(H11,{""charttype"",""column"";""ymax"",INDIRECT(E3 & ""!AF8"");""ymin"",0;""color"",IF((H11>(ROUND(INDIRECT(E3 & ""!AF8"")*0.6))),""purple"",IF((H11<(ROUND(INDIRECT(E3 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+O4	"Health:"
+Q4	"334"	FORMULA: IFERROR(INDIRECT(Q3 & "!S9"), "Sheet or cell not found")
+S4	"Stats"
+U4	"Mod"
+V4	"Save"
+W4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q4,{""charttype"",""column"";""ymax"",INDIRECT(Q3 & ""!U8"");""ymin"",0;""color"",IF((Q4>(ROUND(INDIRECT(Q3 & ""!U8"")*0.6))),""green"",IF((Q4<(ROUND(INDIRECT(Q3 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+X4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q7,{""charttype"",""column"";""ymax"",INDIRECT(Q3 & ""!AA8"");""ymin"",0;""color"",IF((Q7>(ROUND(INDIRECT(Q3 & ""!AA8"")*0.6))),""blue"",IF((Q7<(ROUND(INDIRECT(Q3 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+Y4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(T11,{""charttype"",""column"";""ymax"",INDIRECT(Q3 & ""!AF8"");""ymin"",0;""color"",IF((T11>(ROUND(INDIRECT(Q3 & ""!AF8"")*0.6))),""purple"",IF((T11<(ROUND(INDIRECT(Q3 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AB4	"Health:"
+AD4	"334"	FORMULA: IFERROR(INDIRECT(AD3 & "!S9"), "Sheet or cell not found")
+AF4	"Stats"
+AH4	"Mod"
+AI4	"Save"
+AJ4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD4,{""charttype"",""column"";""ymax"",INDIRECT(AD3 & ""!U8"");""ymin"",0;""color"",IF((AD4>(ROUND(INDIRECT(AD3 & ""!U8"")*0.6))),""green"",IF((AD4<(ROUND(INDIRECT(AD3 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AK4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD7,{""charttype"",""column"";""ymax"",INDIRECT(AD3 & ""!AA8"");""ymin"",0;""color"",IF((AD7>(ROUND(INDIRECT(AD3 & ""!AA8"")*0.6))),""blue"",IF((AD7<(ROUND(INDIRECT(AD3 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AL4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AG11,{""charttype"",""column"";""ymax"",INDIRECT(AD3 & ""!AF8"");""ymin"",0;""color"",IF((AG11>(ROUND(INDIRECT(AD3 & ""!AF8"")*0.6))),""purple"",IF((AG11<(ROUND(INDIRECT(AD3 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AN4	"Health:"
+AP4	"334"	FORMULA: IFERROR(INDIRECT(AP3 & "!S9"), "Sheet or cell not found")
+AR4	"Stats"
+AT4	"Mod"
+AU4	"Save"
+AV4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP4,{""charttype"",""column"";""ymax"",INDIRECT(AP3 & ""!U8"");""ymin"",0;""color"",IF((AP4>(ROUND(INDIRECT(AP3 & ""!U8"")*0.6))),""green"",IF((AP4<(ROUND(INDIRECT(AP3 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AW4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP7,{""charttype"",""column"";""ymax"",INDIRECT(AP3 & ""!AA8"");""ymin"",0;""color"",IF((AP7>(ROUND(INDIRECT(AP3 & ""!AA8"")*0.6))),""blue"",IF((AP7<(ROUND(INDIRECT(AP3 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AX4	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AS11,{""charttype"",""column"";""ymax"",INDIRECT(AP3 & ""!AF8"");""ymin"",0;""color"",IF((AS11>(ROUND(INDIRECT(AP3 & ""!AF8"")*0.6))),""purple"",IF((AS11<(ROUND(INDIRECT(AP3 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+BA4	"CustomJutsu"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"CustomJutsu")
+BD4	"CustomAtks&Clans"
+B5	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+C5	"Temp HP:"
+E5	"0"	FORMULA: IFERROR(INDIRECT(E3 & "!S13"), "Sheet or cell not found")
+G5	"Str:"
+I5	"6"	FORMULA: IFERROR(INDIRECT(E3 & "!D10"), "Sheet or cell not found")
+J5	"10"	FORMULA: IFERROR(INDIRECT(E3 & "!F10"), "Sheet or cell not found")
+N5	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+O5	"Temp HP:"
+Q5	"0"	FORMULA: IFERROR(INDIRECT(Q3 & "!S13"), "Sheet or cell not found")
+S5	"Str:"
+U5	"6"	FORMULA: IFERROR(INDIRECT(Q3 & "!D10"), "Sheet or cell not found")
+V5	"10"	FORMULA: IFERROR(INDIRECT(Q3 & "!F10"), "Sheet or cell not found")
+AA5	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AB5	"Temp HP:"
+AD5	"0"	FORMULA: IFERROR(INDIRECT(AD3 & "!S13"), "Sheet or cell not found")
+AF5	"Str:"
+AH5	"6"	FORMULA: IFERROR(INDIRECT(AD3 & "!D10"), "Sheet or cell not found")
+AI5	"10"	FORMULA: IFERROR(INDIRECT(AD3 & "!F10"), "Sheet or cell not found")
+AM5	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AN5	"Temp HP:"
+AP5	"0"	FORMULA: IFERROR(INDIRECT(AP3 & "!S13"), "Sheet or cell not found")
+AR5	"Str:"
+AT5	"6"	FORMULA: IFERROR(INDIRECT(AP3 & "!D10"), "Sheet or cell not found")
+AU5	"10"	FORMULA: IFERROR(INDIRECT(AP3 & "!F10"), "Sheet or cell not found")
+BA5	"CustomOpen"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"CustomOpen")
+BB5	"TraitsMain"
+BD5	"CustomJutsu"
+C6	"AC:"
+E6	"25"	FORMULA: IFERROR(INDIRECT(E3 & "!N8"), "Sheet or cell not found")
+G6	"Dex:"
+I6	"4"	FORMULA: IFERROR(INDIRECT(E3 & "!D11"), "Sheet or cell not found")
+J6	"11"	FORMULA: IFERROR(INDIRECT(E3 & "!F11"), "Sheet or cell not found")
+O6	"AC:"
+Q6	"25"	FORMULA: IFERROR(INDIRECT(Q3 & "!N8"), "Sheet or cell not found")
+S6	"Dex:"
+U6	"4"	FORMULA: IFERROR(INDIRECT(Q3 & "!D11"), "Sheet or cell not found")
+V6	"11"	FORMULA: IFERROR(INDIRECT(Q3 & "!F11"), "Sheet or cell not found")
+AB6	"AC:"
+AD6	"25"	FORMULA: IFERROR(INDIRECT(AD3 & "!N8"), "Sheet or cell not found")
+AF6	"Dex:"
+AH6	"4"	FORMULA: IFERROR(INDIRECT(AD3 & "!D11"), "Sheet or cell not found")
+AI6	"11"	FORMULA: IFERROR(INDIRECT(AD3 & "!F11"), "Sheet or cell not found")
+AN6	"AC:"
+AP6	"25"	FORMULA: IFERROR(INDIRECT(AP3 & "!N8"), "Sheet or cell not found")
+AR6	"Dex:"
+AT6	"4"	FORMULA: IFERROR(INDIRECT(AP3 & "!D11"), "Sheet or cell not found")
+AU6	"11"	FORMULA: IFERROR(INDIRECT(AP3 & "!F11"), "Sheet or cell not found")
+BA6	"CustomTraits"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"CustomTraits")
+BB6	"JutsuMain"
+BD6	"CustomOpen"
+C7	"Chakra:"
+E7	"334"	FORMULA: IFERROR(INDIRECT(E3 & "!y9"), "Sheet or cell not found")
+G7	"Con:"
+I7	"2"	FORMULA: IFERROR(INDIRECT(E3 & "!D12"), "Sheet or cell not found")
+J7	"6"	FORMULA: IFERROR(INDIRECT(E3 & "!F12"), "Sheet or cell not found")
+O7	"Chakra:"
+Q7	"334"	FORMULA: IFERROR(INDIRECT(Q3 & "!y9"), "Sheet or cell not found")
+S7	"Con:"
+U7	"2"	FORMULA: IFERROR(INDIRECT(Q3 & "!D12"), "Sheet or cell not found")
+V7	"6"	FORMULA: IFERROR(INDIRECT(Q3 & "!F12"), "Sheet or cell not found")
+AB7	"Chakra:"
+AD7	"334"	FORMULA: IFERROR(INDIRECT(AD3 & "!y9"), "Sheet or cell not found")
+AF7	"Con:"
+AH7	"2"	FORMULA: IFERROR(INDIRECT(AD3 & "!D12"), "Sheet or cell not found")
+AI7	"6"	FORMULA: IFERROR(INDIRECT(AD3 & "!F12"), "Sheet or cell not found")
+AN7	"Chakra:"
+AP7	"334"	FORMULA: IFERROR(INDIRECT(AP3 & "!y9"), "Sheet or cell not found")
+AR7	"Con:"
+AT7	"2"	FORMULA: IFERROR(INDIRECT(AP3 & "!D12"), "Sheet or cell not found")
+AU7	"6"	FORMULA: IFERROR(INDIRECT(AP3 & "!F12"), "Sheet or cell not found")
+BA7	"Jutsu Lookup"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Jutsu Lookup")
+BB7	"ChartsMain"
+BD7	"CustomTraits"
+C8	"Temp CP:"
+E8	"0"	FORMULA: IFERROR(INDIRECT(E3 & "!y13"), "Sheet or cell not found")
+G8	"Int:"
+I8	"1"	FORMULA: IFERROR(INDIRECT(E3 & "!D13"), "Sheet or cell not found")
+J8	"5"	FORMULA: IFERROR(INDIRECT(E3 & "!F13"), "Sheet or cell not found")
+O8	"Temp CP:"
+Q8	"0"	FORMULA: IFERROR(INDIRECT(Q3 & "!y13"), "Sheet or cell not found")
+S8	"Int:"
+U8	"1"	FORMULA: IFERROR(INDIRECT(Q3 & "!D13"), "Sheet or cell not found")
+V8	"5"	FORMULA: IFERROR(INDIRECT(Q3 & "!F13"), "Sheet or cell not found")
+AB8	"Temp CP:"
+AD8	"0"	FORMULA: IFERROR(INDIRECT(AD3 & "!y13"), "Sheet or cell not found")
+AF8	"Int:"
+AH8	"1"	FORMULA: IFERROR(INDIRECT(AD3 & "!D13"), "Sheet or cell not found")
+AI8	"5"	FORMULA: IFERROR(INDIRECT(AD3 & "!F13"), "Sheet or cell not found")
+AN8	"Temp CP:"
+AP8	"0"	FORMULA: IFERROR(INDIRECT(AP3 & "!y13"), "Sheet or cell not found")
+AR8	"Int:"
+AT8	"1"	FORMULA: IFERROR(INDIRECT(AP3 & "!D13"), "Sheet or cell not found")
+AU8	"5"	FORMULA: IFERROR(INDIRECT(AP3 & "!F13"), "Sheet or cell not found")
+BA8	"Jutsu Randomizer"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Jutsu Randomizer")
+BB8	"Backup Main Layout (Do not edit)"
+BD8	"Encounter Tracker"
+C9	"Speed:"
+E9	"30"	FORMULA: IFERROR(INDIRECT(E3 & "!n12"), "Sheet or cell not found")
+G9	"Wis:"
+I9	"1"	FORMULA: IFERROR(INDIRECT(E3 & "!D14"), "Sheet or cell not found")
+J9	"5"	FORMULA: IFERROR(INDIRECT(E3 & "!F14"), "Sheet or cell not found")
+O9	"Speed:"
+Q9	"30"	FORMULA: IFERROR(INDIRECT(Q3 & "!n12"), "Sheet or cell not found")
+S9	"Wis:"
+U9	"1"	FORMULA: IFERROR(INDIRECT(Q3 & "!D14"), "Sheet or cell not found")
+V9	"5"	FORMULA: IFERROR(INDIRECT(Q3 & "!F14"), "Sheet or cell not found")
+AB9	"Speed:"
+AD9	"30"	FORMULA: IFERROR(INDIRECT(AD3 & "!n12"), "Sheet or cell not found")
+AF9	"Wis:"
+AH9	"9.0"
+AI9	"5"	FORMULA: IFERROR(INDIRECT(AD3 & "!F14"), "Sheet or cell not found")
+AN9	"Speed:"
+AP9	"30"	FORMULA: IFERROR(INDIRECT(AP3 & "!n12"), "Sheet or cell not found")
+AR9	"Wis:"
+AT9	"1"	FORMULA: IFERROR(INDIRECT(AP3 & "!D14"), "Sheet or cell not found")
+AU9	"5"	FORMULA: IFERROR(INDIRECT(AP3 & "!F14"), "Sheet or cell not found")
+BA9	"Scratch Sheet"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Scratch Sheet")
+BD9	"Front Page"
+C10	"DR"
+E10	"2"	FORMULA: IFERROR(INDIRECT(E3 & "!n13"), "Sheet or cell not found")
+G10	"Cha:"
+I10	"0"	FORMULA: IFERROR(INDIRECT(E3 & "!D15"), "Sheet or cell not found")
+J10	"7"	FORMULA: IFERROR(INDIRECT(E3 & "!F15"), "Sheet or cell not found")
+O10	"DR"
+Q10	"2"	FORMULA: IFERROR(INDIRECT(Q3 & "!n13"), "Sheet or cell not found")
+S10	"Cha:"
+U10	"0"	FORMULA: IFERROR(INDIRECT(Q3 & "!D15"), "Sheet or cell not found")
+V10	"7"	FORMULA: IFERROR(INDIRECT(Q3 & "!F15"), "Sheet or cell not found")
+AB10	"DR"
+AD10	"2"	FORMULA: IFERROR(INDIRECT(AD3 & "!n13"), "Sheet or cell not found")
+AF10	"Cha:"
+AH10	"0"	FORMULA: IFERROR(INDIRECT(AD3 & "!D15"), "Sheet or cell not found")
+AI10	"7"	FORMULA: IFERROR(INDIRECT(AD3 & "!F15"), "Sheet or cell not found")
+AN10	"DR"
+AP10	"2"	FORMULA: IFERROR(INDIRECT(AP3 & "!n13"), "Sheet or cell not found")
+AR10	"Cha:"
+AT10	"0"	FORMULA: IFERROR(INDIRECT(AP3 & "!D15"), "Sheet or cell not found")
+AU10	"7"	FORMULA: IFERROR(INDIRECT(AP3 & "!F15"), "Sheet or cell not found")
+BA10	"WeapMain"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"WeapMain")
+BD10	"Jutsu Lookup"
+C11	"Skills"
+E11	"Athletics"
+G11	"TD"
+H11	"12"	FORMULA: IFERROR(INDIRECT(E3 & "!AD9"), "Sheet or cell not found")
+I11	"Damage"
+O11	"Skills"
+Q11	"Athletics"
+S11	"TD"
+T11	"12"	FORMULA: IFERROR(INDIRECT(Q3 & "!AD9"), "Sheet or cell not found")
+U11	"Damage"
+W11	"30.0"
+AB11	"Skills"
+AD11	"Athletics"
+AF11	"TD"
+AG11	"12"	FORMULA: IFERROR(INDIRECT(AD3 & "!AD9"), "Sheet or cell not found")
+AH11	"Damage"
+AN11	"Skills"
+AP11	"Athletics"
+AR11	"TD"
+AS11	"12"	FORMULA: IFERROR(INDIRECT(AP3 & "!AD9"), "Sheet or cell not found")
+AT11	"Damage"
+BD11	"Jutsu Randomizer"
+E12	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(E3 & "!F19:F24"), MATCH(E11, INDIRECT(E3 & "!C19:C24"), 0)), "No match found")
+G12	"Automate"
+I12	"0"
+Q12	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(Q3 & "!F19:F24"), MATCH(Q11, INDIRECT(Q3 & "!C19:C24"), 0)), "No match found")
+S12	"Automate"
+U12	"0"
+AD12	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AD3 & "!F19:F24"), MATCH(AD11, INDIRECT(AD3 & "!C19:C24"), 0)), "No match found")
+AF12	"Automate"
+AH12	"0"
+AP12	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AP3 & "!F19:F24"), MATCH(AP11, INDIRECT(AP3 & "!C19:C24"), 0)), "No match found")
+AR12	"Automate"
+AT12	"0"
+BD12	"JutsuMain"
+C13	"Conditions"
+E13	null	FORMULA: INDIRECT("'" & E3 & "'!AJ27")
+O13	"Conditions"
+Q13	null	FORMULA: INDIRECT("'" & Q3 & "'!AJ27")
+AB13	"Conditions"
+AD13	null	FORMULA: INDIRECT("'" & AD3 & "'!AJ27")
+AN13	"Conditions"
+AP13	null	FORMULA: INDIRECT("'" & AP3 & "'!AJ27")
+BD13	"Scratch Sheet"
+BD14	"TraitsMain"
+C15	"Sharingan Dodge"
+E15	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C15, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+N15	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & E3 & ""'!K18:K42""), INDIRECT(""'"" & E3 & ""'!K18:K42"") <> """")}"),"Trait")
+O15	"Trait"
+Q15	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O15, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+Z15	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & Q3 & ""'!K18:K42""), INDIRECT(""'"" & Q3 & ""'!K18:K42"") <> """")}"),"Trait")
+AB15	"Trait"
+AD15	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB15, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AM15	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AD3 & ""'!K18:K42""), INDIRECT(""'"" & AD3 & ""'!K18:K42"") <> """")}"),"Trait")
+AN15	"Trait"
+AP15	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN15, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+AY15	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AP3 & ""'!K18:K42""), INDIRECT(""'"" & AP3 & ""'!K18:K42"") <> """")}"),"Trait")
+BD15	"WeapMain"
+C16	"Trait"
+E16	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C16, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+N16	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+O16	"Trait"
+Q16	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O16, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+Z16	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AB16	"Trait"
+AD16	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB16, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AM16	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AN16	"Trait"
+AP16	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN16, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+AY16	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+C17	"Trait"
+E17	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C17, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O17	"Trait"
+Q17	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O17, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB17	"Trait"
+AD17	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB17, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN17	"Trait"
+AP17	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN17, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C18	"Rampage                                "
+E18	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C18, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O18	"Rampage                                "
+Q18	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O18, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB18	"Rampage                                "
+AD18	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB18, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN18	"Rampage                                "
+AP18	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN18, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C19	"Savage Strike"
+E19	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C19, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O19	"Savage Strike"
+Q19	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O19, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB19	"Savage Strike"
+AD19	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB19, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN19	"Savage Strike"
+AP19	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN19, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C20	"Bloodfury"
+E20	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C20, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O20	"Bloodfury"
+Q20	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O20, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB20	"Bloodfury"
+AD20	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB20, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN20	"Bloodfury"
+AP20	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN20, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C21	"Bloodfury"
+E21	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C21, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O21	"Bloodfury"
+Q21	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O21, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB21	"Bloodfury"
+AD21	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB21, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN21	"Bloodfury"
+AP21	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN21, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C22	"Bloodfury"
+E22	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C22, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O22	"Bloodfury"
+Q22	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O22, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB22	"Bloodfury"
+AD22	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB22, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN22	"Bloodfury"
+AP22	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN22, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C23	"Savage Strike"
+E23	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C23, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O23	"Savage Strike"
+Q23	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O23, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB23	"Savage Strike"
+AD23	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB23, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN23	"Savage Strike"
+AP23	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN23, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C24	"Bloodfury"
+E24	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C24, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O24	"Bloodfury"
+Q24	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O24, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB24	"Bloodfury"
+AD24	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB24, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN24	"Bloodfury"
+AP24	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN24, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C25	"Bloodfury"
+E25	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C25, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O25	"Bloodfury"
+Q25	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O25, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB25	"Bloodfury"
+AD25	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB25, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN25	"Bloodfury"
+AP25	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN25, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C26	"Bloodfury"
+E26	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C26, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O26	"Bloodfury"
+Q26	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O26, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB26	"Bloodfury"
+AD26	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB26, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN26	"Bloodfury"
+AP26	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN26, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C27	"Bloodfury"
+E27	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C27, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O27	"Bloodfury"
+Q27	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O27, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB27	"Bloodfury"
+AD27	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB27, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN27	"Bloodfury"
+AP27	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN27, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C28	"Bloodfury"
+E28	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C28, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O28	"Bloodfury"
+Q28	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O28, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB28	"Bloodfury"
+AD28	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB28, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN28	"Bloodfury"
+AP28	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN28, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C29	"Bloodfury"
+E29	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E3 & "'!T18:T42"), MATCH(C29, INDIRECT("'" & E3 & "'!K18:K42"), 0)), "")
+O29	"Bloodfury"
+Q29	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q3 & "'!T18:T42"), MATCH(O29, INDIRECT("'" & Q3 & "'!K18:K42"), 0)), "")
+AB29	"Bloodfury"
+AD29	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD3 & "'!T18:T42"), MATCH(AB29, INDIRECT("'" & AD3 & "'!K18:K42"), 0)), "")
+AN29	"Bloodfury"
+AP29	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP3 & "'!T18:T42"), MATCH(AN29, INDIRECT("'" & AP3 & "'!K18:K42"), 0)), "")
+C30	"Jutsu"
+E30	"CHAKRA HANDS"
+K30	"Reaction Only"
+M30	"1"
+O30	"Jutsu"
+Q30	"DISTANT ECHO"
+W30	"Reaction Only"
+Y30	"0"
+AB30	"Jutsu"
+AD30	"CHAKRA HANDS"
+AJ30	"Reaction Only"
+AL30	"0"
+AN30	"Jutsu"
+AP30	"Backlash"
+AV30	"Reaction Only"
+AX30	"0"
+C31	"A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration or until you dismiss it as an action. The hand vanishes if it is ever more than 30 feet away from you or if you dismiss the jutsu.\nYou can use your action to control the hand.\nYou can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. You can move the hand up to 30 feet each time you use it. The hand can’t attack, activate chakra items, or carry more than 10 pounds."	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(E30,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(E30,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(E30,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+O31	"You create a sound within range that lasts for the duration. The sound also ends if you dismiss it as an action or use this jutsu again. The sound you create can be any volume, ranging from a whisper to a scream.\nIt can be your voice or another sound you have heard before such as another person's voice, a lion's roar or a shattering vase. The sound continues unabated throughout the duration or you can make discrete sounds at different times before the jutsu ends.\nAt Higher Levels: This Jutsu’s proficiency increases as you increase in level. At 5th level select 1 additional location for the sound to originate. 11th level, 2 additional locations, 17th level, 3 additional locations."	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(Q30,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(Q30,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(Q30,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AB31	"A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration or until you dismiss it as an action. The hand vanishes if it is ever more than 30 feet away from you or if you dismiss the jutsu.\nYou can use your action to control the hand.\nYou can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. You can move the hand up to 30 feet each time you use it. The hand can’t attack, activate chakra items, or carry more than 10 pounds."	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AD30,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AD30,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AD30,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AN31	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AP30,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AP30,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AP30,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AZ34	"5.0"
+AZ35	"10"	FORMULA: AZ34+5
+AZ36	"15"	FORMULA: 
+AZ37	"20"	FORMULA: 
+AZ38	"25"	FORMULA: 
+AZ39	"30"	FORMULA: 
+AZ40	"35"	FORMULA: 
+AZ41	"40"	FORMULA: 
+AZ42	"45"	FORMULA: 
+A43	"<- Ungroup here to display Minions "
+AZ43	"50"	FORMULA: 
+C44	"Jutsu"
+E44	"Backlash"
+K44	"Reaction Only"
+M44	"0"
+O44	"Amount of Minions Hit Calc"
+V44	"Army / Horde Builder"
+AG44	"Amount of Minions Hit Calc"
+AN44	"Jutsu"
+AP44	"Backlash"
+AV44	"Reaction Only"
+AX44	"0"
+AZ44	"55"	FORMULA: 
+O45	"Jutsu length"
+R45	"75.0"
+V45	"Adversary name"
+AA45	"Adversary"
+AE45	"HP"
+AG45	"Prefer editing total damage over clicking boxes"
+AJ45	"1"
+AZ45	"60"	FORMULA: 
+O46	"Jutsu width"
+R46	"75.0"
+V46	"How many"
+AA46	"5.0"
+AE46	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AA48, {""charttype"", ""column""; ""ymax"", AA47; ""ymin"", 0; ""color"", IF((AA48 > ROUND(AA47 * 0.6)), ""green"", IF((AA48 < ROUND(AA47 * 0.2)), ""red"", ""yellow""))})"),"")
+AZ46	"65"	FORMULA: 
+O47	"Jutsu height"
+R47	"5.0"
+V47	"Total combined HP"
+AA47	"1670"	FORMULA: AA46*AA50
+AZ47	"70"	FORMULA: 
+O48	"How many hit"
+R48	"225"	FORMULA: ((R45/5*R46/5))
+V48	"Remaining HP"
+AA48	"1670"	FORMULA: AA47-AA49
+AG48	"Misc"
+AJ48	"0.0"
+AZ48	"75"	FORMULA: 
+O49	"Jutsu damage "
+R49	"300.0"
+V49	"Total damage received"
+AA49	"0.0"
+AG49	"Misc"
+AJ49	"0.0"
+AZ49	"80"	FORMULA: 
+O50	"Misc"
+V50	"Average Health per foe"
+AA50	"334"	FORMULA: IFERROR(INDIRECT("'" & AA45 & "'!U8"), "Invalid Sheet or U8")
+AG50	"Misc"
+AJ50	"0.0"
+AZ50	"85"	FORMULA: 
+O51	"Total damage"
+R51	"67500"	FORMULA: R48*R49
+V51	"Enemies Defeated"
+AA51	"0"	FORMULA: IF(AA49="","",IF(ISNUMBER(AA50),FLOOR(AA49/AA50,1),"Invalid Division"))
+AG51	"Movement speed"
+AJ51	"30 feet"
+AZ51	"90"	FORMULA: 
+AZ52	"95"	FORMULA: 
+C53	"HP 1"
+D53	"HP 2"
+E53	"HP 3"
+F53	"HP 4"
+G53	"HP 5"
+H53	"HP 6"
+I53	"HP 7"
+J53	"HP 8"
+K53	"HP 9"
+L53	"HP 10"
+M53	"HP 11"
+N53	"HP 12"
+O53	"HP 13"
+P53	"HP 14"
+Q53	"HP 15"
+R53	"HP 16"
+S53	"HP 17"
+T53	"HP 18"
+U53	"HP 19"
+V53	"HP 20"
+W53	"HP 21"
+X53	"HP 22"
+Y53	"HP 23"
+AB53	"HP 24"
+AC53	"HP 25"
+AD53	"HP 26"
+AE53	"HP 27"
+AF53	"HP 28"
+AG53	"HP 29"
+AH53	"HP 30"
+AI53	"HP 31"
+AJ53	"HP 32"
+AK53	"HP 33"
+AL53	"HP 34"
+AM53	"HP 35"
+AN53	"HP 36"
+AO53	"HP 36"
+AP53	"HP 37"
+AQ53	"HP 38"
+AR53	"HP 39"
+AS53	"HP 40"
+AT53	"HP 41"
+AU53	"HP 42"
+AV53	"HP 43"
+AW53	"HP 44"
+AX53	"HP 45"
+AZ53	"100"	FORMULA: 
+C54	"334"	FORMULA: IF(C55=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D54	"334"	FORMULA: 
+E54	"334"	FORMULA: 
+F54	"334"	FORMULA: 
+G54	"334"	FORMULA: 
+H54	"334"	FORMULA: 
+I54	"334"	FORMULA: 
+J54	"334"	FORMULA: 
+K54	"334"	FORMULA: 
+L54	"334"	FORMULA: 
+M54	"334"	FORMULA: 
+N54	"334"	FORMULA: 
+O54	"334"	FORMULA: 
+P54	"334"	FORMULA: 
+Q54	"334"	FORMULA: 
+R54	"334"	FORMULA: 
+S54	"334"	FORMULA: 
+T54	"334"	FORMULA: 
+U54	"334"	FORMULA: 
+V54	"334"	FORMULA: 
+W54	"334"	FORMULA: 
+X54	"334"	FORMULA: 
+Y54	"334"	FORMULA: 
+AB54	"334"	FORMULA: IF(AB55=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC54	"334"	FORMULA: 
+AD54	"334"	FORMULA: 
+AE54	"334"	FORMULA: 
+AF54	"334"	FORMULA: 
+AG54	"334"	FORMULA: 
+AH54	"334"	FORMULA: 
+AI54	"334"	FORMULA: 
+AJ54	"334"	FORMULA: 
+AK54	"334"	FORMULA: 
+AL54	"334"	FORMULA: 
+AM54	"334"	FORMULA: 
+AN54	"334"	FORMULA: 
+AO54	"334"	FORMULA: 
+AP54	"334"	FORMULA: 
+AQ54	"334"	FORMULA: 
+AR54	"334"	FORMULA: 
+AS54	"334"	FORMULA: 
+AT54	"334"	FORMULA: 
+AU54	"334"	FORMULA: 
+AV54	"334"	FORMULA: 
+AW54	"334"	FORMULA: 
+AX54	"334"	FORMULA: 
+AZ54	"105"	FORMULA: 
+C55	"0"
+D55	"0"
+E55	"0"
+F55	"0"
+G55	"0"
+H55	"0"
+I55	"0"
+J55	"0"
+K55	"0"
+L55	"0"
+M55	"0"
+N55	"0"
+O55	"0"
+P55	"0"
+Q55	"0"
+R55	"0"
+S55	"0"
+T55	"0"
+U55	"0"
+V55	"0"
+W55	"0"
+X55	"0"
+Y55	"0"
+AB55	"0"
+AC55	"0"
+AD55	"0"
+AE55	"0"
+AF55	"0"
+AG55	"0"
+AH55	"0"
+AI55	"0"
+AJ55	"0"
+AK55	"0"
+AL55	"0"
+AM55	"0"
+AN55	"0"
+AO55	"0"
+AP55	"0"
+AQ55	"0"
+AR55	"0"
+AS55	"0"
+AT55	"0"
+AU55	"0"
+AV55	"0"
+AW55	"0"
+AX55	"0"
+AZ55	"110"	FORMULA: 
+A56	"<- Ungroup here to display the full Army Builder"
+AZ56	"115"	FORMULA: 
+C57	"HP 46"
+D57	"HP 47"
+E57	"HP 48"
+F57	"HP 49"
+G57	"HP 50"
+H57	"HP 51"
+I57	"HP 52"
+J57	"HP 53"
+K57	"HP 54"
+L57	"HP 55"
+M57	"HP 56"
+N57	"HP 57"
+O57	"HP 58"
+P57	"HP 59"
+Q57	"HP 60"
+R57	"HP 61"
+S57	"HP 62"
+T57	"HP 63"
+U57	"HP 64"
+V57	"HP 65"
+W57	"HP 66"
+X57	"HP 67"
+Y57	"HP 68"
+AB57	"HP 69"
+AC57	"HP 70"
+AD57	"HP 71"
+AE57	"HP 72"
+AF57	"HP 73"
+AG57	"HP 74"
+AH57	"HP 75"
+AI57	"HP 76"
+AJ57	"HP 77"
+AK57	"HP 78"
+AL57	"HP 79"
+AM57	"HP 80"
+AN57	"HP 81"
+AO57	"HP 82"
+AP57	"HP 83"
+AQ57	"HP 84"
+AR57	"HP 85"
+AS57	"HP 86"
+AT57	"HP 87"
+AU57	"HP 88"
+AV57	"HP 89"
+AW57	"HP 90"
+AX57	"HP 91"
+AZ57	"120"	FORMULA: 
+C58	"334"	FORMULA: IF(C59=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D58	"334"	FORMULA: 
+E58	"334"	FORMULA: 
+F58	"334"	FORMULA: 
+G58	"334"	FORMULA: 
+H58	"334"	FORMULA: 
+I58	"334"	FORMULA: 
+J58	"334"	FORMULA: 
+K58	"334"	FORMULA: 
+L58	"334"	FORMULA: 
+M58	"334"	FORMULA: 
+N58	"334"	FORMULA: 
+O58	"334"	FORMULA: 
+P58	"334"	FORMULA: 
+Q58	"334"	FORMULA: 
+R58	"334"	FORMULA: 
+S58	"334"	FORMULA: 
+T58	"334"	FORMULA: 
+U58	"334"	FORMULA: 
+V58	"334"	FORMULA: 
+W58	"334"	FORMULA: 
+X58	"334"	FORMULA: 
+Y58	"334"	FORMULA: 
+AB58	"334"	FORMULA: IF(AB59=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC58	"334"	FORMULA: 
+AD58	"334"	FORMULA: 
+AE58	"334"	FORMULA: 
+AF58	"334"	FORMULA: 
+AG58	"334"	FORMULA: 
+AH58	"334"	FORMULA: 
+AI58	"334"	FORMULA: 
+AJ58	"334"	FORMULA: 
+AK58	"334"	FORMULA: 
+AL58	"334"	FORMULA: 
+AM58	"334"	FORMULA: 
+AN58	"334"	FORMULA: 
+AO58	"334"	FORMULA: 
+AP58	"334"	FORMULA: 
+AQ58	"334"	FORMULA: 
+AR58	"334"	FORMULA: 
+AS58	"334"	FORMULA: 
+AT58	"334"	FORMULA: 
+AU58	"334"	FORMULA: 
+AV58	"334"	FORMULA: 
+AW58	"334"	FORMULA: 
+AX58	"334"	FORMULA: 
+AZ58	"125"	FORMULA: 
+C59	"0"
+D59	"0"
+E59	"0"
+F59	"0"
+G59	"0"
+H59	"0"
+I59	"0"
+J59	"0"
+K59	"0"
+L59	"0"
+M59	"0"
+N59	"0"
+O59	"0"
+P59	"0"
+Q59	"0"
+R59	"0"
+S59	"0"
+T59	"0"
+U59	"0"
+V59	"0"
+W59	"0"
+X59	"0"
+Y59	"0"
+AB59	"0"
+AC59	"0"
+AD59	"0"
+AE59	"0"
+AF59	"0"
+AG59	"0"
+AH59	"0"
+AI59	"0"
+AJ59	"0"
+AK59	"0"
+AL59	"0"
+AM59	"0"
+AN59	"0"
+AO59	"0"
+AP59	"0"
+AQ59	"0"
+AR59	"0"
+AS59	"0"
+AT59	"0"
+AU59	"0"
+AV59	"0"
+AW59	"0"
+AX59	"0"
+AZ59	"130"	FORMULA: 
+AZ60	"135"	FORMULA: 
+C61	"HP 92"
+D61	"HP 93"
+E61	"HP 94"
+F61	"HP 95"
+G61	"HP 96"
+H61	"HP 97"
+I61	"HP 98"
+J61	"HP 99"
+K61	"HP 100"
+L61	"HP 101"
+M61	"HP 102"
+N61	"HP 103"
+O61	"HP 104"
+P61	"HP 105"
+Q61	"HP 106"
+R61	"HP 107"
+S61	"HP 108"
+T61	"HP 109"
+U61	"HP 110"
+V61	"HP 111"
+W61	"HP 112"
+X61	"HP 113"
+Y61	"HP 114"
+AB61	"HP 115"
+AC61	"HP 116"
+AD61	"HP 117"
+AE61	"HP 118"
+AF61	"HP 119"
+AG61	"HP 120"
+AH61	"HP 121"
+AI61	"HP 122"
+AJ61	"HP 123"
+AK61	"HP 124"
+AL61	"HP 125"
+AM61	"HP 126"
+AN61	"HP 127"
+AO61	"HP 128"
+AP61	"HP 129"
+AQ61	"HP 130"
+AR61	"HP 131"
+AS61	"HP 132"
+AT61	"HP 133"
+AU61	"HP 134"
+AV61	"HP 135"
+AW61	"HP 136"
+AX61	"HP 137"
+AZ61	"140"	FORMULA: 
+C62	"334"	FORMULA: IF(C63=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D62	"334"	FORMULA: 
+E62	"334"	FORMULA: 
+F62	"334"	FORMULA: 
+G62	"334"	FORMULA: 
+H62	"334"	FORMULA: 
+I62	"334"	FORMULA: 
+J62	"334"	FORMULA: 
+K62	"334"	FORMULA: 
+L62	"334"	FORMULA: 
+M62	"334"	FORMULA: 
+N62	"334"	FORMULA: 
+O62	"334"	FORMULA: 
+P62	"334"	FORMULA: 
+Q62	"334"	FORMULA: 
+R62	"334"	FORMULA: 
+S62	"334"	FORMULA: 
+T62	"334"	FORMULA: 
+U62	"334"	FORMULA: 
+V62	"334"	FORMULA: 
+W62	"334"	FORMULA: 
+X62	"334"	FORMULA: 
+Y62	"334"	FORMULA: 
+AB62	"334"	FORMULA: IF(AB63=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC62	"334"	FORMULA: 
+AD62	"334"	FORMULA: 
+AE62	"334"	FORMULA: 
+AF62	"334"	FORMULA: 
+AG62	"334"	FORMULA: 
+AH62	"334"	FORMULA: 
+AI62	"334"	FORMULA: 
+AJ62	"334"	FORMULA: 
+AK62	"334"	FORMULA: 
+AL62	"334"	FORMULA: 
+AM62	"334"	FORMULA: 
+AN62	"334"	FORMULA: 
+AO62	"334"	FORMULA: 
+AP62	"334"	FORMULA: 
+AQ62	"334"	FORMULA: 
+AR62	"334"	FORMULA: 
+AS62	"334"	FORMULA: 
+AT62	"334"	FORMULA: 
+AU62	"334"	FORMULA: 
+AV62	"334"	FORMULA: 
+AW62	"334"	FORMULA: 
+AX62	"334"	FORMULA: 
+AZ62	"145"	FORMULA: 
+C63	"0"
+D63	"0"
+E63	"0"
+F63	"0"
+G63	"0"
+H63	"0"
+I63	"0"
+J63	"0"
+K63	"0"
+L63	"0"
+M63	"0"
+N63	"0"
+O63	"0"
+P63	"0"
+Q63	"0"
+R63	"0"
+S63	"0"
+T63	"0"
+U63	"0"
+V63	"0"
+W63	"0"
+X63	"0"
+Y63	"0"
+AB63	"0"
+AC63	"0"
+AD63	"0"
+AE63	"0"
+AF63	"0"
+AG63	"0"
+AH63	"0"
+AI63	"0"
+AJ63	"0"
+AK63	"0"
+AL63	"0"
+AM63	"0"
+AN63	"0"
+AO63	"0"
+AP63	"0"
+AQ63	"0"
+AR63	"0"
+AS63	"0"
+AT63	"0"
+AU63	"0"
+AV63	"0"
+AW63	"0"
+AX63	"0"
+AZ63	"150"	FORMULA: 
+AZ64	"155"	FORMULA: 
+C65	"HP 138"
+D65	"HP 139"
+E65	"HP 140"
+F65	"HP 141"
+G65	"HP 142"
+H65	"HP 143"
+I65	"HP 144"
+J65	"HP 145"
+K65	"HP 146"
+L65	"HP 147"
+M65	"HP 148"
+N65	"HP 149"
+O65	"HP 150"
+P65	"HP 151"
+Q65	"HP 152"
+R65	"HP 153"
+S65	"HP 154"
+T65	"HP 155"
+U65	"HP 156"
+V65	"HP 157"
+W65	"HP 158"
+X65	"HP 159"
+Y65	"HP 160"
+AB65	"HP 161"
+AC65	"HP 162"
+AD65	"HP 163"
+AE65	"HP 164"
+AF65	"HP 165"
+AG65	"HP 166"
+AH65	"HP 167"
+AI65	"HP 168"
+AJ65	"HP 169"
+AK65	"HP 170"
+AL65	"HP 171"
+AM65	"HP 172"
+AN65	"HP 173"
+AO65	"HP 174"
+AP65	"HP 175"
+AQ65	"HP 176"
+AR65	"HP 177"
+AS65	"HP 178"
+AT65	"HP 179"
+AU65	"HP 180"
+AV65	"HP 181"
+AW65	"HP 182"
+AX65	"HP 183"
+AZ65	"160"	FORMULA: 
+C66	"334"	FORMULA: IF(C67=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D66	"334"	FORMULA: 
+E66	"334"	FORMULA: 
+F66	"334"	FORMULA: 
+G66	"334"	FORMULA: 
+H66	"334"	FORMULA: 
+I66	"334"	FORMULA: 
+J66	"334"	FORMULA: 
+K66	"334"	FORMULA: 
+L66	"334"	FORMULA: 
+M66	"334"	FORMULA: 
+N66	"334"	FORMULA: 
+O66	"334"	FORMULA: 
+P66	"334"	FORMULA: 
+Q66	"334"	FORMULA: 
+R66	"334"	FORMULA: 
+S66	"334"	FORMULA: 
+T66	"334"	FORMULA: 
+U66	"334"	FORMULA: 
+V66	"334"	FORMULA: 
+W66	"334"	FORMULA: 
+X66	"334"	FORMULA: 
+Y66	"334"	FORMULA: 
+AB66	"334"	FORMULA: IF(AB67=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC66	"334"	FORMULA: 
+AD66	"334"	FORMULA: 
+AE66	"334"	FORMULA: 
+AF66	"334"	FORMULA: 
+AG66	"334"	FORMULA: 
+AH66	"334"	FORMULA: 
+AI66	"334"	FORMULA: 
+AJ66	"334"	FORMULA: 
+AK66	"334"	FORMULA: 
+AL66	"334"	FORMULA: 
+AM66	"334"	FORMULA: 
+AN66	"334"	FORMULA: 
+AO66	"334"	FORMULA: 
+AP66	"334"	FORMULA: 
+AQ66	"334"	FORMULA: 
+AR66	"334"	FORMULA: 
+AS66	"334"	FORMULA: 
+AT66	"334"	FORMULA: 
+AU66	"334"	FORMULA: 
+AV66	"334"	FORMULA: 
+AW66	"334"	FORMULA: 
+AX66	"334"	FORMULA: 
+AZ66	"165"	FORMULA: 
+C67	"0"
+D67	"0"
+E67	"0"
+F67	"0"
+G67	"0"
+H67	"0"
+I67	"0"
+J67	"0"
+K67	"0"
+L67	"0"
+M67	"0"
+N67	"0"
+O67	"0"
+P67	"0"
+Q67	"0"
+R67	"0"
+S67	"0"
+T67	"0"
+U67	"0"
+V67	"0"
+W67	"0"
+X67	"0"
+Y67	"0"
+AB67	"0"
+AC67	"0"
+AD67	"0"
+AE67	"0"
+AF67	"0"
+AG67	"0"
+AH67	"0"
+AI67	"0"
+AJ67	"0"
+AK67	"0"
+AL67	"0"
+AM67	"0"
+AN67	"0"
+AO67	"0"
+AP67	"0"
+AQ67	"0"
+AR67	"0"
+AS67	"0"
+AT67	"0"
+AU67	"0"
+AV67	"0"
+AW67	"0"
+AX67	"0"
+AZ67	"170"	FORMULA: 
+AZ68	"175"	FORMULA: 
+C69	"HP 184"
+D69	"HP 185"
+E69	"HP 186"
+F69	"HP 187"
+G69	"HP 188"
+H69	"HP 189"
+I69	"HP 190"
+J69	"HP 191"
+K69	"HP 192"
+L69	"HP 193"
+M69	"HP 194"
+N69	"HP 195"
+O69	"HP 196"
+P69	"HP 197"
+Q69	"HP 198"
+R69	"HP 199"
+S69	"HP 200"
+T69	"HP 201"
+U69	"HP 202"
+V69	"HP 203"
+W69	"HP 204"
+X69	"HP 205"
+Y69	"HP 206"
+AB69	"HP 207"
+AC69	"HP 208"
+AD69	"HP 209"
+AE69	"HP 210"
+AF69	"HP 211"
+AG69	"HP 212"
+AH69	"HP 213"
+AI69	"HP 214"
+AJ69	"HP 215"
+AK69	"HP 216"
+AL69	"HP 217"
+AM69	"HP 218"
+AN69	"HP 219"
+AO69	"HP 220"
+AP69	"HP 221"
+AQ69	"HP 222"
+AR69	"HP 223"
+AS69	"HP 224"
+AT69	"HP 225"
+AU69	"HP 226"
+AV69	"HP 227"
+AW69	"HP 228"
+AX69	"HP 229"
+AZ69	"180"	FORMULA: 
+C70	"334"	FORMULA: IF(C71=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D70	"334"	FORMULA: 
+E70	"334"	FORMULA: 
+F70	"334"	FORMULA: 
+G70	"334"	FORMULA: 
+H70	"334"	FORMULA: 
+I70	"334"	FORMULA: 
+J70	"334"	FORMULA: 
+K70	"334"	FORMULA: 
+L70	"334"	FORMULA: 
+M70	"334"	FORMULA: 
+N70	"334"	FORMULA: 
+O70	"334"	FORMULA: 
+P70	"334"	FORMULA: 
+Q70	"334"	FORMULA: 
+R70	"334"	FORMULA: 
+S70	"334"	FORMULA: 
+T70	"334"	FORMULA: 
+U70	"334"	FORMULA: 
+V70	"334"	FORMULA: 
+W70	"334"	FORMULA: 
+X70	"334"	FORMULA: 
+Y70	"334"	FORMULA: 
+AB70	"334"	FORMULA: IF(AB71=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC70	"334"	FORMULA: 
+AD70	"334"	FORMULA: 
+AE70	"334"	FORMULA: 
+AF70	"334"	FORMULA: 
+AG70	"334"	FORMULA: 
+AH70	"334"	FORMULA: 
+AI70	"334"	FORMULA: 
+AJ70	"334"	FORMULA: 
+AK70	"334"	FORMULA: 
+AL70	"334"	FORMULA: 
+AM70	"334"	FORMULA: 
+AN70	"334"	FORMULA: 
+AO70	"334"	FORMULA: 
+AP70	"334"	FORMULA: 
+AQ70	"334"	FORMULA: 
+AR70	"334"	FORMULA: 
+AS70	"334"	FORMULA: 
+AT70	"334"	FORMULA: 
+AU70	"334"	FORMULA: 
+AV70	"334"	FORMULA: 
+AW70	"334"	FORMULA: 
+AX70	"334"	FORMULA: 
+AZ70	"185"	FORMULA: 
+C71	"0"
+D71	"0"
+E71	"0"
+F71	"0"
+G71	"0"
+H71	"0"
+I71	"0"
+J71	"0"
+K71	"0"
+L71	"0"
+M71	"0"
+N71	"0"
+O71	"0"
+P71	"0"
+Q71	"0"
+R71	"0"
+S71	"0"
+T71	"0"
+U71	"0"
+V71	"0"
+W71	"0"
+X71	"0"
+Y71	"0"
+AB71	"0"
+AC71	"0"
+AD71	"0"
+AE71	"0"
+AF71	"0"
+AG71	"0"
+AH71	"0"
+AI71	"0"
+AJ71	"0"
+AK71	"0"
+AL71	"0"
+AM71	"0"
+AN71	"0"
+AO71	"0"
+AP71	"0"
+AQ71	"0"
+AR71	"0"
+AS71	"0"
+AT71	"0"
+AU71	"0"
+AV71	"0"
+AW71	"0"
+AX71	"0"
+AZ71	"190"	FORMULA: 
+AZ72	"195"	FORMULA: 
+C73	"HP 230"
+D73	"HP 231"
+E73	"HP 232"
+F73	"HP 233"
+G73	"HP 234"
+H73	"HP 235"
+I73	"HP 236"
+J73	"HP 237"
+K73	"HP 238"
+L73	"HP 239"
+M73	"HP 240"
+N73	"HP 241"
+O73	"HP 242"
+P73	"HP 243"
+Q73	"HP 244"
+R73	"HP 245"
+S73	"HP 246"
+T73	"HP 247"
+U73	"HP 248"
+V73	"HP 249"
+W73	"HP 250"
+X73	"HP 251"
+Y73	"HP 252"
+AB73	"HP 253"
+AC73	"HP 254"
+AD73	"HP 255"
+AE73	"HP 256"
+AF73	"HP 257"
+AG73	"HP 258"
+AH73	"HP 259"
+AI73	"HP 260"
+AJ73	"HP 261"
+AK73	"HP 262"
+AL73	"HP 263"
+AM73	"HP 264"
+AN73	"HP 265"
+AO73	"HP 266"
+AP73	"HP 267"
+AQ73	"HP 268"
+AR73	"HP 269"
+AS73	"HP 270"
+AT73	"HP 271"
+AU73	"HP 272"
+AV73	"HP 273"
+AW73	"HP 274"
+AX73	"HP 275"
+AZ73	"200"	FORMULA: 
+C74	"334"	FORMULA: IF(C75=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D74	"334"	FORMULA: 
+E74	"334"	FORMULA: 
+F74	"334"	FORMULA: 
+G74	"334"	FORMULA: 
+H74	"334"	FORMULA: 
+I74	"334"	FORMULA: 
+J74	"334"	FORMULA: 
+K74	"334"	FORMULA: 
+L74	"334"	FORMULA: 
+M74	"334"	FORMULA: 
+N74	"334"	FORMULA: 
+O74	"334"	FORMULA: 
+P74	"334"	FORMULA: 
+Q74	"334"	FORMULA: 
+R74	"334"	FORMULA: 
+S74	"334"	FORMULA: 
+T74	"334"	FORMULA: 
+U74	"334"	FORMULA: 
+V74	"334"	FORMULA: 
+W74	"334"	FORMULA: 
+X74	"334"	FORMULA: 
+Y74	"334"	FORMULA: 
+AB74	"334"	FORMULA: IF(AB75=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC74	"334"	FORMULA: 
+AD74	"334"	FORMULA: 
+AE74	"334"	FORMULA: 
+AF74	"334"	FORMULA: 
+AG74	"334"	FORMULA: 
+AH74	"334"	FORMULA: 
+AI74	"334"	FORMULA: 
+AJ74	"334"	FORMULA: 
+AK74	"334"	FORMULA: 
+AL74	"334"	FORMULA: 
+AM74	"334"	FORMULA: 
+AN74	"334"	FORMULA: 
+AO74	"334"	FORMULA: 
+AP74	"334"	FORMULA: 
+AQ74	"334"	FORMULA: 
+AR74	"334"	FORMULA: 
+AS74	"334"	FORMULA: 
+AT74	"334"	FORMULA: 
+AU74	"334"	FORMULA: 
+AV74	"334"	FORMULA: 
+AW74	"334"	FORMULA: 
+AX74	"334"	FORMULA: 
+AZ74	"205"	FORMULA: 
+C75	"0"
+D75	"0"
+E75	"0"
+F75	"0"
+G75	"0"
+H75	"0"
+I75	"0"
+J75	"0"
+K75	"0"
+L75	"0"
+M75	"0"
+N75	"0"
+O75	"0"
+P75	"0"
+Q75	"0"
+R75	"0"
+S75	"0"
+T75	"0"
+U75	"0"
+V75	"0"
+W75	"0"
+X75	"0"
+Y75	"0"
+AB75	"0"
+AC75	"0"
+AD75	"0"
+AE75	"0"
+AF75	"0"
+AG75	"0"
+AH75	"0"
+AI75	"0"
+AJ75	"0"
+AK75	"0"
+AL75	"0"
+AM75	"0"
+AN75	"0"
+AO75	"0"
+AP75	"0"
+AQ75	"0"
+AR75	"0"
+AS75	"0"
+AT75	"0"
+AU75	"0"
+AV75	"0"
+AW75	"0"
+AX75	"0"
+AZ75	"210"	FORMULA: 
+AZ76	"215"	FORMULA: 
+C77	"HP 276"
+D77	"HP 277"
+E77	"HP 278"
+F77	"HP 279"
+G77	"HP 280"
+H77	"HP 281"
+I77	"HP 282"
+J77	"HP 283"
+K77	"HP 284"
+L77	"HP 285"
+M77	"HP 286"
+N77	"HP 287"
+O77	"HP 288"
+P77	"HP 289"
+Q77	"HP 290"
+R77	"HP 291"
+S77	"HP 292"
+T77	"HP 293"
+U77	"HP 294"
+V77	"HP 295"
+W77	"HP 296"
+X77	"HP 297"
+Y77	"HP 298"
+AB77	"HP 299"
+AC77	"HP 300"
+AD77	"HP 301"
+AE77	"HP 302"
+AF77	"HP 303"
+AG77	"HP 304"
+AH77	"HP 305"
+AI77	"HP 306"
+AJ77	"HP 307"
+AK77	"HP 308"
+AL77	"HP 309"
+AM77	"HP 310"
+AN77	"HP 311"
+AO77	"HP 312"
+AP77	"HP 313"
+AQ77	"HP 314"
+AR77	"HP 315"
+AS77	"HP 316"
+AT77	"HP 317"
+AU77	"HP 318"
+AV77	"HP 319"
+AW77	"HP 320"
+AX77	"HP 321"
+AZ77	"220"	FORMULA: 
+C78	"334"	FORMULA: IF(C79=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D78	"334"	FORMULA: 
+E78	"334"	FORMULA: 
+F78	"334"	FORMULA: 
+G78	"334"	FORMULA: 
+H78	"334"	FORMULA: 
+I78	"334"	FORMULA: 
+J78	"334"	FORMULA: 
+K78	"334"	FORMULA: 
+L78	"334"	FORMULA: 
+M78	"334"	FORMULA: 
+N78	"334"	FORMULA: 
+O78	"334"	FORMULA: 
+P78	"334"	FORMULA: 
+Q78	"334"	FORMULA: 
+R78	"334"	FORMULA: 
+S78	"334"	FORMULA: 
+T78	"334"	FORMULA: 
+U78	"334"	FORMULA: 
+V78	"334"	FORMULA: 
+W78	"334"	FORMULA: 
+X78	"334"	FORMULA: 
+Y78	"334"	FORMULA: 
+AB78	"334"	FORMULA: IF(AB79=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC78	"334"	FORMULA: 
+AD78	"334"	FORMULA: 
+AE78	"334"	FORMULA: 
+AF78	"334"	FORMULA: 
+AG78	"334"	FORMULA: 
+AH78	"334"	FORMULA: 
+AI78	"334"	FORMULA: 
+AJ78	"334"	FORMULA: 
+AK78	"334"	FORMULA: 
+AL78	"334"	FORMULA: 
+AM78	"334"	FORMULA: 
+AN78	"334"	FORMULA: 
+AO78	"334"	FORMULA: 
+AP78	"334"	FORMULA: 
+AQ78	"334"	FORMULA: 
+AR78	"334"	FORMULA: 
+AS78	"334"	FORMULA: 
+AT78	"334"	FORMULA: 
+AU78	"334"	FORMULA: 
+AV78	"334"	FORMULA: 
+AW78	"334"	FORMULA: 
+AX78	"334"	FORMULA: 
+AZ78	"225"	FORMULA: 
+C79	"0"
+D79	"0"
+E79	"0"
+F79	"0"
+G79	"0"
+H79	"0"
+I79	"0"
+J79	"0"
+K79	"0"
+L79	"0"
+M79	"0"
+N79	"0"
+O79	"0"
+P79	"0"
+Q79	"0"
+R79	"0"
+S79	"0"
+T79	"0"
+U79	"0"
+V79	"0"
+W79	"0"
+X79	"0"
+Y79	"0"
+AB79	"0"
+AC79	"0"
+AD79	"0"
+AE79	"0"
+AF79	"0"
+AG79	"0"
+AH79	"0"
+AI79	"0"
+AJ79	"0"
+AK79	"0"
+AL79	"0"
+AM79	"0"
+AN79	"0"
+AO79	"0"
+AP79	"0"
+AQ79	"0"
+AR79	"0"
+AS79	"0"
+AT79	"0"
+AU79	"0"
+AV79	"0"
+AW79	"0"
+AX79	"0"
+AZ79	"230"	FORMULA: 
+AZ80	"235"	FORMULA: 
+C81	"HP 322"
+D81	"HP 323"
+E81	"HP 324"
+F81	"HP 325"
+G81	"HP 326"
+H81	"HP 327"
+I81	"HP 328"
+J81	"HP 329"
+K81	"HP 330"
+L81	"HP 331"
+M81	"HP 332"
+N81	"HP 333"
+O81	"HP 334"
+P81	"HP 335"
+Q81	"HP 336"
+R81	"HP 337"
+S81	"HP 338"
+T81	"HP 339"
+U81	"HP 340"
+V81	"HP 341"
+W81	"HP 342"
+X81	"HP 343"
+Y81	"HP 344"
+AB81	"HP 345"
+AC81	"HP 346"
+AD81	"HP 347"
+AE81	"HP 348"
+AF81	"HP 349"
+AG81	"HP 350"
+AH81	"HP 351"
+AI81	"HP 352"
+AJ81	"HP 353"
+AK81	"HP 354"
+AL81	"HP 355"
+AM81	"HP 356"
+AN81	"HP 357"
+AO81	"HP 358"
+AP81	"HP 359"
+AQ81	"HP 360"
+AR81	"HP 361"
+AS81	"HP 362"
+AT81	"HP 363"
+AU81	"HP 364"
+AV81	"HP 365"
+AW81	"HP 366"
+AX81	"HP 367"
+AZ81	"240"	FORMULA: 
+C82	"334"	FORMULA: IF(C83=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D82	"334"	FORMULA: 
+E82	"334"	FORMULA: 
+F82	"334"	FORMULA: 
+G82	"334"	FORMULA: 
+H82	"334"	FORMULA: 
+I82	"334"	FORMULA: 
+J82	"334"	FORMULA: 
+K82	"334"	FORMULA: 
+L82	"334"	FORMULA: 
+M82	"334"	FORMULA: 
+N82	"334"	FORMULA: 
+O82	"334"	FORMULA: 
+P82	"334"	FORMULA: 
+Q82	"334"	FORMULA: 
+R82	"334"	FORMULA: 
+S82	"334"	FORMULA: 
+T82	"334"	FORMULA: 
+U82	"334"	FORMULA: 
+V82	"334"	FORMULA: 
+W82	"334"	FORMULA: 
+X82	"334"	FORMULA: 
+Y82	"334"	FORMULA: 
+AB82	"334"	FORMULA: IF(AB83=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC82	"334"	FORMULA: 
+AD82	"334"	FORMULA: 
+AE82	"334"	FORMULA: 
+AF82	"334"	FORMULA: 
+AG82	"334"	FORMULA: 
+AH82	"334"	FORMULA: 
+AI82	"334"	FORMULA: 
+AJ82	"334"	FORMULA: 
+AK82	"334"	FORMULA: 
+AL82	"334"	FORMULA: 
+AM82	"334"	FORMULA: 
+AN82	"334"	FORMULA: 
+AO82	"334"	FORMULA: 
+AP82	"334"	FORMULA: 
+AQ82	"334"	FORMULA: 
+AR82	"334"	FORMULA: 
+AS82	"334"	FORMULA: 
+AT82	"334"	FORMULA: 
+AU82	"334"	FORMULA: 
+AV82	"334"	FORMULA: 
+AW82	"334"	FORMULA: 
+AX82	"334"	FORMULA: 
+AZ82	"245"	FORMULA: 
+C83	"0"
+D83	"0"
+E83	"0"
+F83	"0"
+G83	"0"
+H83	"0"
+I83	"0"
+J83	"0"
+K83	"0"
+L83	"0"
+M83	"0"
+N83	"0"
+O83	"0"
+P83	"0"
+Q83	"0"
+R83	"0"
+S83	"0"
+T83	"0"
+U83	"0"
+V83	"0"
+W83	"0"
+X83	"0"
+Y83	"0"
+AB83	"0"
+AC83	"0"
+AD83	"0"
+AE83	"0"
+AF83	"0"
+AG83	"0"
+AH83	"0"
+AI83	"0"
+AJ83	"0"
+AK83	"0"
+AL83	"0"
+AM83	"0"
+AN83	"0"
+AO83	"0"
+AP83	"0"
+AQ83	"0"
+AR83	"0"
+AS83	"0"
+AT83	"0"
+AU83	"0"
+AV83	"0"
+AW83	"0"
+AX83	"0"
+AZ83	"250"	FORMULA: 
+AZ84	"255"	FORMULA: 
+C85	"HP 368"
+D85	"HP 369"
+E85	"HP 370"
+F85	"HP 371"
+G85	"HP 372"
+H85	"HP 373"
+I85	"HP 374"
+J85	"HP 375"
+K85	"HP 376"
+L85	"HP 377"
+M85	"HP 378"
+N85	"HP 379"
+O85	"HP 380"
+P85	"HP 381"
+Q85	"HP 382"
+R85	"HP 383"
+S85	"HP 384"
+T85	"HP 385"
+U85	"HP 386"
+V85	"HP 387"
+W85	"HP 388"
+X85	"HP 389"
+Y85	"HP 390"
+AB85	"HP 391"
+AC85	"HP 392"
+AD85	"HP 393"
+AE85	"HP 394"
+AF85	"HP 395"
+AG85	"HP 396"
+AH85	"HP 397"
+AI85	"HP 398"
+AJ85	"HP 399"
+AK85	"HP 400"
+AL85	"HP 401"
+AM85	"HP 402"
+AN85	"HP 403"
+AO85	"HP 404"
+AP85	"HP 405"
+AQ85	"HP 406"
+AR85	"HP 407"
+AS85	"HP 408"
+AT85	"HP 409"
+AU85	"HP 410"
+AV85	"HP 411"
+AW85	"HP 412"
+AX85	"HP 413"
+AZ85	"260"	FORMULA: 
+C86	"334"	FORMULA: IF(C87=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D86	"334"	FORMULA: 
+E86	"334"	FORMULA: 
+F86	"334"	FORMULA: 
+G86	"334"	FORMULA: 
+H86	"334"	FORMULA: 
+I86	"334"	FORMULA: 
+J86	"334"	FORMULA: 
+K86	"334"	FORMULA: 
+L86	"334"	FORMULA: 
+M86	"334"	FORMULA: 
+N86	"334"	FORMULA: 
+O86	"334"	FORMULA: 
+P86	"334"	FORMULA: 
+Q86	"334"	FORMULA: 
+R86	"334"	FORMULA: 
+S86	"334"	FORMULA: 
+T86	"334"	FORMULA: 
+U86	"334"	FORMULA: 
+V86	"334"	FORMULA: 
+W86	"334"	FORMULA: 
+X86	"334"	FORMULA: 
+Y86	"334"	FORMULA: 
+AB86	"334"	FORMULA: IF(AB87=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC86	"334"	FORMULA: 
+AD86	"334"	FORMULA: 
+AE86	"334"	FORMULA: 
+AF86	"334"	FORMULA: 
+AG86	"334"	FORMULA: 
+AH86	"334"	FORMULA: 
+AI86	"334"	FORMULA: 
+AJ86	"334"	FORMULA: 
+AK86	"334"	FORMULA: 
+AL86	"334"	FORMULA: 
+AM86	"334"	FORMULA: 
+AN86	"334"	FORMULA: 
+AO86	"334"	FORMULA: 
+AP86	"334"	FORMULA: 
+AQ86	"334"	FORMULA: 
+AR86	"334"	FORMULA: 
+AS86	"334"	FORMULA: 
+AT86	"334"	FORMULA: 
+AU86	"334"	FORMULA: 
+AV86	"334"	FORMULA: 
+AW86	"334"	FORMULA: 
+AX86	"334"	FORMULA: 
+AZ86	"265"	FORMULA: 
+C87	"0"
+D87	"0"
+E87	"0"
+F87	"0"
+G87	"0"
+H87	"0"
+I87	"0"
+J87	"0"
+K87	"0"
+L87	"0"
+M87	"0"
+N87	"0"
+O87	"0"
+P87	"0"
+Q87	"0"
+R87	"0"
+S87	"0"
+T87	"0"
+U87	"0"
+V87	"0"
+W87	"0"
+X87	"0"
+Y87	"0"
+AB87	"0"
+AC87	"0"
+AD87	"0"
+AE87	"0"
+AF87	"0"
+AG87	"0"
+AH87	"0"
+AI87	"0"
+AJ87	"0"
+AK87	"0"
+AL87	"0"
+AM87	"0"
+AN87	"0"
+AO87	"0"
+AP87	"0"
+AQ87	"0"
+AR87	"0"
+AS87	"0"
+AT87	"0"
+AU87	"0"
+AV87	"0"
+AW87	"0"
+AX87	"0"
+AZ87	"270"	FORMULA: 
+AZ88	"275"	FORMULA: 
+C89	"HP 414"
+D89	"HP 415"
+E89	"HP 416"
+F89	"HP 417"
+G89	"HP 418"
+H89	"HP 419"
+I89	"HP 420"
+J89	"HP 421"
+K89	"HP 422"
+L89	"HP 423"
+M89	"HP 424"
+N89	"HP 425"
+O89	"HP 426"
+P89	"HP 427"
+Q89	"HP 428"
+R89	"HP 429"
+S89	"HP 430"
+T89	"HP 431"
+U89	"HP 432"
+V89	"HP 433"
+W89	"HP 434"
+X89	"HP 435"
+Y89	"HP 436"
+AB89	"HP 437"
+AC89	"HP 438"
+AD89	"HP 439"
+AE89	"HP 440"
+AF89	"HP 441"
+AG89	"HP 442"
+AH89	"HP 443"
+AI89	"HP 444"
+AJ89	"HP 445"
+AK89	"HP 446"
+AL89	"HP 447"
+AM89	"HP 448"
+AN89	"HP 449"
+AO89	"HP 450"
+AP89	"HP 451"
+AQ89	"HP 452"
+AR89	"HP 453"
+AS89	"HP 454"
+AT89	"HP 455"
+AU89	"HP 456"
+AV89	"HP 457"
+AW89	"HP 458"
+AX89	"HP 459"
+AZ89	"280"	FORMULA: 
+C90	"334"	FORMULA: IF(C91=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D90	"334"	FORMULA: 
+E90	"334"	FORMULA: 
+F90	"334"	FORMULA: 
+G90	"334"	FORMULA: 
+H90	"334"	FORMULA: 
+I90	"334"	FORMULA: 
+J90	"334"	FORMULA: 
+K90	"334"	FORMULA: 
+L90	"334"	FORMULA: 
+M90	"334"	FORMULA: 
+N90	"334"	FORMULA: 
+O90	"334"	FORMULA: 
+P90	"334"	FORMULA: 
+Q90	"334"	FORMULA: 
+R90	"334"	FORMULA: 
+S90	"334"	FORMULA: 
+T90	"334"	FORMULA: 
+U90	"334"	FORMULA: 
+V90	"334"	FORMULA: 
+W90	"334"	FORMULA: 
+X90	"334"	FORMULA: 
+Y90	"334"	FORMULA: 
+AB90	"334"	FORMULA: IF(AB91=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC90	"334"	FORMULA: 
+AD90	"334"	FORMULA: 
+AE90	"334"	FORMULA: 
+AF90	"334"	FORMULA: 
+AG90	"334"	FORMULA: 
+AH90	"334"	FORMULA: 
+AI90	"334"	FORMULA: 
+AJ90	"334"	FORMULA: 
+AK90	"334"	FORMULA: 
+AL90	"334"	FORMULA: 
+AM90	"334"	FORMULA: 
+AN90	"334"	FORMULA: 
+AO90	"334"	FORMULA: 
+AP90	"334"	FORMULA: 
+AQ90	"334"	FORMULA: 
+AR90	"334"	FORMULA: 
+AS90	"334"	FORMULA: 
+AT90	"334"	FORMULA: 
+AU90	"334"	FORMULA: 
+AV90	"334"	FORMULA: 
+AW90	"334"	FORMULA: 
+AX90	"334"	FORMULA: 
+AZ90	"285"	FORMULA: 
+C91	"0"
+D91	"0"
+E91	"0"
+F91	"0"
+G91	"0"
+H91	"0"
+I91	"0"
+J91	"0"
+K91	"0"
+L91	"0"
+M91	"0"
+N91	"0"
+O91	"0"
+P91	"0"
+Q91	"0"
+R91	"0"
+S91	"0"
+T91	"0"
+U91	"0"
+V91	"0"
+W91	"0"
+X91	"0"
+Y91	"0"
+AB91	"0"
+AC91	"0"
+AD91	"0"
+AE91	"0"
+AF91	"0"
+AG91	"0"
+AH91	"0"
+AI91	"0"
+AJ91	"0"
+AK91	"0"
+AL91	"0"
+AM91	"0"
+AN91	"0"
+AO91	"0"
+AP91	"0"
+AQ91	"0"
+AR91	"0"
+AS91	"0"
+AT91	"0"
+AU91	"0"
+AV91	"0"
+AW91	"0"
+AX91	"0"
+AZ91	"290"	FORMULA: 
+AZ92	"295"	FORMULA: 
+C93	"HP 460"
+D93	"HP 461"
+E93	"HP 462"
+F93	"HP 463"
+G93	"HP 464"
+H93	"HP 465"
+I93	"HP 466"
+J93	"HP 467"
+K93	"HP 468"
+L93	"HP 469"
+M93	"HP 470"
+N93	"HP 471"
+O93	"HP 472"
+P93	"HP 473"
+Q93	"HP 474"
+R93	"HP 475"
+S93	"HP 476"
+T93	"HP 477"
+U93	"HP 478"
+V93	"HP 479"
+W93	"HP 480"
+X93	"HP 481"
+Y93	"HP 482"
+AB93	"HP 483"
+AC93	"HP 484"
+AD93	"HP 485"
+AE93	"HP 486"
+AF93	"HP 487"
+AG93	"HP 488"
+AH93	"HP 489"
+AI93	"HP 490"
+AJ93	"HP 491"
+AK93	"HP 492"
+AL93	"HP 493"
+AM93	"HP 494"
+AN93	"HP 495"
+AO93	"HP 496"
+AP93	"HP 497"
+AQ93	"HP 498"
+AR93	"HP 499"
+AS93	"HP 500"
+AT93	"HP 501"
+AU93	"HP 502"
+AV93	"HP 503"
+AW93	"HP 504"
+AX93	"HP 505"
+AZ93	"300"	FORMULA: 
+C94	"334"	FORMULA: IF(C95=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D94	"334"	FORMULA: 
+E94	"334"	FORMULA: 
+F94	"334"	FORMULA: 
+G94	"334"	FORMULA: 
+H94	"334"	FORMULA: 
+I94	"334"	FORMULA: 
+J94	"334"	FORMULA: 
+K94	"334"	FORMULA: 
+L94	"334"	FORMULA: 
+M94	"334"	FORMULA: 
+N94	"334"	FORMULA: 
+O94	"334"	FORMULA: 
+P94	"334"	FORMULA: 
+Q94	"334"	FORMULA: 
+R94	"334"	FORMULA: 
+S94	"334"	FORMULA: 
+T94	"334"	FORMULA: 
+U94	"334"	FORMULA: 
+V94	"334"	FORMULA: 
+W94	"334"	FORMULA: 
+X94	"334"	FORMULA: 
+Y94	"334"	FORMULA: 
+AB94	"334"	FORMULA: IF(AB95=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC94	"334"	FORMULA: 
+AD94	"334"	FORMULA: 
+AE94	"334"	FORMULA: 
+AF94	"334"	FORMULA: 
+AG94	"334"	FORMULA: 
+AH94	"334"	FORMULA: 
+AI94	"334"	FORMULA: 
+AJ94	"334"	FORMULA: 
+AK94	"334"	FORMULA: 
+AL94	"334"	FORMULA: 
+AM94	"334"	FORMULA: 
+AN94	"334"	FORMULA: 
+AO94	"334"	FORMULA: 
+AP94	"334"	FORMULA: 
+AQ94	"334"	FORMULA: 
+AR94	"334"	FORMULA: 
+AS94	"334"	FORMULA: 
+AT94	"334"	FORMULA: 
+AU94	"334"	FORMULA: 
+AV94	"334"	FORMULA: 
+AW94	"334"	FORMULA: 
+AX94	"334"	FORMULA: 
+AZ94	"305"	FORMULA: 
+C95	"0"
+D95	"0"
+E95	"0"
+F95	"0"
+G95	"0"
+H95	"0"
+I95	"0"
+J95	"0"
+K95	"0"
+L95	"0"
+M95	"0"
+N95	"0"
+O95	"0"
+P95	"0"
+Q95	"0"
+R95	"0"
+S95	"0"
+T95	"0"
+U95	"0"
+V95	"0"
+W95	"0"
+X95	"0"
+Y95	"0"
+AB95	"0"
+AC95	"0"
+AD95	"0"
+AE95	"0"
+AF95	"0"
+AG95	"0"
+AH95	"0"
+AI95	"0"
+AJ95	"0"
+AK95	"0"
+AL95	"0"
+AM95	"0"
+AN95	"0"
+AO95	"0"
+AP95	"0"
+AQ95	"0"
+AR95	"0"
+AS95	"0"
+AT95	"0"
+AU95	"0"
+AV95	"0"
+AW95	"0"
+AX95	"0"
+AZ95	"310"	FORMULA: 
+AZ96	"315"	FORMULA: 
+C97	"HP 506"
+D97	"HP 507"
+E97	"HP 508"
+F97	"HP 509"
+G97	"HP 510"
+H97	"HP 511"
+I97	"HP 512"
+J97	"HP 513"
+K97	"HP 514"
+L97	"HP 515"
+M97	"HP 516"
+N97	"HP 517"
+O97	"HP 518"
+P97	"HP 519"
+Q97	"HP 520"
+R97	"HP 521"
+S97	"HP 522"
+T97	"HP 523"
+U97	"HP 524"
+V97	"HP 525"
+W97	"HP 526"
+X97	"HP 527"
+Y97	"HP 528"
+AB97	"HP 529"
+AC97	"HP 530"
+AD97	"HP 531"
+AE97	"HP 532"
+AF97	"HP 533"
+AG97	"HP 534"
+AH97	"HP 535"
+AI97	"HP 536"
+AJ97	"HP 537"
+AK97	"HP 538"
+AL97	"HP 539"
+AM97	"HP 540"
+AN97	"HP 541"
+AO97	"HP 542"
+AP97	"HP 543"
+AQ97	"HP 544"
+AR97	"HP 545"
+AS97	"HP 546"
+AT97	"HP 547"
+AU97	"HP 548"
+AV97	"HP 549"
+AW97	"HP 550"
+AX97	"HP 551"
+AZ97	"320"	FORMULA: 
+C98	"334"	FORMULA: IF(C99=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+D98	"334"	FORMULA: 
+E98	"334"	FORMULA: 
+F98	"334"	FORMULA: 
+G98	"334"	FORMULA: 
+H98	"334"	FORMULA: 
+I98	"334"	FORMULA: 
+J98	"334"	FORMULA: 
+K98	"334"	FORMULA: 
+L98	"334"	FORMULA: 
+M98	"334"	FORMULA: 
+N98	"334"	FORMULA: 
+O98	"334"	FORMULA: 
+P98	"334"	FORMULA: 
+Q98	"334"	FORMULA: 
+R98	"334"	FORMULA: 
+S98	"334"	FORMULA: 
+T98	"334"	FORMULA: 
+U98	"334"	FORMULA: 
+V98	"334"	FORMULA: 
+W98	"334"	FORMULA: 
+X98	"334"	FORMULA: 
+Y98	"334"	FORMULA: 
+AB98	"334"	FORMULA: IF(AB99=TRUE, "DED", IFERROR(INDIRECT("'" & $AA$45 & "'!$U$8"), "Sheet or cell not found"))
+AC98	"334"	FORMULA: 
+AD98	"334"	FORMULA: 
+AE98	"334"	FORMULA: 
+AF98	"334"	FORMULA: 
+AG98	"334"	FORMULA: 
+AH98	"334"	FORMULA: 
+AI98	"334"	FORMULA: 
+AJ98	"334"	FORMULA: 
+AK98	"334"	FORMULA: 
+AL98	"334"	FORMULA: 
+AM98	"334"	FORMULA: 
+AN98	"334"	FORMULA: 
+AO98	"334"	FORMULA: 
+AP98	"334"	FORMULA: 
+AQ98	"334"	FORMULA: 
+AR98	"334"	FORMULA: 
+AS98	"334"	FORMULA: 
+AT98	"334"	FORMULA: 
+AU98	"334"	FORMULA: 
+AV98	"334"	FORMULA: 
+AW98	"334"	FORMULA: 
+AX98	"334"	FORMULA: 
+AZ98	"325"	FORMULA: 
+C99	"0"
+D99	"0"
+E99	"0"
+F99	"0"
+G99	"0"
+H99	"0"
+I99	"0"
+J99	"0"
+K99	"0"
+L99	"0"
+M99	"0"
+N99	"0"
+O99	"0"
+P99	"0"
+Q99	"0"
+R99	"0"
+S99	"0"
+T99	"0"
+U99	"0"
+V99	"0"
+W99	"0"
+X99	"0"
+Y99	"0"
+AB99	"0"
+AC99	"0"
+AD99	"0"
+AE99	"0"
+AF99	"0"
+AG99	"0"
+AH99	"0"
+AI99	"0"
+AJ99	"0"
+AK99	"0"
+AL99	"0"
+AM99	"0"
+AN99	"0"
+AO99	"0"
+AP99	"0"
+AQ99	"0"
+AR99	"0"
+AS99	"0"
+AT99	"0"
+AU99	"0"
+AV99	"0"
+AW99	"0"
+AX99	"0"
+AZ99	"330"	FORMULA: 
+AZ100	"335"	FORMULA: 
+C101	"Adversary 5"
+E101	"Adversary"
+K101	"HP"
+L101	"CP"
+M101	"TD"
+O101	"Adversary 6"
+Q101	"Adversary"
+W101	"HP"
+X101	"CP"
+Y101	"TD"
+AB101	"Adversary 7"
+AD101	"Adversary"
+AJ101	"HP"
+AK101	"CP"
+AL101	"TD"
+AN101	"Adversary 8"
+AP101	"Adversary"
+AV101	"HP"
+AW101	"CP"
+AX101	"TD"
+AZ101	"340"	FORMULA: 
+C102	"Health:"
+E102	"334"	FORMULA: IFERROR(INDIRECT(E101 & "!S9"), "Sheet or cell not found")
+G102	"Stats"
+I102	"Mod"
+J102	"Save"
+K102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E102,{""charttype"",""column"";""ymax"",INDIRECT(E101 & ""!U8"");""ymin"",0;""color"",IF((E102>(ROUND(INDIRECT(E101 & ""!U8"")*0.6))),""green"",IF((E102<(ROUND(INDIRECT(E101 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+L102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E105,{""charttype"",""column"";""ymax"",INDIRECT(E101 & ""!AA8"");""ymin"",0;""color"",IF((E105>(ROUND(INDIRECT(E101 & ""!AA8"")*0.6))),""blue"",IF((E105<(ROUND(INDIRECT(E101 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+M102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(H109,{""charttype"",""column"";""ymax"",INDIRECT(E101 & ""!AF8"");""ymin"",0;""color"",IF((H109>(ROUND(INDIRECT(E101 & ""!AF8"")*0.6))),""purple"",IF((H109<(ROUND(INDIRECT(E101 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+O102	"Health:"
+Q102	"334"	FORMULA: IFERROR(INDIRECT(Q101 & "!S9"), "Sheet or cell not found")
+S102	"Stats"
+U102	"Mod"
+V102	"Save"
+W102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q102,{""charttype"",""column"";""ymax"",INDIRECT(Q101 & ""!U8"");""ymin"",0;""color"",IF((Q102>(ROUND(INDIRECT(Q101 & ""!U8"")*0.6))),""green"",IF((Q102<(ROUND(INDIRECT(Q101 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+X102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q105,{""charttype"",""column"";""ymax"",INDIRECT(Q101 & ""!AA8"");""ymin"",0;""color"",IF((Q105>(ROUND(INDIRECT(Q101 & ""!AA8"")*0.6))),""blue"",IF((Q105<(ROUND(INDIRECT(Q101 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+Y102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(T109,{""charttype"",""column"";""ymax"",INDIRECT(Q101 & ""!AF8"");""ymin"",0;""color"",IF((T109>(ROUND(INDIRECT(Q101 & ""!AF8"")*0.6))),""purple"",IF((T109<(ROUND(INDIRECT(Q101 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AB102	"Health:"
+AD102	"334"	FORMULA: IFERROR(INDIRECT(AD101 & "!S9"), "Sheet or cell not found")
+AF102	"Stats"
+AH102	"Mod"
+AI102	"Save"
+AJ102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD102,{""charttype"",""column"";""ymax"",INDIRECT(AD101 & ""!U8"");""ymin"",0;""color"",IF((AD102>(ROUND(INDIRECT(AD101 & ""!U8"")*0.6))),""green"",IF((AD102<(ROUND(INDIRECT(AD101 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AK102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD105,{""charttype"",""column"";""ymax"",INDIRECT(AD101 & ""!AA8"");""ymin"",0;""color"",IF((AD105>(ROUND(INDIRECT(AD101 & ""!AA8"")*0.6))),""blue"",IF((AD105<(ROUND(INDIRECT(AD101 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AL102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AG109,{""charttype"",""column"";""ymax"",INDIRECT(AD101 & ""!AF8"");""ymin"",0;""color"",IF((AG109>(ROUND(INDIRECT(AD101 & ""!AF8"")*0.6))),""purple"",IF((AG109<(ROUND(INDIRECT(AD101 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AN102	"Health:"
+AP102	"334"	FORMULA: IFERROR(INDIRECT(AP101 & "!S9"), "Sheet or cell not found")
+AR102	"Stats"
+AT102	"Mod"
+AU102	"Save"
+AV102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP102,{""charttype"",""column"";""ymax"",INDIRECT(AP101 & ""!U8"");""ymin"",0;""color"",IF((AP102>(ROUND(INDIRECT(AP101 & ""!U8"")*0.6))),""green"",IF((AP102<(ROUND(INDIRECT(AP101 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AW102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP105,{""charttype"",""column"";""ymax"",INDIRECT(AP101 & ""!AA8"");""ymin"",0;""color"",IF((AP105>(ROUND(INDIRECT(AP101 & ""!AA8"")*0.6))),""blue"",IF((AP105<(ROUND(INDIRECT(AP101 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AX102	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AS109,{""charttype"",""column"";""ymax"",INDIRECT(AP101 & ""!AF8"");""ymin"",0;""color"",IF((AS109>(ROUND(INDIRECT(AP101 & ""!AF8"")*0.6))),""purple"",IF((AS109<(ROUND(INDIRECT(AP101 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AZ102	"345"	FORMULA: 
+BF102	null	FORMULA: INDIRECT(E101 & "!BV139:BV170")
+BG102	null	FORMULA: INDIRECT(Q101 & "!BV139:BV170")
+BH102	null	FORMULA: INDIRECT(AD101 & "!BV139:BV170")
+BI102	null	FORMULA: INDIRECT(AP101 & "!BV139:BV170")
+B103	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+C103	"Temp HP:"
+E103	"0"	FORMULA: IFERROR(INDIRECT(E101 & "!S13"), "Sheet or cell not found")
+G103	"Str:"
+I103	"6"	FORMULA: IFERROR(INDIRECT(E101 & "!D10"), "Sheet or cell not found")
+J103	"10"	FORMULA: IFERROR(INDIRECT(E101 & "!F10"), "Sheet or cell not found")
+N103	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+O103	"Temp HP:"
+Q103	"0"	FORMULA: IFERROR(INDIRECT(Q101 & "!S13"), "Sheet or cell not found")
+S103	"Str:"
+U103	"6"	FORMULA: IFERROR(INDIRECT(Q101 & "!D10"), "Sheet or cell not found")
+V103	"10"	FORMULA: IFERROR(INDIRECT(Q101 & "!F10"), "Sheet or cell not found")
+AA103	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AB103	"Temp HP:"
+AD103	"0"	FORMULA: IFERROR(INDIRECT(AD101 & "!S13"), "Sheet or cell not found")
+AF103	"Str:"
+AH103	"6"	FORMULA: IFERROR(INDIRECT(AD101 & "!D10"), "Sheet or cell not found")
+AI103	"10"	FORMULA: IFERROR(INDIRECT(AD101 & "!F10"), "Sheet or cell not found")
+AM103	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AN103	"Temp HP:"
+AP103	"0"	FORMULA: IFERROR(INDIRECT(AP101 & "!S13"), "Sheet or cell not found")
+AR103	"Str:"
+AT103	"6"	FORMULA: IFERROR(INDIRECT(AP101 & "!D10"), "Sheet or cell not found")
+AU103	"10"	FORMULA: IFERROR(INDIRECT(AP101 & "!F10"), "Sheet or cell not found")
+AZ103	"350"	FORMULA: 
+C104	"AC:"
+E104	"25"	FORMULA: IFERROR(INDIRECT(E101 & "!N8"), "Sheet or cell not found")
+G104	"Dex:"
+I104	"4"	FORMULA: IFERROR(INDIRECT(E101 & "!D11"), "Sheet or cell not found")
+J104	"11"	FORMULA: IFERROR(INDIRECT(E101 & "!F11"), "Sheet or cell not found")
+O104	"AC:"
+Q104	"25"	FORMULA: IFERROR(INDIRECT(Q101 & "!N8"), "Sheet or cell not found")
+S104	"Dex:"
+U104	"4"	FORMULA: IFERROR(INDIRECT(Q101 & "!D11"), "Sheet or cell not found")
+V104	"11"	FORMULA: IFERROR(INDIRECT(Q101 & "!F11"), "Sheet or cell not found")
+AB104	"AC:"
+AD104	"25"	FORMULA: IFERROR(INDIRECT(AD101 & "!N8"), "Sheet or cell not found")
+AF104	"Dex:"
+AH104	"4"	FORMULA: IFERROR(INDIRECT(AD101 & "!D11"), "Sheet or cell not found")
+AI104	"11"	FORMULA: IFERROR(INDIRECT(AD101 & "!F11"), "Sheet or cell not found")
+AN104	"AC:"
+AP104	"25"	FORMULA: IFERROR(INDIRECT(AP101 & "!N8"), "Sheet or cell not found")
+AR104	"Dex:"
+AT104	"4"	FORMULA: IFERROR(INDIRECT(AP101 & "!D11"), "Sheet or cell not found")
+AU104	"11"	FORMULA: IFERROR(INDIRECT(AP101 & "!F11"), "Sheet or cell not found")
+AZ104	"355"	FORMULA: 
+C105	"Chakra:"
+E105	"334"	FORMULA: IFERROR(INDIRECT(E101 & "!y9"), "Sheet or cell not found")
+G105	"Con:"
+I105	"2"	FORMULA: IFERROR(INDIRECT(E101 & "!D12"), "Sheet or cell not found")
+J105	"6"	FORMULA: IFERROR(INDIRECT(E101 & "!F12"), "Sheet or cell not found")
+O105	"Chakra:"
+Q105	"334"	FORMULA: IFERROR(INDIRECT(Q101 & "!y9"), "Sheet or cell not found")
+S105	"Con:"
+U105	"2"	FORMULA: IFERROR(INDIRECT(Q101 & "!D12"), "Sheet or cell not found")
+V105	"6"	FORMULA: IFERROR(INDIRECT(Q101 & "!F12"), "Sheet or cell not found")
+AB105	"Chakra:"
+AD105	"334"	FORMULA: IFERROR(INDIRECT(AD101 & "!y9"), "Sheet or cell not found")
+AF105	"Con:"
+AH105	"2"	FORMULA: IFERROR(INDIRECT(AD101 & "!D12"), "Sheet or cell not found")
+AI105	"6"	FORMULA: IFERROR(INDIRECT(AD101 & "!F12"), "Sheet or cell not found")
+AN105	"Chakra:"
+AP105	"334"	FORMULA: IFERROR(INDIRECT(AP101 & "!y9"), "Sheet or cell not found")
+AR105	"Con:"
+AT105	"2"	FORMULA: IFERROR(INDIRECT(AP101 & "!D12"), "Sheet or cell not found")
+AU105	"6"	FORMULA: IFERROR(INDIRECT(AP101 & "!F12"), "Sheet or cell not found")
+AZ105	"360"	FORMULA: 
+C106	"Temp CP:"
+E106	"0"	FORMULA: IFERROR(INDIRECT(E101 & "!y13"), "Sheet or cell not found")
+G106	"Int:"
+I106	"1"	FORMULA: IFERROR(INDIRECT(E101 & "!D13"), "Sheet or cell not found")
+J106	"5"	FORMULA: IFERROR(INDIRECT(E101 & "!F13"), "Sheet or cell not found")
+O106	"Temp CP:"
+Q106	"0"	FORMULA: IFERROR(INDIRECT(Q101 & "!y13"), "Sheet or cell not found")
+S106	"Int:"
+U106	"1"	FORMULA: IFERROR(INDIRECT(Q101 & "!D13"), "Sheet or cell not found")
+V106	"5"	FORMULA: IFERROR(INDIRECT(Q101 & "!F13"), "Sheet or cell not found")
+AB106	"Temp CP:"
+AD106	"0"	FORMULA: IFERROR(INDIRECT(AD101 & "!y13"), "Sheet or cell not found")
+AF106	"Int:"
+AH106	"1"	FORMULA: IFERROR(INDIRECT(AD101 & "!D13"), "Sheet or cell not found")
+AI106	"5"	FORMULA: IFERROR(INDIRECT(AD101 & "!F13"), "Sheet or cell not found")
+AN106	"Temp CP:"
+AP106	"0"	FORMULA: IFERROR(INDIRECT(AP101 & "!y13"), "Sheet or cell not found")
+AR106	"Int:"
+AT106	"1"	FORMULA: IFERROR(INDIRECT(AP101 & "!D13"), "Sheet or cell not found")
+AU106	"5"	FORMULA: IFERROR(INDIRECT(AP101 & "!F13"), "Sheet or cell not found")
+AZ106	"365"	FORMULA: 
+C107	"Speed:"
+E107	"30"	FORMULA: IFERROR(INDIRECT(E101 & "!n12"), "Sheet or cell not found")
+G107	"Wis:"
+I107	"1"	FORMULA: IFERROR(INDIRECT(E101 & "!D14"), "Sheet or cell not found")
+J107	"5"	FORMULA: IFERROR(INDIRECT(E101 & "!F14"), "Sheet or cell not found")
+O107	"Speed:"
+Q107	"30"	FORMULA: IFERROR(INDIRECT(Q101 & "!n12"), "Sheet or cell not found")
+S107	"Wis:"
+U107	"1"	FORMULA: IFERROR(INDIRECT(Q101 & "!D14"), "Sheet or cell not found")
+V107	"5"	FORMULA: IFERROR(INDIRECT(Q101 & "!F14"), "Sheet or cell not found")
+AB107	"Speed:"
+AD107	"30"	FORMULA: IFERROR(INDIRECT(AD101 & "!n12"), "Sheet or cell not found")
+AF107	"Wis:"
+AH107	"1"	FORMULA: IFERROR(INDIRECT(AD101 & "!D14"), "Sheet or cell not found")
+AI107	"5"	FORMULA: IFERROR(INDIRECT(AD101 & "!F14"), "Sheet or cell not found")
+AN107	"Speed:"
+AP107	"30"	FORMULA: IFERROR(INDIRECT(AP101 & "!n12"), "Sheet or cell not found")
+AR107	"Wis:"
+AT107	"1"	FORMULA: IFERROR(INDIRECT(AP101 & "!D14"), "Sheet or cell not found")
+AU107	"5"	FORMULA: IFERROR(INDIRECT(AP101 & "!F14"), "Sheet or cell not found")
+AZ107	"370"	FORMULA: 
+C108	"DR"
+E108	"2"	FORMULA: IFERROR(INDIRECT(E101 & "!n13"), "Sheet or cell not found")
+G108	"Cha:"
+I108	"0"	FORMULA: IFERROR(INDIRECT(E101 & "!D15"), "Sheet or cell not found")
+J108	"7"	FORMULA: IFERROR(INDIRECT(E101 & "!F15"), "Sheet or cell not found")
+O108	"DR"
+Q108	"2"	FORMULA: IFERROR(INDIRECT(Q101 & "!n13"), "Sheet or cell not found")
+S108	"Cha:"
+U108	"0"	FORMULA: IFERROR(INDIRECT(Q101 & "!D15"), "Sheet or cell not found")
+V108	"7"	FORMULA: IFERROR(INDIRECT(Q101 & "!F15"), "Sheet or cell not found")
+AB108	"DR"
+AD108	"2"	FORMULA: IFERROR(INDIRECT(AD101 & "!n13"), "Sheet or cell not found")
+AF108	"Cha:"
+AH108	"0"	FORMULA: IFERROR(INDIRECT(AD101 & "!D15"), "Sheet or cell not found")
+AI108	"7"	FORMULA: IFERROR(INDIRECT(AD101 & "!F15"), "Sheet or cell not found")
+AN108	"DR"
+AP108	"2"	FORMULA: IFERROR(INDIRECT(AP101 & "!n13"), "Sheet or cell not found")
+AR108	"Cha:"
+AT108	"0"	FORMULA: IFERROR(INDIRECT(AP101 & "!D15"), "Sheet or cell not found")
+AU108	"7"	FORMULA: IFERROR(INDIRECT(AP101 & "!F15"), "Sheet or cell not found")
+AZ108	"375"	FORMULA: 
+C109	"Skills"
+E109	"Athletics"
+G109	"TD"
+H109	"12"	FORMULA: IFERROR(INDIRECT(E101 & "!AD9"), "Sheet or cell not found")
+I109	"Damage"
+K109	"98.0"
+O109	"Skills"
+Q109	"Athletics"
+S109	"TD"
+T109	"12"	FORMULA: IFERROR(INDIRECT(Q101 & "!AD9"), "Sheet or cell not found")
+U109	"Damage"
+W109	"97.0"
+AB109	"Skills"
+AD109	"Athletics"
+AF109	"TD"
+AG109	"12"	FORMULA: IFERROR(INDIRECT(AD101 & "!AD9"), "Sheet or cell not found")
+AH109	"Damage"
+AJ109	"97.0"
+AN109	"Skills"
+AP109	"Athletics"
+AR109	"TD"
+AS109	"12"	FORMULA: IFERROR(INDIRECT(AP101 & "!AD9"), "Sheet or cell not found")
+AT109	"Damage"
+AV109	"97.0"
+AZ109	"380"	FORMULA: 
+E110	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(E101 & "!F19:F24"), MATCH(E109, INDIRECT(E101 & "!C19:C24"), 0)), "No match found")
+G110	"Automate"
+I110	"0"
+Q110	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(Q101 & "!F19:F24"), MATCH(Q109, INDIRECT(Q101 & "!C19:C24"), 0)), "No match found")
+S110	"Automate"
+U110	"0"
+AD110	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AD101 & "!F19:F24"), MATCH(AD109, INDIRECT(AD101 & "!C19:C24"), 0)), "No match found")
+AF110	"Automate"
+AH110	"0"
+AP110	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AP101 & "!F19:F24"), MATCH(AP109, INDIRECT(AP101 & "!C19:C24"), 0)), "No match found")
+AR110	"Automate"
+AT110	"0"
+AZ110	"385"	FORMULA: 
+C111	"Conditions"
+E111	null	FORMULA: INDIRECT("'" & E101 & "'!AJ27")
+O111	"Conditions"
+Q111	null	FORMULA: INDIRECT("'" & Q101 & "'!AJ27")
+AB111	"Conditions"
+AD111	null	FORMULA: INDIRECT("'" & AD101 & "'!AJ27")
+AN111	"Conditions"
+AP111	null	FORMULA: INDIRECT("'" & AP101 & "'!AJ27")
+AZ111	"390"	FORMULA: 
+AZ112	"395"	FORMULA: 
+C113	"Trait"
+E113	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C113, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+N113	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & E101 & ""'!K18:K42""), INDIRECT(""'"" & E101 & ""'!K18:K42"") <> """")}"),"Trait")
+O113	"Trait"
+Q113	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O113, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+Z113	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & Q101 & ""'!K18:K42""), INDIRECT(""'"" & Q101 & ""'!K18:K42"") <> """")}"),"Trait")
+AB113	"Trait"
+AD113	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB113, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AM113	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AD101 & ""'!K18:K42""), INDIRECT(""'"" & AD101 & ""'!K18:K42"") <> """")}"),"Trait")
+AN113	"Trait"
+AP113	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN113, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AY113	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AP101 & ""'!K18:K42""), INDIRECT(""'"" & AP101 & ""'!K18:K42"") <> """")}"),"Trait")
+AZ113	"400"	FORMULA: 
+C114	"Trait"
+E114	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C114, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+N114	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+O114	"Trait"
+Q114	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O114, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+Z114	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AB114	"Trait"
+AD114	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB114, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AM114	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AN114	"Trait"
+AP114	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN114, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AY114	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AZ114	"405"	FORMULA: 
+C115	"Trait"
+E115	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C115, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O115	"Trait"
+Q115	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O115, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB115	"Trait"
+AD115	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB115, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN115	"Trait"
+AP115	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN115, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ115	"410"	FORMULA: 
+C116	"Rampage                                "
+E116	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C116, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O116	"Rampage                                "
+Q116	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O116, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB116	"Rampage                                "
+AD116	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB116, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN116	"Rampage                                "
+AP116	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN116, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ116	"415"	FORMULA: 
+C117	"Savage Strike"
+E117	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C117, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O117	"Savage Strike"
+Q117	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O117, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB117	"Savage Strike"
+AD117	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB117, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN117	"Savage Strike"
+AP117	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN117, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ117	"420"	FORMULA: 
+C118	"Bloodfury"
+E118	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C118, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O118	"Bloodfury"
+Q118	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O118, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB118	"Bloodfury"
+AD118	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB118, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN118	"Bloodfury"
+AP118	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN118, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ118	"425"	FORMULA: 
+C119	"Bloodfury"
+E119	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C119, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O119	"Bloodfury"
+Q119	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O119, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB119	"Bloodfury"
+AD119	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB119, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN119	"Bloodfury"
+AP119	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN119, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ119	"430"	FORMULA: 
+C120	"Bloodfury"
+E120	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C120, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O120	"Bloodfury"
+Q120	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O120, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB120	"Bloodfury"
+AD120	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB120, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN120	"Bloodfury"
+AP120	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN120, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ120	"435"	FORMULA: 
+C121	"Savage Strike"
+E121	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C121, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O121	"Savage Strike"
+Q121	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O121, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB121	"Savage Strike"
+AD121	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB121, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN121	"Savage Strike"
+AP121	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN121, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ121	"440"	FORMULA: 
+C122	"Bloodfury"
+E122	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C122, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O122	"Bloodfury"
+Q122	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O122, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB122	"Bloodfury"
+AD122	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB122, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN122	"Bloodfury"
+AP122	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN122, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ122	"445"	FORMULA: 
+C123	"Bloodfury"
+E123	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C123, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O123	"Bloodfury"
+Q123	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O123, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB123	"Bloodfury"
+AD123	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB123, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN123	"Bloodfury"
+AP123	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN123, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ123	"450"	FORMULA: 
+C124	"Bloodfury"
+E124	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C124, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O124	"Bloodfury"
+Q124	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O124, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB124	"Bloodfury"
+AD124	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB124, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN124	"Bloodfury"
+AP124	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN124, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ124	"455"	FORMULA: 
+C125	"Bloodfury"
+E125	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C125, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O125	"Bloodfury"
+Q125	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O125, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB125	"Bloodfury"
+AD125	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB125, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN125	"Bloodfury"
+AP125	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN125, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ125	"460"	FORMULA: 
+C126	"Bloodfury"
+E126	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C126, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O126	"Bloodfury"
+Q126	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O126, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB126	"Bloodfury"
+AD126	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB126, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN126	"Bloodfury"
+AP126	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN126, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ126	"465"	FORMULA: 
+C127	"Bloodfury"
+E127	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E101 & "'!T18:T42"), MATCH(C127, INDIRECT("'" & E101 & "'!K18:K42"), 0)), "")
+O127	"Bloodfury"
+Q127	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q101 & "'!T18:T42"), MATCH(O127, INDIRECT("'" & Q101 & "'!K18:K42"), 0)), "")
+AB127	"Bloodfury"
+AD127	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD101 & "'!T18:T42"), MATCH(AB127, INDIRECT("'" & AD101 & "'!K18:K42"), 0)), "")
+AN127	"Bloodfury"
+AP127	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP101 & "'!T18:T42"), MATCH(AN127, INDIRECT("'" & AP101 & "'!K18:K42"), 0)), "")
+AZ127	"470"	FORMULA: 
+C128	"Jutsu"
+E128	"Backlash"
+K128	"Reaction Only"
+M128	"0"
+O128	"Jutsu"
+Q128	"Backlash"
+W128	"Reaction Only"
+Y128	"0"
+AB128	"Jutsu"
+AD128	"Backlash"
+AJ128	"Reaction Only"
+AL128	"0"
+AN128	"Jutsu"
+AP128	"Backlash"
+AV128	"Reaction Only"
+AX128	"0"
+AZ128	"475"	FORMULA: 
+C129	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(E128,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(E128,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(E128,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+O129	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(Q128,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(Q128,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(Q128,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AB129	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AD128,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AD128,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AD128,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AN129	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AP128,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AP128,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AP128,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AZ129	"480"	FORMULA: 
+AZ130	"485"	FORMULA: 
+AZ131	"490"	FORMULA: 
+AZ132	"495"	FORMULA: 
+AZ133	"500"	FORMULA: 
+AZ134	"505"	FORMULA: 
+AZ135	"510"	FORMULA: 
+AZ136	"515"	FORMULA: 
+AZ137	"520"	FORMULA: 
+AZ138	"525"	FORMULA: 
+AZ139	"530"	FORMULA: 
+AZ140	"535"	FORMULA: 
+AZ141	"540"	FORMULA: 
+C142	"Adversary 9"
+E142	"Adversary"
+K142	"HP"
+L142	"CP"
+M142	"TD"
+O142	"Adversary 10"
+Q142	"Adversary"
+W142	"HP"
+X142	"CP"
+Y142	"TD"
+AB142	"Adversary 11"
+AD142	"Adversary 2"
+AJ142	"HP"
+AK142	"CP"
+AL142	"TD"
+AN142	"Adversary 12"
+AP142	"Adversary"
+AV142	"HP"
+AW142	"CP"
+AX142	"TD"
+AZ142	"545"	FORMULA: 
+C143	"Health:"
+E143	"334"	FORMULA: IFERROR(INDIRECT(E142 & "!S9"), "Sheet or cell not found")
+G143	"Stats"
+I143	"Mod"
+J143	"Save"
+K143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E143,{""charttype"",""column"";""ymax"",INDIRECT(E142 & ""!U8"");""ymin"",0;""color"",IF((E143>(ROUND(INDIRECT(E142 & ""!U8"")*0.6))),""green"",IF((E143<(ROUND(INDIRECT(E142 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+L143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E146,{""charttype"",""column"";""ymax"",INDIRECT(E142 & ""!AA8"");""ymin"",0;""color"",IF((E146>(ROUND(INDIRECT(E142 & ""!AA8"")*0.6))),""blue"",IF((E146<(ROUND(INDIRECT(E142 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+M143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(H150,{""charttype"",""column"";""ymax"",INDIRECT(E142 & ""!AF8"");""ymin"",0;""color"",IF((H150>(ROUND(INDIRECT(E142 & ""!AF8"")*0.6))),""purple"",IF((H150<(ROUND(INDIRECT(E142 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+O143	"Health:"
+Q143	"334"	FORMULA: IFERROR(INDIRECT(Q142 & "!S9"), "Sheet or cell not found")
+S143	"Stats"
+U143	"Mod"
+V143	"Save"
+W143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q143,{""charttype"",""column"";""ymax"",INDIRECT(Q142 & ""!U8"");""ymin"",0;""color"",IF((Q143>(ROUND(INDIRECT(Q142 & ""!U8"")*0.6))),""green"",IF((Q143<(ROUND(INDIRECT(Q142 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+X143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q146,{""charttype"",""column"";""ymax"",INDIRECT(Q142 & ""!AA8"");""ymin"",0;""color"",IF((Q146>(ROUND(INDIRECT(Q142 & ""!AA8"")*0.6))),""blue"",IF((Q146<(ROUND(INDIRECT(Q142 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+Y143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(T150,{""charttype"",""column"";""ymax"",INDIRECT(Q142 & ""!AF8"");""ymin"",0;""color"",IF((T150>(ROUND(INDIRECT(Q142 & ""!AF8"")*0.6))),""purple"",IF((T150<(ROUND(INDIRECT(Q142 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AB143	"Health:"
+AD143	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!S9"), "Sheet or cell not found")
+AF143	"Stats"
+AH143	"Mod"
+AI143	"Save"
+AJ143	"#REF!"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD143,{""charttype"",""column"";""ymax"",INDIRECT(AD142 & ""!U8"");""ymin"",0;""color"",IF((AD143>(ROUND(INDIRECT(AD142 & ""!U8"")*0.6))),""green"",IF((AD143<(ROUND(INDIRECT(AD142 & ""!U8"")*0.2))),""red"",""yellow""))})"),"#REF!")
+AK143	"#REF!"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD146,{""charttype"",""column"";""ymax"",INDIRECT(AD142 & ""!AA8"");""ymin"",0;""color"",IF((AD146>(ROUND(INDIRECT(AD142 & ""!AA8"")*0.6))),""blue"",IF((AD146<(ROUND(INDIRECT(AD142 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"#REF!")
+AL143	"#REF!"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AG150,{""charttype"",""column"";""ymax"",INDIRECT(AD142 & ""!AF8"");""ymin"",0;""color"",IF((AG150>(ROUND(INDIRECT(AD142 & ""!AF8"")*0.6))),""purple"",IF((AG150<(ROUND(INDIRECT(AD142 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"#REF!")
+AN143	"Health:"
+AP143	"334"	FORMULA: IFERROR(INDIRECT(AP142 & "!S9"), "Sheet or cell not found")
+AR143	"Stats"
+AT143	"Mod"
+AU143	"Save"
+AV143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP143,{""charttype"",""column"";""ymax"",INDIRECT(AP142 & ""!U8"");""ymin"",0;""color"",IF((AP143>(ROUND(INDIRECT(AP142 & ""!U8"")*0.6))),""green"",IF((AP143<(ROUND(INDIRECT(AP142 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AW143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP146,{""charttype"",""column"";""ymax"",INDIRECT(AP142 & ""!AA8"");""ymin"",0;""color"",IF((AP146>(ROUND(INDIRECT(AP142 & ""!AA8"")*0.6))),""blue"",IF((AP146<(ROUND(INDIRECT(AP142 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AX143	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AS150,{""charttype"",""column"";""ymax"",INDIRECT(AP142 & ""!AF8"");""ymin"",0;""color"",IF((AS150>(ROUND(INDIRECT(AP142 & ""!AF8"")*0.6))),""purple"",IF((AS150<(ROUND(INDIRECT(AP142 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AZ143	"550"	FORMULA: 
+BF143	null	FORMULA: INDIRECT(E142 & "!BV139:BV170")
+BG143	null	FORMULA: INDIRECT(Q142 & "!BV139:BV170")
+BH143	"#REF!"	FORMULA: INDIRECT(AD142 & "!BV139:BV170")
+BI143	null	FORMULA: INDIRECT(AP142 & "!BV139:BV170")
+C144	"Temp HP:"
+E144	"0"	FORMULA: IFERROR(INDIRECT(E142 & "!S13"), "Sheet or cell not found")
+G144	"Str:"
+I144	"6"	FORMULA: IFERROR(INDIRECT(E142 & "!D10"), "Sheet or cell not found")
+J144	"10"	FORMULA: IFERROR(INDIRECT(E142 & "!F10"), "Sheet or cell not found")
+N144	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+O144	"Temp HP:"
+Q144	"0"	FORMULA: IFERROR(INDIRECT(Q142 & "!S13"), "Sheet or cell not found")
+S144	"Str:"
+U144	"6"	FORMULA: IFERROR(INDIRECT(Q142 & "!D10"), "Sheet or cell not found")
+V144	"10"	FORMULA: IFERROR(INDIRECT(Q142 & "!F10"), "Sheet or cell not found")
+AB144	"Temp HP:"
+AD144	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!S13"), "Sheet or cell not found")
+AF144	"Str:"
+AH144	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D10"), "Sheet or cell not found")
+AI144	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F10"), "Sheet or cell not found")
+AM144	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AN144	"Temp HP:"
+AP144	"0"	FORMULA: IFERROR(INDIRECT(AP142 & "!S13"), "Sheet or cell not found")
+AR144	"Str:"
+AT144	"6"	FORMULA: IFERROR(INDIRECT(AP142 & "!D10"), "Sheet or cell not found")
+AU144	"10"	FORMULA: IFERROR(INDIRECT(AP142 & "!F10"), "Sheet or cell not found")
+AZ144	"555"	FORMULA: 
+C145	"AC:"
+E145	"25"	FORMULA: IFERROR(INDIRECT(E142 & "!N8"), "Sheet or cell not found")
+G145	"Dex:"
+I145	"4"	FORMULA: IFERROR(INDIRECT(E142 & "!D11"), "Sheet or cell not found")
+J145	"11"	FORMULA: IFERROR(INDIRECT(E142 & "!F11"), "Sheet or cell not found")
+O145	"AC:"
+Q145	"25"	FORMULA: IFERROR(INDIRECT(Q142 & "!N8"), "Sheet or cell not found")
+S145	"Dex:"
+U145	"4"	FORMULA: IFERROR(INDIRECT(Q142 & "!D11"), "Sheet or cell not found")
+V145	"11"	FORMULA: IFERROR(INDIRECT(Q142 & "!F11"), "Sheet or cell not found")
+AB145	"AC:"
+AD145	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!N8"), "Sheet or cell not found")
+AF145	"Dex:"
+AH145	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D11"), "Sheet or cell not found")
+AI145	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F11"), "Sheet or cell not found")
+AN145	"AC:"
+AP145	"25"	FORMULA: IFERROR(INDIRECT(AP142 & "!N8"), "Sheet or cell not found")
+AR145	"Dex:"
+AT145	"4"	FORMULA: IFERROR(INDIRECT(AP142 & "!D11"), "Sheet or cell not found")
+AU145	"11"	FORMULA: IFERROR(INDIRECT(AP142 & "!F11"), "Sheet or cell not found")
+AZ145	"560"	FORMULA: 
+C146	"Chakra:"
+E146	"334"	FORMULA: IFERROR(INDIRECT(E142 & "!y9"), "Sheet or cell not found")
+G146	"Con:"
+I146	"2"	FORMULA: IFERROR(INDIRECT(E142 & "!D12"), "Sheet or cell not found")
+J146	"6"	FORMULA: IFERROR(INDIRECT(E142 & "!F12"), "Sheet or cell not found")
+O146	"Chakra:"
+Q146	"334"	FORMULA: IFERROR(INDIRECT(Q142 & "!y9"), "Sheet or cell not found")
+S146	"Con:"
+U146	"2"	FORMULA: IFERROR(INDIRECT(Q142 & "!D12"), "Sheet or cell not found")
+V146	"6"	FORMULA: IFERROR(INDIRECT(Q142 & "!F12"), "Sheet or cell not found")
+AB146	"Chakra:"
+AD146	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!y9"), "Sheet or cell not found")
+AF146	"Con:"
+AH146	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D12"), "Sheet or cell not found")
+AI146	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F12"), "Sheet or cell not found")
+AN146	"Chakra:"
+AP146	"334"	FORMULA: IFERROR(INDIRECT(AP142 & "!y9"), "Sheet or cell not found")
+AR146	"Con:"
+AT146	"2"	FORMULA: IFERROR(INDIRECT(AP142 & "!D12"), "Sheet or cell not found")
+AU146	"6"	FORMULA: IFERROR(INDIRECT(AP142 & "!F12"), "Sheet or cell not found")
+AZ146	"565"	FORMULA: 
+C147	"Temp CP:"
+E147	"0"	FORMULA: IFERROR(INDIRECT(E142 & "!y13"), "Sheet or cell not found")
+G147	"Int:"
+I147	"1"	FORMULA: IFERROR(INDIRECT(E142 & "!D13"), "Sheet or cell not found")
+J147	"5"	FORMULA: IFERROR(INDIRECT(E142 & "!F13"), "Sheet or cell not found")
+O147	"Temp CP:"
+Q147	"0"	FORMULA: IFERROR(INDIRECT(Q142 & "!y13"), "Sheet or cell not found")
+S147	"Int:"
+U147	"1"	FORMULA: IFERROR(INDIRECT(Q142 & "!D13"), "Sheet or cell not found")
+V147	"5"	FORMULA: IFERROR(INDIRECT(Q142 & "!F13"), "Sheet or cell not found")
+AB147	"Temp CP:"
+AD147	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!y13"), "Sheet or cell not found")
+AF147	"Int:"
+AH147	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D13"), "Sheet or cell not found")
+AI147	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F13"), "Sheet or cell not found")
+AN147	"Temp CP:"
+AP147	"0"	FORMULA: IFERROR(INDIRECT(AP142 & "!y13"), "Sheet or cell not found")
+AR147	"Int:"
+AT147	"1"	FORMULA: IFERROR(INDIRECT(AP142 & "!D13"), "Sheet or cell not found")
+AU147	"5"	FORMULA: IFERROR(INDIRECT(AP142 & "!F13"), "Sheet or cell not found")
+AZ147	"570"	FORMULA: 
+C148	"Speed:"
+E148	"30"	FORMULA: IFERROR(INDIRECT(E142 & "!n12"), "Sheet or cell not found")
+G148	"Wis:"
+I148	"1"	FORMULA: IFERROR(INDIRECT(E142 & "!D14"), "Sheet or cell not found")
+J148	"5"	FORMULA: IFERROR(INDIRECT(E142 & "!F14"), "Sheet or cell not found")
+O148	"Speed:"
+Q148	"30"	FORMULA: IFERROR(INDIRECT(Q142 & "!n12"), "Sheet or cell not found")
+S148	"Wis:"
+U148	"1"	FORMULA: IFERROR(INDIRECT(Q142 & "!D14"), "Sheet or cell not found")
+V148	"5"	FORMULA: IFERROR(INDIRECT(Q142 & "!F14"), "Sheet or cell not found")
+AB148	"Speed:"
+AD148	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!n12"), "Sheet or cell not found")
+AF148	"Wis:"
+AH148	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D14"), "Sheet or cell not found")
+AI148	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F14"), "Sheet or cell not found")
+AN148	"Speed:"
+AP148	"30"	FORMULA: IFERROR(INDIRECT(AP142 & "!n12"), "Sheet or cell not found")
+AR148	"Wis:"
+AT148	"1"	FORMULA: IFERROR(INDIRECT(AP142 & "!D14"), "Sheet or cell not found")
+AU148	"5"	FORMULA: IFERROR(INDIRECT(AP142 & "!F14"), "Sheet or cell not found")
+AZ148	"575"	FORMULA: 
+C149	"DR"
+E149	"2"	FORMULA: IFERROR(INDIRECT(E142 & "!n13"), "Sheet or cell not found")
+G149	"Cha:"
+I149	"0"	FORMULA: IFERROR(INDIRECT(E142 & "!D15"), "Sheet or cell not found")
+J149	"7"	FORMULA: IFERROR(INDIRECT(E142 & "!F15"), "Sheet or cell not found")
+O149	"DR"
+Q149	"2"	FORMULA: IFERROR(INDIRECT(Q142 & "!n13"), "Sheet or cell not found")
+S149	"Cha:"
+U149	"0"	FORMULA: IFERROR(INDIRECT(Q142 & "!D15"), "Sheet or cell not found")
+V149	"7"	FORMULA: IFERROR(INDIRECT(Q142 & "!F15"), "Sheet or cell not found")
+AB149	"DR"
+AD149	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!n13"), "Sheet or cell not found")
+AF149	"Cha:"
+AH149	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!D15"), "Sheet or cell not found")
+AI149	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!F15"), "Sheet or cell not found")
+AN149	"DR"
+AP149	"2"	FORMULA: IFERROR(INDIRECT(AP142 & "!n13"), "Sheet or cell not found")
+AR149	"Cha:"
+AT149	"0"	FORMULA: IFERROR(INDIRECT(AP142 & "!D15"), "Sheet or cell not found")
+AU149	"7"	FORMULA: IFERROR(INDIRECT(AP142 & "!F15"), "Sheet or cell not found")
+AZ149	"580"	FORMULA: 
+C150	"Skills"
+E150	"Athletics"
+G150	"TD"
+H150	"12"	FORMULA: IFERROR(INDIRECT(E142 & "!AD9"), "Sheet or cell not found")
+I150	"Damage"
+O150	"Skills"
+Q150	"Athletics"
+S150	"TD"
+T150	"12"	FORMULA: IFERROR(INDIRECT(Q142 & "!AD9"), "Sheet or cell not found")
+U150	"Damage"
+AB150	"Skills"
+AD150	"Athletics"
+AF150	"TD"
+AG150	"Sheet or cell not found"	FORMULA: IFERROR(INDIRECT(AD142 & "!AD9"), "Sheet or cell not found")
+AH150	"Damage"
+AN150	"Skills"
+AP150	"Athletics"
+AR150	"TD"
+AS150	"12"	FORMULA: IFERROR(INDIRECT(AP142 & "!AD9"), "Sheet or cell not found")
+AT150	"Damage"
+AZ150	"585"	FORMULA: 
+E151	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(E142 & "!F19:F24"), MATCH(E150, INDIRECT(E142 & "!C19:C24"), 0)), "No match found")
+G151	"Automate"
+I151	"0"
+Q151	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(Q142 & "!F19:F24"), MATCH(Q150, INDIRECT(Q142 & "!C19:C24"), 0)), "No match found")
+S151	"Automate"
+U151	"0"
+AD151	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AD142 & "!F19:F24"), MATCH(AD150, INDIRECT(AD142 & "!C19:C24"), 0)), "No match found")
+AF151	"Automate"
+AH151	"0"
+AP151	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AP142 & "!F19:F24"), MATCH(AP150, INDIRECT(AP142 & "!C19:C24"), 0)), "No match found")
+AR151	"Automate"
+AT151	"0"
+AZ151	"590"	FORMULA: 
+C152	"Conditions"
+E152	null	FORMULA: INDIRECT("'" & E142 & "'!AJ27")
+O152	"Conditions"
+Q152	null	FORMULA: INDIRECT("'" & Q142 & "'!AJ27")
+AB152	"Conditions"
+AD152	"#REF!"	FORMULA: INDIRECT("'" & AD142 & "'!AJ27")
+AN152	"Conditions"
+AP152	null	FORMULA: INDIRECT("'" & AP142 & "'!AJ27")
+AZ152	"595"	FORMULA: 
+AZ153	"600"	FORMULA: 
+C154	"Trait"
+E154	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C154, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+N154	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & E142 & ""'!K18:K42""), INDIRECT(""'"" & E142 & ""'!K18:K42"") <> """")}"),"Trait")
+O154	"Trait"
+Q154	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O154, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+Z154	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & Q142 & ""'!K18:K42""), INDIRECT(""'"" & Q142 & ""'!K18:K42"") <> """")}"),"Trait")
+AB154	"Trait"
+AD154	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB154, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AM154	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AD142 & ""'!K18:K42""), INDIRECT(""'"" & AD142 & ""'!K18:K42"") <> """")}"),"Trait")
+AN154	"Trait"
+AP154	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN154, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AY154	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AP142 & ""'!K18:K42""), INDIRECT(""'"" & AP142 & ""'!K18:K42"") <> """")}"),"Trait")
+AZ154	"605"	FORMULA: 
+C155	"Trait"
+E155	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C155, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+N155	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+O155	"Trait"
+Q155	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O155, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+Z155	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AB155	"Trait"
+AD155	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB155, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AM155	"#REF!"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"#REF!")
+AN155	"Trait"
+AP155	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN155, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AY155	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AZ155	"610"	FORMULA: 
+C156	"Trait"
+E156	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C156, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O156	"Trait"
+Q156	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O156, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB156	"Trait"
+AD156	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB156, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN156	"Trait"
+AP156	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN156, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ156	"615"	FORMULA: 
+C157	"Rampage                                "
+E157	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C157, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O157	"Rampage                                "
+Q157	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O157, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB157	"Rampage                                "
+AD157	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB157, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN157	"Rampage                                "
+AP157	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN157, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ157	"620"	FORMULA: 
+C158	"Savage Strike"
+E158	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C158, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O158	"Savage Strike"
+Q158	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O158, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB158	"Savage Strike"
+AD158	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB158, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN158	"Savage Strike"
+AP158	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN158, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ158	"625"	FORMULA: 
+C159	"Bloodfury"
+E159	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C159, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O159	"Bloodfury"
+Q159	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O159, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB159	"Bloodfury"
+AD159	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB159, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN159	"Bloodfury"
+AP159	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN159, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ159	"630"	FORMULA: 
+C160	"Bloodfury"
+E160	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C160, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O160	"Bloodfury"
+Q160	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O160, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB160	"Bloodfury"
+AD160	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB160, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN160	"Bloodfury"
+AP160	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN160, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ160	"635"	FORMULA: 
+C161	"Bloodfury"
+E161	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C161, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O161	"Bloodfury"
+Q161	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O161, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB161	"Bloodfury"
+AD161	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB161, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN161	"Bloodfury"
+AP161	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN161, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ161	"640"	FORMULA: 
+C162	"Savage Strike"
+E162	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C162, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O162	"Savage Strike"
+Q162	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O162, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB162	"Savage Strike"
+AD162	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB162, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN162	"Savage Strike"
+AP162	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN162, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ162	"645"	FORMULA: 
+C163	"Bloodfury"
+E163	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C163, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O163	"Bloodfury"
+Q163	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O163, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB163	"Bloodfury"
+AD163	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB163, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN163	"Bloodfury"
+AP163	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN163, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ163	"650"	FORMULA: 
+C164	"Bloodfury"
+E164	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C164, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O164	"Bloodfury"
+Q164	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O164, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB164	"Bloodfury"
+AD164	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB164, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN164	"Bloodfury"
+AP164	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN164, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ164	"655"	FORMULA: 
+C165	"Bloodfury"
+E165	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C165, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O165	"Bloodfury"
+Q165	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O165, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB165	"Bloodfury"
+AD165	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB165, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN165	"Bloodfury"
+AP165	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN165, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ165	"660"	FORMULA: 
+C166	"Bloodfury"
+E166	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C166, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O166	"Bloodfury"
+Q166	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O166, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB166	"Bloodfury"
+AD166	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB166, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN166	"Bloodfury"
+AP166	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN166, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ166	"665"	FORMULA: 
+C167	"Bloodfury"
+E167	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C167, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O167	"Bloodfury"
+Q167	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O167, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB167	"Bloodfury"
+AD167	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB167, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN167	"Bloodfury"
+AP167	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN167, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ167	"670"	FORMULA: 
+C168	"Bloodfury"
+E168	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E142 & "'!T18:T42"), MATCH(C168, INDIRECT("'" & E142 & "'!K18:K42"), 0)), "")
+O168	"Bloodfury"
+Q168	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q142 & "'!T18:T42"), MATCH(O168, INDIRECT("'" & Q142 & "'!K18:K42"), 0)), "")
+AB168	"Bloodfury"
+AD168	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD142 & "'!T18:T42"), MATCH(AB168, INDIRECT("'" & AD142 & "'!K18:K42"), 0)), "")
+AN168	"Bloodfury"
+AP168	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP142 & "'!T18:T42"), MATCH(AN168, INDIRECT("'" & AP142 & "'!K18:K42"), 0)), "")
+AZ168	"675"	FORMULA: 
+C169	"Jutsu"
+E169	"Backlash"
+K169	"Reaction Only"
+M169	"0"
+O169	"Jutsu"
+Q169	"Backlash"
+W169	"Reaction Only"
+Y169	"0"
+AB169	"Jutsu"
+AD169	"Backlash"
+AJ169	"Reaction Only"
+AL169	"0"
+AN169	"Jutsu"
+AP169	"Backlash"
+AV169	"Reaction Only"
+AX169	"0"
+AZ169	"680"	FORMULA: 
+C170	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(E169,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(E169,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(E169,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+O170	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(Q169,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(Q169,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(Q169,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AB170	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AD169,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AD169,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AD169,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AN170	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AP169,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AP169,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AP169,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AZ170	"685"	FORMULA: 
+AZ171	"690"	FORMULA: 
+AZ172	"695"	FORMULA: 
+AZ173	"700"	FORMULA: 
+AZ174	"705"	FORMULA: 
+AZ175	"710"	FORMULA: 
+AZ176	"715"	FORMULA: 
+AZ177	"720"	FORMULA: 
+AZ178	"725"	FORMULA: 
+AZ179	"730"	FORMULA: 
+AZ180	"735"	FORMULA: 
+AZ181	"740"	FORMULA: 
+AZ182	"745"	FORMULA: 
+C183	"Adversary 13"
+E183	"Adversary"
+K183	"HP"
+L183	"CP"
+M183	"TD"
+O183	"Adversary 14"
+Q183	"Adversary"
+W183	"HP"
+X183	"CP"
+Y183	"TD"
+AB183	"Adversary 15"
+AD183	"Adversary"
+AJ183	"HP"
+AK183	"CP"
+AL183	"TD"
+AN183	"Adversary 16"
+AP183	"Adversary"
+AV183	"HP"
+AW183	"CP"
+AX183	"TD"
+AZ183	"750"	FORMULA: 
+C184	"Health:"
+E184	"334"	FORMULA: IFERROR(INDIRECT(E183 & "!S9"), "Sheet or cell not found")
+G184	"Stats"
+I184	"Mod"
+J184	"Save"
+K184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E184,{""charttype"",""column"";""ymax"",INDIRECT(E183 & ""!U8"");""ymin"",0;""color"",IF((E184>(ROUND(INDIRECT(E183 & ""!U8"")*0.6))),""green"",IF((E184<(ROUND(INDIRECT(E183 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+L184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(E187,{""charttype"",""column"";""ymax"",INDIRECT(E183 & ""!AA8"");""ymin"",0;""color"",IF((E187>(ROUND(INDIRECT(E183 & ""!AA8"")*0.6))),""blue"",IF((E187<(ROUND(INDIRECT(E183 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+M184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(H191,{""charttype"",""column"";""ymax"",INDIRECT(E183 & ""!AF8"");""ymin"",0;""color"",IF((H191>(ROUND(INDIRECT(E183 & ""!AF8"")*0.6))),""purple"",IF((H191<(ROUND(INDIRECT(E183 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+O184	"Health:"
+Q184	"334"	FORMULA: IFERROR(INDIRECT(Q183 & "!S9"), "Sheet or cell not found")
+S184	"Stats"
+U184	"Mod"
+V184	"Save"
+W184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q184,{""charttype"",""column"";""ymax"",INDIRECT(Q183 & ""!U8"");""ymin"",0;""color"",IF((Q184>(ROUND(INDIRECT(Q183 & ""!U8"")*0.6))),""green"",IF((Q184<(ROUND(INDIRECT(Q183 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+X184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(Q187,{""charttype"",""column"";""ymax"",INDIRECT(Q183 & ""!AA8"");""ymin"",0;""color"",IF((Q187>(ROUND(INDIRECT(Q183 & ""!AA8"")*0.6))),""blue"",IF((Q187<(ROUND(INDIRECT(Q183 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+Y184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(T191,{""charttype"",""column"";""ymax"",INDIRECT(Q183 & ""!AF8"");""ymin"",0;""color"",IF((T191>(ROUND(INDIRECT(Q183 & ""!AF8"")*0.6))),""purple"",IF((T191<(ROUND(INDIRECT(Q183 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AB184	"Health:"
+AD184	"334"	FORMULA: IFERROR(INDIRECT(AD183 & "!S9"), "Sheet or cell not found")
+AF184	"Stats"
+AH184	"Mod"
+AI184	"Save"
+AJ184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD184,{""charttype"",""column"";""ymax"",INDIRECT(AD183 & ""!U8"");""ymin"",0;""color"",IF((AD184>(ROUND(INDIRECT(AD183 & ""!U8"")*0.6))),""green"",IF((AD184<(ROUND(INDIRECT(AD183 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AK184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AD187,{""charttype"",""column"";""ymax"",INDIRECT(AD183 & ""!AA8"");""ymin"",0;""color"",IF((AD187>(ROUND(INDIRECT(AD183 & ""!AA8"")*0.6))),""blue"",IF((AD187<(ROUND(INDIRECT(AD183 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AL184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AG191,{""charttype"",""column"";""ymax"",INDIRECT(AD183 & ""!AF8"");""ymin"",0;""color"",IF((AG191>(ROUND(INDIRECT(AD183 & ""!AF8"")*0.6))),""purple"",IF((AG191<(ROUND(INDIRECT(AD183 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AN184	"Health:"
+AP184	"334"	FORMULA: IFERROR(INDIRECT(AP183 & "!S9"), "Sheet or cell not found")
+AR184	"Stats"
+AT184	"Mod"
+AU184	"Save"
+AV184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP184,{""charttype"",""column"";""ymax"",INDIRECT(AP183 & ""!U8"");""ymin"",0;""color"",IF((AP184>(ROUND(INDIRECT(AP183 & ""!U8"")*0.6))),""green"",IF((AP184<(ROUND(INDIRECT(AP183 & ""!U8"")*0.2))),""red"",""yellow""))})"),"")
+AW184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AP187,{""charttype"",""column"";""ymax"",INDIRECT(AP183 & ""!AA8"");""ymin"",0;""color"",IF((AP187>(ROUND(INDIRECT(AP183 & ""!AA8"")*0.6))),""blue"",IF((AP187<(ROUND(INDIRECT(AP183 & ""!AA8"")*0.2))),""red"",""yellow""))})"),"")
+AX184	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AS191,{""charttype"",""column"";""ymax"",INDIRECT(AP183 & ""!AF8"");""ymin"",0;""color"",IF((AS191>(ROUND(INDIRECT(AP183 & ""!AF8"")*0.6))),""purple"",IF((AS191<(ROUND(INDIRECT(AP183 & ""!AF8"")*0.2))),""red"",""yellow""))})"),"")
+AZ184	"755"	FORMULA: 
+BF184	null	FORMULA: INDIRECT(E183 & "!BV139:BV282")
+BG184	null	FORMULA: INDIRECT(Q183 & "!BV139:BV282")
+BH184	null	FORMULA: INDIRECT(AD183 & "!BV139:BV282")
+BI184	null	FORMULA: INDIRECT(AP183 & "!BV139:BV282")
+C185	"Temp HP:"
+E185	"0"	FORMULA: IFERROR(INDIRECT(E183 & "!S13"), "Sheet or cell not found")
+G185	"Str:"
+I185	"6"	FORMULA: IFERROR(INDIRECT(E183 & "!D10"), "Sheet or cell not found")
+J185	"10"	FORMULA: IFERROR(INDIRECT(E183 & "!F10"), "Sheet or cell not found")
+N185	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+O185	"Temp HP:"
+Q185	"0"	FORMULA: IFERROR(INDIRECT(Q183 & "!S13"), "Sheet or cell not found")
+S185	"Str:"
+U185	"6"	FORMULA: IFERROR(INDIRECT(Q183 & "!D10"), "Sheet or cell not found")
+V185	"10"	FORMULA: IFERROR(INDIRECT(Q183 & "!F10"), "Sheet or cell not found")
+AB185	"Temp HP:"
+AD185	"0"	FORMULA: IFERROR(INDIRECT(AD183 & "!S13"), "Sheet or cell not found")
+AF185	"Str:"
+AH185	"6"	FORMULA: IFERROR(INDIRECT(AD183 & "!D10"), "Sheet or cell not found")
+AI185	"10"	FORMULA: IFERROR(INDIRECT(AD183 & "!F10"), "Sheet or cell not found")
+AM185	null	FORMULA: INDIRECT($E$3 & "!C19:C24")
+AN185	"Temp HP:"
+AP185	"0"	FORMULA: IFERROR(INDIRECT(AP183 & "!S13"), "Sheet or cell not found")
+AR185	"Str:"
+AT185	"6"	FORMULA: IFERROR(INDIRECT(AP183 & "!D10"), "Sheet or cell not found")
+AU185	"10"	FORMULA: IFERROR(INDIRECT(AP183 & "!F10"), "Sheet or cell not found")
+AZ185	"760"	FORMULA: 
+C186	"AC:"
+E186	"25"	FORMULA: IFERROR(INDIRECT(E183 & "!N8"), "Sheet or cell not found")
+G186	"Dex:"
+I186	"4"	FORMULA: IFERROR(INDIRECT(E183 & "!D11"), "Sheet or cell not found")
+J186	"11"	FORMULA: IFERROR(INDIRECT(E183 & "!F11"), "Sheet or cell not found")
+O186	"AC:"
+Q186	"25"	FORMULA: IFERROR(INDIRECT(Q183 & "!N8"), "Sheet or cell not found")
+S186	"Dex:"
+U186	"4"	FORMULA: IFERROR(INDIRECT(Q183 & "!D11"), "Sheet or cell not found")
+V186	"11"	FORMULA: IFERROR(INDIRECT(Q183 & "!F11"), "Sheet or cell not found")
+AB186	"AC:"
+AD186	"25"	FORMULA: IFERROR(INDIRECT(AD183 & "!N8"), "Sheet or cell not found")
+AF186	"Dex:"
+AH186	"4"	FORMULA: IFERROR(INDIRECT(AD183 & "!D11"), "Sheet or cell not found")
+AI186	"11"	FORMULA: IFERROR(INDIRECT(AD183 & "!F11"), "Sheet or cell not found")
+AN186	"AC:"
+AP186	"25"	FORMULA: IFERROR(INDIRECT(AP183 & "!N8"), "Sheet or cell not found")
+AR186	"Dex:"
+AT186	"4"	FORMULA: IFERROR(INDIRECT(AP183 & "!D11"), "Sheet or cell not found")
+AU186	"11"	FORMULA: IFERROR(INDIRECT(AP183 & "!F11"), "Sheet or cell not found")
+AZ186	"765"	FORMULA: 
+C187	"Chakra:"
+E187	"334"	FORMULA: IFERROR(INDIRECT(E183 & "!y9"), "Sheet or cell not found")
+G187	"Con:"
+I187	"2"	FORMULA: IFERROR(INDIRECT(E183 & "!D12"), "Sheet or cell not found")
+J187	"6"	FORMULA: IFERROR(INDIRECT(E183 & "!F12"), "Sheet or cell not found")
+O187	"Chakra:"
+Q187	"334"	FORMULA: IFERROR(INDIRECT(Q183 & "!y9"), "Sheet or cell not found")
+S187	"Con:"
+U187	"2"	FORMULA: IFERROR(INDIRECT(Q183 & "!D12"), "Sheet or cell not found")
+V187	"6"	FORMULA: IFERROR(INDIRECT(Q183 & "!F12"), "Sheet or cell not found")
+AB187	"Chakra:"
+AD187	"334"	FORMULA: IFERROR(INDIRECT(AD183 & "!y9"), "Sheet or cell not found")
+AF187	"Con:"
+AH187	"2"	FORMULA: IFERROR(INDIRECT(AD183 & "!D12"), "Sheet or cell not found")
+AI187	"6"	FORMULA: IFERROR(INDIRECT(AD183 & "!F12"), "Sheet or cell not found")
+AN187	"Chakra:"
+AP187	"334"	FORMULA: IFERROR(INDIRECT(AP183 & "!y9"), "Sheet or cell not found")
+AR187	"Con:"
+AT187	"2"	FORMULA: IFERROR(INDIRECT(AP183 & "!D12"), "Sheet or cell not found")
+AU187	"6"	FORMULA: IFERROR(INDIRECT(AP183 & "!F12"), "Sheet or cell not found")
+AZ187	"770"	FORMULA: 
+C188	"Temp CP:"
+E188	"0"	FORMULA: IFERROR(INDIRECT(E183 & "!y13"), "Sheet or cell not found")
+G188	"Int:"
+I188	"1"	FORMULA: IFERROR(INDIRECT(E183 & "!D13"), "Sheet or cell not found")
+J188	"5"	FORMULA: IFERROR(INDIRECT(E183 & "!F13"), "Sheet or cell not found")
+O188	"Temp CP:"
+Q188	"0"	FORMULA: IFERROR(INDIRECT(Q183 & "!y13"), "Sheet or cell not found")
+S188	"Int:"
+U188	"1"	FORMULA: IFERROR(INDIRECT(Q183 & "!D13"), "Sheet or cell not found")
+V188	"5"	FORMULA: IFERROR(INDIRECT(Q183 & "!F13"), "Sheet or cell not found")
+AB188	"Temp CP:"
+AD188	"0"	FORMULA: IFERROR(INDIRECT(AD183 & "!y13"), "Sheet or cell not found")
+AF188	"Int:"
+AH188	"1"	FORMULA: IFERROR(INDIRECT(AD183 & "!D13"), "Sheet or cell not found")
+AI188	"5"	FORMULA: IFERROR(INDIRECT(AD183 & "!F13"), "Sheet or cell not found")
+AN188	"Temp CP:"
+AP188	"0"	FORMULA: IFERROR(INDIRECT(AP183 & "!y13"), "Sheet or cell not found")
+AR188	"Int:"
+AT188	"1"	FORMULA: IFERROR(INDIRECT(AP183 & "!D13"), "Sheet or cell not found")
+AU188	"5"	FORMULA: IFERROR(INDIRECT(AP183 & "!F13"), "Sheet or cell not found")
+AZ188	"775"	FORMULA: 
+C189	"Speed:"
+E189	"30"	FORMULA: IFERROR(INDIRECT(E183 & "!n12"), "Sheet or cell not found")
+G189	"Wis:"
+I189	"1"	FORMULA: IFERROR(INDIRECT(E183 & "!D14"), "Sheet or cell not found")
+J189	"5"	FORMULA: IFERROR(INDIRECT(E183 & "!F14"), "Sheet or cell not found")
+O189	"Speed:"
+Q189	"30"	FORMULA: IFERROR(INDIRECT(Q183 & "!n12"), "Sheet or cell not found")
+S189	"Wis:"
+U189	"1"	FORMULA: IFERROR(INDIRECT(Q183 & "!D14"), "Sheet or cell not found")
+V189	"5"	FORMULA: IFERROR(INDIRECT(Q183 & "!F14"), "Sheet or cell not found")
+AB189	"Speed:"
+AD189	"30"	FORMULA: IFERROR(INDIRECT(AD183 & "!n12"), "Sheet or cell not found")
+AF189	"Wis:"
+AH189	"1"	FORMULA: IFERROR(INDIRECT(AD183 & "!D14"), "Sheet or cell not found")
+AI189	"5"	FORMULA: IFERROR(INDIRECT(AD183 & "!F14"), "Sheet or cell not found")
+AN189	"Speed:"
+AP189	"30"	FORMULA: IFERROR(INDIRECT(AP183 & "!n12"), "Sheet or cell not found")
+AR189	"Wis:"
+AT189	"1"	FORMULA: IFERROR(INDIRECT(AP183 & "!D14"), "Sheet or cell not found")
+AU189	"5"	FORMULA: IFERROR(INDIRECT(AP183 & "!F14"), "Sheet or cell not found")
+AZ189	"780"	FORMULA: 
+C190	"DR"
+E190	"2"	FORMULA: IFERROR(INDIRECT(E183 & "!n13"), "Sheet or cell not found")
+G190	"Cha:"
+I190	"0"	FORMULA: IFERROR(INDIRECT(E183 & "!D15"), "Sheet or cell not found")
+J190	"7"	FORMULA: IFERROR(INDIRECT(E183 & "!F15"), "Sheet or cell not found")
+O190	"DR"
+Q190	"2"	FORMULA: IFERROR(INDIRECT(Q183 & "!n13"), "Sheet or cell not found")
+S190	"Cha:"
+U190	"0"	FORMULA: IFERROR(INDIRECT(Q183 & "!D15"), "Sheet or cell not found")
+V190	"7"	FORMULA: IFERROR(INDIRECT(Q183 & "!F15"), "Sheet or cell not found")
+AB190	"DR"
+AD190	"2"	FORMULA: IFERROR(INDIRECT(AD183 & "!n13"), "Sheet or cell not found")
+AF190	"Cha:"
+AH190	"0"	FORMULA: IFERROR(INDIRECT(AD183 & "!D15"), "Sheet or cell not found")
+AI190	"7"	FORMULA: IFERROR(INDIRECT(AD183 & "!F15"), "Sheet or cell not found")
+AN190	"DR"
+AP190	"2"	FORMULA: IFERROR(INDIRECT(AP183 & "!n13"), "Sheet or cell not found")
+AR190	"Cha:"
+AT190	"0"	FORMULA: IFERROR(INDIRECT(AP183 & "!D15"), "Sheet or cell not found")
+AU190	"7"	FORMULA: IFERROR(INDIRECT(AP183 & "!F15"), "Sheet or cell not found")
+AZ190	"785"	FORMULA: 
+C191	"Skills"
+E191	"Athletics"
+G191	"TD"
+H191	"12"	FORMULA: IFERROR(INDIRECT(E183 & "!AD9"), "Sheet or cell not found")
+I191	"Damage"
+O191	"Skills"
+Q191	"Athletics"
+S191	"TD"
+T191	"12"	FORMULA: IFERROR(INDIRECT(Q183 & "!AD9"), "Sheet or cell not found")
+U191	"Damage"
+AB191	"Skills"
+AD191	"Athletics"
+AF191	"TD"
+AG191	"12"	FORMULA: IFERROR(INDIRECT(AD183 & "!AD9"), "Sheet or cell not found")
+AH191	"Damage"
+AN191	"Skills"
+AP191	"Athletics"
+AR191	"TD"
+AS191	"12"	FORMULA: IFERROR(INDIRECT(AP183 & "!AD9"), "Sheet or cell not found")
+AT191	"Damage"
+AZ191	"790"	FORMULA: 
+E192	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(E183 & "!F19:F24"), MATCH(E191, INDIRECT(E183 & "!C19:C24"), 0)), "No match found")
+G192	"Automate"
+I192	"0"
+Q192	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(Q183 & "!F19:F24"), MATCH(Q191, INDIRECT(Q183 & "!C19:C24"), 0)), "No match found")
+S192	"Automate"
+U192	"0"
+AD192	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AD183 & "!F19:F24"), MATCH(AD191, INDIRECT(AD183 & "!C19:C24"), 0)), "No match found")
+AF192	"Automate"
+AH192	"0"
+AP192	"No match found"	FORMULA: IFERROR(INDEX(INDIRECT(AP183 & "!F19:F24"), MATCH(AP191, INDIRECT(AP183 & "!C19:C24"), 0)), "No match found")
+AR192	"Automate"
+AT192	"0"
+AZ192	"795"	FORMULA: 
+C193	"Conditions"
+E193	null	FORMULA: INDIRECT("'" & E183 & "'!AJ27")
+O193	"Conditions"
+Q193	null	FORMULA: INDIRECT("'" & Q183 & "'!AJ27")
+AB193	"Conditions"
+AD193	null	FORMULA: INDIRECT("'" & AD183 & "'!AJ27")
+AN193	"Conditions"
+AP193	null	FORMULA: INDIRECT("'" & AP183 & "'!AJ27")
+AZ193	"800"	FORMULA: 
+AZ194	"805"	FORMULA: 
+C195	"Trait"
+E195	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C195, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+N195	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & E183 & ""'!K18:K42""), INDIRECT(""'"" & E183 & ""'!K18:K42"") <> """")}"),"Trait")
+O195	"Trait"
+Q195	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O195, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+Z195	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & Q183 & ""'!K18:K42""), INDIRECT(""'"" & Q183 & ""'!K18:K42"") <> """")}"),"Trait")
+AB195	"Trait"
+AD195	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB195, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AM195	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AD183 & ""'!K18:K42""), INDIRECT(""'"" & AD183 & ""'!K18:K42"") <> """")}"),"Trait")
+AN195	"Trait"
+AP195	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN195, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AY195	"Trait"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("{""Trait"";FILTER(INDIRECT(""'"" & AP183 & ""'!K18:K42""), INDIRECT(""'"" & AP183 & ""'!K18:K42"") <> """")}"),"Trait")
+AZ195	"810"	FORMULA: 
+C196	"Trait"
+E196	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C196, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+N196	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+O196	"Trait"
+Q196	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O196, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+Z196	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AB196	"Trait"
+AD196	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB196, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AM196	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AN196	"Trait"
+AP196	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN196, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AY196	"Zenith"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Zenith")
+AZ196	"815"	FORMULA: 
+C197	"Trait"
+E197	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C197, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O197	"Trait"
+Q197	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O197, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB197	"Trait"
+AD197	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB197, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN197	"Trait"
+AP197	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN197, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ197	"820"	FORMULA: 
+C198	"Rampage                                "
+E198	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C198, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O198	"Rampage                                "
+Q198	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O198, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB198	"Rampage                                "
+AD198	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB198, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN198	"Rampage                                "
+AP198	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN198, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ198	"825"	FORMULA: 
+C199	"Savage Strike"
+E199	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C199, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O199	"Savage Strike"
+Q199	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O199, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB199	"Savage Strike"
+AD199	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB199, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN199	"Savage Strike"
+AP199	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN199, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ199	"830"	FORMULA: 
+C200	"Bloodfury"
+E200	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C200, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O200	"Bloodfury"
+Q200	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O200, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB200	"Bloodfury"
+AD200	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB200, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN200	"Bloodfury"
+AP200	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN200, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ200	"835"	FORMULA: 
+C201	"Bloodfury"
+E201	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C201, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O201	"Bloodfury"
+Q201	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O201, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB201	"Bloodfury"
+AD201	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB201, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN201	"Bloodfury"
+AP201	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN201, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ201	"840"	FORMULA: 
+C202	"Bloodfury"
+E202	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C202, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O202	"Bloodfury"
+Q202	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O202, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB202	"Bloodfury"
+AD202	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB202, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN202	"Bloodfury"
+AP202	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN202, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ202	"845"	FORMULA: 
+C203	"Savage Strike"
+E203	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C203, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O203	"Savage Strike"
+Q203	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O203, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB203	"Savage Strike"
+AD203	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB203, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN203	"Savage Strike"
+AP203	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN203, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ203	"850"	FORMULA: 
+C204	"Bloodfury"
+E204	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C204, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O204	"Bloodfury"
+Q204	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O204, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB204	"Bloodfury"
+AD204	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB204, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN204	"Bloodfury"
+AP204	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN204, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ204	"855"	FORMULA: 
+C205	"Bloodfury"
+E205	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C205, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O205	"Bloodfury"
+Q205	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O205, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB205	"Bloodfury"
+AD205	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB205, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN205	"Bloodfury"
+AP205	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN205, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ205	"860"	FORMULA: 
+C206	"Bloodfury"
+E206	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C206, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O206	"Bloodfury"
+Q206	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O206, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB206	"Bloodfury"
+AD206	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB206, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN206	"Bloodfury"
+AP206	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN206, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ206	"865"	FORMULA: 
+C207	"Bloodfury"
+E207	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C207, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O207	"Bloodfury"
+Q207	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O207, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB207	"Bloodfury"
+AD207	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB207, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN207	"Bloodfury"
+AP207	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN207, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ207	"870"	FORMULA: 
+C208	"Bloodfury"
+E208	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C208, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O208	"Bloodfury"
+Q208	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O208, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB208	"Bloodfury"
+AD208	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB208, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN208	"Bloodfury"
+AP208	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN208, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ208	"875"	FORMULA: 
+C209	"Bloodfury"
+E209	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & E183 & "'!T18:T42"), MATCH(C209, INDIRECT("'" & E183 & "'!K18:K42"), 0)), "")
+O209	"Bloodfury"
+Q209	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & Q183 & "'!T18:T42"), MATCH(O209, INDIRECT("'" & Q183 & "'!K18:K42"), 0)), "")
+AB209	"Bloodfury"
+AD209	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AD183 & "'!T18:T42"), MATCH(AB209, INDIRECT("'" & AD183 & "'!K18:K42"), 0)), "")
+AN209	"Bloodfury"
+AP209	null	FORMULA: IFERROR(INDEX(INDIRECT("'" & AP183 & "'!T18:T42"), MATCH(AN209, INDIRECT("'" & AP183 & "'!K18:K42"), 0)), "")
+AZ209	"880"	FORMULA: 
+C210	"Jutsu"
+E210	"Backlash"
+K210	"Reaction Only"
+M210	"0"
+O210	"Jutsu"
+Q210	"Backlash"
+W210	"Reaction Only"
+Y210	"0"
+AB210	"Jutsu"
+AD210	"Backlash"
+AJ210	"Reaction Only"
+AL210	"0"
+AN210	"Jutsu"
+AP210	"Backlash"
+AV210	"Reaction Only"
+AX210	"0"
+AZ210	"885"	FORMULA: 
+C211	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(E210,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(E210,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(E210,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+O211	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(Q210,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(Q210,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(Q210,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AB211	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AD210,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AD210,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AD210,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AN211	"You create a vortex that spins counterclockwise just before an attack hits you.\nMake a Ninjutsu Ability Check vs the Rank DC of the triggering jutsu. The Rank DC equals 13 + the Jutsu’s Rank (D-Ran k: 1, C-Rank: 2, B-Rank: 3, A-Rank: 4, S-Rank: 5). If you roll Higher, the triggering jutsu’s effect is nullified and the caster of the jutsu takes the damage and effects of their own Jutsu. On a failure, you take the damage as they break"	FORMULA: IFNA(INDEX(JutsuMain!$A:$Z,MATCH(AP210,INDEX(JutsuMain!$A:$A,0,1),0),10)&if(INDEX(JutsuMain!$A:$Z,MATCH(AP210,INDEX(JutsuMain!$A:$A,0,1),0),11)<>"","
+"&INDEX(JutsuMain!$A:$Z,MATCH(AP210,INDEX(JutsuMain!$A:$A,0,1),0),11),""),"")
+AZ211	"890"	FORMULA: 
+AZ212	"895"	FORMULA: 
+AZ213	"900"	FORMULA: 
+AZ214	"905"	FORMULA: 
+AZ215	"910"	FORMULA: 
+AZ216	"915"	FORMULA: 
+AZ217	"920"	FORMULA: 
+AZ218	"925"	FORMULA: 
+AZ219	"930"	FORMULA: 
+AZ220	"935"	FORMULA: 
+AZ221	"940"	FORMULA: 
+AZ222	"945"	FORMULA: 
+AZ223	"950"	FORMULA: 
+AZ224	"955"	FORMULA: 
+AZ225	"960"	FORMULA: 
+B226	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F235, ""Character Info!S17"")"),40.0)
+C226	"40"	FORMULA: F228
+D226	"0"	FORMULA: F229
+E226	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!Y17"")"),28.0)
+F226	"28"	FORMULA: F231
+G226	"0"	FORMULA: F232
+H226	"1"	FORMULA: F228/B226
+R226	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V235, ""Character Info!S17"")"),40.0)
+S226	"40"	FORMULA: V228
+T226	"0"	FORMULA: V229
+U226	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!Y17"")"),28.0)
+V226	"28"	FORMULA: V231
+W226	"0"	FORMULA: V232
+X226	"1"	FORMULA: V228/R226
+AH226	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL235, ""Character Info!S17"")"),40.0)
+AI226	"40"	FORMULA: AL228
+AJ226	"0"	FORMULA: AL229
+AK226	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!Y17"")"),28.0)
+AL226	"28"	FORMULA: AL231
+AM226	"0"	FORMULA: AL232
+AN226	"1"	FORMULA: AL228/AH226
+AZ226	"965"	FORMULA: 
+C227	"Name:"
+F227	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!C6"")&""  ""&if(Importrange(F235, ""Combat Unification!AV14"")=""[]"","""",Importrange(F235, ""Combat Unification!AV14""))"),"[Name]  ✧")
+M227	"Hp Bar Graph"
+S227	"Name:"
+V227	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!C6"")&""  ""&if(Importrange(V235, ""Combat Unification!AV14"")=""[]"","""",Importrange(V235, ""Combat Unification!AV14""))"),"[Name]  ✧")
+AC227	"Hp Bar Graph"
+AI227	"Name:"
+AL227	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!C6"")&""  ""&if(Importrange(AL235, ""Combat Unification!AV14"")=""[]"","""",Importrange(AL235, ""Combat Unification!AV14""))"),"[Name]  ✧")
+AS227	"Hp Bar Graph"
+AZ227	"970"	FORMULA: 
+C228	"Health:"
+F228	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F235, ""Character Info!Q18"")"),40.0)
+I228	"Str:"
+K228	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B16"")"),10.0)
+L228	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(C226:D226,{""charttype"",""bar"";""max"",B226+D226;""min"",0;""color1"",IF((C226>(ROUND(B226*0.6))),""Green"",IF((C226<(ROUND(B226*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+S228	"Health:"
+V228	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V235, ""Character Info!Q18"")"),40.0)
+Y228	"Str:"
+AA228	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B16"")"),10.0)
+AB228	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(S226:T226,{""charttype"",""bar"";""max"",R226+T226;""min"",0;""color1"",IF((S226>(ROUND(R226*0.6))),""Green"",IF((S226<(ROUND(R226*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+AI228	"Health:"
+AL228	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL235, ""Character Info!Q18"")"),40.0)
+AO228	"Str:"
+AQ228	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B16"")"),10.0)
+AR228	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AI226:AJ226,{""charttype"",""bar"";""max"",AH226+AJ226;""min"",0;""color1"",IF((AI226>(ROUND(AH226*0.6))),""Green"",IF((AI226<(ROUND(AH226*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+AZ228	"975"	FORMULA: 
+C229	"Temp HP:"
+F229	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!Q22"")"),0.0)
+I229	"Dex:"
+K229	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B21"")"),10.0)
+S229	"Temp HP:"
+V229	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!Q22"")"),0.0)
+Y229	"Dex:"
+AA229	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B21"")"),10.0)
+AI229	"Temp HP:"
+AL229	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!Q22"")"),0.0)
+AO229	"Dex:"
+AQ229	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B21"")"),10.0)
+AZ229	"980"	FORMULA: 
+C230	"AC:"
+F230	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!Q13"")"),12.0)
+I230	"Con:"
+K230	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B26"")"),10.0)
+L230	"Cp Bar Graph"
+S230	"AC:"
+V230	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!Q13"")"),12.0)
+Y230	"Con:"
+AA230	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B26"")"),10.0)
+AB230	"Cp Bar Graph"
+AI230	"AC:"
+AL230	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!Q13"")"),12.0)
+AO230	"Con:"
+AQ230	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B26"")"),10.0)
+AR230	"Cp Bar Graph"
+AZ230	"985"	FORMULA: 
+C231	"Chakra:"
+F231	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!W18"")"),28.0)
+I231	"Int:"
+K231	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B31"")"),10.0)
+L231	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(F226:G226, {""charttype"",""bar""; ""max"", E226 + G226; ""min"", 0; ""color1"", IF((F226 > (ROUND(E226 * 0.6))), ""#00008B"", IF((F226 < (ROUND(E226 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+S231	"Chakra:"
+V231	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!W18"")"),28.0)
+Y231	"Int:"
+AA231	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B31"")"),10.0)
+AB231	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(V226:W226, {""charttype"",""bar""; ""max"", U226 + W226; ""min"", 0; ""color1"", IF((V226 > (ROUND(U226 * 0.6))), ""#00008B"", IF((V226 < (ROUND(U226 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+AI231	"Chakra:"
+AL231	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!W18"")"),28.0)
+AO231	"Int:"
+AQ231	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B31"")"),10.0)
+AR231	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AL226:AM226, {""charttype"",""bar""; ""max"", AK226 + AM226; ""min"", 0; ""color1"", IF((AL226 > (ROUND(AK226 * 0.6))), ""#00008B"", IF((AL226 < (ROUND(AK226 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+AZ231	"990"	FORMULA: 
+C232	"Temp CP:"
+F232	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!W22"")"),0.0)
+I232	"Wis:"
+K232	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B36"")"),10.0)
+S232	"Temp CP:"
+V232	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!W22"")"),0.0)
+Y232	"Wis:"
+AA232	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B36"")"),10.0)
+AI232	"Temp CP:"
+AL232	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!W22"")"),0.0)
+AO232	"Wis:"
+AQ232	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B36"")"),10.0)
+AZ232	"995"	FORMULA: 
+C233	"Speed:"
+F233	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!AC13"")"),30.0)
+I233	"Cha:"
+K233	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Character Info!B41"")"),10.0)
+L233	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""'Combat Unification'!AU17"")"),"")
+S233	"Speed:"
+V233	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!AC13"")"),30.0)
+Y233	"Cha:"
+AA233	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Character Info!B41"")"),10.0)
+AI233	"Speed:"
+AL233	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!AC13"")"),30.0)
+AO233	"Cha:"
+AQ233	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Character Info!B41"")"),10.0)
+AR233	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""'Combat Unification'!AU17"")"),"")
+AZ233	"1000"	FORMULA: 
+C234	"Natures:"
+G234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Extra Character Info!AE41"")"),"")
+H234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Extra Character Info!AC45"")"),"")
+I234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Extra Character Info!Y45"")"),"")
+J234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Extra Character Info!W41"")"),"")
+K234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F235, ""Extra Character Info!AA48"")"),"")
+S234	"Natures:"
+W234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Extra Character Info!AE41"")"),"")
+X234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Extra Character Info!AC45"")"),"")
+Y234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Extra Character Info!Y45"")"),"")
+Z234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Extra Character Info!W41"")"),"")
+AA234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V235, ""Extra Character Info!AA48"")"),"")
+AI234	"Natures:"
+AM234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Extra Character Info!AE41"")"),"")
+AN234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Extra Character Info!AC45"")"),"")
+AO234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Extra Character Info!Y45"")"),"")
+AP234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Extra Character Info!W41"")"),"")
+AQ234	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL235, ""Extra Character Info!AA48"")"),"")
+C235	"Link:"
+F235	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+I235	"Conditions"
+S235	"Link:"
+V235	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+Y235	"Conditions"
+AI235	"Link:"
+AL235	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+AO235	"Conditions"
+B237	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F246, ""Character Info!S17"")"),40.0)
+C237	"40"	FORMULA: F239
+D237	"0"	FORMULA: F240
+E237	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!Y17"")"),28.0)
+F237	"28"	FORMULA: F242
+G237	"0"	FORMULA: F243
+H237	"1"	FORMULA: F239/B237
+R237	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V246, ""Character Info!S17"")"),40.0)
+S237	"40"	FORMULA: V239
+T237	"0"	FORMULA: V240
+U237	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!Y17"")"),28.0)
+V237	"28"	FORMULA: V242
+W237	"0"	FORMULA: V243
+X237	"1"	FORMULA: V239/R237
+AH237	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL246, ""Character Info!S17"")"),40.0)
+AI237	"40"	FORMULA: AL239
+AJ237	"0"	FORMULA: AL240
+AK237	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!Y17"")"),28.0)
+AL237	"28"	FORMULA: AL242
+AM237	"0"	FORMULA: AL243
+AN237	"1"	FORMULA: AL239/AH237
+C238	"Name:"
+F238	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!C6"")&""  ""&if(Importrange(F246, ""Combat Unification!AV14"")=""[]"","""",Importrange(F246, ""Combat Unification!AV14""))"),"[Name]  ✧")
+M238	"Hp Bar Graph"
+S238	"Name:"
+V238	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!C6"")&""  ""&if(Importrange(V246, ""Combat Unification!AV14"")=""[]"","""",Importrange(V246, ""Combat Unification!AV14""))"),"[Name]  ✧")
+AC238	"Hp Bar Graph"
+AI238	"Name:"
+AL238	"[Name]  ✧"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!C6"")&""  ""&if(Importrange(AL246, ""Combat Unification!AV14"")=""[]"","""",Importrange(AL246, ""Combat Unification!AV14""))"),"[Name]  ✧")
+AS238	"Hp Bar Graph"
+C239	"Health:"
+F239	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F246, ""Character Info!Q18"")"),40.0)
+I239	"Str:"
+K239	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B16"")"),10.0)
+L239	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(C237:D237,{""charttype"",""bar"";""max"",B237+D237;""min"",0;""color1"",IF((C237>(ROUND(B237*0.6))),""Green"",IF((C237<(ROUND(B237*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+S239	"Health:"
+V239	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V246, ""Character Info!Q18"")"),40.0)
+Y239	"Str:"
+AA239	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B16"")"),10.0)
+AB239	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(S237:T237,{""charttype"",""bar"";""max"",R237+T237;""min"",0;""color1"",IF((S237>(ROUND(R237*0.6))),""Green"",IF((S237<(ROUND(R237*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+AI239	"Health:"
+AL239	"40"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL246, ""Character Info!Q18"")"),40.0)
+AO239	"Str:"
+AQ239	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B16"")"),10.0)
+AR239	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AI237:AJ237,{""charttype"",""bar"";""max"",AH237+AJ237;""min"",0;""color1"",IF((AI237>(ROUND(AH237*0.6))),""Green"",IF((AI237<(ROUND(AH237*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+C240	"Temp HP:"
+F240	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!Q22"")"),0.0)
+I240	"Dex:"
+K240	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B21"")"),10.0)
+S240	"Temp HP:"
+V240	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!Q22"")"),0.0)
+Y240	"Dex:"
+AA240	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B21"")"),10.0)
+AI240	"Temp HP:"
+AL240	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!Q22"")"),0.0)
+AO240	"Dex:"
+AQ240	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B21"")"),10.0)
+C241	"AC:"
+F241	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!Q13"")"),12.0)
+I241	"Con:"
+K241	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B26"")"),10.0)
+L241	"Cp Bar Graph"
+S241	"AC:"
+V241	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!Q13"")"),12.0)
+Y241	"Con:"
+AA241	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B26"")"),10.0)
+AB241	"Cp Bar Graph"
+AI241	"AC:"
+AL241	"12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!Q13"")"),12.0)
+AO241	"Con:"
+AQ241	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B26"")"),10.0)
+AR241	"Cp Bar Graph"
+C242	"Chakra:"
+F242	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!W18"")"),28.0)
+I242	"Int:"
+K242	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B31"")"),10.0)
+L242	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(F237:G237, {""charttype"",""bar""; ""max"", E237 + G237; ""min"", 0; ""color1"", IF((F237 > (ROUND(E237 * 0.6))), ""#00008B"", IF((F237 < (ROUND(E237 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+S242	"Chakra:"
+V242	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!W18"")"),28.0)
+Y242	"Int:"
+AA242	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B31"")"),10.0)
+AB242	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(V237:W237, {""charttype"",""bar""; ""max"", U237 + W237; ""min"", 0; ""color1"", IF((V237 > (ROUND(U237 * 0.6))), ""#00008B"", IF((V237 < (ROUND(U237 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+AI242	"Chakra:"
+AL242	"28"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!W18"")"),28.0)
+AO242	"Int:"
+AQ242	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B31"")"),10.0)
+AR242	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AL237:AM237, {""charttype"",""bar""; ""max"", AK237 + AM237; ""min"", 0; ""color1"", IF((AL237 > (ROUND(AK237 * 0.6))), ""#00008B"", IF((AL237 < (ROUND(AK237 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+C243	"Temp CP:"
+F243	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!W22"")"),0.0)
+I243	"Wis:"
+K243	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B36"")"),10.0)
+S243	"Temp CP:"
+V243	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!W22"")"),0.0)
+Y243	"Wis:"
+AA243	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B36"")"),10.0)
+AI243	"Temp CP:"
+AL243	"0"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!W22"")"),0.0)
+AO243	"Wis:"
+AQ243	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B36"")"),10.0)
+C244	"Speed:"
+F244	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!AC13"")"),30.0)
+I244	"Cha:"
+K244	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Character Info!B41"")"),10.0)
+L244	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""'Combat Unification'!AU17"")"),"")
+S244	"Speed:"
+V244	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!AC13"")"),30.0)
+Y244	"Cha:"
+AA244	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Character Info!B41"")"),10.0)
+AB244	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""'Combat Unification'!AU17"")"),"")
+AI244	"Speed:"
+AL244	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!AC13"")"),30.0)
+AO244	"Cha:"
+AQ244	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Character Info!B41"")"),10.0)
+AR244	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""'Combat Unification'!AU17"")"),"")
+C245	"Natures:"
+G245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Extra Character Info!AE41"")"),"")
+H245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Extra Character Info!AC45"")"),"")
+I245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Extra Character Info!Y45"")"),"")
+J245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Extra Character Info!W41"")"),"")
+K245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F246, ""Extra Character Info!AA48"")"),"")
+S245	"Natures:"
+W245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Extra Character Info!AE41"")"),"")
+X245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Extra Character Info!AC45"")"),"")
+Y245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Extra Character Info!Y45"")"),"")
+Z245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Extra Character Info!W41"")"),"")
+AA245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V246, ""Extra Character Info!AA48"")"),"")
+AI245	"Natures:"
+AM245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Extra Character Info!AE41"")"),"")
+AN245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Extra Character Info!AC45"")"),"")
+AO245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Extra Character Info!Y45"")"),"")
+AP245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Extra Character Info!W41"")"),"")
+AQ245	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL246, ""Extra Character Info!AA48"")"),"")
+C246	"Link:"
+F246	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+I246	"Conditions"
+S246	"Link:"
+V246	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+Y246	"Conditions"
+AI246	"Link:"
+AL246	"https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing"
+AO246	"Conditions"
+V250	"1.9 Sheet Compatible Player Tracker"
+B251	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!U17"")"),14.0)
+C251	"14"	FORMULA: F253
+D251	"1"	FORMULA: F254
+E251	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!Y17"")"),"")
+F251	"26"	FORMULA: F256
+G251	"2"	FORMULA: F257
+H251	"1"	FORMULA: F253/B251
+R251	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!U17"")"),14.0)
+S251	"14"	FORMULA: V253
+T251	"1"	FORMULA: V254
+U251	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!Y17"")"),"")
+V251	"26"	FORMULA: V256
+W251	"2"	FORMULA: V257
+X251	"1"	FORMULA: V253/R251
+AH251	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!U17"")"),14.0)
+AI251	"14"	FORMULA: AL253
+AJ251	"1"	FORMULA: AL254
+AK251	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!Y17"")"),"")
+AL251	"26"	FORMULA: AL256
+AM251	"2"	FORMULA: AL257
+AN251	"1"	FORMULA: AL253/AH251
+C252	"Name:"
+F252	"Booya"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C6"")"),"Booya")
+L252	"Hp Bar Graph"
+S252	"Name:"
+V252	"Booya"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C6"")"),"Booya")
+AB252	"Hp Bar Graph"
+AI252	"Name:"
+AL252	"Booya"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C6"")"),"Booya")
+AR252	"Hp Bar Graph"
+C253	"Health:"
+F253	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!R18"")"),14.0)
+I253	"Str:"
+K253	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C16"")"),10.0)
+L253	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(C251:D251,{""charttype"",""bar"";""max"",B251+D251;""min"",0;""color1"",IF((C251>(ROUND(B251*0.6))),""Green"",IF((C251<(ROUND(B251*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+S253	"Health:"
+V253	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!R18"")"),14.0)
+Y253	"Str:"
+AA253	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C16"")"),10.0)
+AB253	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(S251:T251,{""charttype"",""bar"";""max"",R251+T251;""min"",0;""color1"",IF((S251>(ROUND(R251*0.6))),""Green"",IF((S251<(ROUND(R251*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+AI253	"Health:"
+AL253	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!R18"")"),14.0)
+AO253	"Str:"
+AQ253	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C16"")"),10.0)
+AR253	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AI251:AJ251,{""charttype"",""bar"";""max"",AH251+AJ251;""min"",0;""color1"",IF((AI251>(ROUND(AH251*0.6))),""Green"",IF((AI251<(ROUND(AH251*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+C254	"Temp HP:"
+F254	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!R22"")"),1.0)
+I254	"Dex:"
+K254	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C21"")"),10.0)
+S254	"Temp HP:"
+V254	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!R22"")"),1.0)
+Y254	"Dex:"
+AA254	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C21"")"),10.0)
+AI254	"Temp HP:"
+AL254	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!R22"")"),1.0)
+AO254	"Dex:"
+AQ254	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C21"")"),10.0)
+C255	"AC:"
+F255	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!R13"")"),11.0)
+I255	"Con:"
+K255	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C26"")"),10.0)
+L255	"Cp Bar Graph"
+S255	"AC:"
+V255	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!R13"")"),11.0)
+Y255	"Con:"
+AA255	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C26"")"),10.0)
+AB255	"Cp Bar Graph"
+AI255	"AC:"
+AL255	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!R13"")"),11.0)
+AO255	"Con:"
+AQ255	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C26"")"),10.0)
+AR255	"Cp Bar Graph"
+C256	"Chakra:"
+F256	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!w18"")"),26.0)
+I256	"Int:"
+K256	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C31"")"),10.0)
+L256	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(F251:G251, {""charttype"",""bar""; ""max"", E251 + G251; ""min"", 0; ""color1"", IF((F251 > (ROUND(E251 * 0.6))), ""#00008B"", IF((F251 < (ROUND(E251 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+S256	"Chakra:"
+V256	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!w18"")"),26.0)
+Y256	"Int:"
+AA256	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C31"")"),10.0)
+AB256	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(V251:W251, {""charttype"",""bar""; ""max"", U251 + W251; ""min"", 0; ""color1"", IF((V251 > (ROUND(U251 * 0.6))), ""#00008B"", IF((V251 < (ROUND(U251 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+AI256	"Chakra:"
+AL256	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!w18"")"),26.0)
+AO256	"Int:"
+AQ256	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C31"")"),10.0)
+AR256	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AL251:AM251, {""charttype"",""bar""; ""max"", AK251 + AM251; ""min"", 0; ""color1"", IF((AL251 > (ROUND(AK251 * 0.6))), ""#00008B"", IF((AL251 < (ROUND(AK251 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+C257	"Temp CP:"
+F257	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!w22"")"),2.0)
+I257	"Wis:"
+K257	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C36"")"),10.0)
+S257	"Temp CP:"
+V257	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!w22"")"),2.0)
+Y257	"Wis:"
+AA257	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C36"")"),10.0)
+AI257	"Temp CP:"
+AL257	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!w22"")"),2.0)
+AO257	"Wis:"
+AQ257	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C36"")"),10.0)
+C258	"Speed:"
+F258	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F260, ""v1.5.0!z13"")"),30.0)
+I258	"Cha:"
+K258	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!C41"")"),10.0)
+L258	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""v1.5.0!AL25"")"),"Burning")
+S258	"Speed:"
+V258	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V260, ""v1.5.0!z13"")"),30.0)
+Y258	"Cha:"
+AA258	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!C41"")"),10.0)
+AB258	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""v1.5.0!AL25"")"),"Burning")
+AI258	"Speed:"
+AL258	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL260, ""v1.5.0!z13"")"),30.0)
+AO258	"Cha:"
+AQ258	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!C41"")"),10.0)
+AR258	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""v1.5.0!AL25"")"),"Burning")
+C259	"Natures:"
+G259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""Your Character!AA38"")"),"")
+H259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""Your Character!AE41"")"),"")
+I259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""Your Character!AC45"")"),"")
+J259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""Your Character!Y45"")"),"")
+K259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F260, ""Your Character!W41"")"),"")
+S259	"Natures:"
+W259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""Your Character!AA38"")"),"")
+X259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""Your Character!AE41"")"),"")
+Y259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""Your Character!AC45"")"),"")
+Z259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""Your Character!Y45"")"),"")
+AA259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V260, ""Your Character!W41"")"),"")
+AI259	"Natures:"
+AM259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""Your Character!AA38"")"),"")
+AN259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""Your Character!AE41"")"),"")
+AO259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""Your Character!AC45"")"),"")
+AP259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""Your Character!Y45"")"),"")
+AQ259	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL260, ""Your Character!W41"")"),"")
+C260	"Link:"
+F260	"https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing"
+I260	"Conditions"
+S260	"Link:"
+V260	"https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing"
+Y260	"Conditions"
+AI260	"Link:"
+AL260	"https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing"
+AO260	"Conditions"
+B262	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!U17"")"),14.0)
+C262	"14"	FORMULA: F264
+D262	"1"	FORMULA: F265
+E262	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!Y17"")"),"")
+F262	"26"	FORMULA: F267
+G262	"2"	FORMULA: F268
+H262	"1"	FORMULA: F264/B262
+R262	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!U17"")"),14.0)
+S262	"14"	FORMULA: V264
+T262	"1"	FORMULA: V265
+U262	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!Y17"")"),"")
+V262	"26"	FORMULA: V267
+W262	"2"	FORMULA: V268
+X262	"1"	FORMULA: V264/R262
+AH262	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!U17"")"),14.0)
+AI262	"14"	FORMULA: AL264
+AJ262	"1"	FORMULA: AL265
+AK262	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!Y17"")"),"")
+AL262	"26"	FORMULA: AL267
+AM262	"2"	FORMULA: AL268
+AN262	"1"	FORMULA: AL264/AH262
+C263	"Name:"
+F263	"Booya"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C6"")"),"Booya")
+L263	"Hp Bar Graph"
+S263	"Name:"
+V263	"Test"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C6"")"),"Test")
+AB263	"Hp Bar Graph"
+AI263	"Name:"
+AL263	"Booya"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C6"")"),"Booya")
+AR263	"Hp Bar Graph"
+C264	"Health:"
+F264	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!R18"")"),14.0)
+I264	"Str:"
+K264	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C16"")"),10.0)
+L264	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(C262:D262,{""charttype"",""bar"";""max"",B262+D262;""min"",0;""color1"",IF((C262>(ROUND(B262*0.6))),""Green"",IF((C262<(ROUND(B262*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+S264	"Health:"
+V264	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!R18"")"),14.0)
+Y264	"Str:"
+AA264	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C16"")"),10.0)
+AB264	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(S262:T262,{""charttype"",""bar"";""max"",R262+T262;""min"",0;""color1"",IF((S262>(ROUND(R262*0.6))),""Green"",IF((S262<(ROUND(R262*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+AI264	"Health:"
+AL264	"14"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!R18"")"),14.0)
+AO264	"Str:"
+AQ264	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C16"")"),10.0)
+AR264	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AI262:AJ262,{""charttype"",""bar"";""max"",AH262+AJ262;""min"",0;""color1"",IF((AI262>(ROUND(AH262*0.6))),""Green"",IF((AI262<(ROUND(AH262*0.2))),""Red"",""Yellow""));""colour2"",""purple""})"),"")
+C265	"Temp HP:"
+F265	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!R22"")"),1.0)
+I265	"Dex:"
+K265	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C21"")"),10.0)
+S265	"Temp HP:"
+V265	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!R22"")"),1.0)
+Y265	"Dex:"
+AA265	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C21"")"),10.0)
+AI265	"Temp HP:"
+AL265	"1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!R22"")"),1.0)
+AO265	"Dex:"
+AQ265	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C21"")"),10.0)
+C266	"AC:"
+F266	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!R13"")"),11.0)
+I266	"Con:"
+K266	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C26"")"),10.0)
+L266	"Cp Bar Graph"
+S266	"AC:"
+V266	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!R13"")"),11.0)
+Y266	"Con:"
+AA266	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C26"")"),10.0)
+AB266	"Cp Bar Graph"
+AI266	"AC:"
+AL266	"11"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!R13"")"),11.0)
+AO266	"Con:"
+AQ266	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C26"")"),10.0)
+AR266	"Cp Bar Graph"
+C267	"Chakra:"
+F267	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!w18"")"),26.0)
+I267	"Int:"
+K267	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C31"")"),10.0)
+L267	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(F262:G262, {""charttype"",""bar""; ""max"", E262 + G262; ""min"", 0; ""color1"", IF((F262 > (ROUND(E262 * 0.6))), ""#00008B"", IF((F262 < (ROUND(E262 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+S267	"Chakra:"
+V267	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!w18"")"),26.0)
+Y267	"Int:"
+AA267	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C31"")"),10.0)
+AB267	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(V262:W262, {""charttype"",""bar""; ""max"", U262 + W262; ""min"", 0; ""color1"", IF((V262 > (ROUND(U262 * 0.6))), ""#00008B"", IF((V262 < (ROUND(U262 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+AI267	"Chakra:"
+AL267	"26"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!w18"")"),26.0)
+AO267	"Int:"
+AQ267	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C31"")"),10.0)
+AR267	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("SPARKLINE(AL262:AM262, {""charttype"",""bar""; ""max"", AK262 + AM262; ""min"", 0; ""color1"", IF((AL262 > (ROUND(AK262 * 0.6))), ""#00008B"", IF((AL262 < (ROUND(AK262 * 0.2))), ""Cyan"", ""#0000FF"")); ""colour2"", ""Magenta""})"),"")
+C268	"Temp CP:"
+F268	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!w22"")"),2.0)
+I268	"Wis:"
+K268	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C36"")"),10.0)
+S268	"Temp CP:"
+V268	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!w22"")"),2.0)
+Y268	"Wis:"
+AA268	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C36"")"),10.0)
+AI268	"Temp CP:"
+AL268	"2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!w22"")"),2.0)
+AO268	"Wis:"
+AQ268	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C36"")"),10.0)
+C269	"Speed:"
+F269	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(F271, ""v1.5.0!z13"")"),30.0)
+I269	"Cha:"
+K269	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!C41"")"),10.0)
+L269	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""v1.5.0!AL25"")"),"Burning")
+S269	"Speed:"
+V269	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(V271, ""v1.5.0!z13"")"),30.0)
+Y269	"Cha:"
+AA269	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!C41"")"),10.0)
+AB269	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""v1.5.0!AL25"")"),"Burning")
+AI269	"Speed:"
+AL269	"30"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(AL271, ""v1.5.0!z13"")"),30.0)
+AO269	"Cha:"
+AQ269	"10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!C41"")"),10.0)
+AR269	"Burning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""v1.5.0!AL25"")"),"Burning")
+C270	"Natures:"
+G270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""Your Character!AA38"")"),"")
+H270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""Your Character!AE41"")"),"")
+I270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""Your Character!AC45"")"),"")
+J270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""Your Character!Y45"")"),"")
+K270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(F271, ""Your Character!W41"")"),"")
+S270	"Natures:"
+W270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""Your Character!AA38"")"),"")
+X270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""Your Character!AE41"")"),"")
+Y270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""Your Character!AC45"")"),"")
+Z270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""Your Character!Y45"")"),"")
+AA270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(V271, ""Your Character!W41"")"),"")
+AI270	"Natures:"
+AM270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""Your Character!AA38"")"),"")
+AN270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""Your Character!AE41"")"),"")
+AO270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""Your Character!AC45"")"),"")
+AP270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""Your Character!Y45"")"),"")
+AQ270	null	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Importrange(AL271, ""Your Character!W41"")"),"")
+C271	"Link:"
+F271	"https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing"
+I271	"Conditions"
+S271	"Link:"
+V271	"https://docs.google.com/spreadsheets/d/1miRbmOFxH4W9VBfn5gYsdp1bNOMOlxI28l5qQoldZN8/edit?usp=sharing"
+Y271	"Conditions"
+AI271	"Link:"
+AL271	"https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing"
+AO271	"Conditions"

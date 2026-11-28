@@ -1,0 +1,1333 @@
+{
+  "filename": "Bingo Book Pack 1 - Adversaries - Class, Freeform, Roles, Role Traits.pdf",
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "Tommie cobb",
+    "subject": "",
+    "keywords": "",
+    "creator": "Microsoft® Word LTSC",
+    "producer": "Microsoft® Word LTSC",
+    "creationDate": "D:20260727152240-04'00'",
+    "modDate": "D:20260727152240-04'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "toc": [
+    [
+      1,
+      "Adversary Classes",
+      1
+    ],
+    [
+      2,
+      "Minions",
+      1
+    ],
+    [
+      3,
+      "Running Minions",
+      1
+    ],
+    [
+      2,
+      "Standards",
+      2
+    ],
+    [
+      2,
+      "Elites",
+      3
+    ],
+    [
+      2,
+      "Solos",
+      3
+    ],
+    [
+      2,
+      "Elite Enhancements",
+      4
+    ],
+    [
+      3,
+      "Elite Actions",
+      4
+    ],
+    [
+      3,
+      "Elite Abilities",
+      4
+    ],
+    [
+      3,
+      "Tenacity",
+      4
+    ],
+    [
+      2,
+      "Optional Classifications",
+      5
+    ],
+    [
+      3,
+      "Iconic Classification",
+      5
+    ],
+    [
+      3,
+      "Epic Classification",
+      5
+    ],
+    [
+      2,
+      "Phased Combat",
+      5
+    ],
+    [
+      3,
+      "Health Gates",
+      5
+    ],
+    [
+      3,
+      "Healing Surge",
+      5
+    ],
+    [
+      3,
+      "Transformations",
+      6
+    ],
+    [
+      3,
+      "Battlefield Domains",
+      6
+    ],
+    [
+      1,
+      "Adversary Combat",
+      7
+    ],
+    [
+      2,
+      "Freeform Strike",
+      7
+    ],
+    [
+      3,
+      "Multiattack",
+      7
+    ],
+    [
+      3,
+      "Keep it Simple",
+      7
+    ],
+    [
+      3,
+      "Too Complex?",
+      7
+    ],
+    [
+      2,
+      "Freeform Jutsu (Offensive)",
+      8
+    ],
+    [
+      3,
+      "Recovering From Conditions/Effects:",
+      8
+    ],
+    [
+      3,
+      "Freeform Attack Bonuses/ Save DC’s",
+      9
+    ],
+    [
+      2,
+      "Freeform Jutsu (Defensive)",
+      10
+    ],
+    [
+      2,
+      "Freeform Jutsu (Support)",
+      10
+    ],
+    [
+      2,
+      "Non-Freeform Jutsu",
+      10
+    ],
+    [
+      2,
+      "Freeform Abilities",
+      11
+    ],
+    [
+      3,
+      "Unique or Universal Abilities",
+      11
+    ],
+    [
+      3,
+      "What Does It Cost?",
+      11
+    ],
+    [
+      3,
+      "Examples",
+      11
+    ],
+    [
+      2,
+      "Transformations",
+      13
+    ],
+    [
+      3,
+      "Transformation Concept",
+      13
+    ],
+    [
+      3,
+      "Transformation Trigger",
+      13
+    ],
+    [
+      3,
+      "Transformation Buffs",
+      13
+    ],
+    [
+      3,
+      "Transformation Exclusive Ability",
+      13
+    ],
+    [
+      3,
+      "New Form, New Weaknesses",
+      13
+    ],
+    [
+      3,
+      "Rule Breaks",
+      14
+    ],
+    [
+      2,
+      "Transformation Examples",
+      15
+    ],
+    [
+      3,
+      "Tailed Beast Chakra Cloak",
+      15
+    ],
+    [
+      3,
+      "Eight Inner Gates",
+      15
+    ],
+    [
+      3,
+      "Curse Mark Stage 1/2",
+      15
+    ],
+    [
+      3,
+      "Earth Grudge Fear",
+      15
+    ],
+    [
+      2,
+      "Battlefield Domains",
+      16
+    ],
+    [
+      3,
+      "Battlefield Initiative",
+      16
+    ],
+    [
+      3,
+      "Battlefield Aura",
+      16
+    ],
+    [
+      3,
+      "Battlefield Effects",
+      16
+    ],
+    [
+      3,
+      "Understanding the Battlefield",
+      16
+    ],
+    [
+      3,
+      "Countering the Battlefield",
+      16
+    ],
+    [
+      2,
+      "Battlefield Domain Examples",
+      16
+    ],
+    [
+      3,
+      "Soul flame",
+      16
+    ],
+    [
+      3,
+      "Tsukyomi’s Domain",
+      17
+    ],
+    [
+      3,
+      "Chains of Binding",
+      17
+    ],
+    [
+      3,
+      "Echoes of Disaster",
+      18
+    ],
+    [
+      3,
+      "Phantom Legion",
+      18
+    ],
+    [
+      1,
+      "Roles",
+      19
+    ],
+    [
+      2,
+      "Applying Roles",
+      19
+    ],
+    [
+      2,
+      "Role Definitions",
+      19
+    ],
+    [
+      3,
+      "Striker",
+      19
+    ],
+    [
+      3,
+      "Defender",
+      19
+    ],
+    [
+      3,
+      "Lurker",
+      19
+    ],
+    [
+      3,
+      "Controller",
+      19
+    ],
+    [
+      3,
+      "Supporter",
+      19
+    ],
+    [
+      1,
+      "Role Traits",
+      20
+    ],
+    [
+      2,
+      "Clarifications",
+      20
+    ],
+    [
+      2,
+      "Striker",
+      20
+    ],
+    [
+      3,
+      "Aggressive",
+      20
+    ],
+    [
+      3,
+      "Brutal Momentum",
+      20
+    ],
+    [
+      3,
+      "Cornered Animal",
+      20
+    ],
+    [
+      3,
+      "Hold Still",
+      20
+    ],
+    [
+      3,
+      "Intercepting Punishment",
+      20
+    ],
+    [
+      3,
+      "Relentless Pursuit",
+      20
+    ],
+    [
+      3,
+      "Revenge",
+      20
+    ],
+    [
+      3,
+      "Savage Flurry",
+      20
+    ],
+    [
+      3,
+      "Torque Casting",
+      20
+    ],
+    [
+      3,
+      "Wild Stance",
+      20
+    ],
+    [
+      3,
+      "Cleave",
+      20
+    ],
+    [
+      3,
+      "Jutsu of War",
+      20
+    ],
+    [
+      3,
+      "Overextended",
+      20
+    ],
+    [
+      3,
+      "Overwhelming",
+      20
+    ],
+    [
+      3,
+      "Reckless",
+      20
+    ],
+    [
+      3,
+      "Ricochet",
+      20
+    ],
+    [
+      3,
+      "Savage Assault",
+      21
+    ],
+    [
+      3,
+      "Scattershot",
+      21
+    ],
+    [
+      3,
+      "Combo Casting",
+      21
+    ],
+    [
+      3,
+      "Efficient Casting",
+      21
+    ],
+    [
+      3,
+      "Potent Casting",
+      21
+    ],
+    [
+      3,
+      "Primalist Wrath",
+      21
+    ],
+    [
+      3,
+      "Rampage",
+      21
+    ],
+    [
+      3,
+      "War of Attrition",
+      21
+    ],
+    [
+      3,
+      "Focus Breaker",
+      21
+    ],
+    [
+      3,
+      "Savage Strike",
+      21
+    ],
+    [
+      3,
+      "Strikers Focus",
+      21
+    ],
+    [
+      3,
+      "Transmogrified Casting",
+      21
+    ],
+    [
+      3,
+      "Final Word",
+      21
+    ],
+    [
+      3,
+      "Nemesis",
+      21
+    ],
+    [
+      2,
+      "Lurker",
+      22
+    ],
+    [
+      3,
+      "Ambush: Hamstrung",
+      22
+    ],
+    [
+      3,
+      "Predator Mark: Primary Target",
+      22
+    ],
+    [
+      3,
+      "Positioning: Flanking",
+      22
+    ],
+    [
+      3,
+      "Cut and Run",
+      22
+    ],
+    [
+      3,
+      "Explorer",
+      22
+    ],
+    [
+      3,
+      "Hide in Plain Sight",
+      22
+    ],
+    [
+      3,
+      "Light-Footed",
+      22
+    ],
+    [
+      3,
+      "Opportunist",
+      22
+    ],
+    [
+      3,
+      "Pack Tactics",
+      22
+    ],
+    [
+      3,
+      "Shadow Step",
+      22
+    ],
+    [
+      3,
+      "Ambush: Sneak Attack",
+      22
+    ],
+    [
+      3,
+      "Ambush: Chain Pull",
+      22
+    ],
+    [
+      3,
+      "Predator Mark: Vital Target",
+      22
+    ],
+    [
+      3,
+      "Positioning: Elevated",
+      22
+    ],
+    [
+      3,
+      "Positioning: Blind Side",
+      22
+    ],
+    [
+      3,
+      "Superior Ability",
+      22
+    ],
+    [
+      3,
+      "Superior Skill",
+      22
+    ],
+    [
+      3,
+      "Throat Punch",
+      22
+    ],
+    [
+      3,
+      "Ambush: Collateral",
+      22
+    ],
+    [
+      3,
+      "Predator Mark: Broken Guard",
+      22
+    ],
+    [
+      3,
+      "Predator Mark: Broken Target",
+      23
+    ],
+    [
+      3,
+      "Positioning: Leverage",
+      23
+    ],
+    [
+      3,
+      "Lethal Edge",
+      23
+    ],
+    [
+      3,
+      "Can’t Escape",
+      23
+    ],
+    [
+      3,
+      "Ambush: Identity Theft",
+      23
+    ],
+    [
+      3,
+      "Predator Mark: Till Death",
+      23
+    ],
+    [
+      3,
+      "Coup De Grace",
+      23
+    ],
+    [
+      3,
+      "Slayer",
+      23
+    ],
+    [
+      3,
+      "Dead to Rights",
+      23
+    ],
+    [
+      3,
+      "Inevitable Hunter",
+      23
+    ],
+    [
+      2,
+      "Defender",
+      24
+    ],
+    [
+      3,
+      "Barrier: Bulwark",
+      24
+    ],
+    [
+      3,
+      "Barrier: Shield",
+      24
+    ],
+    [
+      3,
+      "Intercept: Incoming Backup",
+      24
+    ],
+    [
+      3,
+      "Intercept: Retribution",
+      24
+    ],
+    [
+      3,
+      "Rally",
+      24
+    ],
+    [
+      3,
+      "Shield Mark: Fortify",
+      24
+    ],
+    [
+      3,
+      "Shield Mark: Protector",
+      24
+    ],
+    [
+      3,
+      "Stalwart",
+      24
+    ],
+    [
+      3,
+      "Taunt",
+      24
+    ],
+    [
+      3,
+      "Unyielding",
+      24
+    ],
+    [
+      3,
+      "Barrier: Shelter",
+      24
+    ],
+    [
+      3,
+      "Barrier: Reinforcement",
+      24
+    ],
+    [
+      3,
+      "Intercept: Shockwave",
+      24
+    ],
+    [
+      3,
+      "Intercept: Redirect",
+      24
+    ],
+    [
+      3,
+      "Shield Mark: Resilience",
+      24
+    ],
+    [
+      3,
+      "Shield Mark: Repetitive Punishment",
+      25
+    ],
+    [
+      3,
+      "Stand Firm",
+      25
+    ],
+    [
+      3,
+      "Guardian",
+      25
+    ],
+    [
+      3,
+      "Shield Mark: Resistance",
+      25
+    ],
+    [
+      3,
+      "Barrier: Fortress",
+      25
+    ],
+    [
+      3,
+      "Intercept: Hand Break",
+      25
+    ],
+    [
+      3,
+      "Iron Will",
+      25
+    ],
+    [
+      3,
+      "Resolute",
+      25
+    ],
+    [
+      3,
+      "Endure",
+      25
+    ],
+    [
+      3,
+      "Vanguard",
+      25
+    ],
+    [
+      3,
+      "Critical Defense",
+      25
+    ],
+    [
+      3,
+      "Sovereign Guard",
+      25
+    ],
+    [
+      3,
+      "Eternal Vigil",
+      25
+    ],
+    [
+      3,
+      "The Wall",
+      25
+    ],
+    [
+      3,
+      "The Martyr",
+      25
+    ],
+    [
+      2,
+      "Controller",
+      26
+    ],
+    [
+      3,
+      "Aura: Entanglement",
+      26
+    ],
+    [
+      3,
+      "Aura: Sloth",
+      26
+    ],
+    [
+      3,
+      "Aura: Condition Anchor",
+      26
+    ],
+    [
+      3,
+      "Binding Words",
+      26
+    ],
+    [
+      3,
+      "Distraction",
+      26
+    ],
+    [
+      3,
+      "Get Into Position",
+      26
+    ],
+    [
+      3,
+      "Focus Fracture",
+      26
+    ],
+    [
+      3,
+      "Siphoning Momentum",
+      26
+    ],
+    [
+      3,
+      "Field of Pressure",
+      26
+    ],
+    [
+      3,
+      "Suppressing Words",
+      26
+    ],
+    [
+      3,
+      "Aura: Disruption",
+      26
+    ],
+    [
+      3,
+      "Aura: Weak point",
+      26
+    ],
+    [
+      3,
+      "Aura: Sensory Overload",
+      26
+    ],
+    [
+      3,
+      "Aura: Extended Suffering",
+      26
+    ],
+    [
+      3,
+      "Elemental Condition Conversion",
+      26
+    ],
+    [
+      3,
+      "Physical Condition Conversion",
+      26
+    ],
+    [
+      3,
+      "Punishing Mobility",
+      26
+    ],
+    [
+      3,
+      "Manipulative Control",
+      26
+    ],
+    [
+      3,
+      "Aura: Hallucinate",
+      27
+    ],
+    [
+      3,
+      "Borrowed Time",
+      27
+    ],
+    [
+      3,
+      "Pick and Choose",
+      27
+    ],
+    [
+      3,
+      "Relentless Pressure",
+      27
+    ],
+    [
+      3,
+      "Momentum Drain",
+      27
+    ],
+    [
+      3,
+      "Mirrored Suffering",
+      27
+    ],
+    [
+      3,
+      "Aura: Isolation",
+      27
+    ],
+    [
+      3,
+      "Aura: Entropy",
+      27
+    ],
+    [
+      3,
+      "Will Break",
+      27
+    ],
+    [
+      3,
+      "Painful Choice",
+      27
+    ],
+    [
+      3,
+      "Overwrite",
+      27
+    ],
+    [
+      3,
+      "Malice",
+      27
+    ],
+    [
+      2,
+      "Supporter",
+      28
+    ],
+    [
+      3,
+      "Aura of Command: Resolute",
+      28
+    ],
+    [
+      3,
+      "Aura of Command: Focus Boost",
+      28
+    ],
+    [
+      3,
+      "Resonance: Mark of Kinship",
+      28
+    ],
+    [
+      3,
+      "Investment: Strike",
+      28
+    ],
+    [
+      3,
+      "Bolster",
+      28
+    ],
+    [
+      3,
+      "Rallying Cry",
+      28
+    ],
+    [
+      3,
+      "Coordinated Strike",
+      28
+    ],
+    [
+      3,
+      "Overclock",
+      28
+    ],
+    [
+      3,
+      "Battlefield Awareness",
+      28
+    ],
+    [
+      3,
+      "Fortifying Presence",
+      28
+    ],
+    [
+      3,
+      "Aura of Command: Swiftness",
+      28
+    ],
+    [
+      3,
+      "Aura of Command: Tenacity",
+      28
+    ],
+    [
+      3,
+      "Resonance: Shared Vision",
+      28
+    ],
+    [
+      3,
+      "Resonance: Solidarity",
+      28
+    ],
+    [
+      3,
+      "Investment: Shield",
+      28
+    ],
+    [
+      3,
+      "Coordinated Repositioning",
+      28
+    ],
+    [
+      3,
+      "Permission break",
+      29
+    ],
+    [
+      3,
+      "Loaned Momentum",
+      29
+    ],
+    [
+      3,
+      "Aura of Command: Surge",
+      29
+    ],
+    [
+      3,
+      "Resonance: Shared Burden",
+      29
+    ],
+    [
+      3,
+      "Investment: Growing Tide",
+      29
+    ],
+    [
+      3,
+      "Combat Conductor",
+      29
+    ],
+    [
+      3,
+      "Pressure Valve",
+      29
+    ],
+    [
+      3,
+      "Tactical Withdrawal",
+      29
+    ],
+    [
+      3,
+      "Aura of Command: Momentum",
+      29
+    ],
+    [
+      3,
+      "Resonance: Chain Reaction",
+      29
+    ],
+    [
+      3,
+      "Investment: Fortress",
+      29
+    ],
+    [
+      3,
+      "Last Resort",
+      29
+    ],
+    [
+      3,
+      "Undying Support",
+      29
+    ],
+    [
+      3,
+      "Harmonic Convergence",
+      29
+    ]
+  ],
+  "pages": [
+    {
+      "pdf_page": 1,
+      "text": "6 \nADVERSARY CLASSES  \nAll but some are more equal than others, proving to be a \nmuch bigger threat in combat. Some adversaries are \nstandard rank-and-file troops, while others are \nexpendable fodder controlled by great leaders and \ncommanders. Some exceptional adversaries are even \ncapable of taking on an entire party single-handed. This \nchapter will help you turn your adversary into a minion, \nstandard, elite, or solo creature to pit against your \nplayers. This chapter will also go over Iconic and Epic \nClassifications and how they affect the adversaries stats, \nand in what ways. \nStarting off all Adversaries except for the Minion \nfollows the same Hit Point Calculation formula. This \nmakes generating the Adversaries Hit points much \neasier. Within the formula I will use plain language in an \nattempt to uncomplicated this process as for some, math \ncan be off-putting or difficult if completing this process \nby hand. \nMINIONS \nA Minion is weaker than other adversaries, having very \nfew hit points, and they fall quickly in combat. A \nMinion's Hit Points are calculated as 10 plus its Level, \nreflecting just how little punishment it can absorb \ncompared to tougher classes. These are your lackeys, \nunderlings, and lesser henchmen. Minions rely on large \nnumbers to even match a player Shinobi. Five Minions \nare equal to one Standard adversary. \nMinions do not have a Chakra pool. Instead, a Minion \ncan cast one Freeform jutsu per turn at no resource cost. \nThe number and rank of jutsu a Minion knows is \ndetermined by its Level. \nA Minion only uses Freeform Attacks and Freeform \nJutsu without Condition enhancements, using the the \nVery Low and Low damage column found on the \nAdversary Damage Pool Table.  \nTo build a minion, apply the Minion template to any \nexisting Quick Start enemy. When creating minion \ngroups, keep things simple for yourself and use the same \nrole, traits, and abilities for each group of 5. (5 defender \nminions, 5 striker minions, etc.) \nRUNNING MINIONS \nMinions are designed to be run three different ways \ndepending on how much complexity a GM wants to \nmanage at the table. All three modes use the same stat \nblock. The only difference is how their collective action \nis resolved. \nA group of Minions shares a single initiative count, \nrolled once for the whole group. Minions cannot \nmaintain concentration on a jutsu under normal \ncircumstances. The exception is when a group of \nMinions shares initiative with an Elite or Solo adversary. \nIn that case, the group can collectively maintain \nconcentration on a single jutsu between them. If the \nMinion who originally cast it dies, concentration is not \nbroken as long as at least one other Minion from that \nsame group remains alive. \nINDIVIDUALS \nEach Minion acts on the group's shared initiative count. \nEven though every Minion in the group acts independently, \nchoosing its own targets. Each individual Minion still has its \nown movement and its own Action. \nUse this when the GM wants maximum tactical \ngranularity and the group is small enough that tracking \nindividual actions doesn't slow the table down. The Minion \ngroup shares a single Reaction. If one Minion in the group \nuses it, no other Minion in that same group can use a \nReaction until the group's Reaction refreshes at the start of \nits next shared initiative count. \nCOLLECTIVE TURN \nWhen acting with a Collective Turn, the group acts as a \ncoordinated unit rather than a collection of individuals. On \ntheir shared initiative count, the group makes a single \nshared attack roll using their normal attack bonus. This roll \napplies simultaneously against every valid target within \nrange that the group chooses to engage. Each target is hit or \nmissed based on the same result. \nIf a Minion dies mid-turn before the group has acted, the \ngroup immediately loses that Minion's contribution. If a \nMinion dies after the group has already acted, the reduction \ntakes effect starting from the next round. \nThe shared Reaction and shared Concentration rules \nestablished in the Minion section still apply in Collective \nTurn mode without adjustment. \nMOB \nAs a Mob, the group merges into a single collective entity \nwhose size, capabilities, and HP pool scale with the number \nof Minions composing it. A Mob acts once on its shared \ninitiative count. It does not gain additional attacks or \nactions based on the number of Minions composing it. Its \nsingle action is the saving throw described above, applied to \nall chosen targets simultaneously. \n• 5 or more Minions: The Mob is a Large entity. \n• 10 or more Minions: The Mob is a Huge entity. \n• Fewer than 5 Minions: The Mob breaks apart. The \nsurviving Minions immediately separate into Individual \nmode and continue acting as individual creatures from \nthat point forward. \nMob HP. A Mob's total HP is calculated as 10 × the number of \nMinions in the group, plus the Mob's level. For every 10 \nHP the Mob loses, it counts as losing 1 Minion. When the \nMob's Minion count drops below 5, it breaks into \nindividual Minions as described above, unless its total HP \nis reduced to 0 by a single jutsu or effect, in which case \nthe entire group is destroyed simultaneously. \nTargeting the Mob. While the Mob is Large, it can be targeted \nnormally. While the Mob is Huge it is immune to single-\ntarget attacks and effects entirely. Only area jutsu, area \nabilities, and effects that do not require a single target can \ndamage or affect it.  \nMob Attacks. Rather than making attack rolls, the Mob forces \nevery creature of its choice within its occupied space or \nimmediately adjacent to it to make a saving throw against \nits lowest Jutsu Save DC. The result determines how much \nof the Mob's standard damage they take. Large Mobs use \ntwice the minions listed damage dice. Huge Mobs use four \ntimes the minions listed damage dice. Critical Success: No \nDamage, Success: Half Damage, Failure: Full Damage, \nCritical Failure: Double Damage. \nMINION ADVERSARY TEMPLATE  \nHit Points: 10 + Level \nInitiative Bonus: -2 \nNOTE: Minions Automatically Fail Saving Throws \nMINION FREEFORM TEMPLATE \nLevel \nFreeform Slots \n1+ \n1 \n5+ \n2 \n6+ \n3 \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 2,
+      "text": "7 \nSTANDARDS  \nA Standard is an adversary built to stand toe to toe with a \ncapable, trained combatant. Whether shinobi, warrior, \narcher, beast, or monster, a Standard is self-reliant and \nbattle-ready, meant to be thrown at your party in roughly \nequal numbers, one team facing another. \nA Standard's threat is primarily offensive using a mix \nof Freeform Attacks, Abilities and Jutsu using the Low, \nMedium and High damage columns interchangeably \nbased on their design goals. What a Standard lacks is \ndepth of options compared to a player shinobi. Its’ only \nreal defensive depth comes from whatever jutsu it \nknows, unless it has the Defender Role, which grants \nadditional ways to protect itself or its allies. \nA Standard should have a battle story to interpret \nbased on its stat block alone. Its ability modifiers and \nfreeform attacks and abilities should inform what it is \ntrying to do by virtue of its design. A Standard often has \none signature ability that defines how it fights, often \nsupported by a reliable basic attack, either weapon or \njutsu like, rather than a scattered handful of unrelated \ntricks. \nStandards are built to function in teams, each filled \nout with different Roles, jutsu, and Traits. Run them as a \nunit and let that team identity show. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSTANDARD FREEFORM TEMPLATE \nLevel \nFreeform Slots \n1+ \n2 \n5+ \n3 \n10+ \n4 \n15+ \n5 \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 3,
+      "text": "8 \nELITES \nAn Elite is a commander, a champion, a named \nlieutenant standing between your party and whatever \nthey're actually here for. Where a Standard challenges a \nsingle player to a fair fight, an Elite is built to take the \nfocus of two players. A 4 to 5 round problem that two \nplayers need to solve together. \nAn Elite exceeds a same-level player in both offense \nand defense. It hits harder than a Standard and it \nsurvives longer too. It has access to Elite Actions, letting \nit act outside the normal rhythm of initiative, and it \ndraws on Tenacity to fuel Elite Abilities, giving it \nanswers to challenges your players throw at it another \nadversary simply couldn’t. See the Elite Actions and \nTenacity sections for how these work in full. \nAn Elite’s threat should be felt using a mix of \nFreeform Attacks, Abilities and Jutsu using the Medium \nand High damage columns interchangeably. \nAn Elite's battle story should still be readable straight \noff its stat block, the same way a Standard's is, just with \nmore chapters to it. Its ability scores tell you what it's \nbuilt to do. Its Elite Abilities tell you how it adapts when \na fight starts slipping away from it. Put together, an Elite \nshould feel like a complete character your players will \nremember. \nElite Adversaries shouldn’t be used against players \nunder 3rd level. \nSOLOS \nA Solo is the capstone of a mission, an arc or even a \nstoryline. Not just a fight your party has, the fight, the \none the whole mission has been building toward. Where \nan Elite asks two players to commit, a Solo asks for \neveryone, every round, for as long as it takes. Solo’s \nshould take roughly 8 to 10 rounds of the entire party's \ncombined effort to bring down. \nA Solo exceeds a same-level player in both offense and \ndefense by the widest margin any adversary in this \nsystem reaches. It hits like nothing else at its level, and it \ndoes not go down easily, because a Solo isn't meant to be \ndefeated by attrition the way a Standard or even an Elite \neventually is. It commands a deep well of Elite Actions, \nacting again and again between the party's own turns, \nand draws on Tenacity to fuel Elite Abilities that let it \nanswer whatever the party throws at it. See the Elite \nActions and Tenacity sections for how these work in full.  \nA Solo’s threat is absolute spare their enemies no \nsafety or protection. A Solo’s Freeform Attacks, Abilities \nand Jutsu should use the High and Very High damage \ncolumns interchangeably. \nA Solo's battle story should be unmistakable from its \nstat block alone, the same way an Elite's is. Its ability \nscores tell you what it's capable of at the peak of its \npower. Its Elite Abilities tell you how it refuses to lose. \nEvery Solo you build should leave your table with \nsomething to talk about long after the fight is over. \nSolo Adversaries shouldn’t be used against players \nunder 5th level. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nELITE/SOLO FREEFORM TEMPLATE \nLevel \nElite Freeform Slots  Level Solo Freeform Slots \n3+ \n3 \n5+ \n3 \n7+ \n4 \n7+ \n4 \n11+ \n5 \n11+ \n5 \n15+ \n6 \n15+ \n6 \n- \n- \n19+ \n7 \nELITE ADVERSARY TEMPLATE \nHit/Chakra Point Modifier: \n+1.25 \nAC Bonus \n+1 \nSaving Throw Bonus \n+1 \nSave DC Bonus \n+1 \nInitiative \n+2 \nSOLO ADVERSARY TEMPLATE \nHit/Chakra Point Modifier: \n+1.5 + 0.5 x Per Player \nAC Bonus \n+2 \nSaving Throw Bonus \n+2 \nSave DC Bonus \n+2 \nInitiative \n+3 \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 4,
+      "text": "9 \nELITE ENHANCEMENTS \nA Standard fights the fight it's given. An Elite or Solo fights \nthe fight on its own terms, and Elite Enhancements are how. \nThis section covers the three tools that separate these \nadversaries from everything below them: Elite Actions, the \nextra activity that lets them act outside the normal rhythm \nof initiative; Tenacity, the resource that fuels their \nresistance to being shut down; and Elite Abilities, the \npowerful options that Tenacity actually buys them. \nELITE ACTIONS \nElite Actions let your adversaries act multiple times per \nround, helping them even the odds and become a much \nbigger threat in combat. This is essential for Elite and Solo \nadversaries, who often find themselves outnumbered. \nElite Adversaries can take one Elite Action, after any Player \nor Player allied creature in combat, once per round. If two or \nmore Elite Adversaries share the same combat, they each still \nget their own Elite Action as normal. In addition, for every 2 \nplayers beyond the first 2 in combat, all Elite Adversaries \npresent collectively gain 1 additional Elite Action to share \nbetween them. The GM decides which Elite Adversary uses \nthe bonus Elite Action. \nSolo Adversaries are worse. They can take a number of \nElite Actions per round equal to every player and player \nallied creature in initiative, minus one. \nWhen an Elite or a Solo Adversary take an Elite Action, if \nthey have a condition or are under the effect of a players \nfeature or jutsu that would inflict damage or impose a \npenalty to an attack, check or saving throw, the Adversary \nsuffers the conditions or abilities effects as if this was one of \ntheir turns. If the condition or effect prevents the Adversary \nfrom taking its Action, Bonus Action, Reaction, or spending \nmovement, and lasts until the end of the Adversaries or \nanother creature's turn, then the adversary remakes the \noriginal saving throw to resist it as part of taking this Elite \nAction. If no saving throw was required to inflict the \ncondition or effect, then it immediately ends as part of \ntaking the Elite Action, as they push through acting as \nnormal. \nWhen an Adversary take an Elite Action, it can do one of \nthe following as well as moving up to its speed, before or \nafter one of the following. Adversaries are often built without \naccess to every option listed below. This is not a limitation on \nwhat they are capable of, it reflects what they prefer to do. \n• Attack: The adversary can make a number of attacks \nwith one of its Freeform Attacks based on its level \nand/or rank. The adversary may also move between its \nattacks. \n• Cast: The adversary can cast its Freeform Jutsu. \n• Command: The adversary can spend 1 Tenacity to \nsummon some allies to it side, often Minions. If an Elite \nadversary, summon 1 group of Minions equal to your \nlevel, they all can immediately act, then roll their \ninitiative. If a Solo adversary, summon 2 group of Minions \nequal to your level, they all can immediately act, then \neach group roll their initiative. \n• Trait: The adversary can spend some of its Tenacity to \nactivate one of its Traits effects that has an Action cost, \nsuch as an Action or Bonus Action. An Elite Action can \ncount as either for the purposes of activating it. \n \n \n \n \nELITE ABILITIES \nElite Abilities are the answer to the challenge every Elite or \nSolo eventually encounters: when the fight stops going their \nway. This is a pool of powerful offensive and defensive \noptions, each fueled by Tenacity, that an Elite or Solo \nAdversary can draw from to apply pressure, turn a losing \nexchange around, or punish a player who thought they'd \nfound a clean opening. \nEvery Elite Ability is tagged with a Rank, from D through \nS, reflecting how dangerous and resource-intensive it is to \nuse, and a Timing, telling you exactly when it can be \ntriggered: as an Action, a Reaction, at the start of a turn, or \nas part of an Elite Action. Some cost nothing at all and \nsimply trigger when their conditions are met. Most cost \nTenacity, spent the moment they're used. \nThese abilities can occupy any slot meant for a Trait or a \nFreeform Strike, Ability or Jutsu. While they are free to \nselect, they are not meant to be given to Adversaries \nliberally. Follow the Elite Abilities Table to determine the \nnumber of Elite Abilities your Adversary should have, just \nremember that adding more increases both their versatility \nand power. An Adversary should carry a deliberate handful \nthat reflect how it actually fights, not every option available \nto it. Mixing offensive and defensive options into the same \nadversary is encouraged. A list of Elite Abilities will be \nprovided under the Adversary Attacks, Abilities & Jutsu \nsection. This section is not all encompassing. There will be \nguidelines provided to help a GM workshop their own Elite \nabilities, with good to knows and what to avoid.  \nTENACITY \nTenacity allows your Elite and Solo Adversaries to resist \npowerful effects imposed by your players, fund their most \ndangerous options, and refuse to go down easy. This is the \nresource that fuels Elite Abilities, activates Traits and Role \nAbilities, Summons Minions to their side, and lets them \nshrug off conditions that would otherwise lock a lesser \nadversary out of the fight entirely. \nTenacity Pool. Elite Adversaries have a maximum Tenacity \npool equal to half their Level, rounded up. Solo Adversaries \nhave a maximum Tenacity pool equal to their full Level. \nBoth begin combat with their pool at maximum. \nSpending Tenacity. Tenacity can be spent in the following \nways; \n• Boosting a Check or Save. When the adversary makes an \nability check or saving throw, it may spend Tenacity to \ngrant itself ranks of Mastery on that roll. Each point \nspent grants 1 rank, up to a maximum of 3 points spent \nfor 3 ranks on a single roll. (Optional: Instead of raising \nranks of Mastery, the GM can choose to instead roll 1d4 for \neach point spent, up to their remaining tenacity remaining. \nAn Adversary can either use Ranks of Mastery or roll the d4 \ndice, not both, pick one.) \n• Activating Abilities & Traits. Tenacity can be spent to \nactivate an Adversaries Ability (Elite or Role) or Trait \nfollowing its listed cost. \n• Summoning Minions. Tenacity can be spent to call \nMinions to the adversary's side, following the \nCommand Elite Action. \nRecharging Tenacity. Adversaries regain spent Tenacity \nthrough the following means; \n• At the start of the adversary's turn in the initiative \norder, it regains 2 Tenacity. \n• Whenever the adversary rolls a natural 20 or a natural 1 \non any d20 roll, it regains 1 Tenacity. \n• Whenever the adversary undergoes a Phase Change, its \nTenacity pool is restored to maximum. \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 5,
+      "text": "10 \nOPTIONAL CLASSIFICATIONS \nNot every adversary needs a name players will remember. \nBut some do, and Optional Classifications exist to mark the \ndifference. Iconic and Epic are layers you can apply on top of \nan existing adversary to signal that this isn't just another \nbody in the encounter, it's someone, or something, that \nmatters to the story being told. \nThese classifications don't replace anything about how an \nadversary was built. They sit on top of the work already \ndone, Rank, Class, Role, Traits, and all the rest, and adjust it \nto reflect the weight a character is meant to carry in the \nnarrative. Use them sparingly. The moment everything is \nIconic or Epic, nothing is. \nICONIC CLASSIFICATION \nAdversaries who could be classified as an Iconic Adversary, \nare those who would have an important role in the \nnarrative. For context, if your players would assume the \nroles of Naruto, Sasuke and Sakura, characters in the \nnarrative that would have the Iconic Classification would be \nKakashi Hatake, Neji Hyuga, Gaara of the Sand, Itachi, \nSasori, etc. \nBoth allies and adversaries can be given the Iconic \nclassification evenly. If an ally NPC would be fighting \nalongside the players at any point in time, they should not \nget any additional actions and should specifically act in a \nway to provide the players enough time and room to shine \nwithout overshadowing them. \nWhen applying an Iconic Classification to a creature, you \nperform the following modifications. \nEPIC CLASSIFICATION    \nAdversaries who could be classified as an Epic Adversary, are \nthose who stand beyond that of a normal Solo. Someone \ncapable of warping the narrative around them from their \nmere presence or power. This classification should be \nreserved for world altering creatures or characters. For \ncontext, if your players would assume the roles of Naruto, \nSasuke and Sakura, characters that would have the Epic \nClassification would be Pein, Madara Uchiha, An Unsealed \nTailed Beast or Kaguya Ōtsutsuki.  \nOnly adversaries can have the Epic classification. When \napplying an Epic Classification to a creature, you perform the \nfollowing modifications. \n \n \n \n \n \n \n \n \nPHASED COMBAT \nThis section covers the three pieces that make a Solo fight \nfeel like an escalating event rather than a single long slog: \nHealth Gates, the HP thresholds that trigger a phase \ntransition; Healing Surges, the brief window players get to \nrecover during the transition; Transformations, what \nhappens to the Solo when they reach a Health Gate; and \nBattlefield Domains, an extended level of mechanics that \ncome online as the battle rages on. \nThese three pieces only exist for Solo Adversaries. A Solo \ncrossing a Health Gate doesn't just take a hit and keep \nswinging, it pushes through, restores what it's spent, and \ncomes back changed. Tenacity is fully restored on a Phase \nChange, the same as it would be at the start of combat, \nmeaning a Solo entering its next phase is getting a second \nwind right when your players think they've worn it down. \nWhile this section is meant for Solo’s mostly, an Elite \nAdversary can be given Health Gates, Transformations or \nBattlefield Domains. \nHEALTH GATES  \nFights with a Solo adversary are big events. They should be a \nworthy capstone to your mission or series of missions, full \nof drama and excitement. A Solo fights hard, changing as \nthe battle progresses and it starts to take damage. When a \nSolo adversary takes enough damage, reaching 60% or 30% \nof its maximum Hit Points, it dispels all ongoing effects on \nitself and transitions into a new phase of battle. If the Solo \nhas 0 Chakra Points when a Health Gate is reached, it \nrecovers 30% of its maximum Chakra Points as part of the \ntransition.  \n• The Akatsuki member clasps their hands together weaving \nhand seals in their rage. They slam their palms down fiercely \non the ground sending surges of chakra through it causing it \nto collapse and sending everyone falling into the volcanic pit \nbeneath.  \n• The Giant Bears Stone body cracks, and it roars creating a \npowerful shockwave of force upheaving the ground and \nturning the battlefield into a forest of earth spikes. \n• The mad scientist absorbs the souls of his fallen minions to \nbecome a huge, powerful beast. \nA Phase Transition is, in essence, a short cutscene in \nwhich the adversary does something to change itself or the \nenvironment. The more cinematic, the better. \nDuring a transition, players take no damage while you \nchange things around them, but they cannot act during it \neither. The Phase Transition should occupy multiple turns \nand end at Initiative Count 0. During this time the adversary \ncannot be targeted or affected by hostile effects, and it \ncannot take hostile actions against the players. Before each \nplayer's turn, at the point where an Elite Action would \nnormally take place, describe how the battlefield continues \nto change. \nThis change should include some form of environmental \nhindrance, such as impeded vision, difficult terrain, or \nincreased chakra cost within a certain area of effect. The \nmore creative, the better. These environmental effects \nshould never aid or boost the damage players take. They \nshould only provide a form of environmental challenge as \nthe fight progresses. \nHEALING SURGE \nWhen the Solo Adversary reaches a Health Gate, any \nplayer character that is conscious and at or below half of \ntheir maximum hit points, can recover some hit points \nby spending up to 2 hit dice as a temporary respite while \nthe adversary is transitioning into the next phase. \nICONIC MODIFIERS \nHit/Chakra Point Modifier: +1 \nAC Bonus \n+1 \nAttack Bonus/Save DC \n+1 \nAbility Points  \n+2 \nInitiative \n+1 \nEPIC MODIFIERS \nHit/Chakra Point Modifier: +2 \nAC Bonus \n+2 \nAttack Bonus/Save DC \n+1 \nAbility Points  \n+4 \nInitiative \n+2 \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 6,
+      "text": "11 \nTRANSFORMATIONS \nWhere a Health Gate gives the Adversary a new lease on \nlife mid combat, a Transformation gives the Solo \nsomething new to fight with. This is how a Solo grows \nmore dangerous as the fight wears on. Adversaries who \nperform Transformations mid combat are akin to an \nenemy entering a new battle form, meaning they aren’t \njust hitting harder, they are fighting differently with \nnew tools and new powers. \nWhen a Solo Adversary reaches their first Health Gate, \nthey can Transform. The GM describes the \ntransformation, as part of the Health Gate. If an \nAdversary uses Transformations, they cannot also use \nBattlefield Domains. \nWhen a Solo adversary Transforms, they some effects \nthat enhance them. Once they enter this state, it remains \nactive for the remainder of combat. Here are some \nexamples. Full rules for Transformations can be fund in \nthe Transformations section under Adversary Combat. \n• Heavier Damage. \n• Tougher Defenses.  \n• New Resistances or Immunities. \n• New Movement.  \n• New Combat Options. \nA Transformation should feel like the Solo unlocking \nsomething it was holding back. \nBATTLEFIELD DOMAINS \nWhere a Transformation gives a Solo Adversary \nsomething new to fight with, a Battlefield Domain gives \nthe players something to solve. This allows a Solo \nAdversary the ability to be more dangerous without \ninflating their stats or dealing a lot of damage. \nBattlefield Domains do what they say on the tin, they \nmake the battlefield, the domain of the Solo Adversary, \ninvoking bespoke rules and limitations on the encounter \nthat the players must solve via teamwork or cleaver \nproblem solving, all while the Adversary is still targeting \nthem with hostile actions.  \nIf an Adversary uses Battlefield Domains, they cannot \nalso use Transformations. \nThe first time a Solo reaches a Health Gate, it activates \nit’s Battlefield Domain. When building an Adversary that \nuses a Battlefield Domain, select the aspects of the \ndomain you want ahead of time. Once a Battlefield \nDomain is active, it remains active for the remainder of \ncombat. Rules for building a Battlefield Domain appear \nlater under the Adversary Attacks section. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 7,
+      "text": "12 \nADVERSARY COMBAT \nOnce you have an adversary, unleash it on your players. \nEvery adversary needs some way to threaten them: a sword \nto slash with, jaws to bite down with, a surge of chakra to \ncast with. This chapter covers how your adversary fights, \nbuilt around three tools you can reach for in combat: \nFreeform Strikes, free and simple, the default option for any \nattack roll. Freeform Abilities, fueled by Tenacity, the tricks \nthat shift a fight without ever dealing direct damage. And \nFreeform Jutsu, fueled by Chakra, capable of anything a \nplayer's own jutsu can do. \nNone of these require you to have a single named \ntechnique written up ahead of time. An adversary built \nentirely from this chapter is just as ready for the table as one \nstocked with a hand-picked jutsu list.  \nAfter completing the steps listed here, Flavor your \ncreation and write it down! \nFREEFORM STRIKE \nA Freeform Strike is the bread and butter of your adversary's \ncombat presence. It's the bite, the claw, the swing of a blade. \nStrikes are akin to a players weapon attacks. An adversary \ncan use a Freeform Strike any time it takes the Attack action \nand normally counts as a weapon attack. The GM can choose \nto make this attack count as a Ninjutsu, Genjutsu or Taijutsu \nattack, in place of a weapon attack. \nBuilding one takes five small decisions, and once you've \nmade them, you're done. \n• Select a Range. Decide whether the Strike is Melee or \nRanged. A Melee Strike reaches whatever distance makes \nsense for the creature. A Ranged Strike reaches 60 feet. \nThis attack normally uses your highest attack bonus. \n• Decide if it carries an extra effect. Most Strikes are just \ndamage and nothing else. But a Strike can carry a rider \nsuch as a condition or secondary effect if that's part of the \ncreature's identity. Not every Strike needs one. Most \nwon't have one. Select a rider from the list of effects \npresent on the Freeform Effect table and pick a saving \nthrow to target that makes sense. If a Minion, then use \ntheir lowest Jutsu save DC. If a Standard, then use their \nmiddlemost jutsu save DC. If an Elite or Solo, use their \nhighest jutsu save DC. If no effects on the list excite you, \nthen make one up and decide on which saving throw it \ntargets and which Save DC to use. \n• Select a Damage Pool and a damage type. Pull the damage \ndice you’ll use straight from the Freeform Strike Table at \nthe adversary's level, using Low for Minions, Medium for \nStandards, High for Elites and Solos. If you assigned an \nadditional effect in the previous step, determine if it’s a \nTier 1 or Tier 2. If Tier 1, use the damage dice as if the \nAdversary was 2 levels lower. If Tier 2, use the damage \ndice as if the Adversary was 3 levels lower. Then assign \nwhichever damage type fits the fiction. A claw is slashing. \nA bite is piercing. A tail slam is bludgeoning. \nMULTIATTACK \nMultiattack is usually inherent to an adversary. It's the \nmechanism that lets a Freeform Strike scale by swinging \nmore often as the creature grows in power. The number of \nattacks an adversary makes is tied directly to its level. \nMinions never gain Multiattack. They make 1 attack, \nalways, regardless of level.  \nStandards begin with 1 attack and grow twice over their \ncareer. At 6th level they gain a second attack. At 11th level \nthey gain a third. From that point forward, a Standard makes \n3 attacks whenever it takes the Attack action. \nElites and Solos start ahead of everyone else, beginning \nwith 2 attacks. They then grow to: a third attack at 6th level, \nand a fourth at 11th. \nAlternatively, you can choose to have your Adversary make \na single attack when they would make multiple. If you do, you \ninstead use the cumulative damage they would deal as the \ndamage dealt. \nKEEP IT SIMPLE \nKeep your attacks simple and straightforward, and try to \navoid giving an adversary more than 3 different Freeform \nStrikes unless they are narratively special. Whenever \npossible, use iconic and flavorsome attacks.  \nTOO COMPLEX? \nIf you as the GM feel that this system of creating your own \nFreeform attack is too complex, throw it away! Give your \nAdversary a Weapon and have at it. There is no wrong way to \ndesign your enemy. This damage table is constructed to \nensure your enemies are always threatening your players in \nsome way. \n \n  \nFREEFORM STRIKE TABLE \nLevel \nLow \nMedium \nHigh \n1 \n1d4 \n1d6 \n— \n2 \n1d4+1 \n1d8 \n— \n3 \n1d4+2 \n1d10+1 \n1d8+3 (x2) \n4 \n1d6+1 \n1d12+1 \n1d10+3 (x2) \n5 \n1d6+2 \n2d6+2 \n1d12+4 (x2) \n6 \n1d8+2 \n1d6+2 (x2) \n1d8+5 (x3) \n7 \n2d4+4 \n1d8+2 (x2) \n1d8+7 (x3) \n8 \n2d6+3 \n1d10+2 (x2) \n1d10+5 (x3) \n9 \n2d6+4 \n1d12+2 (x2) \n1d10+6 (x3) \n10 \n3d4+3 \n2d6+2(x2) \n1d12+6 (x3) \n11 \n2d6+6 \n1d6+3 (x3) \n2d6+2 (x4) \n12 \n2d6+6 \n1d8+3 (x3) \n2d8+1 (x4) \n13 \n2d8+4 \n1d10+3 (x3) \n1d10+5 (x4) \n14 \n2d8+5 \n1d12+3 (x3) \n1d12+5 (x4) \n15 \n2d10+4 \n2d6+3 (x3) \n2d6+5 (x4) \n16 \n2d10+5 \n1d8+6 (x3) \n2d8+4 (x4) \n17 \n2d12+4 \n2d10 (x3) \n2d10+3 (x4) \n18 \n2d12+5 \n1d12+5 (x3) \n2d12+2 (x4) \n19 \n2d12+5 \n2d6+5 (x3) \n3d8+3 (x4) \n20 \n2d12+5 \n1d8+8 (x3) \n2d10+5 (x4) \n21 \n2d12+5 \n2d10+2 (x3) \n2d10+6 (x4) \n22 \n2d12+5 \n1d12+7 (x3) \n2d12+5 (x4) \n23 \n2d12+5 \n2d6+7 (x3) \n3d6+8 (x4) \n24 \n2d12+5 \n1d8+10 (x3) \n2d8+10 (x4) \n25 \n2d12+5 \n2d10+4 (x3) \n2d10+9 (x4) \n26 \n2d12+5 \n1d12+9 (x3) \n2d12+8 (x4) \n27 \n2d12+5 \n2d6+9 (x3) \n4d6+8 (x4) \n28 \n2d12+5 \n1d8+12 (x3) \n4d8+5 (x4) \n29 \n2d12+5 \n2d10+6 (x3) \n3d10+7 (x4) \n30 \n2d12+5 \n1d12+11 (x3) \n3d12+5 (x4) \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 8,
+      "text": "13 \nFREEFORM JUTSU (OFFENSIVE) \nWhere a Strike is the most basic form of combat an \nAdversary can participate in, a Freeform Jutsu is their secret \ntechniques that it spends Chakra on to cast. It can be \nanything a player's own jutsu can be, an elemental blast, a \nbinding technique, a debilitating illusion. As the GM, take a \nfew moment to think about some truly unique techniques \nyour Adversary can use and let’s give it some mechanical \nbackbone by deciding what it can do. While a strike has 5 \nsteps, a Freeform jutsu has a few steps.  \n• Select a Rank. Every Freeform Jutsu has a Rank. Rank is \nlimited by the Adversaries class and level. Rank also sets \nthe Chakra cost the adversary pays to cast it and the \ndamage it can deals. \nWhat Rank an Adversary can even cast depends on its \nClass and Level. These levels are suggestions:  \no \nMinions \n▪ \nC-Rank: 11th Level \n▪ \nB-Rank: 20th Level \no \nStandard \n▪ \nC-Rank: 5th Level \n▪ \nB-Rank: 9th Level \n▪ \nA-Rank: 13th Level \n▪ \nS-Rank: 17th Level \no \nElite/Solo \n▪ \nC-Rank: 3rd Level \n▪ \nB-Rank: 7th Level \n▪ \nA-Rank: 11th Level \n▪ \nS-Rank: 15th Level \n• Select Keywords. All Jutsu have Keywords. Determine the \nkeywords your jutsu will have, which determines its \ncasting disciplines and quirks. Elemental Jutsu will have \nelemental keywords, Genjutsu will have Sensory \nkeywords etc. \n• Select a Range. Touch (5 feet), Close (30 feet), or Long \n(60 feet+) \no \nSingle Target or Area, and pick a Shape. A single-\ntarget jutsu resolves against one creature, with either \nan attack roll or a forced saving throw, your choice. \nAn area jutsu hits every creature inside a shape \ninstead, resolved as an attack roll against every \ncreature's AC or a saving throw against all of them, \nyour choice. \n \n• Decide on an extra effect. Damage is normally the \nPrimary effect on a jutsu by default. A Secondary effect \nfrom the Effects and Conditions Table costs whatever its \nTier costs, applied as a level penalty. You can add up to 2 \nadditional effects, in this way, stacking the level penalties \nof the chosen. Most Freeform Jutsu won’t carry more than \n3 effects as it gets complicated to track. \n• Select a Damage Pool and a damage type. Read the \ndamage from the column matching the jutsu's Rank, but \nat an effective level that may be lower than the \nadversary's actual level, depending on what else the jutsu \nis doing. Single Target Attack and Single Target Save both \ncost nothing. Everything else stacks as a penalty or bonus \nagainst your effective level. \no \nIf the jutsu allows the Adversary to make more than \none attack, take the final damage pool, and split the \ndamage as evenly as possible between each attack \nmade.  \no \nSome effects on this table hasn’t been defined in \nprior sections. See the following for further \ndefinitions. \n▪ \nNo Damage On Save: This requires the \nAdversaries jutsu to require a saving throw to \napply its damage/effects. If an affected creature \nsucceeds their saving throw, they suffer no \neffects. \n▪ \nLowest Attack Bonus: This requires the \nAdversary to use the Attack bonus it has that is \nits lowest value. \n▪ \nPreestablished Effect: This requires a creature to \nbe under the effect of a specific Condition, effect \nor penalty before the Adversary can target them \nwith this Jutsu. \nRECOVERING FROM CONDITIONS/EFFECTS: \nWhen you use a condition or ongoing attack/ability, try \nto consider how a player will recover from it. There are \nthree methods of condition recovery:  \n• Take an action: The player can do something on their \nturn to end the effect as an action. \n• Make a saving throw: The player can make a saving \nthrow at the end of their turn to try and end the effect. \n• Wait X rounds: The damage ends naturally after a set \nnumber of rounds (usually within 1-2). \nPick the recovery type that makes the most sense for \nyour particular attack, and be consistent with it. \nFREEFORM RANK DAMAGE COLUMNS \nRank \nDamage Column \nD-Rank \nVery Low \nC-Rank \nLow \nB-Rank \nMedium \nA-Rank \nHigh \nS-Rank \nVery High \n \nFREEFORM DAMAGE PENALTY TABLE \nSource \nLevel Penalty/Bonus \nArea of Effect (AOE) \n-1 \nTier 1 Effect \n-1 \nTier 2 Effect \n-2 \nNo Damage on Save \n+1 \nUse Lowest Attack Bonus \n+1 \nPreestablished Effect: Tier 1 \n+1 \nPreestablished Effect: Tier 2 \n+2 \n \nFREEFORM JUTSU SHAPES \nShapes \nSize \nLine \n5ft Wide, 60ft Long \nSphere \n20ft-Radius, centered on a Point \nCone \n30ft Cone \nCylinder \n15-Foot Wide, 30-Feet Tall \nCube \n30-Foot Cube \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 9,
+      "text": "14 \nFREEFORM ATTACK BONUSES/ SAVE DC’S \nFreeform Jutsu relies on your Adversaries listed Jutsu \nattack bonuses and Save DC’s as you have them listed or \npopulated. If you are unsure of how to calculate your \nAdversaries Jutsu attack bonuses or Save DC, see the \nfollowing calculations as a general guideline. \nNinjutsu save DC = 8 + your Proficiency Bonus + your \nIntelligence Modifier \nNinjutsu attack modifier = your Proficiency Bonus + \nyour Intelligence Modifier \nGenjutsu save DC = 8 + your Proficiency Bonus + your \nWisdom Modifier \nGenjutsu attack modifier = your Proficiency Bonus + \nyour Wisdom Modifier \nTaijutsu save DC = 8 + your Proficiency Bonus + your \nStrength Modifier \nTaijutsu attack modifier = your Proficiency Bonus + your \nStrength Modifier \n \n \n \n \n \nFREEFORM JUTSU DAMAGE TABLE – MINION/STANDARDS \nLvl \nVery Low  \nD-Rank \nLow  \nC-Rank \nMedium \nB-Rank \nHigh \nA-Rank \nVery High \nS-Rank \n1 \n1d4+2 (5) \n2d6+1 (8) \n2d8+1 (10) \n2d10+1 (12) \n2d12+2 (15) \n2 \n2d4+1 (6) \n2d6+3 (10) \n2d8+3 (12) \n2d10+4 (15) \n2d12+5 (18) \n3 \n2d4+2 (7) \n3d6+2 (13) \n2d8+5 (14) \n2d10+6 (17) \n2d12+8 (21) \n4 \n2d4+3 (8) \n3d6+2 (13) \n3d8+2 (16) \n3d10+4 (21) \n3d12+4 (24) \n5 \n3d4+2 (10) \n3d6+4 (15) \n3d8+4 (18) \n3d10+6 (23) \n3d12+8 (28) \n6 \n3d4+2 (10) \n3d6+6 (17) \n3d8+6 (20) \n3d10+8 (25) \n3d12+10 (30) \n7 \n3d4+4 (12) \n4d6+4 (18) \n4d8+4 (22) \n4d10+5 (27) \n4d12+7 (33) \n8 \n4d4+2 (12) \n4d6+6 (20) \n4d8+6 (24) \n4d10+7 (29) \n4d12+10 (36) \n9 \n4d4+3 (13) \n4d6+7 (21) \n4d8+8 (26) \n4d10+10 (32) \n4d12+13 (39) \n10 \n4d4+4 (14) \n5d6+6 (24) \n5d8+6 (29) \n5d10+6 (34) \n5d12+10 (43) \n11 \n4d4+5 (15) \n5d6+6 (24) \n5d8+8 (31) \n5d10+8 (36) \n5d12+12 (45) \n12 \n5d4+4 (17) \n6d6+5 (26) \n5d8+10 (33) \n5d10+12 (40) \n6d12+9 (48) \n13 \n5d4+4 (17) \n6d6+7 (28) \n6d8+7 (34) \n6d10+8 (41) \n6d12+12 (51) \n14 \n5d4+6 (19) \n6d6+8 (29) \n6d8+9 (36) \n6d10 +11 (44) \n6d12+15 (54) \n15 \n6d4+4 (19) \n7d6+6 (31) \n6d8+11 (38) \n6d10+13 (46) \n7d12+12 (58) \n16 \n6d4+5 (20) \n7d6+8 (33) \n7d8+8 (40) \n7d10+10 (49) \n7d12+14 (60) \n17 \n6d4+6 (21) \n7d6+10 (35) \n7d8+10 (42) \n7d10+12 (51) \n7d12+18 (64) \n18 \n7d4+4 (22) \n8d6+8 (36) \n7d8+12 (44) \n7d10+14 (53) \n8d12+14 (66) \n19 \n7d4+6 (24) \n8d6+9 (37) \n8d8+10 (46) \n8d10+12 (56) \n8d12+17 (69) \n20 \n7d4+6 (24) \n8d6+11 (39) \n8d8+12 (48) \n8d10+14 (58) \n8d12+20 (72) \n21 \n7d4+8 (26) \n9d6+8 (40) \n8d8+14 (50) \n8d10+16 (60) \n9d12+16 (75) \n22 \n8d4+6 (26) \n9d6+10 (42) \n9d8+12 (53) \n9d10+14 (64) \n9d12+20 (79) \n23 \n8d4+7 (27) \n9d6+12 (44) \n9d8+14 (55) \n9d10+16 (66) \n9d12+22 (81) \n24 \n8d4+8 (28) \n10d6+10 (45) \n9d8+16 (57) \n9d10+18 (68) \n10d12+19 (84) \n25 \n9d4+6 (29) \n10d6+12 (47) \n10d8+13 (58) \n10d10+15 (70) \n10d12+22 (87) \n26 \n9d4+8 (31) \n10d6+13 (48) \n10d8+15 (60) \n10d10+17 (72) \n10d12+25 (90) \n27 \n9d4+8 (31) \n11d6+12 (51) \n10d8+17 (62) \n10d10+20 (75) \n11d12+22 (94) \n28 \n10d4+7 (32) \n11d6+14 (53) \n11d8+14 (64) \n10d10+22 (77) \n11d12+24 (96) \n29 \n10d4+8 (33) \n11d6+14 (53) \n11d8+16 (66) \n11d10+20 (81) \n11d12+28 (100) \n30 \n10d4+9 (34) \n12d6+13 (55) \n11d8+18 (68) \n11d10+22 (83) \n12d12+24 (102) \n \nFREEFORM JUTSU DAMAGE TABLE – ELITES/SOLO’S \nLvl \nVery Low \nD-Rank \nLow  \nC-Rank \nMedium \nB-Rank \nHigh \nA-Rank \nVery High \nS-Rank \n1 \n2d4+1 (6) \n2d4+5 (10) \n3d6+2 (12) \n4d6 (14) \n2d12+5 (18) \n2 \n2d4 +3 (8) \n3d4+6 (13) \n4d4+6 (16) \n3d8+6 (19) \n3d12+5 (24) \n3 \n2d4+5 (10) \n4d4+6 (16) \n4d6+6 (20) \n4d8+6 (24) \n4d10+8 (30) \n4 \n4d4+2 (12) \n6d4+5 (20) \n6d6+3 (24) \n4d8+11 (29) \n4d10+14 (36) \n5 \n4d4+4 (14) \n6d4+8 (23) \n6d6+7 (28) \n6d8+7 (34) \n6d10+9 (42) \n6 \n4d6+2 (16) \n6d6+5 (26) \n6d8+5 (32) \n6d10+6 (39) \n6d12+9 (48) \n7 \n6d4+3 (18) \n8d4+9 (29) \n8d6+8 (36) \n8d8+8 (44) \n8d10+10 (54) \n8 \n6d4+5 (20) \n10d4+7 (32) \n8d6+12 (40) \n8d8+12 (48) \n8d10+16 (60) \n9 \n6d4+7 (22) \n10d4+11 (36) \n10d6+9 (44) \n8d8+17 (53) \n8d10+22 (66) \n10 \n6d6+3 (24) \n8d6+11 (39) \n8d8+12 (48) \n8d10+14 (58) \n8d12+20 (72) \n11 \n6d6+5 (26) \n8d6+14 (42) \n8d8+16 (52) \n8d10+19 (63) \n8d12+26 (78) \n12 \n6d6+7 (28) \n10d6+10 (45) \n10d8+11 (56) \n10d10+13 (68) \n10d12+19 (84) \n13 \n8d4+10 (30) \n14d4+13 (48) \n12d6+18 (60) \n12d8+18 (72) \n12d10+24 (90) \n14 \n6d6+11 (32) \n12d6+10 (52) \n10d8+19 (64) \n10d10+22 (77) \n12d12+18 (96) \n15 \n8d6+6 (34) \n12d6+13 (55) \n12d8+14 (68) \n12d10+16 (82) \n12d12+24 (102) \n16 \n8d6+8 (36) \n12d6+16 (58) \n12d8+18 (72) \n12d10+21 (87) \n12d12+30 (108) \n17 \n12d4+8 (38) \n18d4+16 (61) \n16d6+20 (76) \n16d8+20 (92) \n16d10+26 (114) \n18 \n8d6+12 (40) \n10d8+19 (64) \n10d10+25 (80) \n12d12+18 (96) \n14d12+29 (120) \n19 \n8d6+14 (42) \n12d8+14 (68) \n12d10+18 (84) \n12d12+23 (101) \n14d12+35 (126) \n20 \n10d6+9 (44) \n12d8+17 (71) \n12d10+22 (88) \n12d12+28 (106) \n16d12+28 (132) \n21 14d4+11 (46) \n20d4+24 (74) \n20d6+22 (92) \n18d8+30 (111) \n18d10+39 (138) \n22 10d6+13 (48) \n12d8+23 (77) \n14d10+19 (96) \n14d12+25 (116) \n16d12+40 (144) \n23 10d6+15 (50) \n14d8+17 (80) \n14d10+23 (100) \n14d12+29 (120) \n18d12+33 (150) \n24 12d6+10 (52) \n14d8+21 (84) \n14d10+27 (104) \n14d12+34 (125) \n18d12+39 (156) \n25 16d4+14 (54) \n20d4+37 (87) \n20d6+38 (108) \n20d8+40 (130) \n20d10+52 (162) \n26 12d6+14 (56) \n14d8+27 (90) \n16d10+24 (112) \n16d12+31 (135) \n20d12+38 (168) \n27 12d6+16 (58) \n16d8+21 (93) \n16d10+28 (116) \n16d12+36 (140) \n20d12+44 (174) \n28 12d6+18 (60) \n16d8+24 (96) \n16d10+32 (120) \n16d12+40 (144) \n20d12+50 (180) \n29 18d4+17 (62) \n20d4+50 (100) \n20d6+54 (124) \n20d8+59 (149) \n20d10+76 (186) \n30 14d6+15 (64) \n18d8+22 (103) \n18d10+29 (128) \n18d12+37 (154) \n20d12+62 (192) \nEFFECT & CONDITIONS TABLE \nTier \nEffect(s) \nEffect Type \n1 \nBruised/Bleed/Bleed/Shaken/Weakened \nCondition \n1 \nElemental Afflictions \nCondition \n1 \nEnvenomed \nCondition \n1 \nConcussed/Demoralized/Sealed \nCondition \n1 \nDazzled/Deafened \nCondition \n1 \nGrappled/Prone \nCondition \n1 \nAC/DR/Speed Penalty \nNon-Condition \n1 \nPenalty on Attacks/Saves/Checks/DCs \nNon-Condition \n1 \nForced Movement (Push/Pull) \nNon-Condition \n2 \nDispel or Interrupt Effects \nNon-Condition \n2 \nDisadvantage on Attacks/Saves/Checks \nNon-Condition \n2 \nCompelled (Berserk/Charm/Confused) \nCondition \n2 \nBlinded/Slowed/Stunned/Exhaustion \nCondition \n2 \nDazed, Staggered, Restrained \nCondition \n2 \nAction/Bonus Action/Reaction Denial \nNon-Condition \n1 or 2 Make your own! \nVariable \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 10,
+      "text": "15 \nFREEFORM JUTSU (DEFENSIVE) \nWhere an Offensive Jutsu is built to hurt someone else, a \nDefensive Jutsu is built to keep the caster, or an ally, \nstanding. These are mostly Reaction-based, mostly self-\ntargeted, though the adversary can use it to protect their \nallies. \n• Select a Rank. Rank sets the Chakra cost the adversary \npays to cast it and the defensive potential of the jutsu \nbased on its Defensive Focus. \n• Select Keywords.  Determine the keywords your jutsu \nwill have, which determines its casting disciplines and \nquirks. Elemental Jutsu will have elemental keywords, \nGenjutsu will have Sensory keywords etc. \n• Select a Range. Self, Touch (5 feet), Close (30 feet), or \nLong (60 feet+), though most Defensive Jutsu will be \nSelf range, protecting the caster or whoever's \nstanding next to them. \n• Select a Defensive Focus. Pick one of the listed \ndefensive options. AC, DR, Resistance, and Immunity \nall last until the start of the Adversaries next turn. If \nthe Adversary is an Elite or Solo, the effect lasts until \nits next Elite Action. Temporary Hit Points last until \ndepleted or removed. \no \nAC. Grants a bonus to AC, based on its rank.  \nD-Rank: +3, B-Rank: +4, S-Rank: +5 \no \nDR. Grants Damage Reduction based on Class of \nthe Adversary and Rank of the Jutsu. \no \nTemporary Hit Points. Only Elite or Solo \nAdversaries can cast Freeform jutsu to gain \ntemporary hit points. To calculate the total, take \nthe Adversaries Level, divided by 4, rounded up. \nThe result is the effective level they use looking at \nthe Freeform Jutsu Table for Minion/Standards. \no \nImmunity. Can only be used for Jutsu of A-Rank or \nhigher vs a specific damage type. \n• Decide on an extra effect. A Defensive Jutsu can carry a \nsecondary effect from the Effects & Conditions table, but \nusually no more than one. Alternatively, these additional \neffects can be something like movement, summoning \nadditional minions or anything that evokes the fantasy of \nthis Adversary. \nFREEFORM JUTSU (SUPPORT) \nWhere Offensive Jutsu inflicts harm, Defensive Jutsu \nprotects, a Support Jutsu instead, uplifts. These will often \nconsume a Bonus Action, and while an adversary should \nfocus on using these on their own allies instead of \nthemselves, they can occasionally target themselves with it, \nif their fantasy or core characteristics support it.  \n• Select a Rank. Rank sets the Chakra cost the adversary \npays to cast it and the Support potential of the jutsu based \non its Support Focus. \n• Select Keywords.  Determine the keywords your jutsu \nwill have, which determines its casting disciplines and \nquirks. Elemental Jutsu will have elemental keywords, \nGenjutsu will have Sensory keywords etc. \n• Select a Range. Self, Touch (5 feet), Close (30 feet), or \nLong (60 feet+), though most Support Jutsu will be Short \nor Long range, supporting an allied creature further away \nfrom them. \n• Select a Support Focus. Pick one of the listed defensive \noptions. Attack Bonus, Save Bonus, Check Bonus, AC \nBonus, Damage Bonus, Speed Bonus, Grant Resistance or \nHit Point Burst. Every effect on this list requires \nconcentration to maintain, with one exception: Hit Point \nBurst resolves once with no further concentration \nrequired. \no \nAttack Bonus. Grants a bonus to one attack type, \nWeapon, Taijutsu, Ninjutsu, or Genjutsu, the caster's \nchoice based on its rank. \nD-Rank: +1, B-Rank: +2, S-Rank: +3 \no \nSave Bonus. Grants a bonus to one saving throw of the \ncasters choice, based on its rank. \nD-Rank: +1, B-Rank: +2, S-Rank: +3 \no \nCheck Bonus. Grants a bonus to checks the target \nmakes, based on its rank. \nD-Rank: 1 Rank of Mastery, B-Rank: 2 Ranks of \nMastery, S-Rank: 3 Ranks of Mastery. \no \nAC Bonus. Grants a +1 bonus to the targets Armor \nclass, increasing by a further +1 for every rank above \nD-Rank it is cast. \no \nDamage Bonus. Available starting at C-Rank. \nIncreases the target's effective level by +1 when \nlooking up damage on a Freeform table. At A-Rank, \nthis increases to +2. \no \nSpeed Bonus. Grants a +10 bonus to the targets Speed, \nincreasing by a further +10 for every rank above D-\nRank it is cast. \no \nHit Point Burst. This support Focus resolves as a single \ninstance of healing. To calculate the healing total, \ntake Half the Adversaries Level, rounded up. The \nresult is the effective level they use looking at the \nFreeform Jutsu Table. \no \nHit Point Regen. To calculate the healing total, take \nthe Adversaries Level, divided by 4, rounded up. The \nresult is the effective level they use looking at the \nFreeform Strike Table using Low for Standards, \nMedium for Elites and High for Solos, recovering the \nresult at the beginning of each of their turns (or Elite \nActions). \no \nGrant Resistance. Select one damage type. Select one \nadditional damage type at B-Rank, and a third at S-\nRank. \nNON-FREEFORM JUTSU \nAdversaries can use named jutsu from the compendium \nin place of or alongside their Freeform options. If doing \nso, keep the total number of jutsu, Freeform and named \ncombined, within the following limits. \n• Level 1-6: 4 Jutsu \n• Level 7-13: 6 Jutsu \n• Level 14-20: 8 Jutsu \n• Level 21+: 10 Jutsu \nThe Ranks of jutsu they cast should be determined by the \nrank of the Adversary. This is not absolute, but instead, a \nstrong suggestion.  \n• D-Rank: D and C-Rank \n• C-Rank: D, C and B-Rank \n• B-Rank: C, B and A-Rank \n• A-Rank: B, A and S-Rank \n• S-Rank: A and S-Rank \n \nFREEFORM DR TABLE \nClass \nD-Rank \nC-Rank \nB-Rank \nA-Rank \nS-Rank \nMinion \n+2 \n+4 \n- \n- \n- \nStandard +2 \n+4 \n+6 \n+8 \n+10 \nElite \n1d4+2 \n1d6+3 \n1d8+4 \n1d10+5 \n1d12+6 \nSolo \n1d6+2 \n1d8+3 \n1d10+4 \n1d12+5 \n2d6+6 \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 11,
+      "text": "16 \nFREEFORM ABILITIES \nEvery Strike and every Jutsu in this chapter follows a build \npath. Pick this, then that, then this, and you're done. \nFreeform Abilities don't work that way. Freeform Abilities are \nfunctionally stronger but semi-limited class features for \nAdversaries. The same kind of thing a player has, a specific \ntrick that is unique to the mechanical story their class tells. \nUnlike Traits which are more passive in nature, Freeform \nAbilities can only be activated or used when a creature is able \nto spend Tenacity, meaning it is limited to Elites and Solo’s. \nWhen you are building a Freeform Ability, start with \nthe following question: what does this creature do that \ndoesn’t require a jutsu to use? Once you can answer that \nquestion, you're most of the way to having the ability \nalready. \nUNIQUE OR UNIVERSAL ABILITIES \nSome Freeform Abilities are specific to one creature. A \nsingle named technique never meant to show up on \nanything else.  \nOther Freeform Abilities are built to be reusable, a \ntemplate you can give to a different adversary that \nshares the same or similar enough concept.  \nNeither approach is more correct. Most tables will end \nup with a mix of both, a few signature tricks unique to \nyour most memorable villains, and a small shared library \nof abilities you reuse across many forgettable ones. \nWHAT DOES IT COST? \nEvery Freeform Ability spends Tenacity, and how much \nit spends tells you almost everything about what kind of \nability it's allowed to be. \n1 Cost abilities are meant to be repeatable but not overly \nimpactful. They should be designed to trigger as part \nof something the creature was already doing, but with \nthis ability, is enhanced: casting a jutsu, taking a hit, \nbeing pushed, dealing [Unarmed Damage] etc. A \ncreature with a 1 Cost ability is often able to trigger it \nmultiple times per turn, but still not overtly tipping \nthe scales of combat in any one direction from its \noveruse. \n2 Cost abilities are usually two individual effects fused \ninto one. You shouldn’t aim to combine two \nexceptionally powerful ideas together, but instead \nfocus on having it split using the Major/Minor train of \nthought. One effect is the Major aspect, the core \nmechanical weight behind it. The other effect is the \nMinor one. Something that adds some additional \nweight to its use, but not specifically doubling or \ntripling down on a single ideas. A 2 Cost ability often \nshould be designed to be once per turn, with the added \nbenefit of being able to be used on other creatures \nturns, as well as the Adversaries.  \n3 Cost abilities are meant to be both a defining moment \nor ability but also a core fantasy of its host. These \nabilities are normally limited to only being usable on \nthe Adversaries turn in initiative or as part of their \nTransformation or Battlefield Domain effects and \nshould consume some measure of action economy. \nThese are the abilities that make a fight memorable.  \nEXAMPLES \nThe following are some examples of Freeform Abilities, \nmeant to be a mix of both Unique and Universal to show \nthe variety of effects a GM could come up with. Along \nwith each example, there will be a short descriptive blurb \ndescribing why an Ability qualifies for its cost. \n \nDIRTY FIGHTING \nTenacity Cost: 1, D-Rank \nWhen this Adversary Trips, Grapples, Shoves, or Disarms a \ncreature, by spending Tenacity, then, on a successful check, \nthey can rub dirt in the creatures eyes, inflicting them with \nBlindness until the end of the targets next turn. Creatures \nwith [Dojutsu] active, has their Dojutsu dispelled. They can \nreactivate them normally, even if they normally can’t be \nactivated until some time has passed. \nCost Qualification: This ability triggers as part of another \naction the Adversary takes, often a less impactful one. \nDirty fighting enhances those skill actions by applying \na very debilitating effect, Blindness, which is \nautomatically cured. It carried the added effect of \ndispelling Dojutsu, which blindness normally does, \nbut it also allows those Dojutsu to come back into play \nat the cost of Action economy, making this Ability \nfunction as a special vision tax in a way.  \nSHURIKEN TRICK \nTenacity Cost: 1, C-Rank \nWhen this Adversary makes a ranged Weapon attack using \nKunai, Shuriken or Senbon, by spending Tenacity, they can \nturn the attacks range into a 20-foot radius, centered on \nthemselves, vs the AC of all creatures of their choice in range. \nCost Qualification: This ability triggers as part of a \nWeapon attack, specifically making other Freeform \nStrike types not synchronous but also evoking the \nfantasy of a thrown weapon expert. This Abilities \nsingle enhancement changes the attack vector from a \nsingle target to a medium sized AOE.  \nRANGE EXTENSION \nTenacity Cost: 1, B-Rank \nWhen this Adversary casts a jutsu that targets a single \ncreature with a saving throw, by spending Tenacity, instead \nall creatures of the Adversaries choice within 15 feet of the \ntarget. \nCost Qualification: This ability triggers when the \nAdversary casts a Jutsu that targets a single creature, \nletting it turn the targeting vector into an area one. \nThis allows potent single target effects the Adversary \nmay have built via Freeform Jutsu or even generic \njutsu to benefit in a unique way. \nBLOODLESS \nTenacity Cost: 2, D-Rank \nOnce per turn, on any creatures turn, by spending Tenacity, \nthis Adversaries skin hardens and closes all of its wounds, \nreducing its ranks of Bleed to 0. \nCost Qualification: This ability is a powerful defensive \ntool, allowing the Adversary to effectively turn off a \npotent damaging condition the players may rely on, \nforcing them to find a new avenue for harm. This \nhealing could have an additional condition placed on \nit, such as if too much damage or pressure is placed on \nthis ability the Adversary loses it temporarily. This \nisn’t needed, but it creates a dynamic experience.   \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 12,
+      "text": "17 \nRESISTANCE IS FUTILE \nTenacity Cost: 2, C-Rank \nOnce per turn, on this Adversaries turn, by spending \nTenacity, the first-time enemies of this Adversary makes a \nSaving throw to resist being Compelled by it, they make it at \nDisadvantage. A creature whose Wisdom DC is 15 or higher, is \nunaffected by this Ability. \nCost Qualification: This ability feels like a potent and \npowerful illusory power. Something that a strong \nmental manipulator would use to ensure that a weak-\nminded enemy of their falls victim to their \ndomination. This creates a strong race against time to \nsave the player or allied NPC from the Adversaries \ncontrol. Additional qualifications or conditions can be \nplaced on this ability to help facilitate players a way to \nescape or grant themselves control back.  \n WRATHFUL PRESENCE \nTenacity Cost: 2, B-Rank \nThis Adversary releases a pulsing wave of malice that calls \nout to fear it. Once per turn, on this Adversaries turn, by \nspending Tenacity, it forces all of its enemies in initiative to \nmake a Wisdom saving throw vs its Genjutsu Save DC, \ngaining 2 ranks of Demoralized and Shaken on a failure. \nAfflicted creatures cannot have less than 1 rank of \nDemoralized or Shaken. Afflicted creatures remake their \nsaving throws at the end of each of their turns. Once they \nsucceed three times in a row, they lose all ranks of each \ncondition and become immune to this Ability, until they \ncomplete a short or long rest.  \nCost Qualification: This ability evokes a classic power \noften held by creatures like Dragons, but in N5e, this \ncan be embodied by even the weakest of Demons or \nTailed Beasts. A powerful dual debuff, forcing players \nto have to work together to cleanse each other by not \nsimply removing the conditions, but ensuring they \neach pass multiple saves in a row to break its effects \npermanently.  \nREJUVENATE \nTenacity Cost: 3, B-Rank (Inspiration: Kabuto vs Naruto) \nOnce per turn, on this Adversaries Turn, by spending \nTenacity, for each Elite Action they take, they reduce the rank \nof one condition they have, except for Grapple or Restrain, by \n2, until the beginning of their next turn in initiative. \nCost Qualification: This ability is pulled from pivotal fight \nduring part 1 of Naruto, when Naruto is caught in \nbattle with Kabuto, who has a special healing jutsu, \nallowing him to heal constantly from \nharm. While this ability doesn’t restore \nhit points, what it does do is make \ncondition attrition less of a \nthreat for this adversary. \nMeaning players are forced to \nsearch for alternative ways to \nwin, or a way to shut down the \nAdversaries healing powers, \nwhich jutsu can accomplish, or \nfor a creative GM, a condition \ncan be baked right into this \nability to facilitate that \ngameplay angle.  \n \n \n \n \nSHINRA TENSEI \nTenacity Cost: 3, A-Rank (Inspiration: Pein vs Naruto) \nAs an Action, by spending Tenacity, this Adversary releases \nan omni directional pulse of force. Alternatively, this \nAdversary can use this Ability at no Action cost, but still on \nits turn, by increases its Tenacity cost by +1. All creatures \nwithin a 15-foot radius, centered on the Adversary must \nmake a Strength saving throw vs the Adversaries highest \njutsu save DC. On a failure, they are pushed back 30-feet, fall \nProne, are Bruised, Dazed and Staggered.  \nCost Qualification: The Iconic ability of Pein, during his \nbattle with Sage Naruto. Normally this would be \ncovered by a Class Mod or Art, but in some campaigns \nClass mods aren’t quite allowed, so to facilitate this, \nan ability that evokes this fantasy. Currently it doesn’t \ndeal damage, but different versions of this can be \nmade to provide damage, whereas right now, this \nability is a powerful physical debuff.  \nAMATERASU \nTenacity Cost: 3, S-Rank (Inspiration: Itachi vs Sasuke) \nAs an Action, by spending Tenacity, this Adversary targets a \nsingle creature it can see within 120 feet. The target makes a \nDexterity saving throw vs the Adversaries Ninjutsu jutsu save \nDC. On a failure, they are consumed by black flames. Select \nthe Very Low damage for the Adversaries level from the \nElite/Solo Freeform Jutsu table, dealing it at the beginning of \nthe creatures turn, until the creature reaches 0 hit points, or \nthey use a Jutsu, feature or action that allows something else \nto interpose the damage for them, transferring this \ndamaging effect to the interposed creature, structure or \nobject. \nCost Qualification: The Iconic ability of Itachi, during his \nbattle with Sasuke. Like the series, this ability is \nthreatening in theory, but if the target can use \nsomething to interpose the damage in some way, they \ncan in effect side step it entirely. But, if they don’t \nhave such a method of avoidance, then this ability is \nvery lethal.   \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 13,
+      "text": "18 \nTRANSFORMATIONS \nA Transformation is a change in tone for a fight. Whatever \nthe adversary was before, it's something more now. \nTransformations are designed during when building your \nElite or Solo Adversary, not improvised mid-encounter. \nBefore the session starts, the GM selects the buffs the \nTransformation provides, the exclusive ability it unlocks, and \noptionally, the mechanic that gives players a chance to push \nback against it. When the Transformation triggers during \nplay, everything is already decided. The GM narrates what it \nlooks like and the mechanics simply come online. \nAn Adversary should either use Transformations or \nBattlefield Domains, not both.  \nTRANSFORMATION CONCEPT \nWhen designing your Adversaries Transformation, look for \ninspiration via images or characters that exist within the \nNaruto mythos. A raiment of chakra in the shape of an \nanimal (Tailed beast chakra). Black tendrils coalescing into \na monstrous shape (Kakuzu heart fusion). Unlocking stored \ngates of power (8 Inner Gates). Unleashing the power of a \nSage (Sage Mode). Some of these are covered as Class Mods, \nbut Class Mods aren’t required to implement these forms \ninto your game both narratively and mechanically, unless \nyou want to. Find the type of Transformation you want your \nAdversary to have, and then work on how it functions \nmechanically. \nTRANSFORMATION TRIGGER \nA Transformation can be triggered at any point on the \nadversary's turn by spending 5 Tenacity unlocking it early, \nor as part of hitting their first or second Health Gate. When \nit triggers, describe the transition as the adversaries \nplacement in the initiative order shifts, moving to Initiative \nCount 99, placing it effectively first in the round from that \npoint forward. It then receives one additional full turn \ninserted into the order after every 2 player or player-allied \ncreatures have acted. \nElite Actions still follow the standard rule, triggered after \na player or player-allied creature's turn, just never before or \nafter one of the adversary's own turns. \nTRANSFORMATION BUFFS \nWhen building a Transformation, select 2 or 3 \nenhancements from the following list. These apply the \nmoment the Transformation triggers and remain active for \nthe rest of combat. \n• More Powerful. Treat its level as +2 higher when \ncalculating its damage or healing if they are an Elite and \n+4 higher if they are a Solo. \n• Expanded Senses. Select one or two of the following \nspecial senses this Adversary gains: Blindsight, Dark vision, \nChakra Sight, Tremor Sense or Chakra Sensing \n• Tougher Defenses. Increase its AC by +1 if Elite or +2 if \nSolo and Increase its DR by +2 if Elite or +4if Solo. \n• Expanded Size. Increase the creatures size by 1 category, \ngaining a benefit based on their final size. \no \nLarge: +2 AC. \no \nHuge: +2 AC, Immunity to Grapple & Restrain from \nsmaller creatures. \n• New Resistances or Immunities. Select two resistances it \ndidn’t have before, and 1 Vulnerability it didn’t have \nbefore, or select one Immunity you didn’t have before and \n1 Vulnerability it didn’t have before. \n• New Movement. Select a new form of movement from \nbetween: Flying, Teleportation, Burrowing or Swimming. \nIt gains a new movement option for the duration. \n• Summon/Manifest. Summon a new creature to the \nbattlefield, creating additional Adversaries for your \nplayers to face. These Adversaries will be at least 4 levels \nlower than the Adversary, have hit points rounded down \nto the nearest 10’s and each act on one of the Adversaries \nElite Actions. Often no more than 2 additional \nAdversaries. For every Adversary beyond 2, reduce the \nlevels of all summoned creatures by 2. Alternatively, the \nAdversary can simply summon premade summoned \ncreatures such as from jutsu or a Sage beast.  \n• Rule Break. Select a special way that the adversary breaks \nthe mechanics of the game. Examples include: Stamina \nDie, Force Multiplier, Mobile Battle, and others. These are \ndescribed Rule Breaks \nTRANSFORMATION EXCLUSIVE ABILITY \nEvery Transformation should unlock at least one thing the \nadversary couldn't do before. This is built using the same \nFreeform Strike, Jutsu, or Ability systems already covered in \nthis chapter, with one modification: treat the adversary as a \nhigher level than their actual level for every table lookup, \nevery damage calculation, and every effect tier \ndetermination made for this ability based on if they are an \nElite or Solo, based on the More Powerful effect. \nThis ability only becomes available once the \nTransformation is active. It should feel like the creature \nfinally doing the thing it was always capable of, just holding \nback until now. \nNEW FORM, NEW WEAKNESSES \nA Transformation doesn't have to be a wall. If the GM wants \nto give players a way to interact with it beyond just dealing \ndamage, they can design a condition for temporarily \nsuppressing one or more of its benefits. This might be a skill \nchallenge that disrupts its focus, a specific jutsu keyword \nthat interferes with the ability's energy source, or a \ncondition that, when inflicted, locks out the exclusive ability \nuntil the start of the adversary's next turn at initiative count \n99. This is entirely optional, and should only be included if \nthe GM wants the fight to have that additional layer of \ntactical counterplay. \nKeep it simple, select one suppression condition. The \npurpose is to give an alternative method of player \ninteraction beyond exclusively damage that the group can \naim for together, not a puzzle complex enough to distract \nfrom the fight itself. \nSome examples are that a Transformed Adversary may be \ngaining power from specific environmental structures, and \nthe players must either damage, destroy or interact with the \nstructures, and if at least half of them are disabled or \ndestroyed, the Adversary is Stunned and loses its \nresistances until the end of its next turn, giving players \nsome turns to harm it, when otherwise, they may not have \nbeen able to. Or if the Adversary has a powerful new \nFreeform Jutsu that they can’t focus on when under \nmultiple conditions, so if they have 3 or more different \nconditions, they cannot use their specific powerful Freeform \njutsu, but they might also have ways to cleanse themselves, \ncreating a back and forth of the players working to stop the \nAdversary from wiping them out with a single well-placed \ncasting.  \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 14,
+      "text": "19 \nRULE BREAKS \nThese are optional special ways for a Transformation to \nchange the dynamic of a fight. These are called Rule breaks \nbecause they allow the Adversary to function under a \ndifferent set of rules than other creatures. Select one of the \nfollowing or try making your own! \nSTAMINA DIE \nWhen the Adversary Transforms, select either a d8 (Elite) or \nd12 (Solo), and set it so it faces the highest facing value. This \nvalue is the Adversaries Stamina. The Adversary can spend \nthis stamina to perform any activity that normally requires \nAction economy (Actions, Bonus Action, Reaction etc.) so \nlong as they have Stamina remaining. Actions cost 2 \nStamina, Bonus Actions cost 1, Reactions cost 1. The \nAdversary Regains 2 Stamina on each of their turns in \ninitiative. They can spend Stamina during their turns or \nElite Actions until they have none. If they ever have 0 \nStamina, they are Staggered and Incapacitated. If a player \ncreature deals damage they are vulnerable to or scores a crit \nagainst them, they lose 1 Stamina.  \nSTABILITY/POSTURE \nWhen the Adversary Transforms, every creature in the \nfight, players, player-allied creatures, and the Adversary \nitself, begins tracking Stability, a measure of composure, \nfooting, and focus under the overwhelming pressure of \nthis transformed state. \nAt Initiative Count 99, every player and player-allied \ncreature rolls 1d6 and adds the result to their current \nStability. Players begin at 0 when the Transformation \nfirst triggers, gaining their first roll as part of that \nmoment. The Adversary begins with 20 Stability when \nthe Transformation triggers. Stability cannot exceed 10 \nfor players and player-allied creatures, and cannot \nexceed 20 for the Adversary. \nEach time any creature would lose hit points (or \nchakra points in the case for chakra damage) as a result \nof damage, they lose 1 Stability. A single action that deals \nmultiple instances of damage reduces Stability by 1 for \neach separate instance. \nAt the start of each of the Adversary's turns in \ninitiative, it regains 2 Stability, up to its maximum of 20. \nStability can be recovered between Initiative Count 99 \nrefreshes for players and player-allied creatures. Each of \nthe following grants +1 Stability, up to the maximum of \n10, and each instance counts separately: \n• Receiving any amount of healing. \n• Gaining Temporary Hit Points. \n• Having any condition removed from them by any \nmeans. \nIf any creature's Stability reaches 0, they are \nimmediately Stunned. This Stun lasts until whichever of \nthe following occurs first: they take any instance of \ndamage, they regain any Hit Points, a jutsu or ability \nthat removes a condition is used on them even if they \nhave no conditions to remove, or the beginning of their \nnext turn in initiative. \n \n \n \n \n \n \n \n \n \n \nMOBILE BATTLE \nWhen the Adversary Transforms, the fight becomes a \nchase. The Adversary is in constant motion, and the \ndistance between it and every other creature on the \nbattlefield determines everything. \nZones. The Adversary projects three zones, centered \non them, that move with it at all times. \n• Outer Zone (beyond 30 fee t from the Adversary): The \nAdversary is hunting anything in this range. The \nAdversary has advantage on all attacks and jutsu \ntargeting creatures in the Outer Zone, and those \ncreatures cannot deal damage to the Adversary. \n• Strike Zone (10 to 30 feet from the Adversary): The \nonly range at which the Adversary can be damaged. \nCreatures within the Strike Zone attack and act \nnormally, and the Adversary has no special protection \nagainst their actions. \n• Inner Zone (within 10 feet of the Adversary): The \nAdversary's momentum and presence are \noverwhelming at this distance. Creatures entering or \nstarting their turn in the Inner Zone are immediately \nStaggered and Dazed until the start of their next turn. \nConstant Motion. The Adversary must move at least \nhalf its speed on every turn and every Elite Action it \ntakes. It cannot voluntarily end its movement in the \nspace it started from. If a condition or effect would \nprevent it from moving, the Inner Zone immediately \nexpands to 20 feet for the duration of that condition or \neffect, representing the dangerous buildup of \nmomentum with nowhere to go. \nInversion. At Initiative Count 99, the Adversary rolls \n1d6. On a result of 4 or higher, the Outer Zone and Inner \nZone swap their effects until the next Initiative Count \n99. What was lethal at range becomes lethal up close, \nand what punished proximity now punishes distance. \nThe Strike Zone never changes, it remains the only place \nfrom which the Adversary can be damaged regardless of \nthe current inversion state. \nConsiderations. This Adversary shouldn’t have speed \nthat makes it impossible to keep up with for more than \nhalf of the party. Additionally, using physical obstacles \nto slow the party down or speed penalties are \nencouraged to ramp up tension.   \nMIRROR PHASE \nFor this rule break, you must collect the primary 2 \nDamage types and conditions each player or player allied \ncreature can deal and record it.  \nWhen the Adversary Transforms, it gains the ability to \nMirror a player creature. At Initiative Count 99, the \nAdversary randomly selects one player or player-allied \ncreature it can see in initiative. Until the next Initiative \nCount 99, the Adversary mirrors that creature, gaining \nthe following:  \n• Duplicate their AC, if the Adversaries is lower  \n• Duplicates their highest Saving Throw bonus, if the \nAdversaries is lower. \n• Immunity to the mirrored creatures primary damage \ntypes and conditions it inflicts. \nThe Mirrored creature and their allies can identify who is \nbeing Mirrored and what they are immune to with a \nsuccessful Read the Enemy, Sense Motive, or Identify \ncheck against the Adversary's highest Jutsu Save DC. \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 15,
+      "text": "20 \nTRANSFORMATION EXAMPLES \nThe following is a list of Transformations that are feasible \nusing the Adversary rules so far. \nTAILED BEAST CHAKRA CLOAK \nConcept: The Jinchūriki has partially lost control. Dense burning \nred chakra erupts from their body in the shape of a beast, \nsharpening their instincts beyond natural limits and turning \ntheir skin into something that punishes touch. \nBuffs (3 selected): \n• More Powerful. Raw Tailed Beast chakra amplifies every \nstrike and technique. \n• New Resistances. Resistance to Fire and Bludgeoning. \nVulnerability to the Sealed Condition. \n• Rule Break (Stability/Posture). The overwhelming \npresence of the Tailed Beast chakra destabilizes every \ncreature on the battlefield. The Adversary begins with 20 \nStability, representing the Beast's will fighting back \nagainst suppression.  \nExclusive Freeform Ability: Chakra Shroud (Cost 2 \nDiscipline): Once per turn on any creature's turn, when a \ncreature enters or starts their turn within 10 feet of this \nAdversary, by spending 2 Tenacity they take [Very Low] \nfire damage and gain 1 rank of Burned. \nOptional Counter: A player who successfully applies the \nSealed condition suppresses the Chakra Shroud and both \ndamage Resistances until the start of the Adversary's next \nturn at Initiative Count 99, representing the seal \ntemporarily reasserting control. \nEIGHT INNER GATES \nConcept: The Adversary has trained their body beyond its \nnatural limits. When the fight demands it, they open their inner \ngates.  \nBuffs (3 selected): \n• More Powerful. Every physical technique and strike \noperates at a higher tier the moment the gates open. \n• New Movement. The Adversary can move with bursts of \nspeed, so quickly they appear where they end their \nmovement. If the Adversary moves 30 or fewer feet, they \ninstead teleport into the space they end their movement \nin. \n• Tougher Defenses. The surge of released chakra \ntemporarily hardens the body and accelerates reflexes, \nimproving both AC and DR despite the self-damage \noccurring underneath. \nExclusive Freeform Strike: Impact Hammer (Cost 2 \nDiscipline): Once per turn on this Adversary's turn, by \nspending 2 Tenacity, this Adversary makes a single \nFreeform Strike dealing [High] damage, forcing the target \nto make a Constitution saving throw vs the Adversary's \nhighest Save DC, being launched 20 feet in a direction of \nthe Adversary's choice, falling Prone and are Staggered. \nThe Adversary then takes [Very Low] damage as the gate \nrelease tears at the body. \nOptional Counter – Count Down: The body is consuming \nitself. The Countdown begins at the result of 1d6, falling \nby 1 at the end of each of the Adversaries turns. When it \nreaches 0 the Adversary loses 2d6 x their level in HP, loses \nall Transformation Buffs for one round, and the \nCountdown die is rolled again on Initiative Count 99 as \nthe Adversary forces the gates back open through sheer \nwill. Any time the Adversary takes damage equal to five \ntimes its level from a single source, the Countdown \nadvances by 1. \n \nCURSE MARK STAGE 1/2 \nConcept: The Curse Mark spreads across the body, warping the \nbody, granting it additional appendages. Wings. Extra limbs. \nHardened bone. Whatever emerges, it is grotesque but its power \nundeniable.  \nBuffs (2 selected): \n• More Powerful. Cursed chakra flowing through them \nenhancing their strength. \n• New Resistances. Resistance to Chakra and \nBludgeoning. Vulnerability to the Staggered condition. \n• New Movement. Gains Flight. \nExclusive Freeform Ability: Cursed Regeneration (Cost 2 \nDiscipline): Once per turn on this Adversary's turn, by \nspending 2 Tenacity, it regenerates. It recovers Hit Points \nequal to the Medium column of its Freeform Jutsu table at \nits level and it reduces ranks of one Physical condition by \n2. This cannot restore HP lost while it was Staggered. \nOptional Counter – Suppressed Regen: While this creature \nhas two or more ranks of Weakened, it suppresses the \nregeneration and both Resistances until the next \nInitiative Count 99, which it. \nEARTH GRUDGE FEAR \nConcept: The Adversary's body is held together by dark threads \nof chakra that writhe across the battlefield as extensions of their \nwill. \nBuffs (2 selected): \n• New Resistances. While any Heart remains active on \nthe battlefield, the Adversary has Resistance to all \nPhysical damage. \n• Summon/Manifest. The Adversary possesses 5 Hearts \ntotal. When he Transforms, he immediately detaches 2 \nHearts onto the battlefield as independent creatures, \neach acting on one of his Elite Actions. The remaining \nHearts stay inside his body, each granting him \nImmunity to one specific elemental damage type \nchosen at build time, one per Heart. While a Heart is \ndetached and active on the battlefield, its associated \nImmunity is suppressed. If a detached Heart is \ndestroyed, that Immunity is lost permanently. When a \ndetached Heart is destroyed, the Adversary can spend 1 \nTenacity on his next turn to detach a new one from his \nremaining pool, up to the maximum of 2 active at any \ntime. A Heart's level is 4 lower than the Adversaries \nown, with HP rounded to the nearest 10. \n• Expanded Senses. The thread network grants 30 feet \nof Tremor Sense to the Adversary. And each heart has \n15 feet of Tremor sense which the Adversary benefits \nfrom as well. \nExclusive Freeform Ability: Body Hijack (Cost 3 Discipline): \nAs an Action by spending 3 Tenacity, this Adversary \nlaunches threads toward one creature within 60 feet. That \ncreature must make a Strength saving throw against the \nAdversary's highest Save DC. On a failure they are \nRestrained and Grappled being pulled 10 feet closer at the \nstart of each of their turns, and cannot benefit from \nReactions for the duration. A creature that escapes the \nGrapple ends all effects. This ability cannot be used again \nuntil the start of the Adversary's next turn at Initiative \nCount 99. \nOptional Counter – Elemental Vulnerability: Each heart is \nvulnerable to the elemental damage type it is inferior to.  \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 16,
+      "text": "21 \nBATTLEFIELD DOMAINS  \nA Battlefield Domain is how an Elite or Solo stops being a \ncreature the players fight and starts being an \nenvironment they have to survive. Where a \nTransformation makes the adversary personally stronger, \na Battlefield Domain makes the fight itself work \ndifferently, new rules layered onto the existing ones, tied \nto a specific adversary, active for as long as the players let \nit stay that way. \nAn Adversary should either use Transformations or \nBattlefield Domains, not both.  \nBATTLEFIELD INITIATIVE \nWhen a Battlefield Domain is active, the Battlefield itself \nbecomes a participant in the initiative order. The first \nBattlefield Turn always sits at Initiative Count 99. The \nsecond Battlefield Turn triggers after a number of \ncreatures equal to half the total number of creatures in \ninitiative, rounded down, have taken their turns. \nThis Battlefield Initiative is linked to a single \nAdversary, either an Elite or Solo. Their defeat causes the \nBattlefield to also lose its place in initiative. \nBATTLEFIELD AURA \nWhile the Battlefield Domain has an active turn in the \ninitiative order, the linked adversary gains Resistance to \nall damage and against gaining Elemental, Mental, or \nPhysical conditions, except those that would trigger the \nCounter effect of the battlefield.  \nBATTLEFIELD EFFECTS \nA Battlefield Effect is whatever the Domain actually does \non its turn. These effects operate independently of the \nadversary, ignore normal range and targeting \nrequirements, and generally follow a two-event cycle: \nthe first Battlefield Turn establishes something, marks a \ntarget, creates a zone, selects a condition, and the \nsecond Battlefield Turn resolves it, triggering whatever \nconsequence was promised by the first beat. \nThese effects are normally not described to the players \nin mechanical terms, and instead these just happen \nwithout their input. \nExamples of this will be in the Battlefield Domain \nexamples section. \nUNDERSTANDING THE BATTLEFIELD \nA Battlefield Domain's mechanics aren't immediately \nobvious. They're learned through observation, skill and \nexperience. On their turn, any player can attempt one of \nthe following checks to learn something about the \nDomain: Read the Enemy, Sense Motive, Identify (Ninjutsu, \nGenjutsu, Taijutsu, or Bukijutsu), or Search vs the Identify \nDC, which is determined by the GM prior to combat, \nlinked to the Adversaries stat block, using either one of \ntheir Jutsu Save DCs, a Skill DC or their Level DC. \nA successful check normally reveals one aspect of the \nBattlefields mechanics, but rarely do they learn \neverything unless the GM decides they do. Things they \ncan learn from a success include: The cadence of effects, \nwhat a certain turn in initiative does, the exact effect, \nthe weaknesses to it, ways to Counter it, etc. \n \n \n \n \n \nCOUNTERING THE BATTLEFIELD \nEvery Battlefield Domain should have a Counter, a way for \nthe players to temporarily disable the Domain without \nkilling the adversary. When the Counter condition is met, \ntwo things happen simultaneously: the Battlefield Domain's \neffect stops triggering, and the adversary's Battlefield Aura \nis disabled. Both stay offline until the next Initiative Count \n99, at which point the Battlefield resets and both come back \nonline. This reset can be altered by the GM and changed as \ndesired. \nThe Counter should never be as simple as dealing damage. \nA Counter is an alternative avenue of engagement, \nsomething that rewards the players for reading the fight \nrather than just hitting harder. \nBATTLEFIELD DOMAIN EXAMPLES \nThe following is a list of Battlefield Domains that are \nfeasible using the Adversary rules so far. \nSOUL FLAME \nConcept: The Adversary has bound themselves to a dark ritual \nthat feeds on isolation and pride. The battlefield pulses with its \nenergy, and the players will quickly learn that standing alone is \nthe worst thing they can do. \nFIRST BATTLEFIELD TURN (INITIATIVE 99):  \nThe Battlefield randomly selects two players and marks \nthem each with a Soulfire Brand, described as a visible aura \nof crackling black flame surrounding them. The Brand \ncarries no immediate effect. \nSECOND BATTLEFIELD TURN:  \nThe Brands detonate. The result depends entirely on where \nthe Branded players are standing relative to every other \ncreature at the beginning of the second Battlefield turn. \nAfter this effect resolves, the brands are dispelled on \nmarked creatures. \n• At least one creature within 10 feet of the Branded: The \nBrand detonates outward. Every creature within 10 feet of \na Branded player takes [Medium] fire damage. The \nBranded players themselves are unharmed. \n• No creature within 10 feet of the Branded: The Brand \ncollapses inward. The Branded player takes [Very High] \nfire damage and is Staggered. This damage ignores \nresistance and immunity. No other creature is affected. \nThere is no outcome that harms no one. The party's must \nlearn that spreading the damage is the most sustainable \noption. Clustering the Branded players with allies spreads \nmanageable damage across multiple creatures. Isolating \nthem concentrates severe damage onto the marked players \nbut protects everyone else. \nCounter: Two chakra pylons exist on the battlefield, \nplaced at opposite ends by the GM before combat. These are \ndestructible objects with HP equal to 10% of the Adversary's \nmaximum HP each with a specific random vulnerability that \nthe players can hit, determined by the GM. If both pylons are \ndestroyed before the second Battlefield Turn in a round, \nboth Brands are extinguished without detonating, the \nBattlefield Aura drops, and the Adversary loses their \nResistance and condition immunity until the next Initiative \nCount 99. The pylons reform at the end of the following \nround. \nA player who succeeds on an Understanding the \nBattlefield check can learn one of the following per success: \nThe Brands exist and who carries them, Detonation rules, \nThe pylons exist and what destroying them does, or the \nvulnerability of the Pylon. \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 17,
+      "text": "22 \nTSUKYOMI’S DOMAIN \nConcept: The Adversary has dragged the players into the \nTsukuyomi, a pocket dimension of absolute darkness where \ntime moves at the Adversary's will and the rules of the outside \nworld no longer apply. The moon hangs overhead, and its light \nis not comforting. Everything that happens here happens \nbecause the Adversary allows it. \nFIRST BATTLEFIELD TURN (INITIATIVE 99) \nThe GM rolls a d6 to determine the current Moon State. \nOn a 1 or 2, it is a Full Moon. On a 3 or 4, it is a Crescent \nMoon. On a 5 or 6, it is a New Moon. The GM narrates the \nchange through environmental description. The moon \nbrightening to a bloody red light, dimming to a pale \nsliver, or vanishing entirely into total darkness.  \nThree Pools of Darkness manifests onto random \npoints chosen by the GM. Each pool is a 10-foot radius \nsphere. Standing within the pool inflicts the Blinded \ncondition on all the creatures within the pool. All prior \nPools of Darkness dissolve. Additionally, any player who \ncasts the Release Genjutsu or any Genjutsu that removes \nMental conditions immediately creates a new Pool of \nDarkness centered on themselves, lasting until the next \nInitiative Count 99. \nSECOND BATTLEFIELD TURN \nDepending on the phase of the Moon one of three effects \ntake place.  \n• Full Moon: The light is overwhelming. Every creature \nnot standing inside a pool of darkness takes [Very \nHigh] psychic damage. Creatures inside a pool of \ndarkness are unaffected.  \n• Crescent Moon: The light inverts. Every creature \nstanding inside a pool of darkness gains 5 ranks of \nDazzled until the end of their next turn. Creatures \noutside of pools of darkness are unaffected.  \n• New Moon: The light vanishes and something worse \nfills the void. Scattered players cannot protect each \nother. Every player and player-allied creature suffers \nMedium psychic damage and 2 ranks of Dazzled unless \nevery player and player-allied creature in initiative is \noccupying the same single pool of darkness \nsimultaneously when this turn fires.  \nCounter: The Tsukuyomi is sustained by the Adversary's \nGenjutsu concentration. If a player successfully applies the \nConcussed or Dazzled condition to the Adversary before the \nsecond Battlefield Turn in any given cycle, the Moons phase \ndoesn’t change, causing the second turn effects to be \nnullified which also causes the Adversaries Battlefield Aura \nto be suppressed losing their Resistance and condition \nimmunity until the next Initiative Count 99. \nA player who succeeds on an Understanding the \nBattlefield check can learn one of the following per success: \nWhat each Moon State's effect is and how it works, that \ncasting certain Genjutsu creates a new Pool of Darkness, or \nthat disrupting the Adversary's concentration before the \nsecond turn prevents the effect and which conditions trigger \nthe Counter. \n \n \n \n \n \n \n \n \n \n \nCHAINS OF BINDING \nConcept: The Adversary weaves an invisible sealing network \nacross the battlefield, binding players to each other through \nthreads of chakra they cannot see until the bonds are tested. \nFIRST BATTLEFIELD TURN (INITIATIVE 99) \nThe Battlefield randomly pairs every player and player-\nallied creature into pairs. If there is an odd number of \ncreatures, one is left unpaired and immune to this \nround's chain effects. Each pair is bound by a Seal Chain, \nvisible as faintly glowing script running between them. \nWhile chained, they share each other’s chakra. When \nthey cast a jutsu, the GM records the cost, but they don’t \nsubtract the chakra as normal. Instead at the end of the \nround, they take chakra damage equal to the amount \ntheir linked ally spent. \nSECOND BATTLEFIELD TURN \nNote: Note: The Second Battlefield Turn for Chains of \nBinding occurs at the end of the round rather than in the \nmiddle of the round. This is an intentional exception to the \nstandard Battlefield Domain rules. \nAt the end of the round, the Chains of Binding test the \nplayers bonds. Each pair resolves one of the following \nbased on their current distance from each other. \n• 10 Feet or Closer: The Chain pulses inward. Both \nplayers take [Low] fire damage as the seal compresses, \nbut the Chain holds and both are unaffected by any \nfurther penalty. \n• 15 Feet up to 30 Feet: The Chain holds but strains. \nBoth players gain 2 ranks of Weaken as the chains \ndrain them for being at its breaking point.  \n• Further than 30 Feet Away: The Chain snaps. Both \nplayers take [Very High] Fire damage and 4 ranks of \nWeaken as the broken seal releases its stored energy \ninto them. \nAt the next Initiative Count 99 the Battlefield dissolves \nall existing Chains and redraws entirely new pairs, \nmeaning no pairing lasts more than one round. \nCounter: The sealing network is anchored to a central \nglyph visible somewhere on the Adversary's body or \nenvironment, chosen by the GM. Any jutsu with the \nFuinjutsu keyword can target this anchor point (even if on \nthe Adversary’s body). When cast the player makes a \ncontested Chakra Control or Ninshou check vs the \nAdversaries highest jutsu save DC. On a success, the Chains \ndissolve and the Battlefield Aura drops until the next \nInitiative Count 99. \nA player who succeeds on an Understanding the \nBattlefield check can learn one of the following per success: \nWho is chained to whom, What each distance outcome \nproduces, That the pairs redraw every round, or What \ntriggers the Counter and where the anchor is. Additionally, \ncreatures with Chakra sight or Chakra Sense can see the \nanchor and the chains and whom is tied to who without any \nchecks. \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 18,
+      "text": "23 \nECHOES OF DISASTER \nConcept: The Adversary imprints fragments of their chakra onto \nplayers, echoes of their own destructive or draining energy that \nlinger and grow if left unaddressed. \nSETUP ROUND: FIRST BATTLEFIELD TURN (INITIATIVE 99) \nThe Battlefield selects one player and marks them with a \nPainful Echo, an invisible pulsing red aura only viewable to \ncreatures with Chakra Sight or Chakra Sense. \nA marked player can transfer their Echo to an adjacent \nwilling ally as a Bonus Action on their turn. An Echo can \nonly be transferred once per turn. \nSETUP ROUND: SECOND BATTLEFIELD TURN \nThe Battlefield selects a different player and marks them \nwith a Draining Echo, invisible blue shimmer only viewable \nto creatures with Chakra Sight or Chakra Sense. \nA marked player can transfer their Echo to an adjacent \nwilling ally as a Bonus Action on their turn. An Echo can \nonly be transferred once per turn. \nTRIGGER ROUND: BATTLEFIELD TURN (INITIATIVE 99) \nThe round following a set up round any player still carrying \na Painful Echo when this turn fires takes Very High psychic \ndamage. \nTRIGGER ROUND SECOND BATTLEFIELD TURN \nAny player still carrying a Draining Echo when this turn \nfires suffers a severe draining effect, resulting in them \ngaining 5 ranks of Weakened and the Adversary increasing \ntheir effective level for damage by +2 until the end of the \nnext round.  \nAll Echo are then dispelled. Immediately after both \nEchoes resolve, at the next Initiative 99 becomes a Setup \nRound.  \nCounter: Both Echoes can be forcibly dispelled before they \ndetonate by targeting the Adversary with any jutsu that \nremoves a Mental or Elemental condition of at least B-\nRank. The Adversary must make a Saving throw (GM Choice, \nchosen during the encounter design) vs the Jutsu save DC of \nthe player. On a failure, all Echoes are dispelled and the \nBattlefield Aura is suppressed until the next Initiative Count \n99. \nA player who succeeds on an Understanding the \nBattlefield check can learn one of the following per success: \nCan see the Echoes, what each Echo does when it detonates, \nthat Echos can be transferred and how, or what jutsu effects \ntriggers the Counter. Additionally, creatures with Chakra \nsight or Chakra Sense can see the Echoes and whom has \nwhich without any checks. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPHANTOM LEGION \nConcept: The Adversary fractures pieces of their own chakra into \nautonomous battle constructs, pale imitations of themselves \nthat fight independently and feed their creator if allowed to \npersist. \n Note: Each Phantom uses the Adversary's Level, lowest attack \nbonus and Save DC, but has HP equal to 10 + the Adversary's \nLevel and uses the Minion/Standard Damage table. Phantoms \nact immediately on the Elite Action following their spawn turn. \nSETUP ROUND: FIRST BATTLEFIELD TURN (INITIATIVE 99) \nThe Battlefield spawns 1d4 Red Phantoms. These constructs \nare aggressive and only makes attacks on each Elite Action \nthey are granted. \nSETUP ROUND: SECOND BATTLEFIELD TURN \nThe Battlefield spawns 1d4 Blue Phantoms. These \nconstructs are passive, but can use their Reaction to cast a \nsave based effect against an attacking player. They orbit the \nAdversary, absorbing incoming damage directed at them. \nTRIGGER ROUND: BATTLEFIELD TURN (INITIATIVE 99) \nEvery surviving Red Phantom is consumed. For each Red \nPhantom consumed this way, the Adversary recovers HP as \nif casting a Hit Point Burst.  \nTRIGGER ROUND SECOND BATTLEFIELD TURN \nEvery surviving Blue Phantom is consumed. For each Blue \nPhantom consumed this way, one player chosen randomly \nby the Battlefield gains 2 ranks of condition they often \ninflict on hostile creatures. The GM decides this before the \ncombat begins for each player. The next Initiative 99 \nbecomes a Setup Round. \nCounter: If all active Phantoms of both colors are \ndestroyed before the second Battlefield Turn of any given \nround, the Adversary is left without constructs to consume. \nWhen this happens the Battlefield Aura drops until the next \nInitiative Count 99. The round cycle resets back to a Setup \nRound.  normally at that point, spawning Red Phantoms. \nA player who succeeds on an Understanding the \nBattlefield check can learn one of the following per success: \nWhich phantoms spawns when, What surviving Red \nPhantoms do when consumed, What surviving Blue \nPhantoms do when consumed, How each Phantom group \nresponds to combat or that destroying all Phantoms in a \nsingle round triggers the Counter. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 19,
+      "text": "24 \nROLES \nA Role is the answer to one question: what is this \nadversary trying to do in a fight? What is its job when \ncombat begins? \nRoles exist to give adversaries a focused combat \nidentity and to provide GMs with a curated set of Traits \nthat reinforce that identity. Rather than building an \nadversary from a blank slate and hoping the pieces \ncohere, a GM who selects a Role is selecting a design \ndirection. The Traits available to that Role then become \nthe toolkit for expressing that direction mechanically. \nAn adversary built as a Striker isn't forbidden from \nhaving defensive qualities, but its Trait pool will \nnaturally push it toward dealing damage rather than \nabsorbing it. The Role shapes what's available and \nwhat's emphasized, not what's possible. \nAPPLYING ROLES \nRoles are meaningfully applied to Standards and Elites. \nThese adversaries have a defined job within a larger \nencounter, whether that's applying pressure, locking \ndown movement, protecting a higher-value target, or \namplifying the rest of the group. Selecting a Role for a \nStandard or Elite focuses its design and ensures its \nTraits pull in a consistent direction rather than \nspreading across unrelated functions. \nSolos do not select a Role. A Solo is a team unto itself. \nIts design should reflect that. A Solo is expected to \nthreaten players offensively, defensively, and tactically \nall at once, and constraining it to a single Role's Trait \npool would artificially limit exactly the adversaries that \nmost need the full range of tools available to them. \nInstead, a Solo has access to every Trait from every Role \nsimultaneously, making its identity the product of \ndeliberate Trait selection rather than a category assigned \nat build time. \nROLE DEFINITIONS \nSTRIKER \nA Striker exists to deal damage. Its purpose is to cast \njutsu as quickly and efficiently as possible, whether \nthat's through Combo/Finisher Taijutsu, Chain \nBukijutsu, or a combination of swift elemental, or \ngeneral Ninjutsu or Genjutsu techniques.  \nStriker Traits reinforce offensive output above \neverything else. Expect traits that increase damage \npotential, improve accuracy, let the adversary bypass \ndefenses like DR and Temporary Hit Points, or reward \nthem for landing hits in specific ways. A Striker built \naround physical attacks will find traits that enhance \nweapon strikes and Taijutsu. One built around jutsu will \nfind traits that amplify casting power and force players \nonto the back foot.  \nDEFENDER \nA Defender exists to survive and make sure their allies \nsurvive. It draws attention, absorbs punishment, and \nprotects the creatures around it.  \nDefender Traits reinforce durability, threat projection, \nand ally protection. Expect traits that increase the \nadversary's ability to withstand damage, that punish \nplayers for attacking its allies instead of it, that grant it \nthe ability to intercept damage or impose consequences \non creatures that ignore it, and that give it staying power \nthrough regeneration or damage reduction. \nLURKER \nA Lurker exists to exploit a drop in focus or guard and \npunish poor positioning. It doesn't fight fairly and it \nisn't built to. A Lurker operates from concealment, or as \npart of a duo between it and a Striker or Defender \ncarefully preparing for a follow up strike with \ndisproportionate force. \nLurker Traits reinforce stealth, mobility, teamwork \nand ambush payoff. Expect traits that help the adversary \navoid being perceived, that let it reposition without \nprovoking consequences, that dramatically increase its \ndamage output or condition application when attacking \nfrom an advantaged position, and that make it difficult \nto pin down once it has committed an attack. \nCONTROLLER \nA Controller exists to manipulate an encounter by \nmaking it more costly to participate in it. It specializes in \nmaking players unable to function at their best by \ninflicting conditions, penalties, disruptions to action \neconomy, limitations on what jutsu can be used or how \neffectively they work. A Controller makes a fight feel like \nthe players are constantly fighting with one hand tied \nbehind their back. \nController Traits reinforce condition application and \ndisruption. Expect traits that make the adversary's \nconditions harder to resist, that let conditions linger \nlonger or stack faster, that punish players for attempting \nto remove effects, or that impose restrictions on jutsu \ncasting and chakra use. \nSUPPORTER \nA Supporter exists to make everything around it more \ndangerous. On its own it may not seem like the most \npressing threat on the battlefield. That's precisely the \nproblem. A Supporter amplifies its allies, sustains them \nthrough punishment, cleanses conditions that would \notherwise shut them down, and ensures that the \nadversary team functions at a higher level for as long as \nthe Supporter remains standing. Killing it last is often a \nmistake the players only make once. \nSupporter Traits reinforce ally enhancement, sustain, \nand battlefield utility. Expect traits that grant bonuses to \nallied attacks, saves, and damage, that allow the \nadversary to heal or remove conditions from its allies, \nthat let it share resources or buffs across the group, and \nthat make it harder for players to disrupt \nthe flow of support it provides. A \nSupporter's Traits will rarely make it \npersonally threatening. They make \neverything else on the field \nharder to deal \nwith. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 20,
+      "text": "25 \nROLE TRAITS \nThe following traits are traits available to Adversaries \nwith the same role. The only Adversary class that can \npick any Trait from any role is a Solo. \nCLARIFICATIONS \nAuras. Traits classified as Aura’s all originate from the \nAdversary itself, and its affected area is based on the \nAdversaries rank. D-Rank: 10 Feet, C-Rank: 15 Feet, B-\nRank: 20 Feet, A-Rank: 25 Feet, S-Rank: 30 Feet. \nAmbush. Traits classified as Ambushes trigger when the \nAdversary scores a hit with an attack while it has \nAdvantage or they have an ally within 5 feet of the \ntarget and it does not have disadvantage. Only one \nAmbush trait can be used as part of any single attack. \nBarrier. Traits classified as Barriers are treated as \nNinjutsu the Adversary casts with the Ninjutsu and \nFuinjutsu keywords of the same rank as the trait itself. \nIntercept. Traits classified as Interceptions all originate \nfrom the Adversary itself, radiating a 10-foot radius of \ninfluence. Subsequent effects attached to these traits \ncan only trigger when one of this Adversaries allies \nwithin this radius takes damage. \nMark. Traits that inflict a mark of any type can be \ncleansed by effects that remove ranks of any condition \ntype.  \nStrike. When a trait calls for a Strike it is referencing \neither the Freeform Strike or a weapon attack option \nan Adversary may have. \nSaving Throws. When a trait calls for a saving throw, the \nGM decided between one the Adversaries Jutsu Save \nDCs. \nSTRIKER \nAGGRESSIVE \nD-Rank \nIf this Adversary triggers an attack of opportunity from \nanother creature, they make one Strike against the \ntriggering creature. \nBRUTAL MOMENTUM \nD-Rank \nWhen this Adversary moves at least 15 feet toward a creature \nbefore hitting them with a melee attack, the target must \nsucceed on a Strength saving throw or fall Prone.. \nCORNERED ANIMAL \nD-Rank \nWhen this Adversary is at or below half their maximum Hit \nPoints, Strike damage this Adversary deals is treated as if \nthey were 2 levels higher. \nHOLD STILL \nD-Rank \nWhen this Adversary cast a Jutsu that requires an attack roll \nagainst a creature that moved less than 15 feet this round, \nyou make the attack with advantage. \nINTERCEPTING PUNISHMENT \nD-Rank \nWhen a hostile creature moves within this Adversary's \nreach, this Adversary can make one melee weapon attack \nagainst them. \n \n \nRELENTLESS PURSUIT \nD-Rank \nWhen a creature within this Adversary's reach uses the \nDisengage action or willingly moves away from them, this \nAdversary can immediately move up to half their speed \ntoward that creature as a Reaction without provoking \nopportunity attacks. \nREVENGE \nD-Rank \nThe next damage roll against the last creature that dealt \ndamage to this Adversary is made with advantage. \nSAVAGE FLURRY \nD-Rank \nOnce per turn, when this Adversary attacks a creature with a \nweapon attack, with less than half their hit points, they \nmake one additional weapon attack. \nTORQUE CASTING \nD-Rank \nWhen this Adversary cast a Ninjutsu or Genjutsu while \naffected by an Elemental condition, reduce that condition by \n1 rank. The Jutsu gains the Release keyword matching that \ncondition's damage type and deals 1 additional damage die. \nWILD STANCE \nD-Rank \nWhile this Adversary has not moved this turn, Jutsu this \nAdversary casts that require a saving throw cannot be \ninterrupted by Reactions. \nCLEAVE \nC-Rank \nWhen this Adversary makes a melee attack against a \ncreature that has another creature within 5 feet of them and \nhits, both creatures take the attack's damage. \nJUTSU OF WAR \nC-Rank \nEach time this Adversary casts a Jutsu, this Adversary can \nmake one additional weapon attack as part of the same \naction used to cast the Jutsu. \nOVEREXTENDED \nC-Rank \nThe first time each turn a hostile creature ends its turn \nwithin Strike range of this Adversary, this Adversary can \nmake two Strikes against it. \nOVERWHELMING \nC-Rank \nThe first time each turn this Adversary deals damage with a \nStrike and a Jutsu to the same creature, that creature must \nmake a saving throw to resist losing their Reaction until the \nbeginning of their next turn. \nRECKLESS \nC-Rank \nAt the beginning of this Adversary's turn, choose to give this \nAdversary advantage on all melee attacks or on all damage \nrolls until the end of their turn. Hostile creatures gain the \nsame benefit targeting this Adversary until the start of their \nnext turn. \nRICOCHET \nC-Rank \nWhen this Adversary misses with a ranged attack roll, this \nAdversary can reroll the attack. (Recharge 3-4). \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 21,
+      "text": "26 \nSAVAGE ASSAULT \nC-Rank \nWhen this Adversary hits a creature with a melee attack, this \nAdversary can slide the target up to 10 feet in any direction. \nIf the target ends this movement adjacent to difficult \nterrain, a hazard, or another hostile creature, they are \nDazed. \nSCATTERSHOT \nC-Rank \nWhen this Adversary hits with a ranged Ninjutsu or \nGenjutsu attack, every creature of this Adversary's choice \nwithin 5 feet of the target that the attack roll would also hit \ntakes the Jutsu's damage and effects. \nCOMBO CASTING \nB-Rank \nOnce per turn, when this Adversary casts at least two \ndifferent casting Disciplines in the same turn, it gains a \nTenacity even if it’s not an Elite or Solo. This Tenacity can \nbe spent to cast one additional Jutsu on its next turn in \ninitiative before the end of its next turn. This Tenacity is \nlost if not spent before the end of its next turn in initiative. \nEFFICIENT CASTING \nB-Rank \nJutsu this Adversary casts cannot have their Chakra costs \nincreased by hostile effects. \nPOTENT CASTING \nB-Rank \nOnce per turn when this Adversary deals damage with a \nJutsu, maximize a number of damage dice equal to this \nAdversary's Rank. D-Rank: 1, C-Rank: 2, B-Rank: 3, A-\nRank: 4, S-Rank: 5. \nPRIMALIST WRATH \nB-Rank \nOnce per turn, when this Adversary deals Poison, Acid, or \nNecrotic damage with a Jutsu, the target automatically gains \n1 rank of the associated condition. Poison inflicts \nEnvenomed. Acid inflicts Corroded. Necrotic inflicts \nBruised. \nRAMPAGE \nB-Rank \nWhen this Adversary scores a critical hit or hits a creature by \n10 or more above their AC, this Adversary makes one \nadditional attack against any creature within range as part \nof the same action. \nWAR OF ATTRITION \nB-Rank \nWhen this Adversary hits the same creature with both a \nStrike and a Jutsu in the same turn, that creature cannot \nbenefit from conditions being reduced or removed until the \nstart of this Adversary's next turn. \nFOCUS BREAKER \nA-Rank \nWhen this Adversary hits a creature with a Strike or a jutsu \nattack that is 10 or higher than the targets AC, the affected \ncreature loses concentration on any jutsu it is concentration \non.  \n \n \n \nSAVAGE STRIKE \nA-Rank \nWhen this Adversary hits a creature that is Dazed, Staggered \nor Concussed, their AC is reduced by 2, until the end of their \nnext turn.  \nSTRIKERS FOCUS \nA-Rank \nAs a Bonus Action, this Adversary focuses. Until the end of \nthe current turn, if this Adversary makes an attack at \nAdvantage, they also increase their critical threat range by \n+2. \nTRANSMOGRIFIED CASTING \nA-Rank \nWhen this Adversary casts a Jutsu that imposes a Strength \nor Dexterity saving throw, this Adversary can swap which of \nthe two it targets. When this Adversary casts a Jutsu that \nimposes a Wisdom or Charisma saving throw, this \nAdversary can swap which of the two it targets. This applies \nonly to the initial saving throw. \nFINAL WORD \nS-Rank \nWhen this Adversary reduces a creature to 0 Hit Points, \nevery hostile creature that witnessed it must make a Saving \nthrow or gain 3 ranks of Demoralized. \nNEMESIS \nS-Rank \nWhen a hostile creature casts a jutsu within this Adversaries \nmovement speed range, this Adversary can spend 2 Tenacity \nor its reaction to move up to its full movement towards the \ncasting creature and make three Strikes. If all three Strikes \nare successful, regain 1 spent Tenacity or the spent reaction \nand Interrupt and Dispel the triggering jutsu’s casting. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 22,
+      "text": "27 \nLURKER \nAMBUSH: HAMSTRUNG \nD-Rank \nThe target's movement speed is halved until the end of their \nnext turn. \nPREDATOR MARK: PRIMARY TARGET \nD-Rank \nAs a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature triggers attacks of \nopportunity from this Adversary as a result of making \nranged attacks, casting jutsu that requires Hand Signs (HS) \nor taking a skill action, while adjacent to this Adversary. \nPOSITIONING: FLANKING \nD-Rank \nThis trait is active when this Adversary attacks a creature \nthat has at least one of this Adversary's allies within 5 feet \nof it on the opposite side. Strikes from this Adversary from \nthis position rolls a d12 on a hit. If the d12 result is a 12, the \nStrike is a critical hit. \nCUT AND RUN \nD-Rank \nWhen this Adversary deals damage to a creature, it can \nmove without provoking opportunity attacks against them \nuntil the end of the current turn. \nEXPLORER \nD-Rank \nThis Adversary ignores all difficult terrain, special terrain, \nand terrain that imposes movement penalties. This \nAdversary can climb, water walk, and wall walk without \nspending additional movement. \nHIDE IN PLAIN SIGHT \nD-Rank \nThis Adversary can attempt to Hide when behind partial \ncover or while lightly obscured. \nLIGHT-FOOTED \nD-Rank \nThis Adversary can Disengage or Dash as a Bonus Action. \nWhen a hostile creature moves adjacent to this Adversary, it \ncan use its Reaction to move up to half its speed away from \ntriggering creature.  \nOPPORTUNIST \nD-Rank \nWhen a hostile creature within this Adversaries reach is \ntargeted by an attack from one of its allies, this Adversary \ncan use its Reaction to make one Strike against that \ncreature.. \nPACK TACTICS \nD-Rank \nWhen this Adversary makes an attack against a creature that \nis adjacent to at least one of its allies, that attack is made at \nadvantage. \nSHADOW STEP \nD-Rank \nAs a Bonus Action, teleport to a space adjacent to one hostile \ncreature within 60 feet, in bright light, emerging from their \nshadow. \n \n \n \nAMBUSH: SNEAK ATTACK \nC-Rank \nOnce per turn, this Adversary deals additional damage equal \nto half its level in d6s. \nAMBUSH: CHAIN PULL \nC-Rank \nThe target is pulled up to 15 feet toward this Adversary and \nis Grappled if they end this movement adjacent to it. This \nGrapple does not require a check. \nPREDATOR MARK: VITAL TARGET \nC-Rank \nAs a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature that takes Bludgeoning, \npiercing or slashing damage, rolls a d6. On a roll of 5 or 6, \nthey gain vulnerability to the triggering damage type, until \nthe end of the current turn or they take the triggering \ndamage type again, whichever occurs first.  \nPOSITIONING: ELEVATED \nC-Rank \nThis trait is active when this Adversary attacks a creature \nfrom a height advantage of at least 10 feet above the target. \nAttacks from this position cannot be made at disadvantage \nand the target cannot use their Reaction in response to the \nattack. \nPOSITIONING: BLIND SIDE \nC-Rank \nThis trait is active when this Adversary attacks a creature \nthat dealt damage to one of this Adversary's allies on the \nimmediately preceding turn. Attacks from this position \ncannot be perceived as coming until they land, preventing \nthe target from using any defensive Reactions in response. \nSUPERIOR ABILITY \nC-Rank \nWhen this Adversary succeeds on a saving throw against a \nhostile creature, this Adversary can make an attack of \nopportunity or cast the lowest Rank Jutsu it knows that \nrequires a saving throw, targeting the triggering creature. \nSUPERIOR SKILL \nC-Rank \nWhen this Adversary is involved in a contested skill check, \nas part of the check, this Adversary makes two Strike attacks \nagainst the triggering creature if it is within range. \nTHROAT PUNCH \nC-Rank \nWhen this Adversary hits a creature with a melee attack \nwhile hidden, the target cannot cast Jutsu with hand sign \n(HS) components or speak until the end of their next turn. \nAMBUSH: COLLATERAL \nB-Rank \nEvery creature of this Adversary's choice within 10 feet of \nthe target takes damage equal to half the damage dealt by \nthe triggering attack. \nPREDATOR MARK: BROKEN GUARD \nB-Rank \nAs a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. While a creature is marked and has less than \nhalf their hit points, that creature's AC is reduced by 2 and \nthey cannot benefit from any jutsu that would increase their \nAC. \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 23,
+      "text": "28 \nPREDATOR MARK: BROKEN TARGET \nB-Rank \nAs a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature has its DR ignored by this \nAdversary so long as they have less than half hit points. \nPOSITIONING: LEVERAGE \nB-Rank \nThis trait is active when this Adversary attacks a Grappled \nor Restrained creature. Attacks from this position \nautomatically trigger this Adversary's Ambush trait \nregardless of whether the normal Ambush conditions are \nmet. \nLETHAL EDGE \nB-Rank \nWhen this Adversary scores a critical hit, this Adversary \nmakes one additional Strike as part of the same action. \nCAN’T ESCAPE  \nB-Rank \nWhen a hostile creature attempts to Disengage or moves \nmore than 5 feet away from this Adversary while engaged \nwith them, this Adversary can cast a Jutsu as a Reaction to \nthat movement. \nAMBUSH: IDENTITY THEFT \nA-Rank \nThe target loses access to one class feature or clan feature of \nthis Adversary's choice until the end of the encounter as it is \ntemporarily sealed. A creature can have one feature sealed in \nthis way at a time. A creature can regain access to their \nfeature early if they use an effect that cleanses ranks of a \nMental condition, Dazes this Adversary, or this Adversary \ndies.  \nPREDATOR MARK: TILL DEATH \nA-Rank \nAs a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. While a creature is marked and bloodied, this \nAdversary regains Hit Points equal to the damage they deal \nto the marked creature. \nCOUP DE GRACE \nA-Rank \nWhen this adversary deals damage to a creature with half or \nfewer of its total hit points remaining, it cannot regain hit \npoints until the beginning of this Adversaries next \nturn. \nSLAYER \nA-Rank \nWhen dealing damage to a creature with half or fewer hit \npoints, this Adversary's critical hit range increases by +2. \nDEAD TO RIGHTS \nS-Rank \nWhen this Adversary reduces a creature to 0 Hit \nPoints, that creature automatically fails 2 death saving \nthrows and makes their next death saving throw with \na 1d4 penalty. \nINEVITABLE HUNTER \nS-Rank \nAt the end of each of this Adversary's turns, it automatically \nknows the location of every creature it has damaged at any \npoint during this combat, regardless of distance, \nconcealment, or any effect that would normally prevent \ndetection. This special awareness is treated as chakra sense. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 24,
+      "text": "29 \nDEFENDER \nBARRIER: BULWARK \nD-Rank \nAs a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone cannot be moved against \ntheir will and cannot have their Armor class reduced by \nhostile creatures. \nBARRIER: SHIELD \nD-Rank \nAs a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. The \nfirst time an allied creature or allied creatures within this \nzone that take damage, the barrier reduces the damage \ntaken by 2 damage dice. This barrier then collapses, being \ndispelled immediately. \nINTERCEPT: INCOMING BACKUP \nD-Rank \nWhen an allied creature within range takes damage from an \nattack, this Adversary can spend its Reaction to take the \ndamage instead and the protected ally cannot be targeted \nfor attacks until the beginning of that allied creatures next \nturn or they are no longer within the Intercept range of this \ncreature. \nINTERCEPT: RETRIBUTION \nD-Rank \nWhen an allied creature within range takes damage from a \nmelee attack, this Adversary can spend its Reaction to take \nhalf the damage instead. The attacking creature then takes \ndamage equal to the remaining half the redirected damage \nas the same damage type. \nRALLY \nD-Rank \nWhen this Adversary takes damage, all allied creatures \nwithin 10 feet of it gain Temporary Hit Points equal to this \nAdversary's rank (D-Rank: 5, C-Rank: 10, B-Rank: 15, A-Rank: \n20, S-Rank: 25). \nSHIELD MARK: FORTIFY \nD-Rank \nAs a Bonus Action, this Adversary marks one hostile \ncreature it can see within 30 feet of it. The marked creature \ngains Temporary Hit Points equal to this Adversaries rank \n(D-Rank: 5, C-Rank: 10, B-Rank: 15, A-Rank: 20, S-Rank: 25) \nat the start of each of this Adversary's turns. The mark is \npermanent until moved, this Adversary dies, or combat \nends. This Adversary can move the mark to a new ally as a \nBonus Action. Only one creature can have this mark at a \ntime. \nSHIELD MARK: PROTECTOR \nD-Rank \nAs a Bonus Action, this Adversary marks one creature allied \nto it, other than itself, it can see within 30 feet of it. The \nmarked creature cannot be knocked Prone and has \nadvantage on saving throws to resist being Grappled or \nRestrained. The mark is permanent until moved, this \nAdversary dies, or combat ends. Only one creature can have \nthis mark at a time. \n \n \n \nSTALWART \nD-Rank \nWhen this Adversary would be reduced below half its \nmaximum Hit Points for the first time in combat, it \nimmediately gains Temporary Hit Points equal to twice its \nlevel.  \nTAUNT \nD-Rank \nAs a Bonus Action, this Adversary forces one hostile creature \nit can see within 30 feet to make a saving throw. On a failure, \nthat creature cannot target creatures other than this \nAdversary with attacks or jutsu until the beginning of this \nAdversaries next turn. \nUNYIELDING \nD-Rank \nWhen this Adversary succeeds on a saving throw against a \ncondition, it also ends one condition currently affecting it or \none of its allies of its choice within 30 feet of it.. \nBARRIER: SHELTER \nC-Rank \nAs a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone have advantage on saving \nthrows against Cone and Line effects. \nBARRIER: REINFORCEMENT \nC-Rank \nAs a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone cannot have their \nTemporary hit points ignored or reduced to 0 by non-\ndamaging effects. \nINTERCEPT: SHOCKWAVE \nC-Rank \nWhen an allied creature within 10 feet of this Adversary \nwould take damage from any source, this Adversary can \nspend its Reaction to take the full damage instead. Every \nhostile creature within 10 feet of this Adversary then takes \ndamage equal to this Adversary's rank (D-Rank: 10, C-Rank: \n15, B-Rank: 20, A-Rank: 25, S-Rank: 30). \nINTERCEPT: REDIRECT \nC-Rank \nWhen an allied creature within 10 feet of this Adversary \nwould gain a condition as a result of a failed saving throw, \nthis Adversary can spend its Reaction to take that condition \ninstead at its full rank. This Adversary then reduces one \nother condition it is currently suffering by 1 rank. \nSHIELD MARK: RESILIENCE \nC-Rank \nAs a Bonus Action, this Adversary marks one creature allied \nto it, other than itself it can see within 30 feet creature it can \nsee within 30 feet of it. The marked creature has advantage \non saving throws against one condition type of this \nAdversary's choice, chosen from Physical, Mental, \nElemental, or Sensory. The mark is permanent until moved, \nthis Adversary dies, or combat ends. This Adversary can \nmove the mark to a new ally as a Bonus Action. \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 25,
+      "text": "30 \nSHIELD MARK: REPETITIVE PUNISHMENT \nC-Rank \nAs a Bonus Action, this Adversary marks one hostile \ncreature it can see within 30 feet of it. The marked creature \nsuffers disadvantage with their attacks if they attack the \nsame creature more than once in a turn. The mark lasts until \nthe beginning of this Adversaries next turn.  \nSTAND FIRM \nC-Rank \nWhen an allied creature within 10 feet of this Adversary \nwould gain a condition as a result of a failed saving throw, \nthis Adversary can spend its Reaction to force it to remake \nits saving throw with Advantage. On a success, this \nAdversary reduces one condition it is suffering from by 1 \nrank, excluding Prone, Grappled or Restrained. \nGUARDIAN \nC-Rank \nWhen a hostile creature within 10 feet of this Adversary \ncasts a jutsu that affects one of this Adversaries allies, this \nAdversary can spend its reaction to either Strike twice or \ncast a jutsu targeting triggering creature. If both Strikes hit \nor if the jutsu cast scores a hit or they fail a saving throw \nagainst it, the jutsu they cast is Interrupted, and dispelled as \na result. \nSHIELD MARK: RESISTANCE \nB-Rank \nAs a Bonus Action, this Adversary marks one creature allied \nto it, other than itself it can see within 30 feet. The marked \ncreature gains Resistance to two damage type of this \nAdversary's choice. The mark lasts until the beginning of \nthis Adversaries next turn.  \nBARRIER: FORTRESS \nB-Rank \nAs a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone transfer half of the damage \nthey take to this Adversary. This Adversary then applies its \nown DR, resistances and immunities to the incoming \ndamage its taking as a result of this barrier. \nINTERCEPT: HAND BREAK \nB-Rank \nWhen an allied creature within 10 feet of this Adversary \nwould take damage from any source, this Adversary can \nspend its Reaction to take the full damage instead and force \nthe triggering creature to make a saving throw if they are \nwithing 10 feet. On a failure, they have their hands smashed, \npreventing them from forming Hand Seals, until the end of \ntheir next turn. \nIRON WILL \nB-Rank \nWhen this Adversary would gain a Mental condition, it \nreduces the rank of that condition by 1 before applying it. If \nthis would reduce the rank to 0, the condition is not applied \nat all. Once this trait is used, it cannot be used again until \nthe beginning of this Adversaries next turn. \nRESOLUTE \nB-Rank \nOnce per turn, when this Adversary fails a saving throw \nagainst a feature or trait, it can immediately reroll it and \ntake the higher result. \nENDURE \nB-Rank \nThe first time this Adversary would take damage that would \nreduce it below half its maximum Hit Points, the damage is \nreduced to an amount that leaves it at exactly half its \nmaximum Hit Points.  \nVANGUARD \nA-Rank \nAllied creatures within 10 feet of this Adversary can use its \nhighest saving throw bonus for saving throws they make. \nOnce an allied creature benefits from this trait, they cannot \nbenefit from it again until the end of this Adversaries next \nturn.  \nCRITICAL DEFENSE  \nA-Rank \nThis Adversary treats critical hits as normal hits so long as \nits hit points are above half of its maximum.  \nSOVEREIGN GUARD \nA-Rank \nOnce per turn, when an allied creature within 10 feet of this \nAdversary would be reduced to 0 Hit Points, this Adversary \ncan spend its Reaction to immediately move up to its full \nspeed toward the triggering creature without provoking \nopportunity attacks. If this Adversary ends this movement \nadjacent to the triggering creature, the damage is redirected \nentirely onto this Adversary instead.  \nETERNAL VIGIL \nA-Rank \nThis Adversary does not fall unconscious when reduced to 0 \nHit Points. Instead, it takes its turn immediately with the \nStaggered, Dazed and Slowed conditions. After the \nconclusion of its turn, if its hit points remain at 0, it dies. \nTHE WALL \nS-Rank \nWhen this Adversary casts a Jutsu that reduces damage, \nincreases AC, or provides Temporary Hit Points, all allied \ncreatures within 15 feet of this Adversary gain the same \nbenefit for the same duration. \nTHE MARTYR \nS-Rank \nWhen this Adversaries hit points are reduced to 0, and die, it \ninstead remains standing. But is unable to Attack, cast jutsu, \nconsume items, regain hit points or use traits that are \noffensive in nature. This Adversary retains its place in \ninitiative, but cannot move further than half its movement \non its turn. The first time each round that one of its allies \nwould take damage, while within 20 feet of this Adversary \nwhile in this state, this Adversary can spend its reaction to \ninterpose the triggering damage, reducing it to 0. If this \nAdversary is takes damage equal to its level, this trait is \nsuppressed and the creature fully dies. \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 26,
+      "text": "31 \nCONTROLLER \nAURA: ENTANGLEMENT \nD-Rank \nHostile creatures treat the affected area as difficult terrain. \nA hostile creature that starts its turn in this area must make \na saving throw or have its speed reduced to 0 until the end of \ntheir turn on a failure. \nAURA: SLOTH \nD-Rank \nHostile creatures that end their turn in the affected area \nreduce their Initiative count by 2. If this would cause their \nposition in initiative to move, it doesn’t occur until the end \nof the round. A hostile creature that starts its turn in this \narea must make a saving throw or be unable to make more \nthan one attack until the end of their turn on a failure. \nAURA: CONDITION ANCHOR \nD-Rank \nHostile creatures within the affected area, that would reduce \nranks of a condition it has by 1 or more, they instead \ntransfer the reduced ranks to one of its allies, excluding \nitself, within the affected area. \nBINDING WORDS \nD-Rank \nWhen a hostile creature within 60 feet of this Adversary \nspends it Action that would grant another hostile creature a \nbonus to a save, attack or check, this Adversary can spend \nits Reaction to impose disadvantage on the corresponding \nroll type for the triggering creature, until the end of this \nAdversaries next turn. \nDISTRACTION \nD-Rank \nWhen a creature fails a saving throw against a Jutsu this \nAdversary casts, attacks that creature makes on their next \nturn suffer a 1d4 penalty. \nGET INTO POSITION \nD-Rank \nWhen this Adversary takes the Ready action to cast a Jutsu \nin response to a hostile or allied creature's actions, this \nAdversary can command up to 2 allies as part of the same \naction, allowing each to move up to 30 feet into any space \nthat can hold them and they can each Strike. \nFOCUS FRACTURE \nD-Rank \nWhen a hostile creature within 60 feet of this Adversary \nattempts to maintain concentration at the start of their \nturn, this Adversary can spend its Reaction to force them to \nmake a saving throw or lose concentration immediately, \neven if they took no damage. (Recharge 5-6) \nSIPHONING MOMENTUM \nD-Rank \nWhen a hostile creature within 60 feet of this Adversary \nattempts to move 5 or more feet beyond half their speed, \nthis Adversary can spend its reaction, to target another \nhostile creature within 60 feet, forcing them to make a \nSaving throw. On a failure, the affected creatures speed is \nreduced by an amount equal to the movement spent by the \ntriggering creature. \n \n \nFIELD OF PRESSURE \nD-Rank \nWhen this Adversary casts a jutsu that inflicts a condition or \ninflicts a penalty to another creature, all creatures allied to \nthe original target within 5 feet of it, suffers the same \ncondition or penalty until the beginning of this Adversaries \nnext turn. \nSUPPRESSING WORDS \nD-Rank \nWhen a hostile creature within 60 feet of this Adversary \nspends it Action that would grant another hostile creature a \nbonus to a save, attack or check, this Adversary can spend \nits Reaction to suppress the penalty or condition, until the \nend of this Adversaries next turn.  \nAURA: DISRUPTION \nC-Rank \nHostile creatures within the affected area that casts a Jutsu \nthat requires more than one Component, must increase its \ncost by +4 for every Component beyond the first.  \nAURA: WEAK POINT \nC-Rank \nHostile creatures that end their turn in the affected area \nwhile concentrating on a jutsu, treat their AC as 1 lower, for \nevery jutsu being concentrated on within the affected area. \nAURA: SENSORY OVERLOAD \nC-Rank \nHostile creatures within the affected area cannot benefit \nfrom advantage. If they would have Advantage on an Attack, \nCheck or save, they instead gain 1 rank of Dazzled.  \nAURA: EXTENDED SUFFERING \nC-Rank \nHostile creatures within the affected area, no longer have \nconditions end at the end of any creatures turn. If a creature \nwith a condition that would have ended earlier, ends their \nturn outside of the affected area, the condition then ends. \nELEMENTAL CONDITION CONVERSION \nC-Rank \nWhen a hostile creature has ranks of any Elemental \ncondition, this Adversary can spend its reaction to select \none of the aforementioned conditions and convert it into \nranks of Weakened, Shaken, or Concussed. \nPHYSICAL CONDITION CONVERSION \nC-Rank \nWhen a hostile creature has ranks of any Physical condition \nthis Adversary can spend its reaction to select one of the \naforementioned conditions and convert it into ranks of \nBurned, Chilled, Shocked, Envenomed or Concussed. \nPUNISHING MOBILITY \nC-Rank \nWhen a hostile creature spends 20 or more of its movement \nmoving closer to this Adversary, they provoke Attacks of \nopportunities from all of this Adversaries allies, with their \nStrikes, once. \nMANIPULATIVE CONTROL \nC-Rank \nOnce per turn, when a hostile creature fails a saving throw \nagainst a Jutsu this Adversary casts, this Adversary can \nplace them under a minor illusion forcing them to move up \nto 20 feet into any space this Adversary can see. \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 27,
+      "text": "32 \nAURA: HALLUCINATE \nB-Rank \nHostile creatures that begin their turns within the affected \narea, cannot select an individual creatures for an attacks or \nJutsu targeting until they end their turn outside of this \naffected area. Effects that affect an area can no longer \ndifferentiate friend from foe and must affect all creatures in \nthe area. \nBORROWED TIME \nB-Rank \nWhen this Adversary applies a condition to a creature, that \ncondition cannot expire on its own or be cleansed by Jutsu. \nInstead, it persists until one of the affected creatures allies, \nspends their Bonus Action to take on the effects of \ncondition, or this creature dies or combat ends. \nPICK AND CHOOSE \nB-Rank \nAt the beginning of this Adversaries turn, select one of its \nallies, excluding itself. That ally cannot trigger reactions \nfrom creatures hostile to it, until the beginning of this \nAdversaries next turn. \nRELENTLESS PRESSURE \nB-Rank \nWhen a hostile creature within 60 feet succeeds on a saving \nthrow against a Jutsu this Adversary or one of its allies \ncasts, this Adversary can spend its Reaction to force that \ncreature to immediately reroll the save, taking the lower \nresult. \nMOMENTUM DRAIN \nB-Rank \nWhen a hostile creature within 60 feet uses their Bonus \nAction for any purpose, this Adversary can spend its \nReaction to force another creature within the same range to \nlose their Bonus Action on their next turn. \nMIRRORED SUFFERING \nB-Rank \nOnce per turn, when this creature gains ranks of any \ncondition except for Grappled, Restrained or Prone, it can \nspend its Reaction to select one creature it can see, forcing \nthem to make a saving throw, gaining all conditions this \nAdversary currently has on a failure. \nAURA: ISOLATION \nA-Rank \nHostile creatures within the affected area cannot be the \ntarget of beneficial Jutsu, Help actions, or ally-granted \nbonuses from creatures outside the affected area. Effects \nalready active when a creature enters the area are \nsuppressed until they end their turn outside of this area. \nAURA: ENTROPY \nA-Rank \nHostile creatures within the affected area reduce the \namount of healing they receive by half. \nWILL BREAK \nA-Rank \nWhen a hostile creature within 60 feet of this creature fails a \nsaving throw against a jutsu this Adversary or one of its \nallies cast, it gains a Mark of Pressure. A creature with 3 \nMarks of Pressure uses their lowest saving throw bonus for \nall saves they make. A creature can remove Marks of \nPressure by using effects that remove ranks of a Mental \ncondition. \nPAINFUL CHOICE \nA-Rank \nWhen a hostile creature within 60 feet of this creature \nspends its Action, this Adversary can spend its reaction to \ntarget another creature forcing them to make a saving \nthrow. On a failure, the target creature cannot take an \nAction on their following turn. A creature cannot be targeted \nby this trait more than once per combat. \nOVERWRITE \nS-Rank \nOnce per turn, when a hostile creature casts a Jutsu, this \nAdversary can spend its Reaction to attempt to overwrite the \nJutsu's effects entirely. The triggering creature makes a \nsaving throw. On a failure, the Jutsu's chakra cost is still \npaid, its casting time is still spent, but instead of its normal \neffects, this Adversary selects on Jutsu it knows and its \neffects are applied instead of the triggering creatures jutsu \neffects. \nMALICE \nS-Rank \nWhen a hostile creature within 60 feet of this creature fails a \nsaving throw against a jutsu this creature casts, it gains a \nMark of Malice. For every Mark of Malice a creature has, \nthey increase the damage they take from this Adversaries \nallies by +5. A creature can remove Marks of Malice by using \neffects that remove ranks of a Physical condition. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 28,
+      "text": "33 \nSUPPORTER \nAURA OF COMMAND: RESOLUTE \nD-Rank \nAllied creatures within the affected area are showered by \nsoothing energies. If they begin or end their turn within the \naffected area, they make a saving throw against one \ncondition they are suffering from of their choice. On a \nsuccess, they remove 2 ranks of the select condition.  \nAURA OF COMMAND: FOCUS BOOST  \nD-Rank \nAllied creatures within the affected area have jutsu and \neffects they are concentrating on not make concentration \nchecks as a result of damage, once per turn. \nRESONANCE: MARK OF KINSHIP \nD-Rank \nAs a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. A marked \ncreature gains Temporary Hit Points equal to this \nAdversary's level at the start of each of this Adversary's \nturns. If three creatures are marked, all three also gain \nresistance to bludgeoning, piercing and slashing damage. \nINVESTMENT: STRIKE \nD-Rank \nAs a Bonus Action, this Adversary grants one Investment \nMark to an allied creature it can see within 60 feet. At 1 stack \nthat allies Strike damage is treated as +2 levels higher. At 2 \nstacks their Strikes ignore DR. At 3 stacks they can make +1 \nadditional attack when they make a Strike each turn. \nInvestment resets when that ally dies or this Adversary \ninvests in a different creature. \nBOLSTER \nD-Rank \nAs a Bonus Action, this Adversary targets one allied creature \nwithin 30 feet. Until the start of this Adversary's next turn \nthat creature has advantage on the next saving throw they \nmake. If they succeed on that saving throw this Adversary \nregains Chakra Points equal to its level. \nRALLYING CRY \nD-Rank \nWhen an allied creature within 30 feet of this Adversary is \nreduced to 0 Hit Points, this Adversary can spend its \nReaction to grant every other allied creature within 30 feet \nthe ability to immediately make one Strike or cast the lowest \nRank Jutsu they know as a free action outside of their turn. \nCOORDINATED STRIKE \nD-Rank \nWhen this Adversary makes a Strike, it can forgo one of its \nattacks to instead grant one allied creature within 30 feet an \nimmediate Strike as a free action outside of their turn. \nOVERCLOCK \nD-Rank \nAs a Bonus Action, this Adversary targets one allied creature \nwithin 30 feet. Until the start of this Adversary's next turn \nthat ally can reroll any one damage roll of their choice and \ntake the higher result. This can only benefit each creature \nonce per round. \n \n \n \nBATTLEFIELD AWARENESS \nD-Rank \nWhen this Adversary takes the Ready action, one allied \ncreature of its choice within 30 feet can also Ready an action \nsimultaneously without spending their own action to do so.. \nFORTIFYING PRESENCE \nD-Rank \nWhen an allied creature within 30 feet of this Adversary \nsucceeds on a saving throw, this Adversary can spend its \nreaction to select a different ally, granting them Advantage \non their next d20 roll before the end of their next turn. \nAURA OF COMMAND: SWIFTNESS \nC-Rank \nAllied creatures that begin their turn within the affected \narea increase their movement speed by +20 feet and ignore \ndifficult terrain. \nAURA OF COMMAND: TENACITY  \nC-Rank \nAllied creatures within the affected area that have less than \nhalf their remaining hit points, gain a rank of Mastery to \ntheir saving throws, and their Attacks cannot be made at \nDisadvantage. \nRESONANCE: SHARED VISION \nC-Rank \nAs a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. Marked \ncreatures can see through each other's eyes at will, ignoring \nBlindness and concealment between them. If all three \nmarks are active, marked creatures cannot be Surprised and \nautomatically succeed on Perception checks to detect \nhidden creatures. \nRESONANCE: SOLIDARITY \nC-Rank \nAs a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. A marked \ncreature gains +1 to all saving throws. If three creatures are \nmarked, all three also gain Resistance to the last damage \ntype that damaged any one of them until the start of the \nnext round. \nINVESTMENT: SHIELD \nC-Rank \nWhen this Adversary casts a Defensive Jutsu targeting an \nally, that ally gains 1 investment stack as part of the same \ncasting. At 1 stack they can remake any one failed saving \nthrow once per round. At 2 stacks they gain Resistance to \nthe any condition they currently do not have. At 3 stacks \nthey gain immunity to the next condition that would be \napplied to them. \nCOORDINATED REPOSITIONING \nC-Rank \nOnce per turn, when this Adversary moves on its turn it can \nchoose one allied creature within 30 feet. That creature \nimmediately moves up to half their speed as a free action \nfollowing any path this Adversary chooses, ending in any \nunoccupied space.  \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    },
+    {
+      "pdf_page": 29,
+      "text": "34 \nPERMISSION BREAK \nC-Rank \nAs a Bonus Action this Adversary targets one allied creature \nwithin 30 feet affected by a condition that restricts their \naction economy such as Dazed, Staggered, or Slowed. That \ncreature can ignore the action economy restrictions of one \nsuch condition until the end of their next turn, acting as if \nthe condition were not present. \nLOANED MOMENTUM \nC-Rank \nWhen an allied creature within 30 feet of this Adversary uses \nthe Dash action, this Adversary can spend its reaction in \nplace of that creatures Action, allowing them to retain their \nAction to use on their turn. \nAURA OF COMMAND: SURGE \nB-Rank \nAllied creatures within the affected area that cast a Jutsu can \nimmediately move up to half their speed as a free action \nafter casting without provoking opportunity attacks.  \nRESONANCE: SHARED BURDEN \nB-Rank \nAs a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. When a \nmarked creature would gain more than 1 rank of any \ncondition this Adversary can spend its Reaction to distribute \nthat condition across all marked creatures instead, with \neach marked creature gaining 1 rank rather than the original \ntarget gaining the original rank total. Distribute the total \nranks of the triggering condition equally across all marked \ncreatures until no ranks remain. \nINVESTMENT: GROWING TIDE \nB-Rank \nOnce per turn, when this Adversary casts a Jutsu targeting \nan ally other than itself, that restores hit points, provides a \nbonus of some sort or grants resistances, immunities or is \nin some way supportive, that do ally gains 1 Investment \nStack. At 1 stack that ally can cast their next Jutsu without \nspending Chakra. At 2 stacks they can cast two Jutsu in the \nsame action. At 3 stacks the next Jutsu they cast cannot be \ninterrupted, countered, or reacted to by any means. \nCOMBAT CONDUCTOR  \nB-Rank \nWhen this Adversary takes the Attack action, it can each of \nits Strikes to instead grant every allied creature within 30 \nfeet an immediate Strike for each forgone Strike. \nPRESSURE VALVE \nB-Rank \nWhen an allied creature within 30 feet of this Adversary \nwould fail a saving throw, this Adversary can spend its \nReaction to spend half of its remaining chakra to allow that \ncreature to treat the failed save as a success instead. \nTACTICAL WITHDRAWAL \nB-Rank \nWhen an allied creature within 30 feet of this Adversary \nwould provoke an opportunity attack, this Adversary can \nspend its Reaction to teleport that creature up to 15 feet to \nan unoccupied space of this Adversary's choice before the \nhostile creatures attacks can resolve. \n \n \n \n \nAURA OF COMMAND: MOMENTUM \nA-Rank \nAllied creatures within the affected area can cast a Jutsu and \nmake a Strike as part of the same action once per turn.  \nRESONANCE: CHAIN REACTION \nA-Rank \nAs a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. When a \nmarked creature lands a critical hit, every other marked \ncreature can immediately make one Strike or cast the lowest \nRank Jutsu they know. \nINVESTMENT: FORTRESS \nA-Rank \nThis Trait can only be taken if this Adversary has another \nInvestment trait. In place of the 3 Investment Stacks effect \ntheir chosen trait provides, the creature with 3 Investment \nstacks gain immunity to all conditions for the duration of \ntheir investment. \nLAST RESORT  \nA-Rank \nAt the start of each round before any creature acts, this \nAdversary identifies the single most important hostile \ncreature in initiative and communicates this assessment to \nall allied creatures simultaneously. If this Adversaries allies \ntarget the identified creature, they are treated as 2 levels \nhigher for the purposes of damage calculation.  \nUNDYING SUPPORT \nS-Rank \nWhen this Adversary is reduced to 0 Hit Points it does not \ndie immediately. Instead, it enters a Support Trance, \nretaining only its Reaction and its Aura of Command traits \nif it has any. It can spend its Reaction once per round to \ntrigger any one Supporter trait it possesses targeting an \nallied creature. This Trance ends and this Adversary dies \nwhen it takes any additional damage or when combat ends. \nHARMONIC CONVERGENCE \nS-Rank \nOnce per turn, when a creature allied with this Adversary \ndeals damage to or inflicts a condition on a creature, that \ncreature gains 1 Mark of Harmony, until the end of the \ncurrent round. For every Mark of Harmony a creature has, \nall creatures allied to this Adversary is treated as +1 level \nhigher for the purpose of damage calculation when \ntargeting the marked creature. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "links": [],
+      "width": 595.3200073242188,
+      "height": 841.9199829101562
+    }
+  ]
+}

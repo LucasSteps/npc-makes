@@ -1,0 +1,343 @@
+[
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL70",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "CONFUSED\nMax Ranks: 5\n• A Confused creature suffers a -1 penalty to all Wisdom\nbased checks, attack rolls, and saving throws for each\nrank it has.\n• A Confused creature who would target hostile or friendly\ncreature with an attack, jutsu, feature or trait (even\nthemselves) must first make a DC 8 Flat check. On a\nfailure, they must target the closest creature to them,\nignoring allied or hostile distinctions. For rank of\nConfused beyond the first, increase this DC by +1 (Max DC\n12).\n• A Confused creature cannot choose targets when a jutsu,\nfeature or trait would allow them to pick. All creatures in\nrange become the target, ignoring ally or hostile\ndistinctions.\n• As an Action, a Confused creature can make a DC 15\nIntelligence ability check, ending this condition on a\nsuccess.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal70"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL62",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "RESTRAINED\n• A restrained creature’s speed becomes 0, and it can’t benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature’s attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal62"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT70",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "PETRIFIED\n• A petrified creature is transformed, along with any object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. \n• The creature is incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings.\n• Attack rolls against the creature have advantage.\n• The creature automatically fails Strength and Dexterity saving throws.\n• The creature has resistance to all damage.\n• The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat70"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL58",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "DAZED\n• A Dazed creature is recovering from a powerful blow and\ncannot take as many actions as usual.\n• A Dazed creature can only either move or take an action,\nnot both.\n• A Dazed creature cannot take a bonus action.\n• The Dazed Condition lasts until the End of the affected\ncreature’s next turn.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal58"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT62",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "BLINDED\n• A Blinded creature cannot target another creature unless\nthey have a special sense that does not require sight, such\nas Tremor Sense or Chakra Sensing\n• A blinded creature can’t see and automatically fails any\ncheck that requires sight.\n• A Blinded creature has disadvantage on Dexterity saving\nthrows.\n• Attack rolls against a Blinded creature have advantage,\nand a Blinded creature’s attack rolls have disadvantage\nwithout the aid of a special sense that does not require\nsight, such as Tremor Sense or Chakra Sensing.\n• A creature can willingly close their eyes as a free action\nfor an extended period of time. Doing so imposes this\nCondition on them until the beginning of their next turn,\nthey cannot reopen their eyes until then, unless they are\nforced to do so by some other means.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat62"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT58",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "CORRODED\n• A Corroded creature gains a -2 penalty to its DR (damage reduction) for each rank it has.\n• A Corroded creature gains a -1 penalty to all Constitution based checks & saves for each rank it has.\n• A creature can end the corroded condition by using their action making a DC 15 Dexterity or Constitution Ability Check or submerging themselves fully into a body of water.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat58"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL71",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "FEAR/FRIGHTENED\nMax Ranks: 5\nCreatures who would gain ranks of Fear (or\nFreightened), gain ranks of Demoralized.\n• A Demoralized creature suffers a -1 penalty to its saving\nthrows, for each rank they have.\n• A Demoralized creature must make concentration checks\nat the beginning of each of their turns to maintain\nconcentration on their jutsu.\n• At the end of a Demoralized creatures turn they make a\nDC 13 Charisma ability check. On a success, they remove 1\nrank of Demoralized. For every +2 their result is over the\nDC, they remove 1 additional rank of fear. This ability\ncheck can never be made with penalties of any type\n(including disadvantage). After 10 minutes, a creature\nwho still has ranks of Demoralized, loses all ranks of\nDemoralized it has remaining",
+    "sheet": "Adversary",
+    "anchor": "adversaryal71"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL67",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "BERSERK\n• A berserk creature must use its action each round to\nattack the creature nearest to it. If it can make extra\nattacks as part of the Attack action, it uses those extra\nattacks, moving to attack the next nearest creature\nafter it fells its current target. If it has multiple\npossible targets, it attacks one at random. If the\ncreature can use its reaction and/or bonus action to\ndeal damage directly to a creature, it must do so.\n• When a non-hostile creature moves out of a berserk\ncreature's reach, it provokes an opportunity attack.\n• A berserk creature has disadvantage on all Wisdom\nand Intelligence checks and saving throws. It does not\nmake its Wisdom or Intelligence saving throw to end\nthis condition at disadvantage though.\n• A berserk creature is immune to the charmed and\nfrightened conditions.\n• The condition ends if the berserk creature starts its\nturn with no creatures within 60 feet of it that it can\nsee or hear.\n• Creatures that are immune to the charmed condition\nare also immune to the berserk condition. A Jutsu\nwhich cures the charmed condition also cures this\nCondition.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal67"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL63",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "STAGGERED\nMax Ranks: 1\n• A Staggered creature is counted as Bruised 5 for the\npurposes of interacting with Features, Traits and Jutsu and\ncannot gain Ranks of Bruised for the duration.\n• A Staggered creature cannot take the Disengage, Dash or\nDodge Actions or Reactions.\n• A Staggered creature takes a -5 penalty to all Strength,\nDexterity and Constitution based Attack rolls and checks.\n• A Staggered creature takes +20 bonus damage from all\nsources of bludgeoning or earth damage, once per turn.\n• A Staggered creature, remains staggered until they spend\none Full-Turn-Action gathering themselves, losing the\nStaggered condition at the beginning of their following\nturn after this Full-Turn Action.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal63"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT71",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "UNCONSCIOUS\n• An unconscious creature is  incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings\n• The creature drops whatever it holding and falls prone.\n• The creature automatically fails Strength and Dexterity saving throws.\n• Attack rolls against the creature have advantage.\n• Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat71"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL59",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "GRAPPLED\n• A grappled creature’s speed becomes\n0, and it can’t benefit from any\nbonus to its speed.\n• The condition ends if the grappler\nis incapacitated (see the\ncondition).\n• The condition also ends if an\neffect removes the grappled creature\nfrom the reach of the grappler or\ngrappling effect.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal59"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT67",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "DYING\n• You are bleeding out or otherwise at death’s door. You automatically enter the dying condition when you would fall to 0 hit points don’t die as a result of instant death. While you have this condition, you are Unconscious. \n• Whenever you start your turn with 0 hit points, you must make a special saving throw, called a death saving throw, to determine whether you creep closer to death or hang onto life. Unlike other saving throws, this one isn’t tied to any ability score. You are in the hands of fate now, aided only by Jutsu and features that improve your chances of succeeding on a saving throw. Roll a d20. If the roll is 10 or higher, you succeed. Otherwise, you fail. A success or failure has no effect by itself. On your third success, you become stable (see below). On your third failure, you die. The successes and failures don’t need to be consecutive; keep track of both until you collect three of a kind. The number of successful death saves are reset to zero when you regain any hit points or become stable. The number of failures does not reset until you complete a short rest.\n• Rolling 1 or 20. When you make a death saving throw and roll a 1 on the d20, it counts as two failures. If you roll a 20 on the d20, you regain 1 hit point and remove two failed death saving throws from the count. \n• Damage at 0 Hit Points. If you take any damage while you have 0 hit points (for example, by catching fire because your limbs were all chopped off next to a pit of lava), you suffer a death saving throw failure. If the damage is from a critical hit, you suffer two failures instead. If the damage equals or exceeds your hit point maximum, you suffer instant death.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat67"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT63",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "DAZZLED\nMax Ranks: 5\n• A Dazzled creatures eyes become overloaded with flashes\nof colors, gaining a -2 penalty to all checks that rely on\nsight for each rank it has.\n• A Dazzled creature suffers a -2 penalty to attack rolls for\neach rank it has and cannot gain advantage on Ranged\nattack rolls.\n• A Dazzled creature reduced the range of Jutsu’s cast and\nranged attacks made by 15 feet for each rank it has down\nto a minimum of 5 feet.\n• A Dazzled creature can make a DC 15 Constitution\nability check as an action, to remove all ranks of this\ncondition.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat63"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT59",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "ENVENOMED/POISONED\n• An Envenomed creature or object takes 1d6 poison damage for each rank it has, at the start of each of their turns for the duration of this condition\n• An Envenomed creature suffers a -1 penalty to their AC for each rank it has.\n• An Envenomed creature cannot gain the benefits of a rest.\n• Creatures that are immune to poison damage are immune to the envenomed condition.\n• Outside of combat, every hour a creature suffers the effects of this condition as if a turn has passed in combat..",
+    "sheet": "Adversary",
+    "anchor": "adversaryat59"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL72",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "Max Ranks: 5\n• A Sealed creature has its chakra pathways inhibited,\nincreasing the chakra cost to maintain concentration on\nNinjutsu & Genjutsu by +2, for each rank it has.\n• A Sealed creature increases the base chakra cost of\nNinjutsu & Genjutsu by +2, for each rank it has.\n• A Sealed creature suffers a -1 penalty to all of their\nNinjutsu & Genjutsu Save DCs for each rank it has.\n• A creature can spend its action to make a DC 15 Ninshou\nor Illusions check to remove 1 rank of this condition. For\nevery +5 their result is over the DC, they remove 1\nadditional rank of Sealed",
+    "sheet": "Adversary",
+    "anchor": "adversaryal72"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL68",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "Charmed\nMax Ranks: 5\n• A Charmed creature increases its attitude to you, by 1\nrank, for each rank of Charmed it has.\n• A Charmed creatures suffers a -2 penalty to\nIntelligence & Wisdom based skill checks made\nagainst its infatuation for each rank it has.\n• A Charmed creature cannot take hostile actions\ntowards the source of its infatuations. If they would\nsuffer a hostile effect or damage from the source of its\ninfatuations or one of its infatuations allies, they\nremove all ranks of this condition",
+    "sheet": "Adversary",
+    "anchor": "adversaryal68"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL64",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "STUNNED\n• A stunned creature is incapacitated (see the\ncondition), can’t move, and can speak only falteringly.\n• The creature automatically fails Strength and\nDexterity saving throws.\n• Attack rolls against the creature have advantage.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal64"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL60",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "LACERATED\nMax Ranks: 100\n• A Lacerated creature is counted as Bleeding for the\npurposes of interacting with Features, Traits and Jutsu\n• At the beginning of a Lacerated creatures turn, they take\n1d6 necrotic damage.\n(Intention was for this to be 1d6 per rank)\n• A Lacerated creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the Laceration by\nsucceeding on a DC 20 Medicine check with a Medicine\nKit.\n• A creature with ranks of lacerated gains one rank of\nlaceration at the end of its turns.\n• A creature immune to the bleeding condition is immune\nto the lacerated condition.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal60"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT68",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "EXHAUSTION\nSome special abilities and environmental hazards, such as and the long-term effects of freezing or scorching temperatures, can lead to a special condition called exhaustion.\nIf an already exhausted creature suffers another effect that causes exhaustion, its current level of exhaustion increases by 1 rank.\nAn effect that removes exhaustion reduces its rank by 1. Finishing a long rest reduces a creature’s exhaustion level by 1, provided that the creature has also ingested some food and drink. When a creature exceeds 10 ranks of exhaustion, they die.\nFor every rank of exhaustion, a creature has all of the following statistics are reduced by 1, and for every two ranks of exhaustion a creatures speed is reduced by 5;\n• Armor Class\n• Ability Checks\n• Skill Checks\n• Saving Throws\n• Attack Rolls\n• Damage Rolls\n• Save DC’s",
+    "sheet": "Adversary",
+    "anchor": "adversaryat68"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL56",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "BLEEDING\nMax Ranks: 5\n• At the start of their turn, a bleeding creature takes 1d4\nnecrotic damage for each rank of Bleed they have.\n• A creature who would gain a sixth Rank of the Bleeding\ncondition immediately gains 1 rank of the Lacerated\ncondition in place of the additional rank of bleeding.\n• A bleeding creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the bleeding by\nsucceeding on a DC 15 Medicine check.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal56"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT64",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "DEAFENED\n• A Deafened creature can’t hear and automatically fails\nany check that requires hearing.\n• A Deafened creatures has a -10 penalty to their\nPerception.\n• Creatures currently Hidden from a Deafened creature do\nnot need to reroll Dexterity (Stealth) Checks to maintain\nStealth against them.\n• Wisdom based Checks, attacks and saving throws are\nmade at disadvantage.\n• A creature can willingly cover their ears for an extended\nperiod of time as a bonus action. Doing so imposes this\nCondition on them and occupies both hands until the\nbeginning of their next turn.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat64"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT60",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "SHOCKED\n• A Shocked creature who takes a reaction, takes 1d6 Lightning damage, for each rank it has, once per turn. \n• A Shocked creature who takes a Reaction to cast a jutsu must first make a DC 8 Flat check. On a failure, they double the cost of the jutsu. For rank of shocked beyond the first, increase this DC by +1 (Max DC 12).\n• A creature resistant to Lightning damage makes their flat check at advantage and also has resistance to this condition. A creature immune to Lightning damage has immunity to this condition.\n• A creature can spend an Action to make a DC 15 Constitution (Survival) Check to ground themselves, dispersing the electricity in their body ending this condition.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat60"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT56",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "BURNED\n• A Burned Creature or object takes 1d8 fire damage at the\nstart of each of their turns for the duration of this\ncondition or 1 minute has passed, whichever comes first.\n• Burned can be applied to a creature up to 5 times total.\nEach application increases the amount of fire damage by\n1d8, up to a maximum of 5d8 at max ranks.\n• A creature takes a -2 Penalty to Concentration Checks for\neach Rank of Burned they are currently affected by.\n• Creatures that are immune to fire damage are immune to\nthis condition.\n• A Creature can spend an Action to make a DC 15 Dexterity\n(Survival) Check to put out the flames. On a successful\ncheck, the condition ends or submerging themselves fully\ninto a body of water.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat56"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL73",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "SLOWED\nMax Ranks: 5\n• A Slowed creature has its speed reduced by 10 for each\nrank it has and cannot gain bonuses to speed for the\nduration.\n• A Slowed creatures can never make more than one\nattack, or cast more than 1 jutsu, per turn.\n• The slowed condition last for the duration of the original\njutsu or 1 minute has passed, whichever comes first.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal73"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL69",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "CONCUSSION/CONCUSSED\nMax Ranks: 5\n• A Concussed creature suffers a -1 penalty to all of their Save DCs for each rank it has.\n• A Concussed creature suffers a -1 penalty to all Intelligence based checks, attack rolls and saving throws and checks for each rank it has. \n• A concussed creature cannot gain the benefit of a Rest.\n• A creature can spend its Action if it has a Medicine kit to make a DC 20 Medicine check, ending this condition on a success",
+    "sheet": "Adversary",
+    "anchor": "adversaryal69"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL65",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "WEAKENED\nMax Ranks: 5\n• A Weakened creature reduces damage it deals with\nattacks and Jutsu by -4 for each rank it has.\n• A Weakened creature has a -1 penalty to Strength saving\nthrows.\n• The Weakened condition last for the duration of its\nduration or 1 minute has passed, whichever comes first.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal65"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL61",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "PRONE\n• A prone creature’s only movement option is to crawl\nwhich they can do, up to half their movement speed\nunable to gain any bonuses to their speed, unless it\nstands up and thereby ends the condition.\n• The creature has disadvantage on melee attack rolls.\n• The creature has disadvantage on ranged attack rolls\nagainst targets within 30 feet.\n• An attack roll against the creature has advantage if the\nattacker is within 5 feet of the creature or the weapon\nused has the reach property. Otherwise, the attack roll\nhas disadvantage.",
+    "sheet": "Adversary",
+    "anchor": "adversaryal61"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT69",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "INCAPACITATED\n• An incapacitated creature can’t take actions or reactions.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat69"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AL57",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "BRUISED\nMax Ranks: 5\n• A Bruised creature suffers a -1 penalty to all Strength,\nDexterity & Constitution based attack rolls and checks for\neach rank they have.\n• A Bruised creature takes +4 bonus damage from all sources\nof bludgeoning or earth damage for each rank they have,\nonce per turn.\n• Creatures that are immune to bludgeoning or Earth\ndamage are immune to this condition.\n• A creature who would gain a sixth (or more) ranks of the\nBruised condition immediately becomes Staggered, ending\nthe Bruised Condition.\n• A Creature can spend an Action to make a DC 15 Strength\n(Medicine) Check to end this condition by applying the\nappropriate amount of pressure to the wound",
+    "sheet": "Adversary",
+    "anchor": "adversaryal57"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT65",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "INVISIBLE\n• An invisible creature is impossible to see without the\naid of powers or a special sense. For the purpose of\nhiding, the creature is heavily obscured. The\ncreature’s location can be detected by any noise it\nmakes or any tracks it leaves.\n• Attack rolls against the creature have disadvantage,\nand the creature’s attack rolls have advantage.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat65"
+  },
+  {
+    "part": "xl/comments3.xml",
+    "cell": "AT57",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "CHILLED\n• A Chilled Creature has its body and nerves overwhelmed by cold. Once per turn when they willingly move more any number of feet, they take 1d6 cold damage for each rank\nthey have.\n• A Chilled creature’s speed is reduced by 5 feet for every rank it has.\n• A creature takes a -1 Penalty to all Dexterity based Checks & Saving throws, for each rank they have.\n• A creature resistant or Immune to Cold Damage also has resistance or immunity to this condition. This condition lasts for the duration of the effect that inflicted it or 1 minute has passed, whichever comes first.",
+    "sheet": "Adversary",
+    "anchor": "adversaryat57"
+  }
+]

@@ -1,0 +1,1466 @@
+{
+  "sheet": "Front Page",
+  "state": "visible",
+  "cells": [
+    {
+      "cell": "A1",
+      "type": "str",
+      "value": "Official N5e Adversary Builder",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"IMPORTRANGE(\"\"https://docs.google.com/spreadsheets/d/1O2fjZqWUl3Bk4gDDqx4CsbYCwXgqUsm1cAkVknPbXy8/edit\"\", \"\"Adversary Builder Links/Instructions!A1:Z100\"\")\"),\"Official N5e Adversary Builder\")"
+    },
+    {
+      "cell": "A4",
+      "type": "str",
+      "value": "Introduction",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Introduction\")"
+    },
+    {
+      "cell": "A7",
+      "type": "str",
+      "value": "Welcome to the Official N5e Adversary Builder!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Welcome to the Official N5e Adversary Builder!\")"
+    },
+    {
+      "cell": "A8",
+      "type": "str",
+      "value": "This tool makes creating and managing encounters quicker and easier than ever before, perfect for DM's using it in the midst of a game!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"This tool makes creating and managing encounters quicker and easier than ever before, perfect for DM's using it in the midst of a game!\")"
+    },
+    {
+      "cell": "A9",
+      "type": "str",
+      "value": "Key Features: Auto-Statblock Generator, Adversary Randomiser, Entire Easy Encounter Tracker, Built-in dice roller, immense shared homebrew support - Traits lookup, search boxes",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Key Features: Auto-Statblock Generator, Adversary Randomiser, Entire Easy Encounter Tracker, Built-in dice roller, immense shared homebrew support - Traits lookup, search boxes\")"
+    },
+    {
+      "cell": "A10",
+      "type": "str",
+      "value": "Use the links below for video guides, FAQs, and version change-logs.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Use the links below for video guides, FAQs, and version change-logs.\")"
+    },
+    {
+      "cell": "A11",
+      "type": "str",
+      "value": "Thank you to all who have contributed to this adversary builder.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thank you to all who have contributed to this adversary builder.\")"
+    },
+    {
+      "cell": "A12",
+      "type": "str",
+      "value": "We've put our heart and soul into this complete adversary overhaul, so we sincerely hope you enjoy using it. ",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"We've put our heart and soul into this complete adversary overhaul, so we sincerely hope you enjoy using it. \")"
+    },
+    {
+      "cell": "A19",
+      "type": "str",
+      "value": "                                                                                                                        - First Gsheets Kage, Kane Drakon.                                                                                              Date: 12/18/2024",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"                                                                                                                        - First Gsheets Kage, Kane Drakon.                                                                                              Date: 1\"&\"2/18/2024\")"
+    },
+    {
+      "cell": "A20",
+      "type": "str",
+      "value": "Relevant information - 06/25/25",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Relevant information - 06/25/25\")"
+    },
+    {
+      "cell": "A23",
+      "type": "str",
+      "value": "Nine months have passed since I started this project. It has come a long way, and we're putting the final touches on it today and tomorow. I'm excited for this to ",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nine months have passed since I started this project. It has come a long way, and we're putting the final touches on it today and tomorow. I'm excited for this to \")"
+    },
+    {
+      "cell": "A24",
+      "type": "str",
+      "value": "to be shared by all members of the N5e community over time, and for this to become an easier way to DM for this system that we all enjoy and love.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"to be shared by all members of the N5e community over time, and for this to become an easier way to DM for this system that we all enjoy and love.\")"
+    },
+    {
+      "cell": "A25",
+      "type": "str",
+      "value": "Thank you to all the lovely people giving us encouraging words and their feedback, to my friends in and outside of the G-sheet team (We could not have done this",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Thank you to all the lovely people giving us encouraging words and their feedback, to my friends in and outside of the G-sheet team (We could not have done this\")"
+    },
+    {
+      "cell": "A26",
+      "type": "str",
+      "value": "without you guys), and most importantly to Nikko who, without his immense volunteering generosity, I would never have had the courage to undertake this project.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"without you guys), and most importantly to Nikko who, without his immense volunteering generosity, I would never have had the courage to undertake this project.\")"
+    },
+    {
+      "cell": "A27",
+      "type": "str",
+      "value": "From the bottom of my heart, thank you all. Enjoy this sheet!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"From the bottom of my heart, thank you all. Enjoy this sheet!\")"
+    },
+    {
+      "cell": "A28",
+      "type": "str",
+      "value": "Relevant Links",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Relevant Links\")"
+    },
+    {
+      "cell": "A31",
+      "type": "str",
+      "value": "Adversary Builder 2025 Video Tutorial Channel",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Adversary Builder 2025 Video Tutorial Channel\")"
+    },
+    {
+      "cell": "A33",
+      "type": "str",
+      "value": "FAQ & Discord Q&A Channel",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"FAQ & Discord Q&A Channel\")"
+    },
+    {
+      "cell": "A35",
+      "type": "str",
+      "value": "Official Bingo Book",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Official Bingo Book\")"
+    },
+    {
+      "cell": "A37",
+      "type": "str",
+      "value": "Alternative Homebrewed Bingo Books",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Alternative Homebrewed Bingo Books\")"
+    },
+    {
+      "cell": "A39",
+      "type": "str",
+      "value": "Changelog",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Changelog\")"
+    },
+    {
+      "cell": "A42",
+      "type": "str",
+      "value": "Date",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Date\")"
+    },
+    {
+      "cell": "C42",
+      "type": "str",
+      "value": "Change",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Change\")"
+    },
+    {
+      "cell": "V42",
+      "type": "str",
+      "value": "Version",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Version\")"
+    },
+    {
+      "cell": "X42",
+      "type": "str",
+      "value": "Step",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Step\")"
+    },
+    {
+      "cell": "Y42",
+      "type": "str",
+      "value": "Editor",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Editor\")"
+    },
+    {
+      "cell": "A43",
+      "type": "n",
+      "value": "45544",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45544.0)"
+    },
+    {
+      "cell": "C43",
+      "type": "str",
+      "value": "Started rebuilding sheet from scratch",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Started rebuilding sheet from scratch\")"
+    },
+    {
+      "cell": "V43",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "X43",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y43",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A44",
+      "type": "n",
+      "value": "45546",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45546.0)"
+    },
+    {
+      "cell": "C44",
+      "type": "str",
+      "value": "Finished most of the adversary builder design",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Finished most of the adversary builder design\")"
+    },
+    {
+      "cell": "V44",
+      "type": "n",
+      "value": "0.2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.2)"
+    },
+    {
+      "cell": "X44",
+      "type": "n",
+      "value": "0.2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.2)"
+    },
+    {
+      "cell": "Y44",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A45",
+      "type": "n",
+      "value": "45643",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45643.0)"
+    },
+    {
+      "cell": "C45",
+      "type": "str",
+      "value": "Jutsu Hooked up",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Jutsu Hooked up\")"
+    },
+    {
+      "cell": "V45",
+      "type": "n",
+      "value": "0.2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.2)"
+    },
+    {
+      "cell": "X45",
+      "type": "n",
+      "value": "0.3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.3)"
+    },
+    {
+      "cell": "Y45",
+      "type": "str",
+      "value": "Hunter",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Hunter\")"
+    },
+    {
+      "cell": "A46",
+      "type": "n",
+      "value": "45644",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45644.0)"
+    },
+    {
+      "cell": "C46",
+      "type": "str",
+      "value": "Most of the front cover laid out",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Most of the front cover laid out\")"
+    },
+    {
+      "cell": "V46",
+      "type": "n",
+      "value": "0.3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.3)"
+    },
+    {
+      "cell": "X46",
+      "type": "n",
+      "value": "0.4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.4)"
+    },
+    {
+      "cell": "Y46",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A47",
+      "type": "n",
+      "value": "45653",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45653.0)"
+    },
+    {
+      "cell": "C47",
+      "type": "str",
+      "value": "Dropdown for Encounter Tracker Page",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Dropdown for Encounter Tracker Page\")"
+    },
+    {
+      "cell": "V47",
+      "type": "n",
+      "value": "0.3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.3)"
+    },
+    {
+      "cell": "X47",
+      "type": "n",
+      "value": "0.5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.5)"
+    },
+    {
+      "cell": "Y47",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A48",
+      "type": "n",
+      "value": "45654",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45654.0)"
+    },
+    {
+      "cell": "C48",
+      "type": "str",
+      "value": "Fixing up Encounter Tracker bugs",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fixing up Encounter Tracker bugs\")"
+    },
+    {
+      "cell": "V48",
+      "type": "n",
+      "value": "0.3",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.3)"
+    },
+    {
+      "cell": "X48",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "Y48",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A49",
+      "type": "n",
+      "value": "45655",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45655.0)"
+    },
+    {
+      "cell": "C49",
+      "type": "str",
+      "value": "Got dice calcs working again, also added log for dice calculator script and fixed many, many icky bugs",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Got dice calcs working again, also added log for dice calculator script and fixed many, many icky bugs\")"
+    },
+    {
+      "cell": "V49",
+      "type": "n",
+      "value": "0.4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.4)"
+    },
+    {
+      "cell": "X49",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "Y49",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A50",
+      "type": "n",
+      "value": "45656",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45656.0)"
+    },
+    {
+      "cell": "C50",
+      "type": "str",
+      "value": "All night working on setting up triggers for encounter tracker + dice. Bloody works though, things are automatable and toggleable in encounter tracker, and a single use menu item setup is all it takes to make things work!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"All night working on setting up triggers for encounter tracker + dice. Bloody works though, things are automatable and toggleable in encounter tracker, and a single use menu item setup is all it takes to make things work!\")"
+    },
+    {
+      "cell": "V50",
+      "type": "n",
+      "value": "0.4",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.4)"
+    },
+    {
+      "cell": "X50",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "Y50",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A51",
+      "type": "n",
+      "value": "45656",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45656.0)"
+    },
+    {
+      "cell": "C51",
+      "type": "str",
+      "value": "Minions + Horde/Army mode made, Plus automated it via adding dmg directly or clicking the checkboxes.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Minions + Horde/Army mode made, Plus automated it via adding dmg directly or clicking the checkboxes.\")"
+    },
+    {
+      "cell": "V51",
+      "type": "n",
+      "value": "0.5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.5)"
+    },
+    {
+      "cell": "X51",
+      "type": "n",
+      "value": "0.9",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.9)"
+    },
+    {
+      "cell": "Y51",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A52",
+      "type": "n",
+      "value": "45658",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45658.0)"
+    },
+    {
+      "cell": "C52",
+      "type": "str",
+      "value": "Made the randomisation tools and scripted for most of it",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Made the randomisation tools and scripted for most of it\")"
+    },
+    {
+      "cell": "V52",
+      "type": "n",
+      "value": "0.5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.5)"
+    },
+    {
+      "cell": "X52",
+      "type": "n",
+      "value": "0.95",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.95)"
+    },
+    {
+      "cell": "Y52",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A53",
+      "type": "str",
+      "value": "1/2-4/25",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"1/2-4/25\")"
+    },
+    {
+      "cell": "C53",
+      "type": "str",
+      "value": "Statblock Maker and general fixes",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Statblock Maker and general fixes\")"
+    },
+    {
+      "cell": "V53",
+      "type": "n",
+      "value": "0.5",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.5)"
+    },
+    {
+      "cell": "A54",
+      "type": "n",
+      "value": "45663",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45663.0)"
+    },
+    {
+      "cell": "C54",
+      "type": "str",
+      "value": "Many bug fixes by the whole team, Public Beta Release to test with the community. Dedicated to all those that helped get this sheet to this stage and the kind N5e community members that inspire us to share these creations with you all! Also, P.S. Happy Birthday to Emily from the G-sheets Adversary team!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Many bug fixes by the whole team, Public Beta Release to test with the community. Dedicated to all those that helped get this sheet to this stage and the kind N5e community members that inspire us to share these creations with you all! Also, P.S. Happy Bi\"&\"rthday to Emily from the G-sheets Adversary team!\")"
+    },
+    {
+      "cell": "V54",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "X54",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y54",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A55",
+      "type": "n",
+      "value": "45663",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45663.0)"
+    },
+    {
+      "cell": "C55",
+      "type": "str",
+      "value": "Added the Multipliers to HP,CP,and TD.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Added the Multipliers to HP,CP,and TD.\")"
+    },
+    {
+      "cell": "V55",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "X55",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y55",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A56",
+      "type": "n",
+      "value": "45663",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45663.0)"
+    },
+    {
+      "cell": "C56",
+      "type": "str",
+      "value": "Updated Roles to function properly",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Updated Roles to function properly\")"
+    },
+    {
+      "cell": "V56",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "X56",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y56",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A57",
+      "type": "n",
+      "value": "45663",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45663.0)"
+    },
+    {
+      "cell": "C57",
+      "type": "str",
+      "value": "Iconic and Epic now programmed in",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Iconic and Epic now programmed in\")"
+    },
+    {
+      "cell": "V57",
+      "type": "n",
+      "value": "0.6",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.6)"
+    },
+    {
+      "cell": "X57",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y57",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A58",
+      "type": "n",
+      "value": "45663",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45663.0)"
+    },
+    {
+      "cell": "C58",
+      "type": "str",
+      "value": "Statblock Maker Code Godhood",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Statblock Maker Code Godhood\")"
+    },
+    {
+      "cell": "V58",
+      "type": "n",
+      "value": "0.7",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.7)"
+    },
+    {
+      "cell": "X58",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y58",
+      "type": "str",
+      "value": "Blast",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Blast\")"
+    },
+    {
+      "cell": "A59",
+      "type": "n",
+      "value": "45712",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45712.0)"
+    },
+    {
+      "cell": "C59",
+      "type": "str",
+      "value": "Statblock Maker super Fixed thank you xChronos!!!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Statblock Maker super Fixed thank you xChronos!!!\")"
+    },
+    {
+      "cell": "V59",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X59",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y59",
+      "type": "str",
+      "value": "xChronos",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"xChronos\")"
+    },
+    {
+      "cell": "A60",
+      "type": "n",
+      "value": "45734",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45734.0)"
+    },
+    {
+      "cell": "C60",
+      "type": "str",
+      "value": "Fixed Numbers and Stuff. Also evicted the goblin living in the basement of the adversary sheet. He is now homeless",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fixed Numbers and Stuff. Also evicted the goblin living in the basement of the adversary sheet. He is now homeless\")"
+    },
+    {
+      "cell": "V60",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X60",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y60",
+      "type": "str",
+      "value": "XChronos",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"XChronos\")"
+    },
+    {
+      "cell": "A61",
+      "type": "n",
+      "value": "45762",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45762.0)"
+    },
+    {
+      "cell": "C61",
+      "type": "str",
+      "value": "Changed the grouping off to the side of the Adversary tab, so now it reveals an area to insert a picture of the adversary",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Changed the grouping off to the side of the Adversary tab, so now it reveals an area to insert a picture of the adversary\")"
+    },
+    {
+      "cell": "V61",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X61",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y61",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A62",
+      "type": "n",
+      "value": "45776",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45776.0)"
+    },
+    {
+      "cell": "C62",
+      "type": "str",
+      "value": "Fixed the AC calculation so that it wasnt adding excessive AC based on the level of the enemy",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fixed the AC calculation so that it wasnt adding excessive AC based on the level of the enemy\")"
+    },
+    {
+      "cell": "V62",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X62",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y62",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A63",
+      "type": "n",
+      "value": "45785",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45785.0)"
+    },
+    {
+      "cell": "C63",
+      "type": "str",
+      "value": "Made it so that Role passives and abilities now automatically hide themselves if the adversary shouldnt have them.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Made it so that Role passives and abilities now automatically hide themselves if the adversary shouldnt have them.\")"
+    },
+    {
+      "cell": "V63",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X63",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y63",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A64",
+      "type": "n",
+      "value": "45796",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45796.0)"
+    },
+    {
+      "cell": "C64",
+      "type": "str",
+      "value": "Reworked back end for future work",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Reworked back end for future work\")"
+    },
+    {
+      "cell": "V64",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X64",
+      "type": "n",
+      "value": "0.2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.2)"
+    },
+    {
+      "cell": "Y64",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A65",
+      "type": "n",
+      "value": "45800",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45800.0)"
+    },
+    {
+      "cell": "C65",
+      "type": "str",
+      "value": "Experimental changes to the Jutsu display for a 'condensed view' of jutsu.",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Experimental changes to the Jutsu display for a 'condensed view' of jutsu.\")"
+    },
+    {
+      "cell": "V65",
+      "type": "n",
+      "value": "0.8",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.8)"
+    },
+    {
+      "cell": "X65",
+      "type": "n",
+      "value": "0.2",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.2)"
+    },
+    {
+      "cell": "Y65",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A66",
+      "type": "n",
+      "value": "45800",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45800.0)"
+    },
+    {
+      "cell": "C66",
+      "type": "str",
+      "value": "Updated the Adversary sheet so it now respects clan bonuses",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Updated the Adversary sheet so it now respects clan bonuses\")"
+    },
+    {
+      "cell": "V66",
+      "type": "n",
+      "value": "0.9",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.9)"
+    },
+    {
+      "cell": "X66",
+      "type": "n",
+      "value": "0",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.0)"
+    },
+    {
+      "cell": "Y66",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A67",
+      "type": "n",
+      "value": "45802",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45802.0)"
+    },
+    {
+      "cell": "C67",
+      "type": "str",
+      "value": "Wired in the missing role bonuses to AC and Saves",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Wired in the missing role bonuses to AC and Saves\")"
+    },
+    {
+      "cell": "V67",
+      "type": "n",
+      "value": "0.9",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.9)"
+    },
+    {
+      "cell": "X67",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y67",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A68",
+      "type": "n",
+      "value": "45828",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45828.0)"
+    },
+    {
+      "cell": "C68",
+      "type": "str",
+      "value": "Submitted PhD Thesis this month, woohoo!",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Submitted PhD Thesis this month, woohoo!\")"
+    },
+    {
+      "cell": "V68",
+      "type": "n",
+      "value": "0.9",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.9)"
+    },
+    {
+      "cell": "X68",
+      "type": "n",
+      "value": "0.99",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.99)"
+    },
+    {
+      "cell": "Y68",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A69",
+      "type": "n",
+      "value": "45833",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45833.0)"
+    },
+    {
+      "cell": "C69",
+      "type": "str",
+      "value": "A lot of little backend fixes and improvements, including classmod things, errors with calculations, multiple mastersheet setups",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"A lot of little backend fixes and improvements, including classmod things, errors with calculations, multiple mastersheet setups\")"
+    },
+    {
+      "cell": "V69",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X69",
+      "type": "n",
+      "value": "0",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.0)"
+    },
+    {
+      "cell": "Y69",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A70",
+      "type": "n",
+      "value": "45833",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45833.0)"
+    },
+    {
+      "cell": "C70",
+      "type": "str",
+      "value": "Adding missing traits, missing resistances/conditions, immense design overhaul via added colour",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Adding missing traits, missing resistances/conditions, immense design overhaul via added colour\")"
+    },
+    {
+      "cell": "V70",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X70",
+      "type": "n",
+      "value": "0",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.0)"
+    },
+    {
+      "cell": "Y70",
+      "type": "str",
+      "value": "Kane",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Kane\")"
+    },
+    {
+      "cell": "A71",
+      "type": "n",
+      "value": "45920",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45920.0)"
+    },
+    {
+      "cell": "C71",
+      "type": "str",
+      "value": "Major Coding updates",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Major Coding updates\")"
+    },
+    {
+      "cell": "V71",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X71",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y71",
+      "type": "str",
+      "value": "Rev",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Rev\")"
+    },
+    {
+      "cell": "A72",
+      "type": "n",
+      "value": "45928",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45928.0)"
+    },
+    {
+      "cell": "C72",
+      "type": "str",
+      "value": "Weapon Main changes",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Weapon Main changes\")"
+    },
+    {
+      "cell": "V72",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X72",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y72",
+      "type": "str",
+      "value": "Po",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Po\")"
+    },
+    {
+      "cell": "A73",
+      "type": "n",
+      "value": "45937",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45937.0)"
+    },
+    {
+      "cell": "C73",
+      "type": "str",
+      "value": "Initiative, and Traits modifiers now correctly calculated. Statblocks now assign appropriate DCs when generated. New Maths deployed",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Initiative, and Traits modifiers now correctly calculated. Statblocks now assign appropriate DCs when generated. New Maths deployed\")"
+    },
+    {
+      "cell": "V73",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X73",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y73",
+      "type": "str",
+      "value": "Po",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Po\")"
+    },
+    {
+      "cell": "A74",
+      "type": "n",
+      "value": "45937",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),45937.0)"
+    },
+    {
+      "cell": "C74",
+      "type": "str",
+      "value": "Fixed the Stat calculations not allowing stats to truly be below 10",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fixed the Stat calculations not allowing stats to truly be below 10\")"
+    },
+    {
+      "cell": "V74",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X74",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y74",
+      "type": "str",
+      "value": "Nikko",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Nikko\")"
+    },
+    {
+      "cell": "A75",
+      "type": "str",
+      "value": "14/7/26",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"14/7/26\")"
+    },
+    {
+      "cell": "C75",
+      "type": "str",
+      "value": "Added 4.0 Testing Mastersheet (Found in Toggles!)",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Added 4.0 Testing Mastersheet (Found in Toggles!)\")"
+    },
+    {
+      "cell": "V75",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X75",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y75",
+      "type": "str",
+      "value": "Po",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Po\")"
+    },
+    {
+      "cell": "A76",
+      "type": "n",
+      "value": "46120",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),46120.0)"
+    },
+    {
+      "cell": "C76",
+      "type": "str",
+      "value": "Adjusted AC calculation to provide support for 4.0 Mastersheet",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Adjusted AC calculation to provide support for 4.0 Mastersheet\")"
+    },
+    {
+      "cell": "V76",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X76",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y76",
+      "type": "str",
+      "value": "Po",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Po\")"
+    },
+    {
+      "cell": "A77",
+      "type": "str",
+      "value": "23/8/26",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"23/8/26\")"
+    },
+    {
+      "cell": "C77",
+      "type": "str",
+      "value": "Fully integrated 4.0 HP, Chakra, and Trait calculations when a 4.0 Mastersheet is enabled",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Fully integrated 4.0 HP, Chakra, and Trait calculations when a 4.0 Mastersheet is enabled\")"
+    },
+    {
+      "cell": "V77",
+      "type": "n",
+      "value": "1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),1.0)"
+    },
+    {
+      "cell": "X77",
+      "type": "n",
+      "value": "0.1",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),0.1)"
+    },
+    {
+      "cell": "Y77",
+      "type": "str",
+      "value": "Po",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"\"\"COMPUTED_VALUE\"\"\"),\"Po\")"
+    }
+  ],
+  "validations": [],
+  "merged_cells": [
+    "C74:U74",
+    "V74:W74",
+    "A75:B75",
+    "C75:U75",
+    "V75:W75",
+    "Y75:Z75",
+    "A76:B76",
+    "Y76:Z76",
+    "C76:U76",
+    "V76:W76",
+    "A77:B77",
+    "C77:U77",
+    "V77:W77",
+    "Y77:Z77",
+    "A78:B78",
+    "Y78:Z78",
+    "C78:U78",
+    "V78:W78",
+    "A79:B79",
+    "C79:U79",
+    "V79:W79",
+    "Y79:Z79",
+    "A80:B80",
+    "Y80:Z80",
+    "C80:U80",
+    "V80:W80",
+    "A81:B81",
+    "C81:U81",
+    "V81:W81",
+    "Y81:Z81",
+    "A82:B82",
+    "Y82:Z82",
+    "C82:U82",
+    "V82:W82",
+    "A83:B83",
+    "C83:U83",
+    "V83:W83",
+    "Y83:Z83",
+    "A84:B84",
+    "Y84:Z84",
+    "C84:U84",
+    "V84:W84",
+    "A85:B85",
+    "C85:U85",
+    "V85:W85",
+    "Y85:Z85",
+    "A86:B86",
+    "Y86:Z86",
+    "C86:U86",
+    "V86:W86",
+    "A87:B87",
+    "C87:U87",
+    "V87:W87",
+    "Y87:Z87",
+    "A88:B88",
+    "Y88:Z88",
+    "C88:U88",
+    "V88:W88",
+    "A89:B89",
+    "C89:U89",
+    "V89:W89",
+    "Y89:Z89",
+    "A90:B90",
+    "Y90:Z90",
+    "C90:U90",
+    "V90:W90",
+    "A91:B91",
+    "C91:U91",
+    "V91:W91",
+    "Y91:Z91",
+    "A92:B92",
+    "Y92:Z92",
+    "C92:U92",
+    "V92:W92",
+    "A93:B93",
+    "C93:U93",
+    "V93:W93",
+    "Y93:Z93",
+    "A94:B94",
+    "Y94:Z94",
+    "C94:U94",
+    "V94:W94",
+    "A95:B95",
+    "C95:U95",
+    "V95:W95",
+    "Y95:Z95",
+    "A96:B96",
+    "Y96:Z96",
+    "C96:U96",
+    "V96:W96",
+    "A97:B97",
+    "C97:U97",
+    "V97:W97",
+    "Y97:Z97",
+    "A98:B98",
+    "Y98:Z98",
+    "A1:Z3",
+    "A4:Z6",
+    "A7:Z7",
+    "A8:Z8",
+    "A9:Z9",
+    "A10:Z10",
+    "A11:Z11",
+    "A12:Z12",
+    "A13:Z13",
+    "A14:Z14",
+    "A15:Z15",
+    "A16:Z16",
+    "A17:Z17",
+    "A18:Z18",
+    "A19:Z19",
+    "A20:Z22",
+    "A23:Z23",
+    "A24:Z24",
+    "A25:Z25",
+    "A26:Z26",
+    "A27:Z27",
+    "A28:Z30",
+    "A31:Z32",
+    "A33:Z34",
+    "A35:Z36",
+    "A37:Z38",
+    "A39:Z41",
+    "A42:B42",
+    "Y42:Z42",
+    "C42:U42",
+    "V42:W42",
+    "A43:B43",
+    "C43:U43",
+    "V43:W43",
+    "Y43:Z43",
+    "A44:B44",
+    "Y44:Z44",
+    "C44:U44",
+    "V44:W44",
+    "A45:B45",
+    "C45:U45",
+    "V45:W45",
+    "Y45:Z45",
+    "A46:B46",
+    "Y46:Z46",
+    "C100:U100",
+    "V100:W100",
+    "C98:U98",
+    "V98:W98",
+    "A99:B99",
+    "C99:U99",
+    "V99:W99",
+    "Y99:Z99",
+    "A100:B100",
+    "Y100:Z100",
+    "C46:U46",
+    "V46:W46",
+    "A47:B47",
+    "C47:U47",
+    "V47:W47",
+    "Y47:Z47",
+    "A48:B48",
+    "Y48:Z48",
+    "C48:U48",
+    "V48:W48",
+    "A49:B49",
+    "C49:U49",
+    "V49:W49",
+    "Y49:Z49",
+    "A50:B50",
+    "Y50:Z50",
+    "C50:U50",
+    "V50:W50",
+    "A51:B51",
+    "C51:U51",
+    "V51:W51",
+    "Y51:Z51",
+    "A52:B52",
+    "Y52:Z52",
+    "C52:U52",
+    "V52:W52",
+    "A53:B53",
+    "C53:U53",
+    "V53:W53",
+    "Y53:Z53",
+    "A54:B54",
+    "Y54:Z54",
+    "C54:U54",
+    "V54:W54",
+    "A55:B55",
+    "C55:U55",
+    "V55:W55",
+    "Y55:Z55",
+    "A56:B56",
+    "Y56:Z56",
+    "C56:U56",
+    "V56:W56",
+    "A57:B57",
+    "C57:U57",
+    "V57:W57",
+    "Y57:Z57",
+    "A58:B58",
+    "Y58:Z58",
+    "C58:U58",
+    "V58:W58",
+    "A59:B59",
+    "C59:U59",
+    "V59:W59",
+    "Y59:Z59",
+    "A60:B60",
+    "Y60:Z60",
+    "C60:U60",
+    "V60:W60",
+    "A61:B61",
+    "C61:U61",
+    "V61:W61",
+    "Y61:Z61",
+    "A62:B62",
+    "Y62:Z62",
+    "C62:U62",
+    "V62:W62",
+    "A63:B63",
+    "C63:U63",
+    "V63:W63",
+    "Y63:Z63",
+    "A64:B64",
+    "Y64:Z64",
+    "C64:U64",
+    "V64:W64",
+    "A65:B65",
+    "C65:U65",
+    "V65:W65",
+    "Y65:Z65",
+    "A66:B66",
+    "Y66:Z66",
+    "C66:U66",
+    "V66:W66",
+    "A67:B67",
+    "C67:U67",
+    "V67:W67",
+    "Y67:Z67",
+    "A68:B68",
+    "Y68:Z68",
+    "C68:U68",
+    "V68:W68",
+    "A69:B69",
+    "C69:U69",
+    "V69:W69",
+    "Y69:Z69",
+    "A70:B70",
+    "Y70:Z70",
+    "C70:U70",
+    "V70:W70",
+    "A71:B71",
+    "C71:U71",
+    "V71:W71",
+    "Y71:Z71",
+    "A72:B72",
+    "Y72:Z72",
+    "C72:U72",
+    "V72:W72",
+    "A73:B73",
+    "C73:U73",
+    "V73:W73",
+    "Y73:Z73",
+    "A74:B74",
+    "Y74:Z74"
+  ]
+}

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "bingo-ficha-18-1",
+    "name": "Generic Genin",
+    "pdf_page": 18,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-19-1",
+    "name": "Generic Chunin",
+    "pdf_page": 19,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-20-1",
+    "name": "Generic Jonin",
+    "pdf_page": 20,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-21-1",
+    "name": "Jiton Genin",
+    "pdf_page": 21,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-22-1",
+    "name": "Jiton Chunin",
+    "pdf_page": 22,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-23-1",
+    "name": "Jiton Jonin",
+    "pdf_page": 23,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-24-1",
+    "name": "Kaguya Genin",
+    "pdf_page": 24,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-24-2",
+    "name": "Kaguya Chunin",
+    "pdf_page": 24,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-25-1",
+    "name": "Kaguya Jonin",
+    "pdf_page": 25,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-26-1",
+    "name": "Sarutobi Genin",
+    "pdf_page": 26,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-26-2",
+    "name": "Sarutobi Chunin",
+    "pdf_page": 26,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-27-1",
+    "name": "Sarutobi Jonin",
+    "pdf_page": 27,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-28-1",
+    "name": "Uzumaki Genin",
+    "pdf_page": 28,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-28-2",
+    "name": "Uzumaki Chunin",
+    "pdf_page": 28,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-29-1",
+    "name": "Uzumaki Jonin",
+    "pdf_page": 29,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-30-1",
+    "name": "Ryu Martial Artist",
+    "pdf_page": 30,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-31-1",
+    "name": "Ryu, Dragon’s Fist",
+    "pdf_page": 31,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-32-1",
+    "name": "Uchiha Genin",
+    "pdf_page": 32,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-32-2",
+    "name": "Akimichi Defender",
+    "pdf_page": 32,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-33-1",
+    "name": "Chinoike Genin",
+    "pdf_page": 33,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-34-1",
+    "name": "Chinoike Chunin",
+    "pdf_page": 34,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-35-1",
+    "name": "Chinoike Jonin",
+    "pdf_page": 35,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-36-1",
+    "name": "Fuma Genin",
+    "pdf_page": 36,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-37-1",
+    "name": "Fuma Chunin",
+    "pdf_page": 37,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-38-1",
+    "name": "Fuma Jonin",
+    "pdf_page": 38,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-39-1",
+    "name": "Futton Genin",
+    "pdf_page": 39,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-39-2",
+    "name": "Futton Chunin",
+    "pdf_page": 39,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-40-1",
+    "name": "Futton Jonin",
+    "pdf_page": 40,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-41-1",
+    "name": "Hebi Genin",
+    "pdf_page": 41,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-41-2",
+    "name": "Hebi Chunin",
+    "pdf_page": 41,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-42-1",
+    "name": "Hebi Jonin",
+    "pdf_page": 42,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-43-1",
+    "name": "Inuzuka Genin",
+    "pdf_page": 43,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-43-2",
+    "name": "Nin-Dog Pup",
+    "pdf_page": 43,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-44-1",
+    "name": "Inuzuka Chunin",
+    "pdf_page": 44,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-44-2",
+    "name": "Nin-Dog",
+    "pdf_page": 44,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-45-1",
+    "name": "Inuzuka Jonin",
+    "pdf_page": 45,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-46-1",
+    "name": "Nin-Dog Alpha",
+    "pdf_page": 46,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-47-1",
+    "name": "Kashu Genin",
+    "pdf_page": 47,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-48-1",
+    "name": "Kashu Chunin",
+    "pdf_page": 48,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-49-1",
+    "name": "Kashu Jonin",
+    "pdf_page": 49,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-50-1",
+    "name": "Konjiki Genin",
+    "pdf_page": 50,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-51-1",
+    "name": "Konjiki Chunin",
+    "pdf_page": 51,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-52-1",
+    "name": "Konjiki Jonin",
+    "pdf_page": 52,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-53-1",
+    "name": "Kurama Genin",
+    "pdf_page": 53,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-53-2",
+    "name": "Kurama Chunin",
+    "pdf_page": 53,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-54-1",
+    "name": "Kurama Jonin",
+    "pdf_page": 54,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-55-1",
+    "name": "Yuki Genin",
+    "pdf_page": 55,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-56-1",
+    "name": "Yuki Chunin",
+    "pdf_page": 56,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-57-1",
+    "name": "Yuki Jonin",
+    "pdf_page": 57,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-58-1",
+    "name": "Yamanaka Genin",
+    "pdf_page": 58,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-58-2",
+    "name": "Yamanaka Chunin",
+    "pdf_page": 58,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-59-1",
+    "name": "Yamanaka Jonin",
+    "pdf_page": 59,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-60-1",
+    "name": "Shikigami Genin",
+    "pdf_page": 60,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-61-1",
+    "name": "Shikigami Chunin",
+    "pdf_page": 61,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-62-1",
+    "name": "Shikigami Jonin",
+    "pdf_page": 62,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-63-1",
+    "name": "Konan",
+    "pdf_page": 63,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  },
+  {
+    "id": "bingo-ficha-64-1",
+    "name": "Hidan",
+    "pdf_page": 64,
+    "status": "exemplo legado; não certificado pelas fórmulas"
+  }
+]

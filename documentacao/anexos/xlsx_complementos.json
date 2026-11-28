@@ -1,0 +1,1975 @@
+{
+  "comments": [
+    {
+      "part": "xl/comments1.xml",
+      "cell": "W5",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "WIP",
+      "sheet": "Build advice & Toggles",
+      "anchor": "build-advice--togglesw5"
+    },
+    {
+      "part": "xl/comments1.xml",
+      "cell": "W20",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "WIP",
+      "sheet": "Build advice & Toggles",
+      "anchor": "build-advice--togglesw20"
+    },
+    {
+      "part": "xl/comments1.xml",
+      "cell": "W13",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "WIP",
+      "sheet": "Build advice & Toggles",
+      "anchor": "build-advice--togglesw13"
+    },
+    {
+      "part": "xl/comments1.xml",
+      "cell": "W9",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "WIP",
+      "sheet": "Build advice & Toggles",
+      "anchor": "build-advice--togglesw9"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "V246",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerv246"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "E3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Select your adversary from the drop down. If you do not see them, look to the top right of this sheet and click the button off then on.\n\nThis encounter tracker keeps track of your actual adversary stats mid-combat.\n\nWe recommend you use this page when it is your players turn, to quickly see all of the health, chakra, other relevant statistics, traits and jutsu that they can use.\n\nOnce it is the adversary turn, we recommend going to look at that page.",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackere3"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AL260",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackeral260"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AR233",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerar233"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "V271",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerv271"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AB244",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerab244"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "V44",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is a combined HP Statblock for your minions. Select which adversary reflects the average soldier. Then, select how many soldiers for your army there are. After that, simply click the tickboxes below or add the damage they receive to keep track of the army statblock.",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerv44"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AR258",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerar258"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AB269",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerab269"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AL246",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackeral246"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AL271",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackeral271"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AR244",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerar244"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "F235",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerf235"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AR269",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerar269"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "F260",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerf260"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "L233",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerl233"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "L258",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerl258"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "V235",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerv235"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "F246",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerf246"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "V260",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerv260"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AJ45",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "If you toggle this checkbox, after having run the setup buttons from the Setup & Misc Buttons menu, when you insert damage dealt into cell AA49, the damage will automatically calculate and tick how many minions are killed below.\n\nIf the box is not ticked, when you tick the minions that are killed below, it will add their health to the total damage.",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackeraj45"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "F271",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerf271"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "L244",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerl244"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AB258",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerab258"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "AL235",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert ally playersheet link here",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackeral235"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "cell": "L269",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all",
+      "sheet": "Encounter Tracker",
+      "anchor": "encounter-trackerl269"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AZ20",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert Image Link here",
+      "sheet": "Adversary",
+      "anchor": "adversaryaz20"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL70",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "CONFUSED\nMax Ranks: 5\n• A Confused creature suffers a -1 penalty to all Wisdom\nbased checks, attack rolls, and saving throws for each\nrank it has.\n• A Confused creature who would target hostile or friendly\ncreature with an attack, jutsu, feature or trait (even\nthemselves) must first make a DC 8 Flat check. On a\nfailure, they must target the closest creature to them,\nignoring allied or hostile distinctions. For rank of\nConfused beyond the first, increase this DC by +1 (Max DC\n12).\n• A Confused creature cannot choose targets when a jutsu,\nfeature or trait would allow them to pick. All creatures in\nrange become the target, ignoring ally or hostile\ndistinctions.\n• As an Action, a Confused creature can make a DC 15\nIntelligence ability check, ending this condition on a\nsuccess.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal70"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AS12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the total DC for the type of jutsu or attack your adversary is using.",
+      "sheet": "Adversary",
+      "anchor": "adversaryas12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "BB20",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Width x Height of your image",
+      "sheet": "Adversary",
+      "anchor": "adversarybb20"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AV12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the extra save DC bonus column. Add numbers here and they are added to the total on the left.",
+      "sheet": "Adversary",
+      "anchor": "adversaryav12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "BD20",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Multiplier/zoom of the image",
+      "sheet": "Adversary",
+      "anchor": "adversarybd20"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL62",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "RESTRAINED\n• A restrained creature’s speed becomes 0, and it can’t benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature’s attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal62"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT70",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "PETRIFIED\n• A petrified creature is transformed, along with any object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. \n• The creature is incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings.\n• Attack rolls against the creature have advantage.\n• The creature automatically fails Strength and Dexterity saving throws.\n• The creature has resistance to all damage.\n• The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat70"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "BC12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Adversary",
+      "anchor": "adversarybc12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL58",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "DAZED\n• A Dazed creature is recovering from a powerful blow and\ncannot take as many actions as usual.\n• A Dazed creature can only either move or take an action,\nnot both.\n• A Dazed creature cannot take a bonus action.\n• The Dazed Condition lasts until the End of the affected\ncreature’s next turn.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal58"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT62",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "BLINDED\n• A Blinded creature cannot target another creature unless\nthey have a special sense that does not require sight, such\nas Tremor Sense or Chakra Sensing\n• A blinded creature can’t see and automatically fails any\ncheck that requires sight.\n• A Blinded creature has disadvantage on Dexterity saving\nthrows.\n• Attack rolls against a Blinded creature have advantage,\nand a Blinded creature’s attack rolls have disadvantage\nwithout the aid of a special sense that does not require\nsight, such as Tremor Sense or Chakra Sensing.\n• A creature can willingly close their eyes as a free action\nfor an extended period of time. Doing so imposes this\nCondition on them until the beginning of their next turn,\nthey cannot reopen their eyes until then, unless they are\nforced to do so by some other means.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat62"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT58",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "CORRODED\n• A Corroded creature gains a -2 penalty to its DR (damage reduction) for each rank it has.\n• A Corroded creature gains a -1 penalty to all Constitution based checks & saves for each rank it has.\n• A creature can end the corroded condition by using their action making a DC 15 Dexterity or Constitution Ability Check or submerging themselves fully into a body of water.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat58"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "K18",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the name of the trait.",
+      "sheet": "Adversary",
+      "anchor": "adversaryk18"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "B6",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Everything in this box, is core combat information you will need to use mid-encounter.\n\nEverything below the box, is unnecessary once the fight is started (For the most part)",
+      "sheet": "Adversary",
+      "anchor": "adversaryb6"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "N18",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the rank of the Trait selected.\n\nThere are the following trait tiers:\n\nD-rank\n\nC-rank\n\nB-rank\n\nA-rank\n\nS-rank",
+      "sheet": "Adversary",
+      "anchor": "adversaryn18"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "CP32",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Adversary",
+      "anchor": "adversarycp32"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "Q18",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This section is where Category Keywords for traits are included. BIG thank you to the Keywords & Categories making team, #po666, #neco_necolyr_lyr & #dawntus whom independently crafted each traits keyword and managed to finalise the traits keywords and define the keywords themselves!!\n\n\nFinal Keyword Descriptions\n\nAttack: This is a trait that inflicts harm upon the player characters directly or indirectly. This includes increases to hit / save DC's.\n\nDefense: This is a trait that prevents damage or interacts with temporary HP, improves AC or improves saving throws\n\nControl: This is a trait that prevents movement, actions or options for an enemy or debuffs the enemy in some way.\n\nBuff: This is a trait that specifically boosts up others in the adversary team, in any capacity.\n\nUtility: This is a trait which provides the user with a benefit which does not directly relate to combat, such as assistance in making checks, using skill actions, or altering the properties of jutsu.\n\nMobility: This is a trait that increases the movement capabilities of the adversary team in some manner.\n\nHealing: Any trait which restores hit points or chakra of an ally, or increases the amount of hit points or chakra restored from jutsu or traits.",
+      "sheet": "Adversary",
+      "anchor": "adversaryq18"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL71",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "FEAR/FRIGHTENED\nMax Ranks: 5\nCreatures who would gain ranks of Fear (or\nFreightened), gain ranks of Demoralized.\n• A Demoralized creature suffers a -1 penalty to its saving\nthrows, for each rank they have.\n• A Demoralized creature must make concentration checks\nat the beginning of each of their turns to maintain\nconcentration on their jutsu.\n• At the end of a Demoralized creatures turn they make a\nDC 13 Charisma ability check. On a success, they remove 1\nrank of Demoralized. For every +2 their result is over the\nDC, they remove 1 additional rank of fear. This ability\ncheck can never be made with penalties of any type\n(including disadvantage). After 10 minutes, a creature\nwho still has ranks of Demoralized, loses all ranks of\nDemoralized it has remaining",
+      "sheet": "Adversary",
+      "anchor": "adversaryal71"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "T18",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "These are the descriptions of the traits.",
+      "sheet": "Adversary",
+      "anchor": "adversaryt18"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL67",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "BERSERK\n• A berserk creature must use its action each round to\nattack the creature nearest to it. If it can make extra\nattacks as part of the Attack action, it uses those extra\nattacks, moving to attack the next nearest creature\nafter it fells its current target. If it has multiple\npossible targets, it attacks one at random. If the\ncreature can use its reaction and/or bonus action to\ndeal damage directly to a creature, it must do so.\n• When a non-hostile creature moves out of a berserk\ncreature's reach, it provokes an opportunity attack.\n• A berserk creature has disadvantage on all Wisdom\nand Intelligence checks and saving throws. It does not\nmake its Wisdom or Intelligence saving throw to end\nthis condition at disadvantage though.\n• A berserk creature is immune to the charmed and\nfrightened conditions.\n• The condition ends if the berserk creature starts its\nturn with no creatures within 60 feet of it that it can\nsee or hear.\n• Creatures that are immune to the charmed condition\nare also immune to the berserk condition. A Jutsu\nwhich cures the charmed condition also cures this\nCondition.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal67"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL63",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "STAGGERED\nMax Ranks: 1\n• A Staggered creature is counted as Bruised 5 for the\npurposes of interacting with Features, Traits and Jutsu and\ncannot gain Ranks of Bruised for the duration.\n• A Staggered creature cannot take the Disengage, Dash or\nDodge Actions or Reactions.\n• A Staggered creature takes a -5 penalty to all Strength,\nDexterity and Constitution based Attack rolls and checks.\n• A Staggered creature takes +20 bonus damage from all\nsources of bludgeoning or earth damage, once per turn.\n• A Staggered creature, remains staggered until they spend\none Full-Turn-Action gathering themselves, losing the\nStaggered condition at the beginning of their following\nturn after this Full-Turn Action.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal63"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT71",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "UNCONSCIOUS\n• An unconscious creature is  incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings\n• The creature drops whatever it holding and falls prone.\n• The creature automatically fails Strength and Dexterity saving throws.\n• Attack rolls against the creature have advantage.\n• Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat71"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL59",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "GRAPPLED\n• A grappled creature’s speed becomes\n0, and it can’t benefit from any\nbonus to its speed.\n• The condition ends if the grappler\nis incapacitated (see the\ncondition).\n• The condition also ends if an\neffect removes the grappled creature\nfrom the reach of the grappler or\ngrappling effect.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal59"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT67",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "DYING\n• You are bleeding out or otherwise at death’s door. You automatically enter the dying condition when you would fall to 0 hit points don’t die as a result of instant death. While you have this condition, you are Unconscious. \n• Whenever you start your turn with 0 hit points, you must make a special saving throw, called a death saving throw, to determine whether you creep closer to death or hang onto life. Unlike other saving throws, this one isn’t tied to any ability score. You are in the hands of fate now, aided only by Jutsu and features that improve your chances of succeeding on a saving throw. Roll a d20. If the roll is 10 or higher, you succeed. Otherwise, you fail. A success or failure has no effect by itself. On your third success, you become stable (see below). On your third failure, you die. The successes and failures don’t need to be consecutive; keep track of both until you collect three of a kind. The number of successful death saves are reset to zero when you regain any hit points or become stable. The number of failures does not reset until you complete a short rest.\n• Rolling 1 or 20. When you make a death saving throw and roll a 1 on the d20, it counts as two failures. If you roll a 20 on the d20, you regain 1 hit point and remove two failed death saving throws from the count. \n• Damage at 0 Hit Points. If you take any damage while you have 0 hit points (for example, by catching fire because your limbs were all chopped off next to a pit of lava), you suffer a death saving throw failure. If the damage is from a critical hit, you suffer two failures instead. If the damage equals or exceeds your hit point maximum, you suffer instant death.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat67"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "S101",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the dice roller function. Enter in a calculation and click the roll button, and this dice will do the rest. \n\nPlease don't use spaces.\n\nExample of everything this thing can do: 1d20mi10+2x(1d4mi3)+1d8ro<7+8\n\nCommands it can use:\nXdXX Ie: 1d20 = Rolls 1 amount of 20 size dice\n\nadv = advantage\n\nmiX = minimum X number (numbers are turned into this number if rolled below\n\nro<X = reroll once any number below this amount. Eg, ro<5 = reroll below 5 once.\n\n2x(1d10) = multiply the results of a 1d10 by 2",
+      "sheet": "Adversary",
+      "anchor": "adversarys101"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "K60",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Doesnt require chakra to concentrate",
+      "sheet": "Adversary",
+      "anchor": "adversaryk60"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT63",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "DAZZLED\nMax Ranks: 5\n• A Dazzled creatures eyes become overloaded with flashes\nof colors, gaining a -2 penalty to all checks that rely on\nsight for each rank it has.\n• A Dazzled creature suffers a -2 penalty to attack rolls for\neach rank it has and cannot gain advantage on Ranged\nattack rolls.\n• A Dazzled creature reduced the range of Jutsu’s cast and\nranged attacks made by 15 feet for each rank it has down\nto a minimum of 5 feet.\n• A Dazzled creature can make a DC 15 Constitution\nability check as an action, to remove all ranks of this\ncondition.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat63"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT59",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "ENVENOMED/POISONED\n• An Envenomed creature or object takes 1d6 poison damage for each rank it has, at the start of each of their turns for the duration of this condition\n• An Envenomed creature suffers a -1 penalty to their AC for each rank it has.\n• An Envenomed creature cannot gain the benefits of a rest.\n• Creatures that are immune to poison damage are immune to the envenomed condition.\n• Outside of combat, every hour a creature suffers the effects of this condition as if a turn has passed in combat..",
+      "sheet": "Adversary",
+      "anchor": "adversaryat59"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "CP8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For Flat speed increases only",
+      "sheet": "Adversary",
+      "anchor": "adversarycp8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL72",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Max Ranks: 5\n• A Sealed creature has its chakra pathways inhibited,\nincreasing the chakra cost to maintain concentration on\nNinjutsu & Genjutsu by +2, for each rank it has.\n• A Sealed creature increases the base chakra cost of\nNinjutsu & Genjutsu by +2, for each rank it has.\n• A Sealed creature suffers a -1 penalty to all of their\nNinjutsu & Genjutsu Save DCs for each rank it has.\n• A creature can spend its action to make a DC 15 Ninshou\nor Illusions check to remove 1 rank of this condition. For\nevery +5 their result is over the DC, they remove 1\nadditional rank of Sealed",
+      "sheet": "Adversary",
+      "anchor": "adversaryal72"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AJ101",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "If using a multiplier, please note that it will also add that multiplier at the end.\n\nEg, 2*(1d8) - It will add an extra 2 at the end.\n\nCommands it can use:\nadv = advantage\ndisadv = disadvantage\nmiX = minimum X number (numbers are turned into this number if rolled below\n\n\nXdXX (Ie: 1d20) = Rolls x amount of XX size dice",
+      "sheet": "Adversary",
+      "anchor": "adversaryaj101"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "C3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Insert Name here.",
+      "sheet": "Adversary",
+      "anchor": "adversaryc3"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL68",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Charmed\nMax Ranks: 5\n• A Charmed creature increases its attitude to you, by 1\nrank, for each rank of Charmed it has.\n• A Charmed creatures suffers a -2 penalty to\nIntelligence & Wisdom based skill checks made\nagainst its infatuation for each rank it has.\n• A Charmed creature cannot take hostile actions\ntowards the source of its infatuations. If they would\nsuffer a hostile effect or damage from the source of its\ninfatuations or one of its infatuations allies, they\nremove all ranks of this condition",
+      "sheet": "Adversary",
+      "anchor": "adversaryal68"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "G3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the size of the adversary.",
+      "sheet": "Adversary",
+      "anchor": "adversaryg3"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL64",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "STUNNED\n• A stunned creature is incapacitated (see the\ncondition), can’t move, and can speak only falteringly.\n• The creature automatically fails Strength and\nDexterity saving throws.\n• Attack rolls against the creature have advantage.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal64"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "K3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the class of the adversary.",
+      "sheet": "Adversary",
+      "anchor": "adversaryk3"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL60",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "LACERATED\nMax Ranks: 100\n• A Lacerated creature is counted as Bleeding for the\npurposes of interacting with Features, Traits and Jutsu\n• At the beginning of a Lacerated creatures turn, they take\n1d6 necrotic damage.\n(Intention was for this to be 1d6 per rank)\n• A Lacerated creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the Laceration by\nsucceeding on a DC 20 Medicine check with a Medicine\nKit.\n• A creature with ranks of lacerated gains one rank of\nlaceration at the end of its turns.\n• A creature immune to the bleeding condition is immune\nto the lacerated condition.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal60"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT68",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "EXHAUSTION\nSome special abilities and environmental hazards, such as and the long-term effects of freezing or scorching temperatures, can lead to a special condition called exhaustion.\nIf an already exhausted creature suffers another effect that causes exhaustion, its current level of exhaustion increases by 1 rank.\nAn effect that removes exhaustion reduces its rank by 1. Finishing a long rest reduces a creature’s exhaustion level by 1, provided that the creature has also ingested some food and drink. When a creature exceeds 10 ranks of exhaustion, they die.\nFor every rank of exhaustion, a creature has all of the following statistics are reduced by 1, and for every two ranks of exhaustion a creatures speed is reduced by 5;\n• Armor Class\n• Ability Checks\n• Skill Checks\n• Saving Throws\n• Attack Rolls\n• Damage Rolls\n• Save DC’s",
+      "sheet": "Adversary",
+      "anchor": "adversaryat68"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "BC10",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Adversary",
+      "anchor": "adversarybc10"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL56",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "BLEEDING\nMax Ranks: 5\n• At the start of their turn, a bleeding creature takes 1d4\nnecrotic damage for each rank of Bleed they have.\n• A creature who would gain a sixth Rank of the Bleeding\ncondition immediately gains 1 rank of the Lacerated\ncondition in place of the additional rank of bleeding.\n• A bleeding creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the bleeding by\nsucceeding on a DC 15 Medicine check.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal56"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT64",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "DEAFENED\n• A Deafened creature can’t hear and automatically fails\nany check that requires hearing.\n• A Deafened creatures has a -10 penalty to their\nPerception.\n• Creatures currently Hidden from a Deafened creature do\nnot need to reroll Dexterity (Stealth) Checks to maintain\nStealth against them.\n• Wisdom based Checks, attacks and saving throws are\nmade at disadvantage.\n• A creature can willingly cover their ears for an extended\nperiod of time as a bonus action. Doing so imposes this\nCondition on them and occupies both hands until the\nbeginning of their next turn.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat64"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "H90",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "(WIP: Dev Team To Complete)",
+      "sheet": "Adversary",
+      "anchor": "adversaryh90"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "BA6",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For Flat speed increases only",
+      "sheet": "Adversary",
+      "anchor": "adversaryba6"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "K57",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Doesnt require chakra to concentrate",
+      "sheet": "Adversary",
+      "anchor": "adversaryk57"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT60",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "SHOCKED\n• A Shocked creature who takes a reaction, takes 1d6 Lightning damage, for each rank it has, once per turn. \n• A Shocked creature who takes a Reaction to cast a jutsu must first make a DC 8 Flat check. On a failure, they double the cost of the jutsu. For rank of shocked beyond the first, increase this DC by +1 (Max DC 12).\n• A creature resistant to Lightning damage makes their flat check at advantage and also has resistance to this condition. A creature immune to Lightning damage has immunity to this condition.\n• A creature can spend an Action to make a DC 15 Constitution (Survival) Check to ground themselves, dispersing the electricity in their body ending this condition.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat60"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "C45",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is a set of options which you can randomise, by pressing the menu item button above, and selecting \"Randomisation\". \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\n",
+      "sheet": "Adversary",
+      "anchor": "adversaryc45"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT56",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "BURNED\n• A Burned Creature or object takes 1d8 fire damage at the\nstart of each of their turns for the duration of this\ncondition or 1 minute has passed, whichever comes first.\n• Burned can be applied to a creature up to 5 times total.\nEach application increases the amount of fire damage by\n1d8, up to a maximum of 5d8 at max ranks.\n• A creature takes a -2 Penalty to Concentration Checks for\neach Rank of Burned they are currently affected by.\n• Creatures that are immune to fire damage are immune to\nthis condition.\n• A Creature can spend an Action to make a DC 15 Dexterity\n(Survival) Check to put out the flames. On a successful\ncheck, the condition ends or submerging themselves fully\ninto a body of water.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat56"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "C8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Level Appropriate Stat Line. \n- Double click on the number next to the stat to access the dropdown\n-If this box is green, you have assigned stats correctly",
+      "sheet": "Adversary",
+      "anchor": "adversaryc8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL73",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "SLOWED\nMax Ranks: 5\n• A Slowed creature has its speed reduced by 10 for each\nrank it has and cannot gain bonuses to speed for the\nduration.\n• A Slowed creatures can never make more than one\nattack, or cast more than 1 jutsu, per turn.\n• The slowed condition last for the duration of the original\njutsu or 1 minute has passed, whichever comes first.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal73"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "CP30",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Adversary",
+      "anchor": "adversarycp30"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL69",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "CONCUSSION/CONCUSSED\nMax Ranks: 5\n• A Concussed creature suffers a -1 penalty to all of their Save DCs for each rank it has.\n• A Concussed creature suffers a -1 penalty to all Intelligence based checks, attack rolls and saving throws and checks for each rank it has. \n• A concussed creature cannot gain the benefit of a Rest.\n• A creature can spend its Action if it has a Medicine kit to make a DC 20 Medicine check, ending this condition on a success",
+      "sheet": "Adversary",
+      "anchor": "adversaryal69"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL65",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "WEAKENED\nMax Ranks: 5\n• A Weakened creature reduces damage it deals with\nattacks and Jutsu by -4 for each rank it has.\n• A Weakened creature has a -1 penalty to Strength saving\nthrows.\n• The Weakened condition last for the duration of its\nduration or 1 minute has passed, whichever comes first.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal65"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "S45",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is a set of options which you can randomise, by pressing the menu item button above, and selecting \"Randomisation\". \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\nLight green = This is coded.\nLight red = Ths is not coded.",
+      "sheet": "Adversary",
+      "anchor": "adversarys45"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "S12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This percentage increases or decreases the Max HP of your adversary",
+      "sheet": "Adversary",
+      "anchor": "adversarys12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "P8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Add or subtract numbers in this column to override the automated calculations on the left hand side!",
+      "sheet": "Adversary",
+      "anchor": "adversaryp8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL61",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "PRONE\n• A prone creature’s only movement option is to crawl\nwhich they can do, up to half their movement speed\nunable to gain any bonuses to their speed, unless it\nstands up and thereby ends the condition.\n• The creature has disadvantage on melee attack rolls.\n• The creature has disadvantage on ranged attack rolls\nagainst targets within 30 feet.\n• An attack roll against the creature has advantage if the\nattacker is within 5 feet of the creature or the weapon\nused has the reach property. Otherwise, the attack roll\nhas disadvantage.",
+      "sheet": "Adversary",
+      "anchor": "adversaryal61"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT69",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "INCAPACITATED\n• An incapacitated creature can’t take actions or reactions.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat69"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "Y12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This percentage increases or decreases the Max CP of your adversary",
+      "sheet": "Adversary",
+      "anchor": "adversaryy12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AL57",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "BRUISED\nMax Ranks: 5\n• A Bruised creature suffers a -1 penalty to all Strength,\nDexterity & Constitution based attack rolls and checks for\neach rank they have.\n• A Bruised creature takes +4 bonus damage from all sources\nof bludgeoning or earth damage for each rank they have,\nonce per turn.\n• Creatures that are immune to bludgeoning or Earth\ndamage are immune to this condition.\n• A creature who would gain a sixth (or more) ranks of the\nBruised condition immediately becomes Staggered, ending\nthe Bruised Condition.\n• A Creature can spend an Action to make a DC 15 Strength\n(Medicine) Check to end this condition by applying the\nappropriate amount of pressure to the wound",
+      "sheet": "Adversary",
+      "anchor": "adversaryal57"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT65",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "INVISIBLE\n• An invisible creature is impossible to see without the\naid of powers or a special sense. For the purpose of\nhiding, the creature is heavily obscured. The\ncreature’s location can be detected by any noise it\nmakes or any tracks it leaves.\n• Attack rolls against the creature have disadvantage,\nand the creature’s attack rolls have advantage.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat65"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "W8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Add instances of damage here below.",
+      "sheet": "Adversary",
+      "anchor": "adversaryw8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AX3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "If you would like to export your Stablocks to homebrewery using the \"Make Statblock\" UI option on this sheet, use this toggle to denote whether you would like the statblock in the coding style of Legacy or V3.",
+      "sheet": "Adversary",
+      "anchor": "adversaryax3"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AD12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This percentage increases or decreases the Max TD of your adversary",
+      "sheet": "Adversary",
+      "anchor": "adversaryad12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AC8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Add instances of chakra spent or lost here below.",
+      "sheet": "Adversary",
+      "anchor": "adversaryac8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AT57",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "CHILLED\n• A Chilled Creature has its body and nerves overwhelmed by cold. Once per turn when they willingly move more any number of feet, they take 1d6 cold damage for each rank\nthey have.\n• A Chilled creature’s speed is reduced by 5 feet for every rank it has.\n• A creature takes a -1 Penalty to all Dexterity based Checks & Saving throws, for each rank they have.\n• A creature resistant or Immune to Cold Damage also has resistance or immunity to this condition. This condition lasts for the duration of the effect that inflicted it or 1 minute has passed, whichever comes first.",
+      "sheet": "Adversary",
+      "anchor": "adversaryat57"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AD8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Please note: These Tenacity Die can be spent after a save or check is failed by the adversary.\n\nAs a DM Etiquette rule, Adversaries that would roll TD should roll all of their TD at once. They should not be individually rolled.\n\nThe following are recommended:\nFailed by1-4: Roll 1 Die.\nFailed by 5-10: Roll 2 Die.\nFailed by 10+: Roll 4 Die.\n\n",
+      "sheet": "Adversary",
+      "anchor": "adversaryad8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AJ45",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is a set of options which you can randomise, by pressing the menu item button above, and selecting \"Randomisation\". \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\nLight green = This is coded.\nLight red = Ths is not coded.",
+      "sheet": "Adversary",
+      "anchor": "adversaryaj45"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AH8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Add instances of tenacity die spent or lost here below.",
+      "sheet": "Adversary",
+      "anchor": "adversaryah8"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "K17",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This section displays traits chosen from below, in an easy to read on the fly way mid-game.\n\nSearch for, and select your traits down below in the sheet. ",
+      "sheet": "Adversary",
+      "anchor": "adversaryk17"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AM12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the total to hit for the type of jutsu or attack your adversary is using.",
+      "sheet": "Adversary",
+      "anchor": "adversaryam12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "AP12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is the extra to attack bonus column. Add numbers here and they are added to the total on the left.",
+      "sheet": "Adversary",
+      "anchor": "adversaryap12"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "cell": "H9",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Typical number of save Profs:\nlvl 1-8: 2 Profs\nlvl 9-16: 3 Profs\nlvl 17+: 4 Profs",
+      "sheet": "Adversary",
+      "anchor": "adversaryh9"
+    },
+    {
+      "part": "xl/comments4.xml",
+      "cell": "E2",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Main Keywords:\nAttack, Defence, Control, Mobility, Utility, Buff",
+      "sheet": "CustomTraits",
+      "anchor": "customtraitse2"
+    },
+    {
+      "part": "xl/comments5.xml",
+      "cell": "B2",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "If no element, use \"Non-Elemental Ninjutsu\". \n\nNinjutsu itself does not work!\n\nIf you have Hijutsu Keyword in Column I, you must put your clan name as the type",
+      "sheet": "CustomJutsu",
+      "anchor": "customjutsub2"
+    },
+    {
+      "part": "xl/comments5.xml",
+      "cell": "A3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "This is an example jutsu to demonstrate how to insert homebrew jutsu.\n\nWe suggest deleting this homebrew example with your own homebrew.",
+      "sheet": "CustomJutsu",
+      "anchor": "customjutsua3"
+    },
+    {
+      "part": "xl/comments6.xml",
+      "cell": "D3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Weapon qualities go here!",
+      "sheet": "CustomAtks&Clans",
+      "anchor": "customatksclansd3"
+    },
+    {
+      "part": "xl/comments6.xml",
+      "cell": "B3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "The amount of damage the attack deals.",
+      "sheet": "CustomAtks&Clans",
+      "anchor": "customatksclansb3"
+    },
+    {
+      "part": "xl/comments7.xml",
+      "cell": "A1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "To make sure the bonuses from this CM stick, column D must have the same name you put in column A\n",
+      "sheet": "CustomOpen",
+      "anchor": "customopena1"
+    },
+    {
+      "part": "xl/comments7.xml",
+      "cell": "D1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "If adding a bonus to a Class, Classmod, Clan, or Role, It must have the exact same name down to capitalization and symbols.\n\n(ie, if you're trying to add a bonus to \"Caster (Ninjutsu)\", \"caster (ninjutsu)\" and \"Caster Ninjutsu\" will not work.)",
+      "sheet": "CustomOpen",
+      "anchor": "customopend1"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N14",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Study\n• You begin to study your memories, an object,\ncreature, book, clue or another source of focus.\nWhile looking over this target you attempt to gleam\nimport information from it such as what items its\nholding, has harmed it, its clan, background,\naffiliation, disposition towards you or others, race\n(If non-Human), composition or any other piece of\ninformation you could gather by studying\nsomething. You spend 1 minute studying your target.\nMake an Intelligence (Investigation) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.\nOn a success you are able to gather one specific piece\nof information you may have been looking for or\nsomething the DM is willing to provide.\n\nPROFICIENT ACTION(S)\n• Research\n• By spending any amount of time between 10 minutes\nand 8 hours, you begin to perform a deep dive into a\ntopic you are focused on. If you spend any multiple\nof 10 minutes, up to 1 hour you gain a +1 bonus to\nthis check. For every hour you spend after the first,\nyou instead gain a +1d4 bonus to this check. While\nresearching you are looking for lost or deep secrets\nlost to others. Make an Intelligence (Investigation)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. On a success you are able to gain an\nimportant piece of Lore. In most cases the DM is\nencouraged to make the DC of this activity\nchallenging to avoid any anti-climactic realizations\nof information.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn14"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "D3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Weapon qualities go here!",
+      "sheet": "WeapMain",
+      "anchor": "weapmaind3"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N13",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Coerce [Changed]\n• Using threats either veiled or overt, you attempt to\nbully a creature into doing what you want. You can\nonly perform this action while not in combat. You\nmust spend at least 1 minute of conversation with a\ncreature you can see. After 1 minute attempt a\ncontested Intimidation check vs the targets Wisdom\nSaving throw. Your GM may provide you or the target\ncircumstance bonuses based on the situation or\nenvironment. On a success the target will perform the\nact you want them to perform but will most likely\nretaliate against you in some way. If you beat the DC\nby 10 or more, the target may decide against\nretaliating against you in the short term.\n\n\nPROFICIENT ACTION(S)\n• Demoralize [Changed]\n• With a powerful taunt, insult, or even aggressive\nflex, you can shake an enemies resolve. As an\naction, chose a creature you can see within 30 feet\nof yourself. Make a contested Charisma\n(Intimidation) check vs the targets Wisdom or\nCharisma (Insight). On a success, the target gains 1\nRank of fear against you. Once you use this Skill-\naction against a creature twice, you cannot attempt\nit again against the same creature for 1 hour as they\nbecome accustomed to your intimidating antics.\n• If you have 2 ranks of expertise in Intimidation,\nand you beat the DC by 10 or more, the target\ninstead gains 2 ranks of Fear.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn13"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N12",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• See through lies\n• As a Reaction to a creature telling you something, you\ncan attempt to make a Wisdom (Insight) check. The DM\nshould make a roll in secret even if the target is telling\nthe truth to avoid giving away any potential campaign\nsecrets based on confirmation by omission. If the target\nis lying the Insight check is opposed by the targets\nCharisma (Deception) check. On a success, you become\naware the target is potentially telling a lie, though you\nmay not be fully aware of the context of lie. If you have\nundeniable proof you do not need to make this check\nand choose to role play without the need for any checks.\nYou cannot make multiple Insight checks against the\nsame statement or situation on a failure.\n\nPROFICIENT ACTION(S)\n• Sense Motive\n• You can try to tell if a creatures behavior is abnormal. As\nan Action, choose one creature you can see and attempt\nto assess it for odd body language, nervousness or other\nindicators that it might be trying to deceive someone.\nThe DM should make a roll in secret even if the target is\nnot doing anything odd to avoid giving away any\npotential campaign secrets based on confirmation by\nomission. If the target is lying the Insight check is\nopposed by the targets Charisma (Deception) check. On\na success, you become aware the targets potential true\nintentions and get a solid idea of any chakra-based\neffect affecting it, if any. You cannot attempt to sense\nmotive the same creature again until the situation\nchanges significantly based on DM discretion.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn12"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N11",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Cast Genjutsu Scroll(s)\n• You can cast Genjutsu from Scrolls you find, purchase\nor make of D-Rank or less.\n• If you have Proficiency you can cast Genjutsu from\nScrolls you find, purchase or make of B-Rank or less.\n• If you have Expertise, you can cast Genjutsu from\nscrolls you find, purchase or make of S-Rank or less.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any series\nof Hand Seals (HS) as part of the components needed to\ncast a Genjutsu. Make a Wisdom or Intelligence\n(Illusions) check vs the targets Genjutsu save DC. On a\nsuccess, you become aware of the Jutsu being cast and\ngain +2 to AC or advantage on the saving throw made to\nresist it until the end of the current turn.\n• Identify Genjutsu\n• You can attempt to identify a Genjutsu currently\naffecting an object, area or creature. Make a Wisdom\n(Illusions) check vs the jutsu’s save DC +5. On a success\nyou become aware of the Genjutsu and its effects. If the\nGenjutsu is special and has a unique condition needed\nto be met to end its effects, you also become aware that\nit cannot be ended via normal means.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn11"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N10",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Recall Knowledge\n• You attempt to remember something regarding a\nspecific topic related to your current situation. As an\nAction or Reaction, you make an Intelligence\n(History) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto remember specific details of a certain scenario or\nevent.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn10"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N9",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Create Diversion\n• With a gesture, trick or combination of words, you\ncan create a diversion intended to draw creatures\nattention elsewhere. As an Action, make a Charisma\n(Deception) check vs the Passive Perceptions of all\ncreatures whom attention you are trying to divert. On\na success all other allied creatures gain a 1d6 bonus to\ntheir stealth checks.\n• Lie\n• You try to fool someone with a false truth. As an\nAction, make a Charisma (Deception) check vs the\nPassive Insight of every creature you are trying to lie\nto. On a success, the target(s) believes your lie. The\nDM may choose to provide them circumstance\nbonuses based on the nature of the lie you are trying\nto tell. Elaborate or highly unbelievable lies are much\nharder to pass, and large elaborate lies are much\nmore difficult to maintain. At the DM’s discretion, if a\ncreature initially believes your lie, it might attempt a\ncontested Wisdom (Insight) or Intelligence (History)\ncheck against your previous Charisma (Deception)\ncheck results.\n\nPROFICIENT ACTION(S)\n• Impersonate\n• You can attempt to pass yourself off as someone or\nsomething you are not. You alter your voice and\nadjust your mannerisms to imitate the object of your\nimpersonation. When you do, make a Charisma\n(Deception) check. The result of this check becomes\nthe DC all other creatures must challenge and beat to\nsee through your impersonation unless you display\nobvious reasons you are not the person you are\nimpersonating. Creatures who are very familiar with\nthe object of your impersonation have advantage on\nchecks to see through this impersonation.\n\nEXPERTISE ACTION(S)\n• Feint [Changed]\n• While engaged with a hostile creature, you can\nattempt a misleading flourish of fake attacks. As a\nbonus action, make a contested check using Charisma\n(Deception) vs the targets Wisdom (Insight). On a\nsuccess your next melee attack is made with a d4\nbonus. Once you Feint on a creature, the next Feint\nyou make is made at disadvantage, unless you spend 1\nfull round not attempting to Feint the creature.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn9"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N8",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Basic Repair\n• While you have access to a Weaponsmith’s or Armor\nsmith’s kit, even while not proficient, you can spend\n10 minutes repairing damaged equipment. When an\neffect would permanently damage or impose a\npenalty on a weapon, you can make an Intelligence\n(Crafting) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using Ability\nScores on page 48. On a success you are able to\nremove the negative penalties.\n\nPROFICIENT ACTION(S)\n• Craft a Non-Chakra Enhanced Item\n• You can craft items using the Non-Chakra Enhanced\nrules.\n• Craft Armor or Weapon Seals\n• You can craft armor or weapon seals using the Craft\nArmor or Weapon Seal rules.\n• Identify Seals\n• As a Reaction to seeing a weapon with Weapon seals\nor Armor with Armor seals, you can make an\nIntelligence (Crafting) check. Vs The highest ranked\nseal on the item. DC (D-Rank: 13, C-Rank: 17, B-\nRank: 21, A-Rank: 25, S-Rank: 29). On a success you\nbecomes aware of the seals on the weapon.\n\nEXPERTISE ACTION(S)\n• Superior Crafting\n• You can craft Higher quality Armor and Weapons\nfollowing the Non-Chakra Enhanced Item rules.\n• Enhanced Value\n• For every week of downtime spent crafting, increase\nthe market value of items you can craft by an\nadditional 150 ryo. This counts for Items you craft\nfollowing the Non-Chakra Enhanced Item rules.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn8"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N7",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "PROFICIENT ACTION(S)\n• Maintain Focus\n• As an action, you can attempt to maintain focus on\nany Jutsu you are currently concentrating on. When\nyou do, make a Constitution (Chakra Control) check\nvs your Jutsu’s Save DC. On a success, you do not need\nto make Chakra control checks to maintain\nconcentration until the beginning of your next turn.\n• Suppress Chakra [Changed]\n• By spending 1 minute of focus, you can suppress your\nchakra signature. When you do, you make a\nConstitution (Chakra Control) check. Recording the\nresult. Creatures who’s passive perception is lower\nthan your result, cannot see your Chakra with Chakra\nSight. Additionally, effects that would sense your\nchakra signature (Sensing Technique, Kagura’s Mind\nEye etc.) do not automatically reveal or sense you\nwithout the target beating your recorded result as a\nresult of their Search Skill-Action.\n▪ This benefit lasts for 10 minutes or until you\nspend chakra or a chakra like resource (White\nchakra, Uzumaki Cells, Calories, Sage Chakra, etc.).\n\nEXPERTISE ACTION(S)\n• Draw Reserves\n• By spending 10 minutes of focus, you can draw out\nsome of your reserve chakra. Make a Constitution\n(Chakra Control) check. Vs a DC 20. On a success and\nfor every 5 above the DC, you roll, you are able to\nspend 1 Chakra die, regaining the spent die as chakra.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn7"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N6",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Athletics\nNON-PROFICIENT ACTION(S)\n• Trip\n• As part of the same action used to make an unarmed\nweapon attack, on a hit you can choose to forgo your\nweapon/unarmed damage to instead trip a creature.\nWhen you do, make a contested Strength (Athletics)\ncheck vs the target creatures Dexterity (Acrobatics)\ncheck. On a success the target falls prone.\n• Grapple [Changed]\n• As an Action, you can attempt to Grapple a creature.\nWhen you do the target must make a contested\nStrength (Athletics) or Dexterity (Acrobatics) check\nvs your Strength (Athletics). On a success (your result\nbeing greater than theirs), the creature is Grappled. A\ngrappled creature can spend an Action to remake the\ncontested check vs you. On a success, they\nimmediately escape, ending the Grappled condition. A\ncreature Grappled or Restrained by you, can be shoved\nby you, using the Shove Skill Action. If a grappled or\nrestrained creature is moved more than 5 feet away\nfrom you it immediately ends either condition.\n▪ If you have expertise in Athletics, if your Grapple\ncheck result is greater than your targets\ncontested check result by 10 or more, the\ncreature is instead treated as Restrained by you. A\nRestrained creature can still attempt their escape\nattempts at disadvantage.\n• Shove\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Shove a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics), Strength\n(Martial Arts) or Dexterity (Acrobatics). On a success\nyou push the target five feet in any direction. If you\nbeat the targets check by 10 or more, you instead\npush them 10 feet.\n▪ If the target is grappled or restrained by you\nprior to the shove action being made, they\ncannot use Acrobatics.\n• If you are Proficient in Athletics, on a success, you\ninstead push the target five times your Strength\nAbility modifier. If you beat the targets check by 10 or\nmore, you add an additional +5 feet for every 5-point\ndifference between your check and the opposing\ncheck.\n• If you have expertise in Athletics, on a success you\ninstead push the target 10 times your Strength ability\nmodifier. If you beat the targets check by 10 or more,\nyou add +10 feet, for every 5-point difference\nbetween your check and the opposing check.\n\nPROFICIENT ACTION(S)\n• Disarm [Changed]\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Disarm a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics) or\nDexterity (Sleight of Hand). On a success, you knock\nan item they are holding in either of their hands from\nits grasp and it falls to the ground. If you beat their\ncheck by 10 or more, it is instead knocked 10 or more\nfeet away.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn6"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N5",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Animal Handling\nNon-Proficient Actions\n• Calm Animal\n• As a reaction, when encountering a hostile beast who\ncan both see and hear you, before any attacks have\nbeen made or damage dealt, you can attempt to calm\nthem down. Make a Wisdom (Animal Handling) check\nvs a (DC 8 + Targets Level). On a success, you are able\nto calm them down into a non-hostile state causing\nthem to potentially leave you and your immediate\nparty alone. Any aggressive or hostile actions taken\ninvalidates this actions. Once a creature has initiated\ncombat, dealt damage or caused harm in any way to\nthe beasts this non-hostile disposition ends on the\ncreature.\n\nPROFICIENT ACTION(S)\n• Tame Animal\n• As an Action, while grappling with or interacting with\na hostile or heavily damaged (Less than 25% Hit\npoints) beast, you can attempt to make a Wisdom\n(Animal Handling) check vs a DC (12 + Targets level).\nOn a success you are able to tame the creature causing\nit to realize your strength and causing it to respect\nyou to a greater level. This beast while tamed, will\nlisten to only your commands as a Bonus action, but\nwill not risk its life to protect you instead choosing to\nrun to preserve its own life. This beast will leave if\nyou Tame another creature.\n\nEXPERTISE ACTION(S)\n• Train Animal\n• By spending 1 Week of Downtime and making a\nDC 25 Wisdom (Animal Handling) check, you can\ntrain an animal you currently have Tamed or\nBonded* with. When you do, on a success the\nanimal learns 1 Taijutsu or Bukijutsu using its\nnatural weapons in place of a Bukijutsu’s weapon\nComponent requirement. An animal can only have\n1 learned Jutsu in this way from you. Additionally,\na creature you have Trained will not leave unless\nyou have more than two Tamed creatures at a\ntime. A Trained creature who leaves due to having\nmore than two trained creatures can be called\nback to your side over the course of a Full-Rest.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn5"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N4",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Acrobatics\nNON-PROFICIENT ACTION(S)\n• Maintain Balance\n• As an Action, when moving into, or beginning your turn on a surface that Is slippery, narrow or otherwise difficult to stand on or walk across without difficulty (This includes difficult terrain), you can make a Dexterity (Acrobatics) check vs DC set by the DM based on the Skill Check DC’s table found in Chapter 6: Using Ability Scores on page 48 or Jutsu save DC if the cause of the effect is a Jutsu. On a success, until the end of the current turn, you are able to move across the challenging surface as normal without any penalty. On a failure, you fall prone.\n\nPROFICIENT ACTION(S)\n• Cat Fall [New]\n• As a Reaction, to falling any distance greater than 10\nfeet where you would take fall damage, you can use\nyour graceful agility to lessen the impact of the fall.\n▪ When you would fall between 10-30 feet make an\nAcrobatics check using an Easy DC of the GM’s\nchoice.\n▪ When you would fall between 30-50 feet make an\nAcrobatics check using a Medium DC of the GM’s\nchoice.\n▪ When you would fall between 50-70 feet make an\nAcrobatics check using a Hard DC of the GM’s\nchoice.\n▪ When you would fall 70+ feet make an Acrobatics\ncheck using a Very Hard DC of the GM’s choice.\n• The Skill Check DC’s table can be found in Chapter\n6: Using Ability Scores on page 48.\n• Squeeze Through\n• As an Action, you contort yourself to squeeze through\na space that would consider to be 1 size category\nsmaller than you are. This action is for spaces that\nwould be exceedingly difficult for a person to get\nthrough like a very thin separation between walls, a\nsmall hold that takes time and focus to squeeze\nthrough. Make a Dexterity (Acrobatics) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn4"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N24",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Sense Direction\n• Using the stars, position of the sun, geographical\ntraits like plants, moss and the direction of river\nstreams you can attempt to remain oriented while\nin the wild. Once per day, or every 8 hours (DM’s\nchoice), you can attempt a Wisdom (Survival)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. More unusual locations or those you\nare unfamiliar with might require you to instead\nhave proficiency in this skill to successfully\nattempt this check. Otherwise, make this check at\ndisadvantage if in a totally foreign or alien\nenvironment. On a success, you are able to gain an\nexcellent sense of where you are, the cardinal\ndirections in relation to your current position and\nare aware where you are exactly on a local map.\n▪ Untrained: General Cardinal Directions or a\nnaturally grown forest.\n▪ Trained: A featureless desert, hedge maze, or\nforeign countries environment.\n▪ Expertise: Navigating an alien world, ever\nchanging dream realm, alternative reality or\ndifferent dimension.\n\nPROFICIENT ACTION(S)\n• Cover Tracks\n• You cover your tracks. Reduce your travel speed by\nhalf. You do not need to attempt a survival check to\ncover your tracks, but anyone attempting to track\nyou must make a Survival check vs your Passive\nSurvival. (10 + Survival Bonus)\n• Track\n• You attempt to follow tracks, moving up to half\nyour travel speed. Make a Wisdom (Survival) check\nvs the targets Passive Survival, Stealth Check result\nor a DC set by the DM based on the Skill Check DC’s\ntable found in Chapter 6: Using Ability Scores on\npage 48. On a success you are able to track a single\ncreature for up to 1 hour before needing to remake\nthis check.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn24"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N23",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Hide\n• You attempt to hide using cover, heavy\nobscurement or darkness to become hidden. When\nyou would attempt to Hide, you make a Dexterity\n(Stealth) check. This result is compared to the\nPassive perception of all creatures that are unaware\nof your presence. You do not need to remake this\nDexterity (Stealth) check so long as you do not\nattempt to Sneak or move and remain perfectly still\non your turn. Creatures that are aware of your\npresence but do not know of your location can\nchoose to take the Search action on their turn to\nlook for you. You can’t hide from a creature that\ncan see you, and if you make noise (such as\nshouting a warning or knocking over a vase), you\ngive away your position. An invisible creature can’t\nbe seen, so it can always try to hide. Signs of its\npassage might still be noticed, however, and it still\nhas to stay quiet. Once you are observed or seen by\na hostile creature, all creatures allied with that\ncreature becomes aware of your position as well.\nSTEALTH CHART\nStealth Status Effect/Definition\nObserved/ Seen Creatures can see you. You are not Hidden or\nUndetected and cannot gain the benefit of\neither.\nHidden/ Unseen/\nAware\nCreatures are aware of your presence but they\ncannot see you and do not know your location.\nCreatures who are aware of your presence can\ntake the search action to attempt to find you.\nUnaware/\nUndetected\nCreatures are unaware of your presence and\ndo not know of your location. While you are\nundetected you can gain the benefit of\nsurprising a creature, triggering a surprise\nround.\n• Sneak\n• You can only attempt to sneak while you are hidden\nor undetected. When you attempt to move while\nyou are hidden it is also called sneaking. While\nsneaking you can only move up to half of your\nspeed. You must also make a Dexterity (Stealth)\ncheck which cannot be remade unless by another\neffect dictating it (You can sneak while burrowing,\nclimbing, flying or swimming). The result of the\ncheck is compared to all creatures within 30 feet of\nyou passive perception. On a failure they become\naware of your presence but you are not\nimmediately seen. They instead may begin to\nactively look for you. If they do, you must make\nanother Dexterity (Stealth) check vs their Wisdom\n(Perception) check. If you pass, you remain unseen.\nOn a failure they become aware of your location and\nyou become observed.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn23"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N22",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Palm an Object\n• You can palm/hide a small unattended object\nwithout being noticed. Make a single Dexterity\n(Sleight of Hand) check vs creatures who are not\ndirectly looking at you Passive perception. A\ncreature whom is watching you make a contested\ncheck using their Wisdom (Perception). If they beat\nyour Sleight of Hand, they are able to perceive your\nattempting hiding of the object.\n• Steal\n• You can try and take a small object from another\ncreature without being noticed. Typically, you can\nonly steal an object that is small enough to fit in\none hand such as a coin purse, small object or\nsomething similar and you automatically fail if the\ncreature who has the object is in combat or on\nguard. Make a Dexterity (Sleight of Hand) vs the\ntargets Passive perception. If the object is inside of\nthe targets pockets or clothing in any way, you\nsuffer a -5 penalty to the check. The DM may apply\nadditional penalties to the check if the nature of the\nobject makes it harder to steal, such as a small\nitem, in a larger bag or a single sheet of parchment\nmixed in with other documents. On a success you\nare able to grab the object and claim it in a single\nhand. If there are other creatures within the same\nroom, if any of their passive perceptions would\nbeat your check, they notice your act.\n\nPROFICIENT ACTION(S)\n• Disable a Device/Trap\n• This action allows you to disarm a Trap or another\nmechanical device while you have access to either a\nTrappers Kit or another Toolkit needed to disable\nthe specific device. Make a Dexterity (Sleight of\nHand) check vs the Disable DC found with each\nindividual Device or Trap. If a Device or trap does\nnot have a DC associated with it, the DM can choose\nto set one based on the Skill Check DC’s table found\nin Chapter 6: Using Ability Scores on page 48. On a\nsuccess, you are able to disable the device/trap.\n• Pick a Lock\n• This action allows you to pick a lock using the\nSecurity Kit, following the rules found under the\nSecurity Toolkit section.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn22"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N21",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Gather Information\n• You canvass local communities, bars, markets and\ngathering places in an attempt to learn about a\nspecific individual or topic. Make a Charisma\n(Persuasion) check vs a DC set by the DM based on\nthe Skill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto gather one specific piece of information you may\nhave been looking for or something the DM is\nwilling to provide. This process normally takes 2-3\nhours.\n• Make an Impression/Request\n• With at least 1 minute of conversation, during which\nyou engage in charismatic flattery and other acts of\ngoodwill, you seek to make a good impression on\nsomeone to make them agreeable enough to make a\nformal request to them. Make a Charisma\n(Persuasion) check vs the targets Wisdom Save\nBonus +10. On a success, the target agrees to your\nrequest, but also requires something in return. If\nyou beat the DC by 10 or more, they do not request\nanything in return. On a failure, the target refuses\nbut may offer an alternative that is more beneficial\nto themselves.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn21"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N20",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Perform\n• As an action, you begin a performance of some\nsort, be it a song, dance, a few jokes, a speech or\neven a pep talk. Making a performance rarely\ndirectly impacts a situation on its own, instead it\ninfluences DCs of subsequent Persuasion,\nIntimidation or Insight checks against the\nobservers or even slightly adjust their attitudes, if\nthe DM sees fit.\n• While normally you can perform with the hope to\ngain the attention of anyone, with a specific\nproficiency with performance, you can gain the\nattention of specific individuals.\n▪ Untrained: Commoners, Artisans, Genin\n▪ Trained: Merchants, Minor Nobles, Chunin\n▪ Expertise: High Nobility, Royalty, Jonin",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn20"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N19",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Search [Changed]\n• As an action, you can make a Wisdom (Perception)\ncheck vs the targets Stealth or Notice DC intended\nto discern something that isn’t obvious. Such as\nnoticing something that is concealed.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn19"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N18",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Cast Ninjutsu Scroll(s)\n• You can cast Ninjutsu from Scrolls you find,\npurchase or make of D-Rank or less.\n• If you have Proficiency you can cast Ninjutsu from\nScrolls you find, purchase or make of B-Rank or\nless.\n• If you have Expertise, you can cast Ninjutsu from\nscrolls you find, purchase or make of S-Rank or\nless.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of Hand Seals (HS) as part of the components\nneeded to cast a Ninjutsu. Make an Intelligence\n(Ninshou) check vs the targets Ninjutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Ninjutsu\n• You can attempt to identify a Ninjutsu currently\naffecting an object, area or creature. Make an\nIntelligence (Ninshou) check vs the jutsu’s save DC\n+5. On a success you become aware of the Ninjutsu\nand its effects. If the Ninjutsu is special and has a\nunique condition needed to be met to end its\neffects, you also become aware that it cannot be\nended via normal means.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn18"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N16",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "NON-PROFICIENT ACTION(S)\n• Administer Aid\n• You begin to perform the basics of first aid on\nanother creature that is bleeding, bruised or\nconcussed. As an Action, select which condition you\nwant to address and make a Wisdom (Medicine)\ncheck vs a DC 15. On a success, and for every 5 over\nthe DC, you remove 1 Rank of either bleeding,\nbruised or concussed. You cannot administer aid to\nthe same creature more than once per rest.\n\nPROFICIENT ACTION(S)\n• Treat Wounds\n• By spending at least 10 minutes while you have\naccess to a Medicine Kit. This Action while requiring\na Medicine kit does not spend a charge and can be\nused in addition to any of the Medicine kits charge\nbased effects that take 10 or more minutes to\ncomplete. You treat an injured living creature. Make\na Wisdom (Medicine) check vs a Treat Wounds DC,\nbased on the targets conditions. Condition values are\nbased on the targets approximate HP percentage. A\ncreature can only gain the benefit of this Action once\nper long rest.\n• If you have Expertise, and you successfully beat the\nCritical Success Healing DC, you can access the\neffects of Critical Healing.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn16"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "B3",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "The amount of damage the attack deals.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainb3"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "cell": "N15",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "PROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of complex body movements (M) as part of\nthe components needed to cast a Taijutsu or\nBukijutsu. Make an Athletics or Intelligence\n(Martial Arts) check vs the targets Taijutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Taijutsu/Bukijutsu\n• You can attempt to identify a Taijutsu or Bukijutsu\ncurrently affecting an object, area or creature.\nMake an Strength or Intelligence (Martial Arts)\ncheck vs the jutsu’s save DC +5. On a success you\nbecome aware of the Ninjutsu and its effects. If the\nTaijutsu or Bukijutsu is special and has a unique\ncondition needed to be met to end its effects, you\nalso become aware that it cannot be ended via\nnormal means.",
+      "sheet": "WeapMain",
+      "anchor": "weapmainn15"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "cell": "D1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Rank Selection\n\nThe \"-Lw\" options means \"And lower\"",
+      "sheet": "Jutsu Lookup",
+      "anchor": "jutsu-lookupd1"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "cell": "T1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Keywords can be searched, sseperated by \", \"\n\nRestrictive. It will only return jutsu with *all* listed Keywords\n",
+      "sheet": "Jutsu Lookup",
+      "anchor": "jutsu-lookupt1"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "cell": "G1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Action Types",
+      "sheet": "Jutsu Lookup",
+      "anchor": "jutsu-lookupg1"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "cell": "K1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Components can be listed, seperated by \", \"\n\nUnrestrictive. It will return jutsu with *any* component you list here. If left blank, it will ignore this condition",
+      "sheet": "Jutsu Lookup",
+      "anchor": "jutsu-lookupk1"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "cell": "AC1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Keywords can be searched, sseperated by \", \"\n\nRestrictive. It will only return jutsu with *all* listed Keywords",
+      "sheet": "Jutsu Lookup",
+      "anchor": "jutsu-lookupac1"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "cell": "F1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Rank Selection\n\nThe \"-Lw\" options means \"And lower\"",
+      "sheet": "Jutsu Randomizer",
+      "anchor": "jutsu-randomizerf1"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "cell": "V1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Keywords can be searched, sseperated by \", \"\n\nRestrictive. It will only return jutsu with *all* listed Keywords\n",
+      "sheet": "Jutsu Randomizer",
+      "anchor": "jutsu-randomizerv1"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "cell": "I1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Action Types",
+      "sheet": "Jutsu Randomizer",
+      "anchor": "jutsu-randomizeri1"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "cell": "M1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Components can be listed, seperated by \", \"\n\nUnrestrictive. It will return jutsu with *any* component you list here. If left blank, it will ignore this condition",
+      "sheet": "Jutsu Randomizer",
+      "anchor": "jutsu-randomizerm1"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "cell": "AE1",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "Up to 5 Keywords can be searched, sseperated by \", \"\n\nRestrictive. It will only return jutsu with *all* listed Keywords",
+      "sheet": "Jutsu Randomizer",
+      "anchor": "jutsu-randomizerae1"
+    },
+    {
+      "part": "xl/comments11.xml",
+      "cell": "B33",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Scratch Sheet",
+      "anchor": "scratch-sheetb33"
+    },
+    {
+      "part": "xl/comments11.xml",
+      "cell": "B31",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For flat bonuses, not additional dice or overrides",
+      "sheet": "Scratch Sheet",
+      "anchor": "scratch-sheetb31"
+    },
+    {
+      "part": "xl/comments11.xml",
+      "cell": "B9",
+      "author_id": "0",
+      "authors": [
+        null
+      ],
+      "text": "For Flat speed increases only",
+      "sheet": "Scratch Sheet",
+      "anchor": "scratch-sheetb9"
+    }
+  ],
+  "hyperlinks": [
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1",
+      "ref": "A31",
+      "sheet": "Front Page",
+      "target": "https://www.youtube.com/@N5E-GSheet-Team",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2",
+      "ref": "A33",
+      "sheet": "Front Page",
+      "target": "https://discord.com/channels/769696276085211156/878062606865281094/1316419946305163367",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId3",
+      "ref": "A35",
+      "sheet": "Front Page",
+      "target": "https://drive.google.com/file/d/1BHKfcQ9RSQX00nFVIZwkLXx7Bk174wmb/view",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet1.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+      "ref": "A37",
+      "sheet": "Front Page",
+      "target": "https://discord.com/channels/769696276085211156/1196213380822872176/1203726234115248148",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2",
+      "location": "gid=872189546",
+      "ref": "E42",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=872189546",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId3",
+      "location": "gid=1363611253",
+      "ref": "E44",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/12QmckkvvKd7i4kvAzWx4zgKEo5b_OrPhZ2z3ibErg7E/edit?gid=1363611253",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+      "location": "gid=1990476206",
+      "ref": "E56",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1VQoOFT-lUXmr70c4oA1qpFOdWJi8IAeruYyNY72b2Kg/edit?gid=1990476206",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId5",
+      "ref": "E57",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1tKKjVmCA9sQS1-RthayVqmo5kXBwbwxVq3pGo737Gzg",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+      "ref": "Q57",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/16xa_M50CP0-x7pII9W6qie-_U06_SU2WjJ5T4dXKP_g/",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId7",
+      "ref": "E58",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1_kCpwu_xe8YZ7FkWjPvwhQVN2_DQkLjJHnVyhCxlYuU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId8",
+      "ref": "Q58",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/15iUhlHP_jRJqHaP7rSEvRmbnQYQkoc4QHEy0xXOnOGA/",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId9",
+      "location": "gid=982926246",
+      "ref": "Q59",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1CQtShazHdacjhmpLbc6u0Vh8DhaoighqcwgofRd8ljs/edit?gid=982926246",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId10",
+      "location": "gid=0",
+      "ref": "Q60",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1l8a_uePwfxGnhW_L-nb6hWQOH0Qj3lAhA3x7FVF2qKs/edit?gid=0",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet2.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId11",
+      "location": "gid=982926246",
+      "ref": "Q61",
+      "sheet": "Build advice & Toggles",
+      "target": "https://docs.google.com/spreadsheets/d/1j7motBrZ1HW9eUCaOrNAeUmVBXFmATyf91wN1by0Mko/edit?gid=982926246",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2",
+      "ref": "F235",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId3",
+      "ref": "V235",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+      "ref": "AL235",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId5",
+      "ref": "F246",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+      "ref": "V246",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId7",
+      "ref": "AL246",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1Fuy4pyI5QqhU9lQmQyWyjJ5ABOGsMbtBwd_xMLMg3ro/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId8",
+      "ref": "F260",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId9",
+      "ref": "V260",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId10",
+      "ref": "AL260",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId11",
+      "ref": "F271",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId12",
+      "ref": "V271",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1miRbmOFxH4W9VBfn5gYsdp1bNOMOlxI28l5qQoldZN8/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet3.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId13",
+      "ref": "AL271",
+      "sheet": "Encounter Tracker",
+      "target": "https://docs.google.com/spreadsheets/d/1RWFMeV0hvZ1DjiVzNf_MzMMwTaafHvEem2ubWrflxQU/edit?usp=sharing",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet4.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2",
+      "ref": "AU4",
+      "sheet": "Adversary",
+      "target": "https://discord.com/channels/769696276085211156/878062606865281094/1316419946305163367",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1",
+      "ref": "L22",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId2",
+      "ref": "A770",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId3",
+      "ref": "A771",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+      "ref": "A772",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId5",
+      "ref": "A773",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+      "ref": "A774",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    },
+    {
+      "part": "xl/worksheets/sheet9.xml",
+      "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId7",
+      "ref": "A912",
+      "sheet": "TraitsMain",
+      "target": "https://static.wikia.nocookie.net/naruto/images/a/a1/J%C5%8Dmae_Village_Symbol.svg/revision/latest/scale-to-width-down/100?cb=20110124131317",
+      "target_mode": "External"
+    }
+  ],
+  "additional_xml_parts": [
+    {
+      "part": "xl/comments1.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"W5\"><text><t xml:space=\"preserve\">WIP</t></text></comment><comment authorId=\"0\" ref=\"W20\"><text><t xml:space=\"preserve\">WIP</t></text></comment><comment authorId=\"0\" ref=\"W13\"><text><t xml:space=\"preserve\">WIP</t></text></comment><comment authorId=\"0\" ref=\"W9\"><text><t xml:space=\"preserve\">WIP</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments2.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"V246\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"E3\"><text><t xml:space=\"preserve\">Select your adversary from the drop down. If you do not see them, look to the top right of this sheet and click the button off then on.\n\nThis encounter tracker keeps track of your actual adversary stats mid-combat.\n\nWe recommend you use this page when it is your players turn, to quickly see all of the health, chakra, other relevant statistics, traits and jutsu that they can use.\n\nOnce it is the adversary turn, we recommend going to look at that page.</t></text></comment><comment authorId=\"0\" ref=\"AL260\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AR233\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"V271\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AB244\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"V44\"><text><t xml:space=\"preserve\">This is a combined HP Statblock for your minions. Select which adversary reflects the average soldier. Then, select how many soldiers for your army there are. After that, simply click the tickboxes below or add the damage they receive to keep track of the army statblock.</t></text></comment><comment authorId=\"0\" ref=\"AR258\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"AB269\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"AL246\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AL271\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AR244\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"F235\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AR269\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"F260\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"L233\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"L258\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"V235\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"F246\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"V260\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"AJ45\"><text><t xml:space=\"preserve\">If you toggle this checkbox, after having run the setup buttons from the Setup &amp; Misc Buttons menu, when you insert damage dealt into cell AA49, the damage will automatically calculate and tick how many minions are killed below.\n\nIf the box is not ticked, when you tick the minions that are killed below, it will add their health to the total damage.</t></text></comment><comment authorId=\"0\" ref=\"F271\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"L244\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"AB258\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment><comment authorId=\"0\" ref=\"AL235\"><text><t xml:space=\"preserve\">Insert ally playersheet link here</t></text></comment><comment authorId=\"0\" ref=\"L269\"><text><t xml:space=\"preserve\">Can't read all the statuses? \n\nCtrl/Command + C to copy the text\n\nShift + Ctrl/Command + V to paste text to read it all</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments3.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"AZ20\"><text><t xml:space=\"preserve\">Insert Image Link here</t></text></comment><comment authorId=\"0\" ref=\"AL70\"><text><t xml:space=\"preserve\">CONFUSED\nMax Ranks: 5\n• A Confused creature suffers a -1 penalty to all Wisdom\nbased checks, attack rolls, and saving throws for each\nrank it has.\n• A Confused creature who would target hostile or friendly\ncreature with an attack, jutsu, feature or trait (even\nthemselves) must first make a DC 8 Flat check. On a\nfailure, they must target the closest creature to them,\nignoring allied or hostile distinctions. For rank of\nConfused beyond the first, increase this DC by +1 (Max DC\n12).\n• A Confused creature cannot choose targets when a jutsu,\nfeature or trait would allow them to pick. All creatures in\nrange become the target, ignoring ally or hostile\ndistinctions.\n• As an Action, a Confused creature can make a DC 15\nIntelligence ability check, ending this condition on a\nsuccess.</t></text></comment><comment authorId=\"0\" ref=\"AS12\"><text><t xml:space=\"preserve\">This is the total DC for the type of jutsu or attack your adversary is using.</t></text></comment><comment authorId=\"0\" ref=\"BB20\"><text><t xml:space=\"preserve\">Width x Height of your image</t></text></comment><comment authorId=\"0\" ref=\"AV12\"><text><t xml:space=\"preserve\">This is the extra save DC bonus column. Add numbers here and they are added to the total on the left.</t></text></comment><comment authorId=\"0\" ref=\"BD20\"><text><t xml:space=\"preserve\">Multiplier/zoom of the image</t></text></comment><comment authorId=\"0\" ref=\"AL62\"><text><t xml:space=\"preserve\">RESTRAINED\n• A restrained creature’s speed becomes 0, and it can’t benefit from any bonus to its speed.\n• Attack rolls against the creature have advantage, and the creature’s attack rolls have disadvantage.\n• The creature has disadvantage on Dexterity saving throws.</t></text></comment><comment authorId=\"0\" ref=\"AT70\"><text><t xml:space=\"preserve\">PETRIFIED\n• A petrified creature is transformed, along with any object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. \n• The creature is incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings.\n• Attack rolls against the creature have advantage.\n• The creature automatically fails Strength and Dexterity saving throws.\n• The creature has resistance to all damage.\n• The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.</t></text></comment><comment authorId=\"0\" ref=\"BC12\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"AL58\"><text><t xml:space=\"preserve\">DAZED\n• A Dazed creature is recovering from a powerful blow and\ncannot take as many actions as usual.\n• A Dazed creature can only either move or take an action,\nnot both.\n• A Dazed creature cannot take a bonus action.\n• The Dazed Condition lasts until the End of the affected\ncreature’s next turn.</t></text></comment><comment authorId=\"0\" ref=\"AT62\"><text><t xml:space=\"preserve\">BLINDED\n• A Blinded creature cannot target another creature unless\nthey have a special sense that does not require sight, such\nas Tremor Sense or Chakra Sensing\n• A blinded creature can’t see and automatically fails any\ncheck that requires sight.\n• A Blinded creature has disadvantage on Dexterity saving\nthrows.\n• Attack rolls against a Blinded creature have advantage,\nand a Blinded creature’s attack rolls have disadvantage\nwithout the aid of a special sense that does not require\nsight, such as Tremor Sense or Chakra Sensing.\n• A creature can willingly close their eyes as a free action\nfor an extended period of time. Doing so imposes this\nCondition on them until the beginning of their next turn,\nthey cannot reopen their eyes until then, unless they are\nforced to do so by some other means.</t></text></comment><comment authorId=\"0\" ref=\"AT58\"><text><t xml:space=\"preserve\">CORRODED\n• A Corroded creature gains a -2 penalty to its DR (damage reduction) for each rank it has.\n• A Corroded creature gains a -1 penalty to all Constitution based checks &amp; saves for each rank it has.\n• A creature can end the corroded condition by using their action making a DC 15 Dexterity or Constitution Ability Check or submerging themselves fully into a body of water.</t></text></comment><comment authorId=\"0\" ref=\"K18\"><text><t xml:space=\"preserve\">This is the name of the trait.</t></text></comment><comment authorId=\"0\" ref=\"B6\"><text><t xml:space=\"preserve\">Everything in this box, is core combat information you will need to use mid-encounter.\n\nEverything below the box, is unnecessary once the fight is started (For the most part)</t></text></comment><comment authorId=\"0\" ref=\"N18\"><text><t xml:space=\"preserve\">This is the rank of the Trait selected.\n\nThere are the following trait tiers:\n\nD-rank\n\nC-rank\n\nB-rank\n\nA-rank\n\nS-rank</t></text></comment><comment authorId=\"0\" ref=\"CP32\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"Q18\"><text><t xml:space=\"preserve\">This section is where Category Keywords for traits are included. BIG thank you to the Keywords &amp; Categories making team, #po666, #neco_necolyr_lyr &amp; #dawntus whom independently crafted each traits keyword and managed to finalise the traits keywords and define the keywords themselves!!\n\n\nFinal Keyword Descriptions\n\nAttack: This is a trait that inflicts harm upon the player characters directly or indirectly. This includes increases to hit / save DC's.\n\nDefense: This is a trait that prevents damage or interacts with temporary HP, improves AC or improves saving throws\n\nControl: This is a trait that prevents movement, actions or options for an enemy or debuffs the enemy in some way.\n\nBuff: This is a trait that specifically boosts up others in the adversary team, in any capacity.\n\nUtility: This is a trait which provides the user with a benefit which does not directly relate to combat, such as assistance in making checks, using skill actions, or altering the properties of jutsu.\n\nMobility: This is a trait that increases the movement capabilities of the adversary team in some manner.\n\nHealing: Any trait which restores hit points or chakra of an ally, or increases the amount of hit points or chakra restored from jutsu or traits.</t></text></comment><comment authorId=\"0\" ref=\"AL71\"><text><t xml:space=\"preserve\">FEAR/FRIGHTENED\nMax Ranks: 5\nCreatures who would gain ranks of Fear (or\nFreightened), gain ranks of Demoralized.\n• A Demoralized creature suffers a -1 penalty to its saving\nthrows, for each rank they have.\n• A Demoralized creature must make concentration checks\nat the beginning of each of their turns to maintain\nconcentration on their jutsu.\n• At the end of a Demoralized creatures turn they make a\nDC 13 Charisma ability check. On a success, they remove 1\nrank of Demoralized. For every +2 their result is over the\nDC, they remove 1 additional rank of fear. This ability\ncheck can never be made with penalties of any type\n(including disadvantage). After 10 minutes, a creature\nwho still has ranks of Demoralized, loses all ranks of\nDemoralized it has remaining</t></text></comment><comment authorId=\"0\" ref=\"T18\"><text><t xml:space=\"preserve\">These are the descriptions of the traits.</t></text></comment><comment authorId=\"0\" ref=\"AL67\"><text><t xml:space=\"preserve\">BERSERK\n• A berserk creature must use its action each round to\nattack the creature nearest to it. If it can make extra\nattacks as part of the Attack action, it uses those extra\nattacks, moving to attack the next nearest creature\nafter it fells its current target. If it has multiple\npossible targets, it attacks one at random. If the\ncreature can use its reaction and/or bonus action to\ndeal damage directly to a creature, it must do so.\n• When a non-hostile creature moves out of a berserk\ncreature's reach, it provokes an opportunity attack.\n• A berserk creature has disadvantage on all Wisdom\nand Intelligence checks and saving throws. It does not\nmake its Wisdom or Intelligence saving throw to end\nthis condition at disadvantage though.\n• A berserk creature is immune to the charmed and\nfrightened conditions.\n• The condition ends if the berserk creature starts its\nturn with no creatures within 60 feet of it that it can\nsee or hear.\n• Creatures that are immune to the charmed condition\nare also immune to the berserk condition. A Jutsu\nwhich cures the charmed condition also cures this\nCondition.</t></text></comment><comment authorId=\"0\" ref=\"AL63\"><text><t xml:space=\"preserve\">STAGGERED\nMax Ranks: 1\n• A Staggered creature is counted as Bruised 5 for the\npurposes of interacting with Features, Traits and Jutsu and\ncannot gain Ranks of Bruised for the duration.\n• A Staggered creature cannot take the Disengage, Dash or\nDodge Actions or Reactions.\n• A Staggered creature takes a -5 penalty to all Strength,\nDexterity and Constitution based Attack rolls and checks.\n• A Staggered creature takes +20 bonus damage from all\nsources of bludgeoning or earth damage, once per turn.\n• A Staggered creature, remains staggered until they spend\none Full-Turn-Action gathering themselves, losing the\nStaggered condition at the beginning of their following\nturn after this Full-Turn Action.</t></text></comment><comment authorId=\"0\" ref=\"AT71\"><text><t xml:space=\"preserve\">UNCONSCIOUS\n• An unconscious creature is  incapacitated (see the condition), can’t move or speak, and is unaware of its surroundings\n• The creature drops whatever it holding and falls prone.\n• The creature automatically fails Strength and Dexterity saving throws.\n• Attack rolls against the creature have advantage.\n• Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.</t></text></comment><comment authorId=\"0\" ref=\"AL59\"><text><t xml:space=\"preserve\">GRAPPLED\n• A grappled creature’s speed becomes\n0, and it can’t benefit from any\nbonus to its speed.\n• The condition ends if the grappler\nis incapacitated (see the\ncondition).\n• The condition also ends if an\neffect removes the grappled creature\nfrom the reach of the grappler or\ngrappling effect.</t></text></comment><comment authorId=\"0\" ref=\"AT67\"><text><t xml:space=\"preserve\">DYING\n• You are bleeding out or otherwise at death’s door. You automatically enter the dying condition when you would fall to 0 hit points don’t die as a result of instant death. While you have this condition, you are Unconscious. \n• Whenever you start your turn with 0 hit points, you must make a special saving throw, called a death saving throw, to determine whether you creep closer to death or hang onto life. Unlike other saving throws, this one isn’t tied to any ability score. You are in the hands of fate now, aided only by Jutsu and features that improve your chances of succeeding on a saving throw. Roll a d20. If the roll is 10 or higher, you succeed. Otherwise, you fail. A success or failure has no effect by itself. On your third success, you become stable (see below). On your third failure, you die. The successes and failures don’t need to be consecutive; keep track of both until you collect three of a kind. The number of successful death saves are reset to zero when you regain any hit points or become stable. The number of failures does not reset until you complete a short rest.\n• Rolling 1 or 20. When you make a death saving throw and roll a 1 on the d20, it counts as two failures. If you roll a 20 on the d20, you regain 1 hit point and remove two failed death saving throws from the count. \n• Damage at 0 Hit Points. If you take any damage while you have 0 hit points (for example, by catching fire because your limbs were all chopped off next to a pit of lava), you suffer a death saving throw failure. If the damage is from a critical hit, you suffer two failures instead. If the damage equals or exceeds your hit point maximum, you suffer instant death.</t></text></comment><comment authorId=\"0\" ref=\"S101\"><text><t xml:space=\"preserve\">This is the dice roller function. Enter in a calculation and click the roll button, and this dice will do the rest. \n\nPlease don't use spaces.\n\nExample of everything this thing can do: 1d20mi10+2x(1d4mi3)+1d8ro&lt;7+8\n\nCommands it can use:\nXdXX Ie: 1d20 = Rolls 1 amount of 20 size dice\n\nadv = advantage\n\nmiX = minimum X number (numbers are turned into this number if rolled below\n\nro&lt;X = reroll once any number below this amount. Eg, ro&lt;5 = reroll below 5 once.\n\n2x(1d10) = multiply the results of a 1d10 by 2</t></text></comment><comment authorId=\"0\" ref=\"K60\"><text><t xml:space=\"preserve\">Doesnt require chakra to concentrate</t></text></comment><comment authorId=\"0\" ref=\"AT63\"><text><t xml:space=\"preserve\">DAZZLED\nMax Ranks: 5\n• A Dazzled creatures eyes become overloaded with flashes\nof colors, gaining a -2 penalty to all checks that rely on\nsight for each rank it has.\n• A Dazzled creature suffers a -2 penalty to attack rolls for\neach rank it has and cannot gain advantage on Ranged\nattack rolls.\n• A Dazzled creature reduced the range of Jutsu’s cast and\nranged attacks made by 15 feet for each rank it has down\nto a minimum of 5 feet.\n• A Dazzled creature can make a DC 15 Constitution\nability check as an action, to remove all ranks of this\ncondition.</t></text></comment><comment authorId=\"0\" ref=\"AT59\"><text><t xml:space=\"preserve\">ENVENOMED/POISONED\n• An Envenomed creature or object takes 1d6 poison damage for each rank it has, at the start of each of their turns for the duration of this condition\n• An Envenomed creature suffers a -1 penalty to their AC for each rank it has.\n• An Envenomed creature cannot gain the benefits of a rest.\n• Creatures that are immune to poison damage are immune to the envenomed condition.\n• Outside of combat, every hour a creature suffers the effects of this condition as if a turn has passed in combat..</t></text></comment><comment authorId=\"0\" ref=\"CP8\"><text><t xml:space=\"preserve\">For Flat speed increases only</t></text></comment><comment authorId=\"0\" ref=\"AL72\"><text><t xml:space=\"preserve\">Max Ranks: 5\n• A Sealed creature has its chakra pathways inhibited,\nincreasing the chakra cost to maintain concentration on\nNinjutsu &amp; Genjutsu by +2, for each rank it has.\n• A Sealed creature increases the base chakra cost of\nNinjutsu &amp; Genjutsu by +2, for each rank it has.\n• A Sealed creature suffers a -1 penalty to all of their\nNinjutsu &amp; Genjutsu Save DCs for each rank it has.\n• A creature can spend its action to make a DC 15 Ninshou\nor Illusions check to remove 1 rank of this condition. For\nevery +5 their result is over the DC, they remove 1\nadditional rank of Sealed</t></text></comment><comment authorId=\"0\" ref=\"AJ101\"><text><t xml:space=\"preserve\">If using a multiplier, please note that it will also add that multiplier at the end.\n\nEg, 2*(1d8) - It will add an extra 2 at the end.\n\nCommands it can use:\nadv = advantage\ndisadv = disadvantage\nmiX = minimum X number (numbers are turned into this number if rolled below\n\n\nXdXX (Ie: 1d20) = Rolls x amount of XX size dice</t></text></comment><comment authorId=\"0\" ref=\"C3\"><text><t xml:space=\"preserve\">Insert Name here.</t></text></comment><comment authorId=\"0\" ref=\"AL68\"><text><t xml:space=\"preserve\">Charmed\nMax Ranks: 5\n• A Charmed creature increases its attitude to you, by 1\nrank, for each rank of Charmed it has.\n• A Charmed creatures suffers a -2 penalty to\nIntelligence &amp; Wisdom based skill checks made\nagainst its infatuation for each rank it has.\n• A Charmed creature cannot take hostile actions\ntowards the source of its infatuations. If they would\nsuffer a hostile effect or damage from the source of its\ninfatuations or one of its infatuations allies, they\nremove all ranks of this condition</t></text></comment><comment authorId=\"0\" ref=\"G3\"><text><t xml:space=\"preserve\">This is the size of the adversary.</t></text></comment><comment authorId=\"0\" ref=\"AL64\"><text><t xml:space=\"preserve\">STUNNED\n• A stunned creature is incapacitated (see the\ncondition), can’t move, and can speak only falteringly.\n• The creature automatically fails Strength and\nDexterity saving throws.\n• Attack rolls against the creature have advantage.</t></text></comment><comment authorId=\"0\" ref=\"K3\"><text><t xml:space=\"preserve\">This is the class of the adversary.</t></text></comment><comment authorId=\"0\" ref=\"AL60\"><text><t xml:space=\"preserve\">LACERATED\nMax Ranks: 100\n• A Lacerated creature is counted as Bleeding for the\npurposes of interacting with Features, Traits and Jutsu\n• At the beginning of a Lacerated creatures turn, they take\n1d6 necrotic damage.\n(Intention was for this to be 1d6 per rank)\n• A Lacerated creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the Laceration by\nsucceeding on a DC 20 Medicine check with a Medicine\nKit.\n• A creature with ranks of lacerated gains one rank of\nlaceration at the end of its turns.\n• A creature immune to the bleeding condition is immune\nto the lacerated condition.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.</t></text></comment><comment authorId=\"0\" ref=\"AT68\"><text><t xml:space=\"preserve\">EXHAUSTION\nSome special abilities and environmental hazards, such as and the long-term effects of freezing or scorching temperatures, can lead to a special condition called exhaustion.\nIf an already exhausted creature suffers another effect that causes exhaustion, its current level of exhaustion increases by 1 rank.\nAn effect that removes exhaustion reduces its rank by 1. Finishing a long rest reduces a creature’s exhaustion level by 1, provided that the creature has also ingested some food and drink. When a creature exceeds 10 ranks of exhaustion, they die.\nFor every rank of exhaustion, a creature has all of the following statistics are reduced by 1, and for every two ranks of exhaustion a creatures speed is reduced by 5;\n• Armor Class\n• Ability Checks\n• Skill Checks\n• Saving Throws\n• Attack Rolls\n• Damage Rolls\n• Save DC’s</t></text></comment><comment authorId=\"0\" ref=\"BC10\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"AL56\"><text><t xml:space=\"preserve\">BLEEDING\nMax Ranks: 5\n• At the start of their turn, a bleeding creature takes 1d4\nnecrotic damage for each rank of Bleed they have.\n• A creature who would gain a sixth Rank of the Bleeding\ncondition immediately gains 1 rank of the Lacerated\ncondition in place of the additional rank of bleeding.\n• A bleeding creature cannot gain the benefits of a rest.\n• The creature may attempt to stop the bleeding by\nsucceeding on a DC 15 Medicine check.\n• Outside of combat, every 10-minutes a creature suffers\nthe effects of this condition as if a turn has passed in\ncombat.</t></text></comment><comment authorId=\"0\" ref=\"AT64\"><text><t xml:space=\"preserve\">DEAFENED\n• A Deafened creature can’t hear and automatically fails\nany check that requires hearing.\n• A Deafened creatures has a -10 penalty to their\nPerception.\n• Creatures currently Hidden from a Deafened creature do\nnot need to reroll Dexterity (Stealth) Checks to maintain\nStealth against them.\n• Wisdom based Checks, attacks and saving throws are\nmade at disadvantage.\n• A creature can willingly cover their ears for an extended\nperiod of time as a bonus action. Doing so imposes this\nCondition on them and occupies both hands until the\nbeginning of their next turn.</t></text></comment><comment authorId=\"0\" ref=\"H90\"><text><t xml:space=\"preserve\">(WIP: Dev Team To Complete)</t></text></comment><comment authorId=\"0\" ref=\"BA6\"><text><t xml:space=\"preserve\">For Flat speed increases only</t></text></comment><comment authorId=\"0\" ref=\"K57\"><text><t xml:space=\"preserve\">Doesnt require chakra to concentrate</t></text></comment><comment authorId=\"0\" ref=\"AT60\"><text><t xml:space=\"preserve\">SHOCKED\n• A Shocked creature who takes a reaction, takes 1d6 Lightning damage, for each rank it has, once per turn. \n• A Shocked creature who takes a Reaction to cast a jutsu must first make a DC 8 Flat check. On a failure, they double the cost of the jutsu. For rank of shocked beyond the first, increase this DC by +1 (Max DC 12).\n• A creature resistant to Lightning damage makes their flat check at advantage and also has resistance to this condition. A creature immune to Lightning damage has immunity to this condition.\n• A creature can spend an Action to make a DC 15 Constitution (Survival) Check to ground themselves, dispersing the electricity in their body ending this condition.</t></text></comment><comment authorId=\"0\" ref=\"C45\"><text><t xml:space=\"preserve\">This is a set of options which you can randomise, by pressing the menu item button above, and selecting &quot;Randomisation&quot;. \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\n</t></text></comment><comment authorId=\"0\" ref=\"AT56\"><text><t xml:space=\"preserve\">BURNED\n• A Burned Creature or object takes 1d8 fire damage at the\nstart of each of their turns for the duration of this\ncondition or 1 minute has passed, whichever comes first.\n• Burned can be applied to a creature up to 5 times total.\nEach application increases the amount of fire damage by\n1d8, up to a maximum of 5d8 at max ranks.\n• A creature takes a -2 Penalty to Concentration Checks for\neach Rank of Burned they are currently affected by.\n• Creatures that are immune to fire damage are immune to\nthis condition.\n• A Creature can spend an Action to make a DC 15 Dexterity\n(Survival) Check to put out the flames. On a successful\ncheck, the condition ends or submerging themselves fully\ninto a body of water.</t></text></comment><comment authorId=\"0\" ref=\"C8\"><text><t xml:space=\"preserve\">Level Appropriate Stat Line. \n- Double click on the number next to the stat to access the dropdown\n-If this box is green, you have assigned stats correctly</t></text></comment><comment authorId=\"0\" ref=\"AL73\"><text><t xml:space=\"preserve\">SLOWED\nMax Ranks: 5\n• A Slowed creature has its speed reduced by 10 for each\nrank it has and cannot gain bonuses to speed for the\nduration.\n• A Slowed creatures can never make more than one\nattack, or cast more than 1 jutsu, per turn.\n• The slowed condition last for the duration of the original\njutsu or 1 minute has passed, whichever comes first.</t></text></comment><comment authorId=\"0\" ref=\"CP30\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"AL69\"><text><t xml:space=\"preserve\">CONCUSSION/CONCUSSED\nMax Ranks: 5\n• A Concussed creature suffers a -1 penalty to all of their Save DCs for each rank it has.\n• A Concussed creature suffers a -1 penalty to all Intelligence based checks, attack rolls and saving throws and checks for each rank it has. \n• A concussed creature cannot gain the benefit of a Rest.\n• A creature can spend its Action if it has a Medicine kit to make a DC 20 Medicine check, ending this condition on a success</t></text></comment><comment authorId=\"0\" ref=\"AL65\"><text><t xml:space=\"preserve\">WEAKENED\nMax Ranks: 5\n• A Weakened creature reduces damage it deals with\nattacks and Jutsu by -4 for each rank it has.\n• A Weakened creature has a -1 penalty to Strength saving\nthrows.\n• The Weakened condition last for the duration of its\nduration or 1 minute has passed, whichever comes first.</t></text></comment><comment authorId=\"0\" ref=\"S45\"><text><t xml:space=\"preserve\">This is a set of options which you can randomise, by pressing the menu item button above, and selecting &quot;Randomisation&quot;. \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\nLight green = This is coded.\nLight red = Ths is not coded.</t></text></comment><comment authorId=\"0\" ref=\"S12\"><text><t xml:space=\"preserve\">This percentage increases or decreases the Max HP of your adversary</t></text></comment><comment authorId=\"0\" ref=\"P8\"><text><t xml:space=\"preserve\">Add or subtract numbers in this column to override the automated calculations on the left hand side!</t></text></comment><comment authorId=\"0\" ref=\"AL61\"><text><t xml:space=\"preserve\">PRONE\n• A prone creature’s only movement option is to crawl\nwhich they can do, up to half their movement speed\nunable to gain any bonuses to their speed, unless it\nstands up and thereby ends the condition.\n• The creature has disadvantage on melee attack rolls.\n• The creature has disadvantage on ranged attack rolls\nagainst targets within 30 feet.\n• An attack roll against the creature has advantage if the\nattacker is within 5 feet of the creature or the weapon\nused has the reach property. Otherwise, the attack roll\nhas disadvantage.</t></text></comment><comment authorId=\"0\" ref=\"AT69\"><text><t xml:space=\"preserve\">INCAPACITATED\n• An incapacitated creature can’t take actions or reactions.</t></text></comment><comment authorId=\"0\" ref=\"Y12\"><text><t xml:space=\"preserve\">This percentage increases or decreases the Max CP of your adversary</t></text></comment><comment authorId=\"0\" ref=\"AL57\"><text><t xml:space=\"preserve\">BRUISED\nMax Ranks: 5\n• A Bruised creature suffers a -1 penalty to all Strength,\nDexterity &amp; Constitution based attack rolls and checks for\neach rank they have.\n• A Bruised creature takes +4 bonus damage from all sources\nof bludgeoning or earth damage for each rank they have,\nonce per turn.\n• Creatures that are immune to bludgeoning or Earth\ndamage are immune to this condition.\n• A creature who would gain a sixth (or more) ranks of the\nBruised condition immediately becomes Staggered, ending\nthe Bruised Condition.\n• A Creature can spend an Action to make a DC 15 Strength\n(Medicine) Check to end this condition by applying the\nappropriate amount of pressure to the wound</t></text></comment><comment authorId=\"0\" ref=\"AT65\"><text><t xml:space=\"preserve\">INVISIBLE\n• An invisible creature is impossible to see without the\naid of powers or a special sense. For the purpose of\nhiding, the creature is heavily obscured. The\ncreature’s location can be detected by any noise it\nmakes or any tracks it leaves.\n• Attack rolls against the creature have disadvantage,\nand the creature’s attack rolls have advantage.</t></text></comment><comment authorId=\"0\" ref=\"W8\"><text><t xml:space=\"preserve\">Add instances of damage here below.</t></text></comment><comment authorId=\"0\" ref=\"AX3\"><text><t xml:space=\"preserve\">If you would like to export your Stablocks to homebrewery using the &quot;Make Statblock&quot; UI option on this sheet, use this toggle to denote whether you would like the statblock in the coding style of Legacy or V3.</t></text></comment><comment authorId=\"0\" ref=\"AD12\"><text><t xml:space=\"preserve\">This percentage increases or decreases the Max TD of your adversary</t></text></comment><comment authorId=\"0\" ref=\"AC8\"><text><t xml:space=\"preserve\">Add instances of chakra spent or lost here below.</t></text></comment><comment authorId=\"0\" ref=\"AT57\"><text><t xml:space=\"preserve\">CHILLED\n• A Chilled Creature has its body and nerves overwhelmed by cold. Once per turn when they willingly move more any number of feet, they take 1d6 cold damage for each rank\nthey have.\n• A Chilled creature’s speed is reduced by 5 feet for every rank it has.\n• A creature takes a -1 Penalty to all Dexterity based Checks &amp; Saving throws, for each rank they have.\n• A creature resistant or Immune to Cold Damage also has resistance or immunity to this condition. This condition lasts for the duration of the effect that inflicted it or 1 minute has passed, whichever comes first.</t></text></comment><comment authorId=\"0\" ref=\"AD8\"><text><t xml:space=\"preserve\">Please note: These Tenacity Die can be spent after a save or check is failed by the adversary.\n\nAs a DM Etiquette rule, Adversaries that would roll TD should roll all of their TD at once. They should not be individually rolled.\n\nThe following are recommended:\nFailed by1-4: Roll 1 Die.\nFailed by 5-10: Roll 2 Die.\nFailed by 10+: Roll 4 Die.\n\n</t></text></comment><comment authorId=\"0\" ref=\"AJ45\"><text><t xml:space=\"preserve\">This is a set of options which you can randomise, by pressing the menu item button above, and selecting &quot;Randomisation&quot;. \n\nThis sheet will then randomise the options that you have ticked. Please be patient, as the more you press the longer it will take.\n\nLight green = This is coded.\nLight red = Ths is not coded.</t></text></comment><comment authorId=\"0\" ref=\"AH8\"><text><t xml:space=\"preserve\">Add instances of tenacity die spent or lost here below.</t></text></comment><comment authorId=\"0\" ref=\"K17\"><text><t xml:space=\"preserve\">This section displays traits chosen from below, in an easy to read on the fly way mid-game.\n\nSearch for, and select your traits down below in the sheet. </t></text></comment><comment authorId=\"0\" ref=\"AM12\"><text><t xml:space=\"preserve\">This is the total to hit for the type of jutsu or attack your adversary is using.</t></text></comment><comment authorId=\"0\" ref=\"AP12\"><text><t xml:space=\"preserve\">This is the extra to attack bonus column. Add numbers here and they are added to the total on the left.</t></text></comment><comment authorId=\"0\" ref=\"H9\"><text><t xml:space=\"preserve\">Typical number of save Profs:\nlvl 1-8: 2 Profs\nlvl 9-16: 3 Profs\nlvl 17+: 4 Profs</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments4.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"E2\"><text><t xml:space=\"preserve\">Main Keywords:\nAttack, Defence, Control, Mobility, Utility, Buff</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments5.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"B2\"><text><t xml:space=\"preserve\">If no element, use &quot;Non-Elemental Ninjutsu&quot;. \n\nNinjutsu itself does not work!\n\nIf you have Hijutsu Keyword in Column I, you must put your clan name as the type</t></text></comment><comment authorId=\"0\" ref=\"A3\"><text><t xml:space=\"preserve\">This is an example jutsu to demonstrate how to insert homebrew jutsu.\n\nWe suggest deleting this homebrew example with your own homebrew.</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments6.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"D3\"><text><t xml:space=\"preserve\">Weapon qualities go here!</t></text></comment><comment authorId=\"0\" ref=\"B3\"><text><t xml:space=\"preserve\">The amount of damage the attack deals.</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments7.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"A1\"><text><t xml:space=\"preserve\">To make sure the bonuses from this CM stick, column D must have the same name you put in column A\n</t></text></comment><comment authorId=\"0\" ref=\"D1\"><text><t xml:space=\"preserve\">If adding a bonus to a Class, Classmod, Clan, or Role, It must have the exact same name down to capitalization and symbols.\n\n(ie, if you're trying to add a bonus to &quot;Caster (Ninjutsu)&quot;, &quot;caster (ninjutsu)&quot; and &quot;Caster Ninjutsu&quot; will not work.)</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments8.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"N14\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Study\n• You begin to study your memories, an object,\ncreature, book, clue or another source of focus.\nWhile looking over this target you attempt to gleam\nimport information from it such as what items its\nholding, has harmed it, its clan, background,\naffiliation, disposition towards you or others, race\n(If non-Human), composition or any other piece of\ninformation you could gather by studying\nsomething. You spend 1 minute studying your target.\nMake an Intelligence (Investigation) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.\nOn a success you are able to gather one specific piece\nof information you may have been looking for or\nsomething the DM is willing to provide.\n\nPROFICIENT ACTION(S)\n• Research\n• By spending any amount of time between 10 minutes\nand 8 hours, you begin to perform a deep dive into a\ntopic you are focused on. If you spend any multiple\nof 10 minutes, up to 1 hour you gain a +1 bonus to\nthis check. For every hour you spend after the first,\nyou instead gain a +1d4 bonus to this check. While\nresearching you are looking for lost or deep secrets\nlost to others. Make an Intelligence (Investigation)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. On a success you are able to gain an\nimportant piece of Lore. In most cases the DM is\nencouraged to make the DC of this activity\nchallenging to avoid any anti-climactic realizations\nof information.</t></text></comment><comment authorId=\"0\" ref=\"D3\"><text><t xml:space=\"preserve\">Weapon qualities go here!</t></text></comment><comment authorId=\"0\" ref=\"N13\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Coerce [Changed]\n• Using threats either veiled or overt, you attempt to\nbully a creature into doing what you want. You can\nonly perform this action while not in combat. You\nmust spend at least 1 minute of conversation with a\ncreature you can see. After 1 minute attempt a\ncontested Intimidation check vs the targets Wisdom\nSaving throw. Your GM may provide you or the target\ncircumstance bonuses based on the situation or\nenvironment. On a success the target will perform the\nact you want them to perform but will most likely\nretaliate against you in some way. If you beat the DC\nby 10 or more, the target may decide against\nretaliating against you in the short term.\n\n\nPROFICIENT ACTION(S)\n• Demoralize [Changed]\n• With a powerful taunt, insult, or even aggressive\nflex, you can shake an enemies resolve. As an\naction, chose a creature you can see within 30 feet\nof yourself. Make a contested Charisma\n(Intimidation) check vs the targets Wisdom or\nCharisma (Insight). On a success, the target gains 1\nRank of fear against you. Once you use this Skill-\naction against a creature twice, you cannot attempt\nit again against the same creature for 1 hour as they\nbecome accustomed to your intimidating antics.\n• If you have 2 ranks of expertise in Intimidation,\nand you beat the DC by 10 or more, the target\ninstead gains 2 ranks of Fear.</t></text></comment><comment authorId=\"0\" ref=\"N12\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• See through lies\n• As a Reaction to a creature telling you something, you\ncan attempt to make a Wisdom (Insight) check. The DM\nshould make a roll in secret even if the target is telling\nthe truth to avoid giving away any potential campaign\nsecrets based on confirmation by omission. If the target\nis lying the Insight check is opposed by the targets\nCharisma (Deception) check. On a success, you become\naware the target is potentially telling a lie, though you\nmay not be fully aware of the context of lie. If you have\nundeniable proof you do not need to make this check\nand choose to role play without the need for any checks.\nYou cannot make multiple Insight checks against the\nsame statement or situation on a failure.\n\nPROFICIENT ACTION(S)\n• Sense Motive\n• You can try to tell if a creatures behavior is abnormal. As\nan Action, choose one creature you can see and attempt\nto assess it for odd body language, nervousness or other\nindicators that it might be trying to deceive someone.\nThe DM should make a roll in secret even if the target is\nnot doing anything odd to avoid giving away any\npotential campaign secrets based on confirmation by\nomission. If the target is lying the Insight check is\nopposed by the targets Charisma (Deception) check. On\na success, you become aware the targets potential true\nintentions and get a solid idea of any chakra-based\neffect affecting it, if any. You cannot attempt to sense\nmotive the same creature again until the situation\nchanges significantly based on DM discretion.</t></text></comment><comment authorId=\"0\" ref=\"N11\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Cast Genjutsu Scroll(s)\n• You can cast Genjutsu from Scrolls you find, purchase\nor make of D-Rank or less.\n• If you have Proficiency you can cast Genjutsu from\nScrolls you find, purchase or make of B-Rank or less.\n• If you have Expertise, you can cast Genjutsu from\nscrolls you find, purchase or make of S-Rank or less.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any series\nof Hand Seals (HS) as part of the components needed to\ncast a Genjutsu. Make a Wisdom or Intelligence\n(Illusions) check vs the targets Genjutsu save DC. On a\nsuccess, you become aware of the Jutsu being cast and\ngain +2 to AC or advantage on the saving throw made to\nresist it until the end of the current turn.\n• Identify Genjutsu\n• You can attempt to identify a Genjutsu currently\naffecting an object, area or creature. Make a Wisdom\n(Illusions) check vs the jutsu’s save DC +5. On a success\nyou become aware of the Genjutsu and its effects. If the\nGenjutsu is special and has a unique condition needed\nto be met to end its effects, you also become aware that\nit cannot be ended via normal means.</t></text></comment><comment authorId=\"0\" ref=\"N10\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Recall Knowledge\n• You attempt to remember something regarding a\nspecific topic related to your current situation. As an\nAction or Reaction, you make an Intelligence\n(History) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto remember specific details of a certain scenario or\nevent.</t></text></comment><comment authorId=\"0\" ref=\"N9\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Create Diversion\n• With a gesture, trick or combination of words, you\ncan create a diversion intended to draw creatures\nattention elsewhere. As an Action, make a Charisma\n(Deception) check vs the Passive Perceptions of all\ncreatures whom attention you are trying to divert. On\na success all other allied creatures gain a 1d6 bonus to\ntheir stealth checks.\n• Lie\n• You try to fool someone with a false truth. As an\nAction, make a Charisma (Deception) check vs the\nPassive Insight of every creature you are trying to lie\nto. On a success, the target(s) believes your lie. The\nDM may choose to provide them circumstance\nbonuses based on the nature of the lie you are trying\nto tell. Elaborate or highly unbelievable lies are much\nharder to pass, and large elaborate lies are much\nmore difficult to maintain. At the DM’s discretion, if a\ncreature initially believes your lie, it might attempt a\ncontested Wisdom (Insight) or Intelligence (History)\ncheck against your previous Charisma (Deception)\ncheck results.\n\nPROFICIENT ACTION(S)\n• Impersonate\n• You can attempt to pass yourself off as someone or\nsomething you are not. You alter your voice and\nadjust your mannerisms to imitate the object of your\nimpersonation. When you do, make a Charisma\n(Deception) check. The result of this check becomes\nthe DC all other creatures must challenge and beat to\nsee through your impersonation unless you display\nobvious reasons you are not the person you are\nimpersonating. Creatures who are very familiar with\nthe object of your impersonation have advantage on\nchecks to see through this impersonation.\n\nEXPERTISE ACTION(S)\n• Feint [Changed]\n• While engaged with a hostile creature, you can\nattempt a misleading flourish of fake attacks. As a\nbonus action, make a contested check using Charisma\n(Deception) vs the targets Wisdom (Insight). On a\nsuccess your next melee attack is made with a d4\nbonus. Once you Feint on a creature, the next Feint\nyou make is made at disadvantage, unless you spend 1\nfull round not attempting to Feint the creature.</t></text></comment><comment authorId=\"0\" ref=\"N8\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Basic Repair\n• While you have access to a Weaponsmith’s or Armor\nsmith’s kit, even while not proficient, you can spend\n10 minutes repairing damaged equipment. When an\neffect would permanently damage or impose a\npenalty on a weapon, you can make an Intelligence\n(Crafting) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using Ability\nScores on page 48. On a success you are able to\nremove the negative penalties.\n\nPROFICIENT ACTION(S)\n• Craft a Non-Chakra Enhanced Item\n• You can craft items using the Non-Chakra Enhanced\nrules.\n• Craft Armor or Weapon Seals\n• You can craft armor or weapon seals using the Craft\nArmor or Weapon Seal rules.\n• Identify Seals\n• As a Reaction to seeing a weapon with Weapon seals\nor Armor with Armor seals, you can make an\nIntelligence (Crafting) check. Vs The highest ranked\nseal on the item. DC (D-Rank: 13, C-Rank: 17, B-\nRank: 21, A-Rank: 25, S-Rank: 29). On a success you\nbecomes aware of the seals on the weapon.\n\nEXPERTISE ACTION(S)\n• Superior Crafting\n• You can craft Higher quality Armor and Weapons\nfollowing the Non-Chakra Enhanced Item rules.\n• Enhanced Value\n• For every week of downtime spent crafting, increase\nthe market value of items you can craft by an\nadditional 150 ryo. This counts for Items you craft\nfollowing the Non-Chakra Enhanced Item rules.</t></text></comment><comment authorId=\"0\" ref=\"N7\"><text><t xml:space=\"preserve\">PROFICIENT ACTION(S)\n• Maintain Focus\n• As an action, you can attempt to maintain focus on\nany Jutsu you are currently concentrating on. When\nyou do, make a Constitution (Chakra Control) check\nvs your Jutsu’s Save DC. On a success, you do not need\nto make Chakra control checks to maintain\nconcentration until the beginning of your next turn.\n• Suppress Chakra [Changed]\n• By spending 1 minute of focus, you can suppress your\nchakra signature. When you do, you make a\nConstitution (Chakra Control) check. Recording the\nresult. Creatures who’s passive perception is lower\nthan your result, cannot see your Chakra with Chakra\nSight. Additionally, effects that would sense your\nchakra signature (Sensing Technique, Kagura’s Mind\nEye etc.) do not automatically reveal or sense you\nwithout the target beating your recorded result as a\nresult of their Search Skill-Action.\n▪ This benefit lasts for 10 minutes or until you\nspend chakra or a chakra like resource (White\nchakra, Uzumaki Cells, Calories, Sage Chakra, etc.).\n\nEXPERTISE ACTION(S)\n• Draw Reserves\n• By spending 10 minutes of focus, you can draw out\nsome of your reserve chakra. Make a Constitution\n(Chakra Control) check. Vs a DC 20. On a success and\nfor every 5 above the DC, you roll, you are able to\nspend 1 Chakra die, regaining the spent die as chakra.</t></text></comment><comment authorId=\"0\" ref=\"N6\"><text><t xml:space=\"preserve\">Athletics\nNON-PROFICIENT ACTION(S)\n• Trip\n• As part of the same action used to make an unarmed\nweapon attack, on a hit you can choose to forgo your\nweapon/unarmed damage to instead trip a creature.\nWhen you do, make a contested Strength (Athletics)\ncheck vs the target creatures Dexterity (Acrobatics)\ncheck. On a success the target falls prone.\n• Grapple [Changed]\n• As an Action, you can attempt to Grapple a creature.\nWhen you do the target must make a contested\nStrength (Athletics) or Dexterity (Acrobatics) check\nvs your Strength (Athletics). On a success (your result\nbeing greater than theirs), the creature is Grappled. A\ngrappled creature can spend an Action to remake the\ncontested check vs you. On a success, they\nimmediately escape, ending the Grappled condition. A\ncreature Grappled or Restrained by you, can be shoved\nby you, using the Shove Skill Action. If a grappled or\nrestrained creature is moved more than 5 feet away\nfrom you it immediately ends either condition.\n▪ If you have expertise in Athletics, if your Grapple\ncheck result is greater than your targets\ncontested check result by 10 or more, the\ncreature is instead treated as Restrained by you. A\nRestrained creature can still attempt their escape\nattempts at disadvantage.\n• Shove\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Shove a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics), Strength\n(Martial Arts) or Dexterity (Acrobatics). On a success\nyou push the target five feet in any direction. If you\nbeat the targets check by 10 or more, you instead\npush them 10 feet.\n▪ If the target is grappled or restrained by you\nprior to the shove action being made, they\ncannot use Acrobatics.\n• If you are Proficient in Athletics, on a success, you\ninstead push the target five times your Strength\nAbility modifier. If you beat the targets check by 10 or\nmore, you add an additional +5 feet for every 5-point\ndifference between your check and the opposing\ncheck.\n• If you have expertise in Athletics, on a success you\ninstead push the target 10 times your Strength ability\nmodifier. If you beat the targets check by 10 or more,\nyou add +10 feet, for every 5-point difference\nbetween your check and the opposing check.\n\nPROFICIENT ACTION(S)\n• Disarm [Changed]\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Disarm a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics) or\nDexterity (Sleight of Hand). On a success, you knock\nan item they are holding in either of their hands from\nits grasp and it falls to the ground. If you beat their\ncheck by 10 or more, it is instead knocked 10 or more\nfeet away.</t></text></comment><comment authorId=\"0\" ref=\"N5\"><text><t xml:space=\"preserve\">Animal Handling\nNon-Proficient Actions\n• Calm Animal\n• As a reaction, when encountering a hostile beast who\ncan both see and hear you, before any attacks have\nbeen made or damage dealt, you can attempt to calm\nthem down. Make a Wisdom (Animal Handling) check\nvs a (DC 8 + Targets Level). On a success, you are able\nto calm them down into a non-hostile state causing\nthem to potentially leave you and your immediate\nparty alone. Any aggressive or hostile actions taken\ninvalidates this actions. Once a creature has initiated\ncombat, dealt damage or caused harm in any way to\nthe beasts this non-hostile disposition ends on the\ncreature.\n\nPROFICIENT ACTION(S)\n• Tame Animal\n• As an Action, while grappling with or interacting with\na hostile or heavily damaged (Less than 25% Hit\npoints) beast, you can attempt to make a Wisdom\n(Animal Handling) check vs a DC (12 + Targets level).\nOn a success you are able to tame the creature causing\nit to realize your strength and causing it to respect\nyou to a greater level. This beast while tamed, will\nlisten to only your commands as a Bonus action, but\nwill not risk its life to protect you instead choosing to\nrun to preserve its own life. This beast will leave if\nyou Tame another creature.\n\nEXPERTISE ACTION(S)\n• Train Animal\n• By spending 1 Week of Downtime and making a\nDC 25 Wisdom (Animal Handling) check, you can\ntrain an animal you currently have Tamed or\nBonded* with. When you do, on a success the\nanimal learns 1 Taijutsu or Bukijutsu using its\nnatural weapons in place of a Bukijutsu’s weapon\nComponent requirement. An animal can only have\n1 learned Jutsu in this way from you. Additionally,\na creature you have Trained will not leave unless\nyou have more than two Tamed creatures at a\ntime. A Trained creature who leaves due to having\nmore than two trained creatures can be called\nback to your side over the course of a Full-Rest.</t></text></comment><comment authorId=\"0\" ref=\"N4\"><text><t xml:space=\"preserve\">Acrobatics\nNON-PROFICIENT ACTION(S)\n• Maintain Balance\n• As an Action, when moving into, or beginning your turn on a surface that Is slippery, narrow or otherwise difficult to stand on or walk across without difficulty (This includes difficult terrain), you can make a Dexterity (Acrobatics) check vs DC set by the DM based on the Skill Check DC’s table found in Chapter 6: Using Ability Scores on page 48 or Jutsu save DC if the cause of the effect is a Jutsu. On a success, until the end of the current turn, you are able to move across the challenging surface as normal without any penalty. On a failure, you fall prone.\n\nPROFICIENT ACTION(S)\n• Cat Fall [New]\n• As a Reaction, to falling any distance greater than 10\nfeet where you would take fall damage, you can use\nyour graceful agility to lessen the impact of the fall.\n▪ When you would fall between 10-30 feet make an\nAcrobatics check using an Easy DC of the GM’s\nchoice.\n▪ When you would fall between 30-50 feet make an\nAcrobatics check using a Medium DC of the GM’s\nchoice.\n▪ When you would fall between 50-70 feet make an\nAcrobatics check using a Hard DC of the GM’s\nchoice.\n▪ When you would fall 70+ feet make an Acrobatics\ncheck using a Very Hard DC of the GM’s choice.\n• The Skill Check DC’s table can be found in Chapter\n6: Using Ability Scores on page 48.\n• Squeeze Through\n• As an Action, you contort yourself to squeeze through\na space that would consider to be 1 size category\nsmaller than you are. This action is for spaces that\nwould be exceedingly difficult for a person to get\nthrough like a very thin separation between walls, a\nsmall hold that takes time and focus to squeeze\nthrough. Make a Dexterity (Acrobatics) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.</t></text></comment><comment authorId=\"0\" ref=\"N24\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Sense Direction\n• Using the stars, position of the sun, geographical\ntraits like plants, moss and the direction of river\nstreams you can attempt to remain oriented while\nin the wild. Once per day, or every 8 hours (DM’s\nchoice), you can attempt a Wisdom (Survival)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. More unusual locations or those you\nare unfamiliar with might require you to instead\nhave proficiency in this skill to successfully\nattempt this check. Otherwise, make this check at\ndisadvantage if in a totally foreign or alien\nenvironment. On a success, you are able to gain an\nexcellent sense of where you are, the cardinal\ndirections in relation to your current position and\nare aware where you are exactly on a local map.\n▪ Untrained: General Cardinal Directions or a\nnaturally grown forest.\n▪ Trained: A featureless desert, hedge maze, or\nforeign countries environment.\n▪ Expertise: Navigating an alien world, ever\nchanging dream realm, alternative reality or\ndifferent dimension.\n\nPROFICIENT ACTION(S)\n• Cover Tracks\n• You cover your tracks. Reduce your travel speed by\nhalf. You do not need to attempt a survival check to\ncover your tracks, but anyone attempting to track\nyou must make a Survival check vs your Passive\nSurvival. (10 + Survival Bonus)\n• Track\n• You attempt to follow tracks, moving up to half\nyour travel speed. Make a Wisdom (Survival) check\nvs the targets Passive Survival, Stealth Check result\nor a DC set by the DM based on the Skill Check DC’s\ntable found in Chapter 6: Using Ability Scores on\npage 48. On a success you are able to track a single\ncreature for up to 1 hour before needing to remake\nthis check.</t></text></comment><comment authorId=\"0\" ref=\"N23\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Hide\n• You attempt to hide using cover, heavy\nobscurement or darkness to become hidden. When\nyou would attempt to Hide, you make a Dexterity\n(Stealth) check. This result is compared to the\nPassive perception of all creatures that are unaware\nof your presence. You do not need to remake this\nDexterity (Stealth) check so long as you do not\nattempt to Sneak or move and remain perfectly still\non your turn. Creatures that are aware of your\npresence but do not know of your location can\nchoose to take the Search action on their turn to\nlook for you. You can’t hide from a creature that\ncan see you, and if you make noise (such as\nshouting a warning or knocking over a vase), you\ngive away your position. An invisible creature can’t\nbe seen, so it can always try to hide. Signs of its\npassage might still be noticed, however, and it still\nhas to stay quiet. Once you are observed or seen by\na hostile creature, all creatures allied with that\ncreature becomes aware of your position as well.\nSTEALTH CHART\nStealth Status Effect/Definition\nObserved/ Seen Creatures can see you. You are not Hidden or\nUndetected and cannot gain the benefit of\neither.\nHidden/ Unseen/\nAware\nCreatures are aware of your presence but they\ncannot see you and do not know your location.\nCreatures who are aware of your presence can\ntake the search action to attempt to find you.\nUnaware/\nUndetected\nCreatures are unaware of your presence and\ndo not know of your location. While you are\nundetected you can gain the benefit of\nsurprising a creature, triggering a surprise\nround.\n• Sneak\n• You can only attempt to sneak while you are hidden\nor undetected. When you attempt to move while\nyou are hidden it is also called sneaking. While\nsneaking you can only move up to half of your\nspeed. You must also make a Dexterity (Stealth)\ncheck which cannot be remade unless by another\neffect dictating it (You can sneak while burrowing,\nclimbing, flying or swimming). The result of the\ncheck is compared to all creatures within 30 feet of\nyou passive perception. On a failure they become\naware of your presence but you are not\nimmediately seen. They instead may begin to\nactively look for you. If they do, you must make\nanother Dexterity (Stealth) check vs their Wisdom\n(Perception) check. If you pass, you remain unseen.\nOn a failure they become aware of your location and\nyou become observed.</t></text></comment><comment authorId=\"0\" ref=\"N22\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Palm an Object\n• You can palm/hide a small unattended object\nwithout being noticed. Make a single Dexterity\n(Sleight of Hand) check vs creatures who are not\ndirectly looking at you Passive perception. A\ncreature whom is watching you make a contested\ncheck using their Wisdom (Perception). If they beat\nyour Sleight of Hand, they are able to perceive your\nattempting hiding of the object.\n• Steal\n• You can try and take a small object from another\ncreature without being noticed. Typically, you can\nonly steal an object that is small enough to fit in\none hand such as a coin purse, small object or\nsomething similar and you automatically fail if the\ncreature who has the object is in combat or on\nguard. Make a Dexterity (Sleight of Hand) vs the\ntargets Passive perception. If the object is inside of\nthe targets pockets or clothing in any way, you\nsuffer a -5 penalty to the check. The DM may apply\nadditional penalties to the check if the nature of the\nobject makes it harder to steal, such as a small\nitem, in a larger bag or a single sheet of parchment\nmixed in with other documents. On a success you\nare able to grab the object and claim it in a single\nhand. If there are other creatures within the same\nroom, if any of their passive perceptions would\nbeat your check, they notice your act.\n\nPROFICIENT ACTION(S)\n• Disable a Device/Trap\n• This action allows you to disarm a Trap or another\nmechanical device while you have access to either a\nTrappers Kit or another Toolkit needed to disable\nthe specific device. Make a Dexterity (Sleight of\nHand) check vs the Disable DC found with each\nindividual Device or Trap. If a Device or trap does\nnot have a DC associated with it, the DM can choose\nto set one based on the Skill Check DC’s table found\nin Chapter 6: Using Ability Scores on page 48. On a\nsuccess, you are able to disable the device/trap.\n• Pick a Lock\n• This action allows you to pick a lock using the\nSecurity Kit, following the rules found under the\nSecurity Toolkit section.</t></text></comment><comment authorId=\"0\" ref=\"N21\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Gather Information\n• You canvass local communities, bars, markets and\ngathering places in an attempt to learn about a\nspecific individual or topic. Make a Charisma\n(Persuasion) check vs a DC set by the DM based on\nthe Skill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto gather one specific piece of information you may\nhave been looking for or something the DM is\nwilling to provide. This process normally takes 2-3\nhours.\n• Make an Impression/Request\n• With at least 1 minute of conversation, during which\nyou engage in charismatic flattery and other acts of\ngoodwill, you seek to make a good impression on\nsomeone to make them agreeable enough to make a\nformal request to them. Make a Charisma\n(Persuasion) check vs the targets Wisdom Save\nBonus +10. On a success, the target agrees to your\nrequest, but also requires something in return. If\nyou beat the DC by 10 or more, they do not request\nanything in return. On a failure, the target refuses\nbut may offer an alternative that is more beneficial\nto themselves.</t></text></comment><comment authorId=\"0\" ref=\"N20\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Perform\n• As an action, you begin a performance of some\nsort, be it a song, dance, a few jokes, a speech or\neven a pep talk. Making a performance rarely\ndirectly impacts a situation on its own, instead it\ninfluences DCs of subsequent Persuasion,\nIntimidation or Insight checks against the\nobservers or even slightly adjust their attitudes, if\nthe DM sees fit.\n• While normally you can perform with the hope to\ngain the attention of anyone, with a specific\nproficiency with performance, you can gain the\nattention of specific individuals.\n▪ Untrained: Commoners, Artisans, Genin\n▪ Trained: Merchants, Minor Nobles, Chunin\n▪ Expertise: High Nobility, Royalty, Jonin</t></text></comment><comment authorId=\"0\" ref=\"N19\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Search [Changed]\n• As an action, you can make a Wisdom (Perception)\ncheck vs the targets Stealth or Notice DC intended\nto discern something that isn’t obvious. Such as\nnoticing something that is concealed.</t></text></comment><comment authorId=\"0\" ref=\"N18\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Cast Ninjutsu Scroll(s)\n• You can cast Ninjutsu from Scrolls you find,\npurchase or make of D-Rank or less.\n• If you have Proficiency you can cast Ninjutsu from\nScrolls you find, purchase or make of B-Rank or\nless.\n• If you have Expertise, you can cast Ninjutsu from\nscrolls you find, purchase or make of S-Rank or\nless.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of Hand Seals (HS) as part of the components\nneeded to cast a Ninjutsu. Make an Intelligence\n(Ninshou) check vs the targets Ninjutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Ninjutsu\n• You can attempt to identify a Ninjutsu currently\naffecting an object, area or creature. Make an\nIntelligence (Ninshou) check vs the jutsu’s save DC\n+5. On a success you become aware of the Ninjutsu\nand its effects. If the Ninjutsu is special and has a\nunique condition needed to be met to end its\neffects, you also become aware that it cannot be\nended via normal means.</t></text></comment><comment authorId=\"0\" ref=\"N16\"><text><t xml:space=\"preserve\">NON-PROFICIENT ACTION(S)\n• Administer Aid\n• You begin to perform the basics of first aid on\nanother creature that is bleeding, bruised or\nconcussed. As an Action, select which condition you\nwant to address and make a Wisdom (Medicine)\ncheck vs a DC 15. On a success, and for every 5 over\nthe DC, you remove 1 Rank of either bleeding,\nbruised or concussed. You cannot administer aid to\nthe same creature more than once per rest.\n\nPROFICIENT ACTION(S)\n• Treat Wounds\n• By spending at least 10 minutes while you have\naccess to a Medicine Kit. This Action while requiring\na Medicine kit does not spend a charge and can be\nused in addition to any of the Medicine kits charge\nbased effects that take 10 or more minutes to\ncomplete. You treat an injured living creature. Make\na Wisdom (Medicine) check vs a Treat Wounds DC,\nbased on the targets conditions. Condition values are\nbased on the targets approximate HP percentage. A\ncreature can only gain the benefit of this Action once\nper long rest.\n• If you have Expertise, and you successfully beat the\nCritical Success Healing DC, you can access the\neffects of Critical Healing.</t></text></comment><comment authorId=\"0\" ref=\"B3\"><text><t xml:space=\"preserve\">The amount of damage the attack deals.</t></text></comment><comment authorId=\"0\" ref=\"N15\"><text><t xml:space=\"preserve\">PROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of complex body movements (M) as part of\nthe components needed to cast a Taijutsu or\nBukijutsu. Make an Athletics or Intelligence\n(Martial Arts) check vs the targets Taijutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Taijutsu/Bukijutsu\n• You can attempt to identify a Taijutsu or Bukijutsu\ncurrently affecting an object, area or creature.\nMake an Strength or Intelligence (Martial Arts)\ncheck vs the jutsu’s save DC +5. On a success you\nbecome aware of the Ninjutsu and its effects. If the\nTaijutsu or Bukijutsu is special and has a unique\ncondition needed to be met to end its effects, you\nalso become aware that it cannot be ended via\nnormal means.</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments9.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"D1\"><text><t xml:space=\"preserve\">Rank Selection\n\nThe &quot;-Lw&quot; options means &quot;And lower&quot;</t></text></comment><comment authorId=\"0\" ref=\"T1\"><text><t xml:space=\"preserve\">Up to 5 Keywords can be searched, sseperated by &quot;, &quot;\n\nRestrictive. It will only return jutsu with *all* listed Keywords\n</t></text></comment><comment authorId=\"0\" ref=\"G1\"><text><t xml:space=\"preserve\">Action Types</t></text></comment><comment authorId=\"0\" ref=\"K1\"><text><t xml:space=\"preserve\">Up to 5 Components can be listed, seperated by &quot;, &quot;\n\nUnrestrictive. It will return jutsu with *any* component you list here. If left blank, it will ignore this condition</t></text></comment><comment authorId=\"0\" ref=\"AC1\"><text><t xml:space=\"preserve\">Up to 5 Keywords can be searched, sseperated by &quot;, &quot;\n\nRestrictive. It will only return jutsu with *all* listed Keywords</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments10.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"F1\"><text><t xml:space=\"preserve\">Rank Selection\n\nThe &quot;-Lw&quot; options means &quot;And lower&quot;</t></text></comment><comment authorId=\"0\" ref=\"V1\"><text><t xml:space=\"preserve\">Up to 5 Keywords can be searched, sseperated by &quot;, &quot;\n\nRestrictive. It will only return jutsu with *all* listed Keywords\n</t></text></comment><comment authorId=\"0\" ref=\"I1\"><text><t xml:space=\"preserve\">Action Types</t></text></comment><comment authorId=\"0\" ref=\"M1\"><text><t xml:space=\"preserve\">Up to 5 Components can be listed, seperated by &quot;, &quot;\n\nUnrestrictive. It will return jutsu with *any* component you list here. If left blank, it will ignore this condition</t></text></comment><comment authorId=\"0\" ref=\"AE1\"><text><t xml:space=\"preserve\">Up to 5 Keywords can be searched, sseperated by &quot;, &quot;\n\nRestrictive. It will only return jutsu with *all* listed Keywords</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/comments11.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<comments xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xr=\"http://schemas.microsoft.com/office/spreadsheetml/2014/revision\"><authors><author></author></authors><commentList><comment authorId=\"0\" ref=\"B33\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"B31\"><text><t xml:space=\"preserve\">For flat bonuses, not additional dice or overrides</t></text></comment><comment authorId=\"0\" ref=\"B9\"><text><t xml:space=\"preserve\">For Flat speed increases only</t></text></comment></commentList></comments>"
+    },
+    {
+      "part": "xl/drawings/drawing1.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing2.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing3.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing4.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing5.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing6.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing7.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing8.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing9.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing10.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing11.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing12.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing13.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing14.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    },
+    {
+      "part": "xl/drawings/drawing15.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:x3Unk=\"http://schemas.microsoft.com/office/drawing/2010/slicer\" xmlns:sle15=\"http://schemas.microsoft.com/office/drawing/2012/slicer\"/>"
+    }
+  ],
+  "drawings_text": []
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N14",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Study\n• You begin to study your memories, an object,\ncreature, book, clue or another source of focus.\nWhile looking over this target you attempt to gleam\nimport information from it such as what items its\nholding, has harmed it, its clan, background,\naffiliation, disposition towards you or others, race\n(If non-Human), composition or any other piece of\ninformation you could gather by studying\nsomething. You spend 1 minute studying your target.\nMake an Intelligence (Investigation) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.\nOn a success you are able to gather one specific piece\nof information you may have been looking for or\nsomething the DM is willing to provide.\n\nPROFICIENT ACTION(S)\n• Research\n• By spending any amount of time between 10 minutes\nand 8 hours, you begin to perform a deep dive into a\ntopic you are focused on. If you spend any multiple\nof 10 minutes, up to 1 hour you gain a +1 bonus to\nthis check. For every hour you spend after the first,\nyou instead gain a +1d4 bonus to this check. While\nresearching you are looking for lost or deep secrets\nlost to others. Make an Intelligence (Investigation)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. On a success you are able to gain an\nimportant piece of Lore. In most cases the DM is\nencouraged to make the DC of this activity\nchallenging to avoid any anti-climactic realizations\nof information.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn14"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N13",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Coerce [Changed]\n• Using threats either veiled or overt, you attempt to\nbully a creature into doing what you want. You can\nonly perform this action while not in combat. You\nmust spend at least 1 minute of conversation with a\ncreature you can see. After 1 minute attempt a\ncontested Intimidation check vs the targets Wisdom\nSaving throw. Your GM may provide you or the target\ncircumstance bonuses based on the situation or\nenvironment. On a success the target will perform the\nact you want them to perform but will most likely\nretaliate against you in some way. If you beat the DC\nby 10 or more, the target may decide against\nretaliating against you in the short term.\n\n\nPROFICIENT ACTION(S)\n• Demoralize [Changed]\n• With a powerful taunt, insult, or even aggressive\nflex, you can shake an enemies resolve. As an\naction, chose a creature you can see within 30 feet\nof yourself. Make a contested Charisma\n(Intimidation) check vs the targets Wisdom or\nCharisma (Insight). On a success, the target gains 1\nRank of fear against you. Once you use this Skill-\naction against a creature twice, you cannot attempt\nit again against the same creature for 1 hour as they\nbecome accustomed to your intimidating antics.\n• If you have 2 ranks of expertise in Intimidation,\nand you beat the DC by 10 or more, the target\ninstead gains 2 ranks of Fear.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn13"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N12",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• See through lies\n• As a Reaction to a creature telling you something, you\ncan attempt to make a Wisdom (Insight) check. The DM\nshould make a roll in secret even if the target is telling\nthe truth to avoid giving away any potential campaign\nsecrets based on confirmation by omission. If the target\nis lying the Insight check is opposed by the targets\nCharisma (Deception) check. On a success, you become\naware the target is potentially telling a lie, though you\nmay not be fully aware of the context of lie. If you have\nundeniable proof you do not need to make this check\nand choose to role play without the need for any checks.\nYou cannot make multiple Insight checks against the\nsame statement or situation on a failure.\n\nPROFICIENT ACTION(S)\n• Sense Motive\n• You can try to tell if a creatures behavior is abnormal. As\nan Action, choose one creature you can see and attempt\nto assess it for odd body language, nervousness or other\nindicators that it might be trying to deceive someone.\nThe DM should make a roll in secret even if the target is\nnot doing anything odd to avoid giving away any\npotential campaign secrets based on confirmation by\nomission. If the target is lying the Insight check is\nopposed by the targets Charisma (Deception) check. On\na success, you become aware the targets potential true\nintentions and get a solid idea of any chakra-based\neffect affecting it, if any. You cannot attempt to sense\nmotive the same creature again until the situation\nchanges significantly based on DM discretion.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn12"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N11",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Cast Genjutsu Scroll(s)\n• You can cast Genjutsu from Scrolls you find, purchase\nor make of D-Rank or less.\n• If you have Proficiency you can cast Genjutsu from\nScrolls you find, purchase or make of B-Rank or less.\n• If you have Expertise, you can cast Genjutsu from\nscrolls you find, purchase or make of S-Rank or less.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any series\nof Hand Seals (HS) as part of the components needed to\ncast a Genjutsu. Make a Wisdom or Intelligence\n(Illusions) check vs the targets Genjutsu save DC. On a\nsuccess, you become aware of the Jutsu being cast and\ngain +2 to AC or advantage on the saving throw made to\nresist it until the end of the current turn.\n• Identify Genjutsu\n• You can attempt to identify a Genjutsu currently\naffecting an object, area or creature. Make a Wisdom\n(Illusions) check vs the jutsu’s save DC +5. On a success\nyou become aware of the Genjutsu and its effects. If the\nGenjutsu is special and has a unique condition needed\nto be met to end its effects, you also become aware that\nit cannot be ended via normal means.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn11"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N10",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Recall Knowledge\n• You attempt to remember something regarding a\nspecific topic related to your current situation. As an\nAction or Reaction, you make an Intelligence\n(History) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto remember specific details of a certain scenario or\nevent.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn10"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N9",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Create Diversion\n• With a gesture, trick or combination of words, you\ncan create a diversion intended to draw creatures\nattention elsewhere. As an Action, make a Charisma\n(Deception) check vs the Passive Perceptions of all\ncreatures whom attention you are trying to divert. On\na success all other allied creatures gain a 1d6 bonus to\ntheir stealth checks.\n• Lie\n• You try to fool someone with a false truth. As an\nAction, make a Charisma (Deception) check vs the\nPassive Insight of every creature you are trying to lie\nto. On a success, the target(s) believes your lie. The\nDM may choose to provide them circumstance\nbonuses based on the nature of the lie you are trying\nto tell. Elaborate or highly unbelievable lies are much\nharder to pass, and large elaborate lies are much\nmore difficult to maintain. At the DM’s discretion, if a\ncreature initially believes your lie, it might attempt a\ncontested Wisdom (Insight) or Intelligence (History)\ncheck against your previous Charisma (Deception)\ncheck results.\n\nPROFICIENT ACTION(S)\n• Impersonate\n• You can attempt to pass yourself off as someone or\nsomething you are not. You alter your voice and\nadjust your mannerisms to imitate the object of your\nimpersonation. When you do, make a Charisma\n(Deception) check. The result of this check becomes\nthe DC all other creatures must challenge and beat to\nsee through your impersonation unless you display\nobvious reasons you are not the person you are\nimpersonating. Creatures who are very familiar with\nthe object of your impersonation have advantage on\nchecks to see through this impersonation.\n\nEXPERTISE ACTION(S)\n• Feint [Changed]\n• While engaged with a hostile creature, you can\nattempt a misleading flourish of fake attacks. As a\nbonus action, make a contested check using Charisma\n(Deception) vs the targets Wisdom (Insight). On a\nsuccess your next melee attack is made with a d4\nbonus. Once you Feint on a creature, the next Feint\nyou make is made at disadvantage, unless you spend 1\nfull round not attempting to Feint the creature.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn9"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N8",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Basic Repair\n• While you have access to a Weaponsmith’s or Armor\nsmith’s kit, even while not proficient, you can spend\n10 minutes repairing damaged equipment. When an\neffect would permanently damage or impose a\npenalty on a weapon, you can make an Intelligence\n(Crafting) check vs a DC set by the DM based on the\nSkill Check DC’s table found in Chapter 6: Using Ability\nScores on page 48. On a success you are able to\nremove the negative penalties.\n\nPROFICIENT ACTION(S)\n• Craft a Non-Chakra Enhanced Item\n• You can craft items using the Non-Chakra Enhanced\nrules.\n• Craft Armor or Weapon Seals\n• You can craft armor or weapon seals using the Craft\nArmor or Weapon Seal rules.\n• Identify Seals\n• As a Reaction to seeing a weapon with Weapon seals\nor Armor with Armor seals, you can make an\nIntelligence (Crafting) check. Vs The highest ranked\nseal on the item. DC (D-Rank: 13, C-Rank: 17, B-\nRank: 21, A-Rank: 25, S-Rank: 29). On a success you\nbecomes aware of the seals on the weapon.\n\nEXPERTISE ACTION(S)\n• Superior Crafting\n• You can craft Higher quality Armor and Weapons\nfollowing the Non-Chakra Enhanced Item rules.\n• Enhanced Value\n• For every week of downtime spent crafting, increase\nthe market value of items you can craft by an\nadditional 150 ryo. This counts for Items you craft\nfollowing the Non-Chakra Enhanced Item rules.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn8"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N7",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "PROFICIENT ACTION(S)\n• Maintain Focus\n• As an action, you can attempt to maintain focus on\nany Jutsu you are currently concentrating on. When\nyou do, make a Constitution (Chakra Control) check\nvs your Jutsu’s Save DC. On a success, you do not need\nto make Chakra control checks to maintain\nconcentration until the beginning of your next turn.\n• Suppress Chakra [Changed]\n• By spending 1 minute of focus, you can suppress your\nchakra signature. When you do, you make a\nConstitution (Chakra Control) check. Recording the\nresult. Creatures who’s passive perception is lower\nthan your result, cannot see your Chakra with Chakra\nSight. Additionally, effects that would sense your\nchakra signature (Sensing Technique, Kagura’s Mind\nEye etc.) do not automatically reveal or sense you\nwithout the target beating your recorded result as a\nresult of their Search Skill-Action.\n▪ This benefit lasts for 10 minutes or until you\nspend chakra or a chakra like resource (White\nchakra, Uzumaki Cells, Calories, Sage Chakra, etc.).\n\nEXPERTISE ACTION(S)\n• Draw Reserves\n• By spending 10 minutes of focus, you can draw out\nsome of your reserve chakra. Make a Constitution\n(Chakra Control) check. Vs a DC 20. On a success and\nfor every 5 above the DC, you roll, you are able to\nspend 1 Chakra die, regaining the spent die as chakra.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn7"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N6",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "Athletics\nNON-PROFICIENT ACTION(S)\n• Trip\n• As part of the same action used to make an unarmed\nweapon attack, on a hit you can choose to forgo your\nweapon/unarmed damage to instead trip a creature.\nWhen you do, make a contested Strength (Athletics)\ncheck vs the target creatures Dexterity (Acrobatics)\ncheck. On a success the target falls prone.\n• Grapple [Changed]\n• As an Action, you can attempt to Grapple a creature.\nWhen you do the target must make a contested\nStrength (Athletics) or Dexterity (Acrobatics) check\nvs your Strength (Athletics). On a success (your result\nbeing greater than theirs), the creature is Grappled. A\ngrappled creature can spend an Action to remake the\ncontested check vs you. On a success, they\nimmediately escape, ending the Grappled condition. A\ncreature Grappled or Restrained by you, can be shoved\nby you, using the Shove Skill Action. If a grappled or\nrestrained creature is moved more than 5 feet away\nfrom you it immediately ends either condition.\n▪ If you have expertise in Athletics, if your Grapple\ncheck result is greater than your targets\ncontested check result by 10 or more, the\ncreature is instead treated as Restrained by you. A\nRestrained creature can still attempt their escape\nattempts at disadvantage.\n• Shove\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Shove a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics), Strength\n(Martial Arts) or Dexterity (Acrobatics). On a success\nyou push the target five feet in any direction. If you\nbeat the targets check by 10 or more, you instead\npush them 10 feet.\n▪ If the target is grappled or restrained by you\nprior to the shove action being made, they\ncannot use Acrobatics.\n• If you are Proficient in Athletics, on a success, you\ninstead push the target five times your Strength\nAbility modifier. If you beat the targets check by 10 or\nmore, you add an additional +5 feet for every 5-point\ndifference between your check and the opposing\ncheck.\n• If you have expertise in Athletics, on a success you\ninstead push the target 10 times your Strength ability\nmodifier. If you beat the targets check by 10 or more,\nyou add +10 feet, for every 5-point difference\nbetween your check and the opposing check.\n\nPROFICIENT ACTION(S)\n• Disarm [Changed]\n• In place of one of the attacks granted by the Attack\nAction, you can attempt to Disarm a creature. When\nyou do, make a contested Strength (Athletics) check\nvs the target creatures Strength (Athletics) or\nDexterity (Sleight of Hand). On a success, you knock\nan item they are holding in either of their hands from\nits grasp and it falls to the ground. If you beat their\ncheck by 10 or more, it is instead knocked 10 or more\nfeet away.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn6"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N5",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "Animal Handling\nNon-Proficient Actions\n• Calm Animal\n• As a reaction, when encountering a hostile beast who\ncan both see and hear you, before any attacks have\nbeen made or damage dealt, you can attempt to calm\nthem down. Make a Wisdom (Animal Handling) check\nvs a (DC 8 + Targets Level). On a success, you are able\nto calm them down into a non-hostile state causing\nthem to potentially leave you and your immediate\nparty alone. Any aggressive or hostile actions taken\ninvalidates this actions. Once a creature has initiated\ncombat, dealt damage or caused harm in any way to\nthe beasts this non-hostile disposition ends on the\ncreature.\n\nPROFICIENT ACTION(S)\n• Tame Animal\n• As an Action, while grappling with or interacting with\na hostile or heavily damaged (Less than 25% Hit\npoints) beast, you can attempt to make a Wisdom\n(Animal Handling) check vs a DC (12 + Targets level).\nOn a success you are able to tame the creature causing\nit to realize your strength and causing it to respect\nyou to a greater level. This beast while tamed, will\nlisten to only your commands as a Bonus action, but\nwill not risk its life to protect you instead choosing to\nrun to preserve its own life. This beast will leave if\nyou Tame another creature.\n\nEXPERTISE ACTION(S)\n• Train Animal\n• By spending 1 Week of Downtime and making a\nDC 25 Wisdom (Animal Handling) check, you can\ntrain an animal you currently have Tamed or\nBonded* with. When you do, on a success the\nanimal learns 1 Taijutsu or Bukijutsu using its\nnatural weapons in place of a Bukijutsu’s weapon\nComponent requirement. An animal can only have\n1 learned Jutsu in this way from you. Additionally,\na creature you have Trained will not leave unless\nyou have more than two Tamed creatures at a\ntime. A Trained creature who leaves due to having\nmore than two trained creatures can be called\nback to your side over the course of a Full-Rest.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn5"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N4",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "Acrobatics\nNON-PROFICIENT ACTION(S)\n• Maintain Balance\n• As an Action, when moving into, or beginning your turn on a surface that Is slippery, narrow or otherwise difficult to stand on or walk across without difficulty (This includes difficult terrain), you can make a Dexterity (Acrobatics) check vs DC set by the DM based on the Skill Check DC’s table found in Chapter 6: Using Ability Scores on page 48 or Jutsu save DC if the cause of the effect is a Jutsu. On a success, until the end of the current turn, you are able to move across the challenging surface as normal without any penalty. On a failure, you fall prone.\n\nPROFICIENT ACTION(S)\n• Cat Fall [New]\n• As a Reaction, to falling any distance greater than 10\nfeet where you would take fall damage, you can use\nyour graceful agility to lessen the impact of the fall.\n▪ When you would fall between 10-30 feet make an\nAcrobatics check using an Easy DC of the GM’s\nchoice.\n▪ When you would fall between 30-50 feet make an\nAcrobatics check using a Medium DC of the GM’s\nchoice.\n▪ When you would fall between 50-70 feet make an\nAcrobatics check using a Hard DC of the GM’s\nchoice.\n▪ When you would fall 70+ feet make an Acrobatics\ncheck using a Very Hard DC of the GM’s choice.\n• The Skill Check DC’s table can be found in Chapter\n6: Using Ability Scores on page 48.\n• Squeeze Through\n• As an Action, you contort yourself to squeeze through\na space that would consider to be 1 size category\nsmaller than you are. This action is for spaces that\nwould be exceedingly difficult for a person to get\nthrough like a very thin separation between walls, a\nsmall hold that takes time and focus to squeeze\nthrough. Make a Dexterity (Acrobatics) check vs a DC\nset by the DM based on the Skill Check DC’s table\nfound in Chapter 6: Using Ability Scores on page 48.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn4"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N24",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Sense Direction\n• Using the stars, position of the sun, geographical\ntraits like plants, moss and the direction of river\nstreams you can attempt to remain oriented while\nin the wild. Once per day, or every 8 hours (DM’s\nchoice), you can attempt a Wisdom (Survival)\ncheck vs a DC set by the DM based on the Skill Check\nDC’s table found in Chapter 6: Using Ability Scores\non page 48. More unusual locations or those you\nare unfamiliar with might require you to instead\nhave proficiency in this skill to successfully\nattempt this check. Otherwise, make this check at\ndisadvantage if in a totally foreign or alien\nenvironment. On a success, you are able to gain an\nexcellent sense of where you are, the cardinal\ndirections in relation to your current position and\nare aware where you are exactly on a local map.\n▪ Untrained: General Cardinal Directions or a\nnaturally grown forest.\n▪ Trained: A featureless desert, hedge maze, or\nforeign countries environment.\n▪ Expertise: Navigating an alien world, ever\nchanging dream realm, alternative reality or\ndifferent dimension.\n\nPROFICIENT ACTION(S)\n• Cover Tracks\n• You cover your tracks. Reduce your travel speed by\nhalf. You do not need to attempt a survival check to\ncover your tracks, but anyone attempting to track\nyou must make a Survival check vs your Passive\nSurvival. (10 + Survival Bonus)\n• Track\n• You attempt to follow tracks, moving up to half\nyour travel speed. Make a Wisdom (Survival) check\nvs the targets Passive Survival, Stealth Check result\nor a DC set by the DM based on the Skill Check DC’s\ntable found in Chapter 6: Using Ability Scores on\npage 48. On a success you are able to track a single\ncreature for up to 1 hour before needing to remake\nthis check.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn24"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N23",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Hide\n• You attempt to hide using cover, heavy\nobscurement or darkness to become hidden. When\nyou would attempt to Hide, you make a Dexterity\n(Stealth) check. This result is compared to the\nPassive perception of all creatures that are unaware\nof your presence. You do not need to remake this\nDexterity (Stealth) check so long as you do not\nattempt to Sneak or move and remain perfectly still\non your turn. Creatures that are aware of your\npresence but do not know of your location can\nchoose to take the Search action on their turn to\nlook for you. You can’t hide from a creature that\ncan see you, and if you make noise (such as\nshouting a warning or knocking over a vase), you\ngive away your position. An invisible creature can’t\nbe seen, so it can always try to hide. Signs of its\npassage might still be noticed, however, and it still\nhas to stay quiet. Once you are observed or seen by\na hostile creature, all creatures allied with that\ncreature becomes aware of your position as well.\nSTEALTH CHART\nStealth Status Effect/Definition\nObserved/ Seen Creatures can see you. You are not Hidden or\nUndetected and cannot gain the benefit of\neither.\nHidden/ Unseen/\nAware\nCreatures are aware of your presence but they\ncannot see you and do not know your location.\nCreatures who are aware of your presence can\ntake the search action to attempt to find you.\nUnaware/\nUndetected\nCreatures are unaware of your presence and\ndo not know of your location. While you are\nundetected you can gain the benefit of\nsurprising a creature, triggering a surprise\nround.\n• Sneak\n• You can only attempt to sneak while you are hidden\nor undetected. When you attempt to move while\nyou are hidden it is also called sneaking. While\nsneaking you can only move up to half of your\nspeed. You must also make a Dexterity (Stealth)\ncheck which cannot be remade unless by another\neffect dictating it (You can sneak while burrowing,\nclimbing, flying or swimming). The result of the\ncheck is compared to all creatures within 30 feet of\nyou passive perception. On a failure they become\naware of your presence but you are not\nimmediately seen. They instead may begin to\nactively look for you. If they do, you must make\nanother Dexterity (Stealth) check vs their Wisdom\n(Perception) check. If you pass, you remain unseen.\nOn a failure they become aware of your location and\nyou become observed.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn23"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N22",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Palm an Object\n• You can palm/hide a small unattended object\nwithout being noticed. Make a single Dexterity\n(Sleight of Hand) check vs creatures who are not\ndirectly looking at you Passive perception. A\ncreature whom is watching you make a contested\ncheck using their Wisdom (Perception). If they beat\nyour Sleight of Hand, they are able to perceive your\nattempting hiding of the object.\n• Steal\n• You can try and take a small object from another\ncreature without being noticed. Typically, you can\nonly steal an object that is small enough to fit in\none hand such as a coin purse, small object or\nsomething similar and you automatically fail if the\ncreature who has the object is in combat or on\nguard. Make a Dexterity (Sleight of Hand) vs the\ntargets Passive perception. If the object is inside of\nthe targets pockets or clothing in any way, you\nsuffer a -5 penalty to the check. The DM may apply\nadditional penalties to the check if the nature of the\nobject makes it harder to steal, such as a small\nitem, in a larger bag or a single sheet of parchment\nmixed in with other documents. On a success you\nare able to grab the object and claim it in a single\nhand. If there are other creatures within the same\nroom, if any of their passive perceptions would\nbeat your check, they notice your act.\n\nPROFICIENT ACTION(S)\n• Disable a Device/Trap\n• This action allows you to disarm a Trap or another\nmechanical device while you have access to either a\nTrappers Kit or another Toolkit needed to disable\nthe specific device. Make a Dexterity (Sleight of\nHand) check vs the Disable DC found with each\nindividual Device or Trap. If a Device or trap does\nnot have a DC associated with it, the DM can choose\nto set one based on the Skill Check DC’s table found\nin Chapter 6: Using Ability Scores on page 48. On a\nsuccess, you are able to disable the device/trap.\n• Pick a Lock\n• This action allows you to pick a lock using the\nSecurity Kit, following the rules found under the\nSecurity Toolkit section.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn22"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N21",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Gather Information\n• You canvass local communities, bars, markets and\ngathering places in an attempt to learn about a\nspecific individual or topic. Make a Charisma\n(Persuasion) check vs a DC set by the DM based on\nthe Skill Check DC’s table found in Chapter 6: Using\nAbility Scores on page 48. On a success you are able\nto gather one specific piece of information you may\nhave been looking for or something the DM is\nwilling to provide. This process normally takes 2-3\nhours.\n• Make an Impression/Request\n• With at least 1 minute of conversation, during which\nyou engage in charismatic flattery and other acts of\ngoodwill, you seek to make a good impression on\nsomeone to make them agreeable enough to make a\nformal request to them. Make a Charisma\n(Persuasion) check vs the targets Wisdom Save\nBonus +10. On a success, the target agrees to your\nrequest, but also requires something in return. If\nyou beat the DC by 10 or more, they do not request\nanything in return. On a failure, the target refuses\nbut may offer an alternative that is more beneficial\nto themselves.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn21"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N20",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Perform\n• As an action, you begin a performance of some\nsort, be it a song, dance, a few jokes, a speech or\neven a pep talk. Making a performance rarely\ndirectly impacts a situation on its own, instead it\ninfluences DCs of subsequent Persuasion,\nIntimidation or Insight checks against the\nobservers or even slightly adjust their attitudes, if\nthe DM sees fit.\n• While normally you can perform with the hope to\ngain the attention of anyone, with a specific\nproficiency with performance, you can gain the\nattention of specific individuals.\n▪ Untrained: Commoners, Artisans, Genin\n▪ Trained: Merchants, Minor Nobles, Chunin\n▪ Expertise: High Nobility, Royalty, Jonin",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn20"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N19",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Search [Changed]\n• As an action, you can make a Wisdom (Perception)\ncheck vs the targets Stealth or Notice DC intended\nto discern something that isn’t obvious. Such as\nnoticing something that is concealed.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn19"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N18",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Cast Ninjutsu Scroll(s)\n• You can cast Ninjutsu from Scrolls you find,\npurchase or make of D-Rank or less.\n• If you have Proficiency you can cast Ninjutsu from\nScrolls you find, purchase or make of B-Rank or\nless.\n• If you have Expertise, you can cast Ninjutsu from\nscrolls you find, purchase or make of S-Rank or\nless.\n\nPROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of Hand Seals (HS) as part of the components\nneeded to cast a Ninjutsu. Make an Intelligence\n(Ninshou) check vs the targets Ninjutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Ninjutsu\n• You can attempt to identify a Ninjutsu currently\naffecting an object, area or creature. Make an\nIntelligence (Ninshou) check vs the jutsu’s save DC\n+5. On a success you become aware of the Ninjutsu\nand its effects. If the Ninjutsu is special and has a\nunique condition needed to be met to end its\neffects, you also become aware that it cannot be\nended via normal means.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn18"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N16",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "NON-PROFICIENT ACTION(S)\n• Administer Aid\n• You begin to perform the basics of first aid on\nanother creature that is bleeding, bruised or\nconcussed. As an Action, select which condition you\nwant to address and make a Wisdom (Medicine)\ncheck vs a DC 15. On a success, and for every 5 over\nthe DC, you remove 1 Rank of either bleeding,\nbruised or concussed. You cannot administer aid to\nthe same creature more than once per rest.\n\nPROFICIENT ACTION(S)\n• Treat Wounds\n• By spending at least 10 minutes while you have\naccess to a Medicine Kit. This Action while requiring\na Medicine kit does not spend a charge and can be\nused in addition to any of the Medicine kits charge\nbased effects that take 10 or more minutes to\ncomplete. You treat an injured living creature. Make\na Wisdom (Medicine) check vs a Treat Wounds DC,\nbased on the targets conditions. Condition values are\nbased on the targets approximate HP percentage. A\ncreature can only gain the benefit of this Action once\nper long rest.\n• If you have Expertise, and you successfully beat the\nCritical Success Healing DC, you can access the\neffects of Critical Healing.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn16"
+  },
+  {
+    "part": "xl/comments8.xml",
+    "cell": "N15",
+    "author_id": "0",
+    "authors": [
+      null
+    ],
+    "text": "PROFICIENT ACTION(S)\n• Read The Enemy\n• You can attempt to read an enemies actions. As a\nreaction when you see an enemy performing any\nseries of complex body movements (M) as part of\nthe components needed to cast a Taijutsu or\nBukijutsu. Make an Athletics or Intelligence\n(Martial Arts) check vs the targets Taijutsu save DC.\nOn a success, you become aware of the Jutsu being\ncast and gain +2 to AC or advantage on the saving\nthrow made to resist it until the end of the current\nturn.\n• Identify Taijutsu/Bukijutsu\n• You can attempt to identify a Taijutsu or Bukijutsu\ncurrently affecting an object, area or creature.\nMake an Strength or Intelligence (Martial Arts)\ncheck vs the jutsu’s save DC +5. On a success you\nbecome aware of the Ninjutsu and its effects. If the\nTaijutsu or Bukijutsu is special and has a unique\ncondition needed to be met to end its effects, you\nalso become aware that it cannot be ended via\nnormal means.",
+    "sheet": "WeapMain",
+    "anchor": "weapmainn15"
+  }
+]

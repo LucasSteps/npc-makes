@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "pack1-trait-001",
+    "nome": "AGGRESSIVE",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "If this Adversary triggers an attack of opportunity from \nanother creature, they make one Strike against the \ntriggering creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-002",
+    "nome": "BRUTAL MOMENTUM",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary moves at least 15 feet toward a creature \nbefore hitting them with a melee attack, the target must \nsucceed on a Strength saving throw or fall Prone..",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-003",
+    "nome": "CORNERED ANIMAL",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary is at or below half their maximum Hit \nPoints, Strike damage this Adversary deals is treated as if \nthey were 2 levels higher.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-004",
+    "nome": "HOLD STILL",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary cast a Jutsu that requires an attack roll \nagainst a creature that moved less than 15 feet this round, \nyou make the attack with advantage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-005",
+    "nome": "INTERCEPTING PUNISHMENT",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When a hostile creature moves within this Adversary's \nreach, this Adversary can make one melee weapon attack \nagainst them.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-006",
+    "nome": "RELENTLESS PURSUIT",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When a creature within this Adversary's reach uses the \nDisengage action or willingly moves away from them, this \nAdversary can immediately move up to half their speed \ntoward that creature as a Reaction without provoking \nopportunity attacks.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-007",
+    "nome": "REVENGE",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "The next damage roll against the last creature that dealt \ndamage to this Adversary is made with advantage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-008",
+    "nome": "SAVAGE FLURRY",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "Once per turn, when this Adversary attacks a creature with a \nweapon attack, with less than half their hit points, they \nmake one additional weapon attack.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-009",
+    "nome": "TORQUE CASTING",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary cast a Ninjutsu or Genjutsu while \naffected by an Elemental condition, reduce that condition by \n1 rank. The Jutsu gains the Release keyword matching that \ncondition's damage type and deals 1 additional damage die.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-010",
+    "nome": "WILD STANCE",
+    "rank": "D",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "While this Adversary has not moved this turn, Jutsu this \nAdversary casts that require a saving throw cannot be \ninterrupted by Reactions.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-011",
+    "nome": "CLEAVE",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary makes a melee attack against a \ncreature that has another creature within 5 feet of them and \nhits, both creatures take the attack's damage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-012",
+    "nome": "JUTSU OF WAR",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "Each time this Adversary casts a Jutsu, this Adversary can \nmake one additional weapon attack as part of the same \naction used to cast the Jutsu.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-013",
+    "nome": "OVEREXTENDED",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "The first time each turn a hostile creature ends its turn \nwithin Strike range of this Adversary, this Adversary can \nmake two Strikes against it.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-014",
+    "nome": "OVERWHELMING",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "The first time each turn this Adversary deals damage with a \nStrike and a Jutsu to the same creature, that creature must \nmake a saving throw to resist losing their Reaction until the \nbeginning of their next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-015",
+    "nome": "RECKLESS",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "At the beginning of this Adversary's turn, choose to give this \nAdversary advantage on all melee attacks or on all damage \nrolls until the end of their turn. Hostile creatures gain the \nsame benefit targeting this Adversary until the start of their \nnext turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-016",
+    "nome": "RICOCHET",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 20,
+    "descricao_original": "When this Adversary misses with a ranged attack roll, this \nAdversary can reroll the attack. (Recharge 3-4).",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-017",
+    "nome": "SAVAGE ASSAULT",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary hits a creature with a melee attack, this \nAdversary can slide the target up to 10 feet in any direction. \nIf the target ends this movement adjacent to difficult \nterrain, a hazard, or another hostile creature, they are \nDazed.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-018",
+    "nome": "SCATTERSHOT",
+    "rank": "C",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary hits with a ranged Ninjutsu or \nGenjutsu attack, every creature of this Adversary's choice \nwithin 5 feet of the target that the attack roll would also hit \ntakes the Jutsu's damage and effects.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-019",
+    "nome": "COMBO CASTING",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "Once per turn, when this Adversary casts at least two \ndifferent casting Disciplines in the same turn, it gains a \nTenacity even if it’s not an Elite or Solo. This Tenacity can \nbe spent to cast one additional Jutsu on its next turn in \ninitiative before the end of its next turn. This Tenacity is \nlost if not spent before the end of its next turn in initiative.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-020",
+    "nome": "EFFICIENT CASTING",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "Jutsu this Adversary casts cannot have their Chakra costs \nincreased by hostile effects.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-021",
+    "nome": "POTENT CASTING",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "Once per turn when this Adversary deals damage with a \nJutsu, maximize a number of damage dice equal to this \nAdversary's Rank. D-Rank: 1, C-Rank: 2, B-Rank: 3, A-\nRank: 4, S-Rank: 5.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-022",
+    "nome": "PRIMALIST WRATH",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "Once per turn, when this Adversary deals Poison, Acid, or \nNecrotic damage with a Jutsu, the target automatically gains \n1 rank of the associated condition. Poison inflicts \nEnvenomed. Acid inflicts Corroded. Necrotic inflicts \nBruised.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-023",
+    "nome": "RAMPAGE",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary scores a critical hit or hits a creature by \n10 or more above their AC, this Adversary makes one \nadditional attack against any creature within range as part \nof the same action.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-024",
+    "nome": "WAR OF ATTRITION",
+    "rank": "B",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary hits the same creature with both a \nStrike and a Jutsu in the same turn, that creature cannot \nbenefit from conditions being reduced or removed until the \nstart of this Adversary's next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-025",
+    "nome": "FOCUS BREAKER",
+    "rank": "A",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary hits a creature with a Strike or a jutsu \nattack that is 10 or higher than the targets AC, the affected \ncreature loses concentration on any jutsu it is concentration \non.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-026",
+    "nome": "SAVAGE STRIKE",
+    "rank": "A",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary hits a creature that is Dazed, Staggered \nor Concussed, their AC is reduced by 2, until the end of their \nnext turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-027",
+    "nome": "STRIKERS FOCUS",
+    "rank": "A",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "As a Bonus Action, this Adversary focuses. Until the end of \nthe current turn, if this Adversary makes an attack at \nAdvantage, they also increase their critical threat range by \n+2.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-028",
+    "nome": "TRANSMOGRIFIED CASTING",
+    "rank": "A",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary casts a Jutsu that imposes a Strength \nor Dexterity saving throw, this Adversary can swap which of \nthe two it targets. When this Adversary casts a Jutsu that \nimposes a Wisdom or Charisma saving throw, this \nAdversary can swap which of the two it targets. This applies \nonly to the initial saving throw.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-029",
+    "nome": "FINAL WORD",
+    "rank": "S",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When this Adversary reduces a creature to 0 Hit Points, \nevery hostile creature that witnessed it must make a Saving \nthrow or gain 3 ranks of Demoralized.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-030",
+    "nome": "NEMESIS",
+    "rank": "S",
+    "role": "Striker",
+    "pdf_page": 21,
+    "descricao_original": "When a hostile creature casts a jutsu within this Adversaries \nmovement speed range, this Adversary can spend 2 Tenacity \nor its reaction to move up to its full movement towards the \ncasting creature and make three Strikes. If all three Strikes \nare successful, regain 1 spent Tenacity or the spent reaction \nand Interrupt and Dispel the triggering jutsu’s casting. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-031",
+    "nome": "AMBUSH: HAMSTRUNG",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "The target's movement speed is halved until the end of their \nnext turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-032",
+    "nome": "PREDATOR MARK: PRIMARY TARGET",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "As a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature triggers attacks of \nopportunity from this Adversary as a result of making \nranged attacks, casting jutsu that requires Hand Signs (HS) \nor taking a skill action, while adjacent to this Adversary.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-033",
+    "nome": "POSITIONING: FLANKING",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This trait is active when this Adversary attacks a creature \nthat has at least one of this Adversary's allies within 5 feet \nof it on the opposite side. Strikes from this Adversary from \nthis position rolls a d12 on a hit. If the d12 result is a 12, the \nStrike is a critical hit.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-034",
+    "nome": "CUT AND RUN",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When this Adversary deals damage to a creature, it can \nmove without provoking opportunity attacks against them \nuntil the end of the current turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-035",
+    "nome": "EXPLORER",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This Adversary ignores all difficult terrain, special terrain, \nand terrain that imposes movement penalties. This \nAdversary can climb, water walk, and wall walk without \nspending additional movement.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-036",
+    "nome": "HIDE IN PLAIN SIGHT",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This Adversary can attempt to Hide when behind partial \ncover or while lightly obscured.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-037",
+    "nome": "LIGHT-FOOTED",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This Adversary can Disengage or Dash as a Bonus Action. \nWhen a hostile creature moves adjacent to this Adversary, it \ncan use its Reaction to move up to half its speed away from \ntriggering creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-038",
+    "nome": "OPPORTUNIST",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When a hostile creature within this Adversaries reach is \ntargeted by an attack from one of its allies, this Adversary \ncan use its Reaction to make one Strike against that \ncreature..",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-039",
+    "nome": "PACK TACTICS",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When this Adversary makes an attack against a creature that \nis adjacent to at least one of its allies, that attack is made at \nadvantage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-040",
+    "nome": "SHADOW STEP",
+    "rank": "D",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "As a Bonus Action, teleport to a space adjacent to one hostile \ncreature within 60 feet, in bright light, emerging from their \nshadow.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-041",
+    "nome": "AMBUSH: SNEAK ATTACK",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "Once per turn, this Adversary deals additional damage equal \nto half its level in d6s.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-042",
+    "nome": "AMBUSH: CHAIN PULL",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "The target is pulled up to 15 feet toward this Adversary and \nis Grappled if they end this movement adjacent to it. This \nGrapple does not require a check.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-043",
+    "nome": "PREDATOR MARK: VITAL TARGET",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "As a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature that takes Bludgeoning, \npiercing or slashing damage, rolls a d6. On a roll of 5 or 6, \nthey gain vulnerability to the triggering damage type, until \nthe end of the current turn or they take the triggering \ndamage type again, whichever occurs first.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-044",
+    "nome": "POSITIONING: ELEVATED",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This trait is active when this Adversary attacks a creature \nfrom a height advantage of at least 10 feet above the target. \nAttacks from this position cannot be made at disadvantage \nand the target cannot use their Reaction in response to the \nattack.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-045",
+    "nome": "POSITIONING: BLIND SIDE",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "This trait is active when this Adversary attacks a creature \nthat dealt damage to one of this Adversary's allies on the \nimmediately preceding turn. Attacks from this position \ncannot be perceived as coming until they land, preventing \nthe target from using any defensive Reactions in response.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-046",
+    "nome": "SUPERIOR ABILITY",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When this Adversary succeeds on a saving throw against a \nhostile creature, this Adversary can make an attack of \nopportunity or cast the lowest Rank Jutsu it knows that \nrequires a saving throw, targeting the triggering creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-047",
+    "nome": "SUPERIOR SKILL",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When this Adversary is involved in a contested skill check, \nas part of the check, this Adversary makes two Strike attacks \nagainst the triggering creature if it is within range.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-048",
+    "nome": "THROAT PUNCH",
+    "rank": "C",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "When this Adversary hits a creature with a melee attack \nwhile hidden, the target cannot cast Jutsu with hand sign \n(HS) components or speak until the end of their next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-049",
+    "nome": "AMBUSH: COLLATERAL",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "Every creature of this Adversary's choice within 10 feet of \nthe target takes damage equal to half the damage dealt by \nthe triggering attack.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-050",
+    "nome": "PREDATOR MARK: BROKEN GUARD",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 22,
+    "descricao_original": "As a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. While a creature is marked and has less than \nhalf their hit points, that creature's AC is reduced by 2 and \nthey cannot benefit from any jutsu that would increase their \nAC.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-051",
+    "nome": "PREDATOR MARK: BROKEN TARGET",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "As a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. A marked creature has its DR ignored by this \nAdversary so long as they have less than half hit points.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-052",
+    "nome": "POSITIONING: LEVERAGE",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "This trait is active when this Adversary attacks a Grappled \nor Restrained creature. Attacks from this position \nautomatically trigger this Adversary's Ambush trait \nregardless of whether the normal Ambush conditions are \nmet.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-053",
+    "nome": "LETHAL EDGE",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "When this Adversary scores a critical hit, this Adversary \nmakes one additional Strike as part of the same action.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-054",
+    "nome": "CAN’T ESCAPE",
+    "rank": "B",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "When a hostile creature attempts to Disengage or moves \nmore than 5 feet away from this Adversary while engaged \nwith them, this Adversary can cast a Jutsu as a Reaction to \nthat movement.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-055",
+    "nome": "AMBUSH: IDENTITY THEFT",
+    "rank": "A",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "The target loses access to one class feature or clan feature of \nthis Adversary's choice until the end of the encounter as it is \ntemporarily sealed. A creature can have one feature sealed in \nthis way at a time. A creature can regain access to their \nfeature early if they use an effect that cleanses ranks of a \nMental condition, Dazes this Adversary, or this Adversary \ndies.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-056",
+    "nome": "PREDATOR MARK: TILL DEATH",
+    "rank": "A",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "As a Bonus Action, mark one creature this Adversary can see \nwithin 60 feet. While a creature is marked and bloodied, this \nAdversary regains Hit Points equal to the damage they deal \nto the marked creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-057",
+    "nome": "COUP DE GRACE",
+    "rank": "A",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "When this adversary deals damage to a creature with half or \nfewer of its total hit points remaining, it cannot regain hit \npoints until the beginning of this Adversaries next \nturn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-058",
+    "nome": "SLAYER",
+    "rank": "A",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "When dealing damage to a creature with half or fewer hit \npoints, this Adversary's critical hit range increases by +2.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-059",
+    "nome": "DEAD TO RIGHTS",
+    "rank": "S",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "When this Adversary reduces a creature to 0 Hit \nPoints, that creature automatically fails 2 death saving \nthrows and makes their next death saving throw with \na 1d4 penalty.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-060",
+    "nome": "INEVITABLE HUNTER",
+    "rank": "S",
+    "role": "Lurker",
+    "pdf_page": 23,
+    "descricao_original": "At the end of each of this Adversary's turns, it automatically \nknows the location of every creature it has damaged at any \npoint during this combat, regardless of distance, \nconcealment, or any effect that would normally prevent \ndetection. This special awareness is treated as chakra sense. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-061",
+    "nome": "BARRIER: BULWARK",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone cannot be moved against \ntheir will and cannot have their Armor class reduced by \nhostile creatures.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-062",
+    "nome": "BARRIER: SHIELD",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. The \nfirst time an allied creature or allied creatures within this \nzone that take damage, the barrier reduces the damage \ntaken by 2 damage dice. This barrier then collapses, being \ndispelled immediately.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-063",
+    "nome": "INTERCEPT: INCOMING BACKUP",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When an allied creature within range takes damage from an \nattack, this Adversary can spend its Reaction to take the \ndamage instead and the protected ally cannot be targeted \nfor attacks until the beginning of that allied creatures next \nturn or they are no longer within the Intercept range of this \ncreature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-064",
+    "nome": "INTERCEPT: RETRIBUTION",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When an allied creature within range takes damage from a \nmelee attack, this Adversary can spend its Reaction to take \nhalf the damage instead. The attacking creature then takes \ndamage equal to the remaining half the redirected damage \nas the same damage type.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-065",
+    "nome": "RALLY",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When this Adversary takes damage, all allied creatures \nwithin 10 feet of it gain Temporary Hit Points equal to this \nAdversary's rank (D-Rank: 5, C-Rank: 10, B-Rank: 15, A-Rank: \n20, S-Rank: 25).",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-066",
+    "nome": "SHIELD MARK: FORTIFY",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary marks one hostile \ncreature it can see within 30 feet of it. The marked creature \ngains Temporary Hit Points equal to this Adversaries rank \n(D-Rank: 5, C-Rank: 10, B-Rank: 15, A-Rank: 20, S-Rank: 25) \nat the start of each of this Adversary's turns. The mark is \npermanent until moved, this Adversary dies, or combat \nends. This Adversary can move the mark to a new ally as a \nBonus Action. Only one creature can have this mark at a \ntime.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-067",
+    "nome": "SHIELD MARK: PROTECTOR",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary marks one creature allied \nto it, other than itself, it can see within 30 feet of it. The \nmarked creature cannot be knocked Prone and has \nadvantage on saving throws to resist being Grappled or \nRestrained. The mark is permanent until moved, this \nAdversary dies, or combat ends. Only one creature can have \nthis mark at a time.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-068",
+    "nome": "STALWART",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When this Adversary would be reduced below half its \nmaximum Hit Points for the first time in combat, it \nimmediately gains Temporary Hit Points equal to twice its \nlevel.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-069",
+    "nome": "TAUNT",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary forces one hostile creature \nit can see within 30 feet to make a saving throw. On a failure, \nthat creature cannot target creatures other than this \nAdversary with attacks or jutsu until the beginning of this \nAdversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-070",
+    "nome": "UNYIELDING",
+    "rank": "D",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When this Adversary succeeds on a saving throw against a \ncondition, it also ends one condition currently affecting it or \none of its allies of its choice within 30 feet of it..",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-071",
+    "nome": "BARRIER: SHELTER",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone have advantage on saving \nthrows against Cone and Line effects.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-072",
+    "nome": "BARRIER: REINFORCEMENT",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone cannot have their \nTemporary hit points ignored or reduced to 0 by non-\ndamaging effects.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-073",
+    "nome": "INTERCEPT: SHOCKWAVE",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When an allied creature within 10 feet of this Adversary \nwould take damage from any source, this Adversary can \nspend its Reaction to take the full damage instead. Every \nhostile creature within 10 feet of this Adversary then takes \ndamage equal to this Adversary's rank (D-Rank: 10, C-Rank: \n15, B-Rank: 20, A-Rank: 25, S-Rank: 30).",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-074",
+    "nome": "INTERCEPT: REDIRECT",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "When an allied creature within 10 feet of this Adversary \nwould gain a condition as a result of a failed saving throw, \nthis Adversary can spend its Reaction to take that condition \ninstead at its full rank. This Adversary then reduces one \nother condition it is currently suffering by 1 rank.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-075",
+    "nome": "SHIELD MARK: RESILIENCE",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 24,
+    "descricao_original": "As a Bonus Action, this Adversary marks one creature allied \nto it, other than itself it can see within 30 feet creature it can \nsee within 30 feet of it. The marked creature has advantage \non saving throws against one condition type of this \nAdversary's choice, chosen from Physical, Mental, \nElemental, or Sensory. The mark is permanent until moved, \nthis Adversary dies, or combat ends. This Adversary can \nmove the mark to a new ally as a Bonus Action.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-076",
+    "nome": "SHIELD MARK: REPETITIVE PUNISHMENT",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "As a Bonus Action, this Adversary marks one hostile \ncreature it can see within 30 feet of it. The marked creature \nsuffers disadvantage with their attacks if they attack the \nsame creature more than once in a turn. The mark lasts until \nthe beginning of this Adversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-077",
+    "nome": "STAND FIRM",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When an allied creature within 10 feet of this Adversary \nwould gain a condition as a result of a failed saving throw, \nthis Adversary can spend its Reaction to force it to remake \nits saving throw with Advantage. On a success, this \nAdversary reduces one condition it is suffering from by 1 \nrank, excluding Prone, Grappled or Restrained.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-078",
+    "nome": "GUARDIAN",
+    "rank": "C",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When a hostile creature within 10 feet of this Adversary \ncasts a jutsu that affects one of this Adversaries allies, this \nAdversary can spend its reaction to either Strike twice or \ncast a jutsu targeting triggering creature. If both Strikes hit \nor if the jutsu cast scores a hit or they fail a saving throw \nagainst it, the jutsu they cast is Interrupted, and dispelled as \na result.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-079",
+    "nome": "SHIELD MARK: RESISTANCE",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "As a Bonus Action, this Adversary marks one creature allied \nto it, other than itself it can see within 30 feet. The marked \ncreature gains Resistance to two damage type of this \nAdversary's choice. The mark lasts until the beginning of \nthis Adversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-080",
+    "nome": "BARRIER: FORTRESS",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "As a Bonus Action, this Adversary designates a point within \n30 feet. A 5-foot radius zone is created centered on that \npoint until the beginning of this Adversary's next turn. \nAllied creatures within this zone transfer half of the damage \nthey take to this Adversary. This Adversary then applies its \nown DR, resistances and immunities to the incoming \ndamage its taking as a result of this barrier.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-081",
+    "nome": "INTERCEPT: HAND BREAK",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When an allied creature within 10 feet of this Adversary \nwould take damage from any source, this Adversary can \nspend its Reaction to take the full damage instead and force \nthe triggering creature to make a saving throw if they are \nwithing 10 feet. On a failure, they have their hands smashed, \npreventing them from forming Hand Seals, until the end of \ntheir next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-082",
+    "nome": "IRON WILL",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When this Adversary would gain a Mental condition, it \nreduces the rank of that condition by 1 before applying it. If \nthis would reduce the rank to 0, the condition is not applied \nat all. Once this trait is used, it cannot be used again until \nthe beginning of this Adversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-083",
+    "nome": "RESOLUTE",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "Once per turn, when this Adversary fails a saving throw \nagainst a feature or trait, it can immediately reroll it and \ntake the higher result.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-084",
+    "nome": "ENDURE",
+    "rank": "B",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "The first time this Adversary would take damage that would \nreduce it below half its maximum Hit Points, the damage is \nreduced to an amount that leaves it at exactly half its \nmaximum Hit Points.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-085",
+    "nome": "VANGUARD",
+    "rank": "A",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "Allied creatures within 10 feet of this Adversary can use its \nhighest saving throw bonus for saving throws they make. \nOnce an allied creature benefits from this trait, they cannot \nbenefit from it again until the end of this Adversaries next \nturn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-086",
+    "nome": "CRITICAL DEFENSE",
+    "rank": "A",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "This Adversary treats critical hits as normal hits so long as \nits hit points are above half of its maximum.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-087",
+    "nome": "SOVEREIGN GUARD",
+    "rank": "A",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "Once per turn, when an allied creature within 10 feet of this \nAdversary would be reduced to 0 Hit Points, this Adversary \ncan spend its Reaction to immediately move up to its full \nspeed toward the triggering creature without provoking \nopportunity attacks. If this Adversary ends this movement \nadjacent to the triggering creature, the damage is redirected \nentirely onto this Adversary instead.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-088",
+    "nome": "ETERNAL VIGIL",
+    "rank": "A",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "This Adversary does not fall unconscious when reduced to 0 \nHit Points. Instead, it takes its turn immediately with the \nStaggered, Dazed and Slowed conditions. After the \nconclusion of its turn, if its hit points remain at 0, it dies.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-089",
+    "nome": "THE WALL",
+    "rank": "S",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When this Adversary casts a Jutsu that reduces damage, \nincreases AC, or provides Temporary Hit Points, all allied \ncreatures within 15 feet of this Adversary gain the same \nbenefit for the same duration.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-090",
+    "nome": "THE MARTYR",
+    "rank": "S",
+    "role": "Defender",
+    "pdf_page": 25,
+    "descricao_original": "When this Adversaries hit points are reduced to 0, and die, it \ninstead remains standing. But is unable to Attack, cast jutsu, \nconsume items, regain hit points or use traits that are \noffensive in nature. This Adversary retains its place in \ninitiative, but cannot move further than half its movement \non its turn. The first time each round that one of its allies \nwould take damage, while within 20 feet of this Adversary \nwhile in this state, this Adversary can spend its reaction to \ninterpose the triggering damage, reducing it to 0. If this \nAdversary is takes damage equal to its level, this trait is \nsuppressed and the creature fully dies. \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-091",
+    "nome": "AURA: ENTANGLEMENT",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures treat the affected area as difficult terrain. \nA hostile creature that starts its turn in this area must make \na saving throw or have its speed reduced to 0 until the end of \ntheir turn on a failure.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-092",
+    "nome": "AURA: SLOTH",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures that end their turn in the affected area \nreduce their Initiative count by 2. If this would cause their \nposition in initiative to move, it doesn’t occur until the end \nof the round. A hostile creature that starts its turn in this \narea must make a saving throw or be unable to make more \nthan one attack until the end of their turn on a failure.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-093",
+    "nome": "AURA: CONDITION ANCHOR",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures within the affected area, that would reduce \nranks of a condition it has by 1 or more, they instead \ntransfer the reduced ranks to one of its allies, excluding \nitself, within the affected area.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-094",
+    "nome": "BINDING WORDS",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature within 60 feet of this Adversary \nspends it Action that would grant another hostile creature a \nbonus to a save, attack or check, this Adversary can spend \nits Reaction to impose disadvantage on the corresponding \nroll type for the triggering creature, until the end of this \nAdversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-095",
+    "nome": "DISTRACTION",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a creature fails a saving throw against a Jutsu this \nAdversary casts, attacks that creature makes on their next \nturn suffer a 1d4 penalty.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-096",
+    "nome": "GET INTO POSITION",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When this Adversary takes the Ready action to cast a Jutsu \nin response to a hostile or allied creature's actions, this \nAdversary can command up to 2 allies as part of the same \naction, allowing each to move up to 30 feet into any space \nthat can hold them and they can each Strike.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-097",
+    "nome": "FOCUS FRACTURE",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature within 60 feet of this Adversary \nattempts to maintain concentration at the start of their \nturn, this Adversary can spend its Reaction to force them to \nmake a saving throw or lose concentration immediately, \neven if they took no damage. (Recharge 5-6)",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-098",
+    "nome": "SIPHONING MOMENTUM",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature within 60 feet of this Adversary \nattempts to move 5 or more feet beyond half their speed, \nthis Adversary can spend its reaction, to target another \nhostile creature within 60 feet, forcing them to make a \nSaving throw. On a failure, the affected creatures speed is \nreduced by an amount equal to the movement spent by the \ntriggering creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-099",
+    "nome": "FIELD OF PRESSURE",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When this Adversary casts a jutsu that inflicts a condition or \ninflicts a penalty to another creature, all creatures allied to \nthe original target within 5 feet of it, suffers the same \ncondition or penalty until the beginning of this Adversaries \nnext turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-100",
+    "nome": "SUPPRESSING WORDS",
+    "rank": "D",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature within 60 feet of this Adversary \nspends it Action that would grant another hostile creature a \nbonus to a save, attack or check, this Adversary can spend \nits Reaction to suppress the penalty or condition, until the \nend of this Adversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-101",
+    "nome": "AURA: DISRUPTION",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures within the affected area that casts a Jutsu \nthat requires more than one Component, must increase its \ncost by +4 for every Component beyond the first.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-102",
+    "nome": "AURA: WEAK POINT",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures that end their turn in the affected area \nwhile concentrating on a jutsu, treat their AC as 1 lower, for \nevery jutsu being concentrated on within the affected area.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-103",
+    "nome": "AURA: SENSORY OVERLOAD",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures within the affected area cannot benefit \nfrom advantage. If they would have Advantage on an Attack, \nCheck or save, they instead gain 1 rank of Dazzled.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-104",
+    "nome": "AURA: EXTENDED SUFFERING",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Hostile creatures within the affected area, no longer have \nconditions end at the end of any creatures turn. If a creature \nwith a condition that would have ended earlier, ends their \nturn outside of the affected area, the condition then ends.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-105",
+    "nome": "ELEMENTAL CONDITION CONVERSION",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature has ranks of any Elemental \ncondition, this Adversary can spend its reaction to select \none of the aforementioned conditions and convert it into \nranks of Weakened, Shaken, or Concussed.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-106",
+    "nome": "PHYSICAL CONDITION CONVERSION",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature has ranks of any Physical condition \nthis Adversary can spend its reaction to select one of the \naforementioned conditions and convert it into ranks of \nBurned, Chilled, Shocked, Envenomed or Concussed.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-107",
+    "nome": "PUNISHING MOBILITY",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "When a hostile creature spends 20 or more of its movement \nmoving closer to this Adversary, they provoke Attacks of \nopportunities from all of this Adversaries allies, with their \nStrikes, once.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-108",
+    "nome": "MANIPULATIVE CONTROL",
+    "rank": "C",
+    "role": "Controller",
+    "pdf_page": 26,
+    "descricao_original": "Once per turn, when a hostile creature fails a saving throw \nagainst a Jutsu this Adversary casts, this Adversary can \nplace them under a minor illusion forcing them to move up \nto 20 feet into any space this Adversary can see.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-109",
+    "nome": "AURA: HALLUCINATE",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "Hostile creatures that begin their turns within the affected \narea, cannot select an individual creatures for an attacks or \nJutsu targeting until they end their turn outside of this \naffected area. Effects that affect an area can no longer \ndifferentiate friend from foe and must affect all creatures in \nthe area.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-110",
+    "nome": "BORROWED TIME",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When this Adversary applies a condition to a creature, that \ncondition cannot expire on its own or be cleansed by Jutsu. \nInstead, it persists until one of the affected creatures allies, \nspends their Bonus Action to take on the effects of \ncondition, or this creature dies or combat ends.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-111",
+    "nome": "PICK AND CHOOSE",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "At the beginning of this Adversaries turn, select one of its \nallies, excluding itself. That ally cannot trigger reactions \nfrom creatures hostile to it, until the beginning of this \nAdversaries next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-112",
+    "nome": "RELENTLESS PRESSURE",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When a hostile creature within 60 feet succeeds on a saving \nthrow against a Jutsu this Adversary or one of its allies \ncasts, this Adversary can spend its Reaction to force that \ncreature to immediately reroll the save, taking the lower \nresult.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-113",
+    "nome": "MOMENTUM DRAIN",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When a hostile creature within 60 feet uses their Bonus \nAction for any purpose, this Adversary can spend its \nReaction to force another creature within the same range to \nlose their Bonus Action on their next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-114",
+    "nome": "MIRRORED SUFFERING",
+    "rank": "B",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "Once per turn, when this creature gains ranks of any \ncondition except for Grappled, Restrained or Prone, it can \nspend its Reaction to select one creature it can see, forcing \nthem to make a saving throw, gaining all conditions this \nAdversary currently has on a failure.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-115",
+    "nome": "AURA: ISOLATION",
+    "rank": "A",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "Hostile creatures within the affected area cannot be the \ntarget of beneficial Jutsu, Help actions, or ally-granted \nbonuses from creatures outside the affected area. Effects \nalready active when a creature enters the area are \nsuppressed until they end their turn outside of this area.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-116",
+    "nome": "AURA: ENTROPY",
+    "rank": "A",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "Hostile creatures within the affected area reduce the \namount of healing they receive by half.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-117",
+    "nome": "WILL BREAK",
+    "rank": "A",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When a hostile creature within 60 feet of this creature fails a \nsaving throw against a jutsu this Adversary or one of its \nallies cast, it gains a Mark of Pressure. A creature with 3 \nMarks of Pressure uses their lowest saving throw bonus for \nall saves they make. A creature can remove Marks of \nPressure by using effects that remove ranks of a Mental \ncondition.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-118",
+    "nome": "PAINFUL CHOICE",
+    "rank": "A",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When a hostile creature within 60 feet of this creature \nspends its Action, this Adversary can spend its reaction to \ntarget another creature forcing them to make a saving \nthrow. On a failure, the target creature cannot take an \nAction on their following turn. A creature cannot be targeted \nby this trait more than once per combat.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-119",
+    "nome": "OVERWRITE",
+    "rank": "S",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "Once per turn, when a hostile creature casts a Jutsu, this \nAdversary can spend its Reaction to attempt to overwrite the \nJutsu's effects entirely. The triggering creature makes a \nsaving throw. On a failure, the Jutsu's chakra cost is still \npaid, its casting time is still spent, but instead of its normal \neffects, this Adversary selects on Jutsu it knows and its \neffects are applied instead of the triggering creatures jutsu \neffects.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-120",
+    "nome": "MALICE",
+    "rank": "S",
+    "role": "Controller",
+    "pdf_page": 27,
+    "descricao_original": "When a hostile creature within 60 feet of this creature fails a \nsaving throw against a jutsu this creature casts, it gains a \nMark of Malice. For every Mark of Malice a creature has, \nthey increase the damage they take from this Adversaries \nallies by +5. A creature can remove Marks of Malice by using \neffects that remove ranks of a Physical condition. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-121",
+    "nome": "AURA OF COMMAND: RESOLUTE",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "Allied creatures within the affected area are showered by \nsoothing energies. If they begin or end their turn within the \naffected area, they make a saving throw against one \ncondition they are suffering from of their choice. On a \nsuccess, they remove 2 ranks of the select condition.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-122",
+    "nome": "AURA OF COMMAND: FOCUS BOOST",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "Allied creatures within the affected area have jutsu and \neffects they are concentrating on not make concentration \nchecks as a result of damage, once per turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-123",
+    "nome": "RESONANCE: MARK OF KINSHIP",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. A marked \ncreature gains Temporary Hit Points equal to this \nAdversary's level at the start of each of this Adversary's \nturns. If three creatures are marked, all three also gain \nresistance to bludgeoning, piercing and slashing damage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-124",
+    "nome": "INVESTMENT: STRIKE",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary grants one Investment \nMark to an allied creature it can see within 60 feet. At 1 stack \nthat allies Strike damage is treated as +2 levels higher. At 2 \nstacks their Strikes ignore DR. At 3 stacks they can make +1 \nadditional attack when they make a Strike each turn. \nInvestment resets when that ally dies or this Adversary \ninvests in a different creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-125",
+    "nome": "BOLSTER",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary targets one allied creature \nwithin 30 feet. Until the start of this Adversary's next turn \nthat creature has advantage on the next saving throw they \nmake. If they succeed on that saving throw this Adversary \nregains Chakra Points equal to its level.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-126",
+    "nome": "RALLYING CRY",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "When an allied creature within 30 feet of this Adversary is \nreduced to 0 Hit Points, this Adversary can spend its \nReaction to grant every other allied creature within 30 feet \nthe ability to immediately make one Strike or cast the lowest \nRank Jutsu they know as a free action outside of their turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-127",
+    "nome": "COORDINATED STRIKE",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "When this Adversary makes a Strike, it can forgo one of its \nattacks to instead grant one allied creature within 30 feet an \nimmediate Strike as a free action outside of their turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-128",
+    "nome": "OVERCLOCK",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary targets one allied creature \nwithin 30 feet. Until the start of this Adversary's next turn \nthat ally can reroll any one damage roll of their choice and \ntake the higher result. This can only benefit each creature \nonce per round.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-129",
+    "nome": "BATTLEFIELD AWARENESS",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "When this Adversary takes the Ready action, one allied \ncreature of its choice within 30 feet can also Ready an action \nsimultaneously without spending their own action to do so..",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-130",
+    "nome": "FORTIFYING PRESENCE",
+    "rank": "D",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "When an allied creature within 30 feet of this Adversary \nsucceeds on a saving throw, this Adversary can spend its \nreaction to select a different ally, granting them Advantage \non their next d20 roll before the end of their next turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-131",
+    "nome": "AURA OF COMMAND: SWIFTNESS",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "Allied creatures that begin their turn within the affected \narea increase their movement speed by +20 feet and ignore \ndifficult terrain.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-132",
+    "nome": "AURA OF COMMAND: TENACITY",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "Allied creatures within the affected area that have less than \nhalf their remaining hit points, gain a rank of Mastery to \ntheir saving throws, and their Attacks cannot be made at \nDisadvantage.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-133",
+    "nome": "RESONANCE: SHARED VISION",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. Marked \ncreatures can see through each other's eyes at will, ignoring \nBlindness and concealment between them. If all three \nmarks are active, marked creatures cannot be Surprised and \nautomatically succeed on Perception checks to detect \nhidden creatures.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-134",
+    "nome": "RESONANCE: SOLIDARITY",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "As a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. A marked \ncreature gains +1 to all saving throws. If three creatures are \nmarked, all three also gain Resistance to the last damage \ntype that damaged any one of them until the start of the \nnext round.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-135",
+    "nome": "INVESTMENT: SHIELD",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "When this Adversary casts a Defensive Jutsu targeting an \nally, that ally gains 1 investment stack as part of the same \ncasting. At 1 stack they can remake any one failed saving \nthrow once per round. At 2 stacks they gain Resistance to \nthe any condition they currently do not have. At 3 stacks \nthey gain immunity to the next condition that would be \napplied to them.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-136",
+    "nome": "COORDINATED REPOSITIONING",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 28,
+    "descricao_original": "Once per turn, when this Adversary moves on its turn it can \nchoose one allied creature within 30 feet. That creature \nimmediately moves up to half their speed as a free action \nfollowing any path this Adversary chooses, ending in any \nunoccupied space.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-137",
+    "nome": "PERMISSION BREAK",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "As a Bonus Action this Adversary targets one allied creature \nwithin 30 feet affected by a condition that restricts their \naction economy such as Dazed, Staggered, or Slowed. That \ncreature can ignore the action economy restrictions of one \nsuch condition until the end of their next turn, acting as if \nthe condition were not present.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-138",
+    "nome": "LOANED MOMENTUM",
+    "rank": "C",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "When an allied creature within 30 feet of this Adversary uses \nthe Dash action, this Adversary can spend its reaction in \nplace of that creatures Action, allowing them to retain their \nAction to use on their turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-139",
+    "nome": "AURA OF COMMAND: SURGE",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "Allied creatures within the affected area that cast a Jutsu can \nimmediately move up to half their speed as a free action \nafter casting without provoking opportunity attacks.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-140",
+    "nome": "RESONANCE: SHARED BURDEN",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "As a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. When a \nmarked creature would gain more than 1 rank of any \ncondition this Adversary can spend its Reaction to distribute \nthat condition across all marked creatures instead, with \neach marked creature gaining 1 rank rather than the original \ntarget gaining the original rank total. Distribute the total \nranks of the triggering condition equally across all marked \ncreatures until no ranks remain.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-141",
+    "nome": "INVESTMENT: GROWING TIDE",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "Once per turn, when this Adversary casts a Jutsu targeting \nan ally other than itself, that restores hit points, provides a \nbonus of some sort or grants resistances, immunities or is \nin some way supportive, that do ally gains 1 Investment \nStack. At 1 stack that ally can cast their next Jutsu without \nspending Chakra. At 2 stacks they can cast two Jutsu in the \nsame action. At 3 stacks the next Jutsu they cast cannot be \ninterrupted, countered, or reacted to by any means.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-142",
+    "nome": "COMBAT CONDUCTOR",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "When this Adversary takes the Attack action, it can each of \nits Strikes to instead grant every allied creature within 30 \nfeet an immediate Strike for each forgone Strike.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-143",
+    "nome": "PRESSURE VALVE",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "When an allied creature within 30 feet of this Adversary \nwould fail a saving throw, this Adversary can spend its \nReaction to spend half of its remaining chakra to allow that \ncreature to treat the failed save as a success instead.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-144",
+    "nome": "TACTICAL WITHDRAWAL",
+    "rank": "B",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "When an allied creature within 30 feet of this Adversary \nwould provoke an opportunity attack, this Adversary can \nspend its Reaction to teleport that creature up to 15 feet to \nan unoccupied space of this Adversary's choice before the \nhostile creatures attacks can resolve.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-145",
+    "nome": "AURA OF COMMAND: MOMENTUM",
+    "rank": "A",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "Allied creatures within the affected area can cast a Jutsu and \nmake a Strike as part of the same action once per turn.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-146",
+    "nome": "RESONANCE: CHAIN REACTION",
+    "rank": "A",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "As a Bonus Action, this Adversary places a Resonance Mark \non one allied creature it can see within 60 feet. When a \nmarked creature lands a critical hit, every other marked \ncreature can immediately make one Strike or cast the lowest \nRank Jutsu they know.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-147",
+    "nome": "INVESTMENT: FORTRESS",
+    "rank": "A",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "This Trait can only be taken if this Adversary has another \nInvestment trait. In place of the 3 Investment Stacks effect \ntheir chosen trait provides, the creature with 3 Investment \nstacks gain immunity to all conditions for the duration of \ntheir investment.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-148",
+    "nome": "LAST RESORT",
+    "rank": "A",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "At the start of each round before any creature acts, this \nAdversary identifies the single most important hostile \ncreature in initiative and communicates this assessment to \nall allied creatures simultaneously. If this Adversaries allies \ntarget the identified creature, they are treated as 2 levels \nhigher for the purposes of damage calculation.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-149",
+    "nome": "UNDYING SUPPORT",
+    "rank": "S",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "When this Adversary is reduced to 0 Hit Points it does not \ndie immediately. Instead, it enters a Support Trance, \nretaining only its Reaction and its Aura of Command traits \nif it has any. It can spend its Reaction once per round to \ntrigger any one Supporter trait it possesses targeting an \nallied creature. This Trance ends and this Adversary dies \nwhen it takes any additional damage or when combat ends.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  },
+  {
+    "id": "pack1-trait-150",
+    "nome": "HARMONIC CONVERGENCE",
+    "rank": "S",
+    "role": "Supporter",
+    "pdf_page": 29,
+    "descricao_original": "Once per turn, when a creature allied with this Adversary \ndeals damage to or inflicts a condition on a creature, that \ncreature gains 1 Mark of Harmony, until the end of the \ncurrent round. For every Mark of Harmony a creature has, \nall creatures allied to this Adversary is treated as +1 level \nhigher for the purpose of damage calculation when \ntargeting the marked creature.",
+    "status": "regra catalogada; conferir condições de seleção no guia"
+  }
+]

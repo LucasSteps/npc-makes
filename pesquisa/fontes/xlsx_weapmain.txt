@@ -1,0 +1,732 @@
+A1	"WEAPONS & ATTACKS"
+N2	"Skills"
+O2	"Stats"
+A3	"Attack/Weapon Name"
+B3	"Damage Dice"
+C3	"Dmg. Type"
+D3	"Qualities"
+E3	"Weapon Group"
+F3	"Ability Mod"
+G4	"Weapon Attack Type"
+H4	"Range"
+I4	"# Targets"
+N4	"Acrobatics"
+O4	"Dex"
+A5	"Kunai"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("Filter(
+{importrange(MasterMaths,""MastersheetCharts!A229:F"");
+'CustomAtks&Clans'!A5:F1000;
+iferror(importrange(""https://docs.google.com/spreadsheets/d/1scYi433oSxLJpuKootpGc6ZTfn9Y-C2Z-9t2rUarmxM/"",""Atks!A5:F""),{"""","""","""","""","""",""""});
+if(i"&"ndex(MAddMath,1,1)<>"""",importrange(index(MAddMath,1,1),""AddAtksClans!A5:F""),{"""","""","""","""","""",""""});
+if(index(MAddMath,2,1)<>"""",importrange(index(MAddMath,2,1),""AddAtksClans!A5:F""),{"""","""","""","""","""",""""});
+if(index(MAddMath,3,1)<"&">"""",importrange(index(MAddMath,3,1),""AddAtksClans!A5:F""),{"""","""","""","""","""",""""})},
+{importrange(MasterMaths,""MastersheetCharts!A229:A"");
+'CustomAtks&Clans'!A5:A1000;
+iferror(importrange(""https://docs.google.com/spreadsheets/d/1scYi433oSxLJ"&"puKootpGc6ZTfn9Y-C2Z-9t2rUarmxM/"",""Atks!A5:A""),{""""});
+if(index(MAddMath,1,1)<>"""",importrange(index(MAddMath,1,1),""AddAtksClans!A5:A""),{""""});
+if(index(MAddMath,2,1)<>"""",importrange(index(MAddMath,2,1),""AddAtksClans!A5:A""),{""""});
+if(index(M"&"AddMath,3,1)<>"""",importrange(index(MAddMath,3,1),""AddAtksClans!A5:A""),{""""})}<>"""")"),"Kunai")
+B5	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C5	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D5	"Thrown (30/60), Light, Finesse, Multiattack, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (30/60), Light, Finesse, Multiattack, ammunition")
+E5	"Thrown/ Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown/ Ammunition")
+F5	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G5	"Melee Weapon"
+H5	"5 ft"
+I5	"one target"
+N5	"Animal Handling"
+O5	"Wis"
+A6	"Hand Axe"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Hand Axe")
+B6	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C6	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D6	"Light, thrown (20/60)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, thrown (20/60)")
+E6	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F6	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G6	"Melee Weapon"
+H6	"5 ft"
+I6	"one target"
+N6	"Athletics"
+O6	"Str"
+A7	"Sai"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Sai")
+B7	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C7	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D7	"Thrown (20/60), Light, Finesse, Disarm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (20/60), Light, Finesse, Disarm")
+E7	"Blade/ Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade/ Thrown")
+F7	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G7	"Melee Weapon"
+H7	"5 ft"
+I7	"one target"
+N7	"Chakra Control"
+O7	"Con"
+A8	"Tanto"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tanto")
+B8	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C8	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D8	"Light, Finesse, Deadly, Flexible (Slashing d4)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Finesse, Deadly, Flexible (Slashing d4)")
+E8	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F8	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G8	"Melee Weapon"
+H8	"5 ft"
+I8	"one target"
+N8	"Crafting"
+O8	"Int"
+A9	"Kama"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Kama")
+B9	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C9	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D9	"Light, Finesse, Critical, Tactical, Multiattack"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Finesse, Critical, Tactical, Multiattack")
+E9	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F9	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G9	"Melee Weapon"
+H9	"5 ft"
+I9	"one target"
+N9	"Deception"
+O9	"Cha"
+A10	"Gunsen"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Gunsen")
+B10	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C10	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D10	"Deadly, Light, Finesse, Hidden"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly, Light, Finesse, Hidden")
+E10	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F10	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G10	"Melee Weapon"
+H10	"5 ft"
+I10	"one target"
+N10	"History"
+O10	"Int"
+A11	"Quarterstaff"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Quarterstaff")
+B11	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C11	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D11	"Versatile (1d8), Blocking"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Versatile (1d8), Blocking")
+E11	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F11	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G11	"Melee Weapon"
+H11	"5 ft"
+I11	"one target"
+N11	"Illusions"
+O11	"Wis"
+A12	"Spear"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Spear")
+B12	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C12	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D12	"Versatile (1d8), Reach 1"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Versatile (1d8), Reach 1")
+E12	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F12	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G12	"Melee Weapon"
+H12	"10 ft"
+I12	"one target"
+N12	"Insight"
+O12	"Wis"
+A13	"Weighted Chain"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Weighted Chain")
+B13	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C13	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D13	"Reach 2, Grapple, Trip, Two-handed, Multiattack"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 2, Grapple, Trip, Two-handed, Multiattack")
+E13	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F13	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G13	"Melee Weapon"
+H13	"15 ft"
+I13	"one target"
+N13	"Intimidation"
+O13	"Cha"
+A14	"Kusarigama "	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Kusarigama ")
+B14	"2d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"2d4")
+C14	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D14	"Reach 1, Grapple, Finesse, Tactical, Two-Handed, Double, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Grapple, Finesse, Tactical, Two-Handed, Double, Winding")
+E14	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F14	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G14	"Melee Weapon"
+H14	"10 ft"
+I14	"one target"
+N14	"Investigation"
+O14	"Int"
+A15	"Tekko (D4)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (D4)")
+B15	"1D4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1D4")
+C15	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D15	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E15	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F15	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G15	"Melee Weapon"
+H15	"5 ft"
+I15	"one target"
+N15	"Martial Arts"
+O15	"Str"
+A16	"Tekko (D6)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (D6)")
+B16	"1D6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1D6")
+C16	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D16	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E16	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F16	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G16	"Melee Weapon"
+H16	"5 ft"
+I16	"one target"
+N16	"Medicine"
+O16	"Wis"
+A17	"Tekko (D8)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (D8)")
+B17	"1D8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1D8")
+C17	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D17	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E17	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F17	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G17	"Melee Weapon"
+H17	"5 ft"
+I17	"one target"
+N17	"Nature"
+O17	"Int"
+A18	"Tekko (D10)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (D10)")
+B18	"1D10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1D10")
+C18	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D18	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E18	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F18	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G18	"Melee Weapon"
+H18	"5 ft"
+I18	"one target"
+N18	"Ninshou"
+O18	"Int"
+A19	"Tekko (D12)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (D12)")
+B19	"1D12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1D12")
+C19	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D19	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E19	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F19	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G19	"Melee Weapon"
+H19	"5 ft"
+I19	"one target"
+N19	"Perception"
+O19	"Wis"
+A20	"Tekko (2D6)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tekko (2D6)")
+B20	"2D6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"2D6")
+C20	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D20	"Unarmed, Grapple, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Grapple, Double")
+E20	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F20	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G20	"Melee Weapon"
+H20	"5 ft"
+I20	"one target"
+N20	"Performance"
+O20	"Cha"
+A21	"Senbon"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Senbon")
+B21	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C21	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D21	"Thrown (30/60), Multiattack, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (30/60), Multiattack, ammunition")
+E21	"Thrown/ Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown/ Ammunition")
+F21	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G21	"Ranged Weapon"
+H21	"30/60 ft"
+I21	"one target"
+N21	"Persuasion"
+O21	"Cha"
+A22	"Short Bow"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Short Bow")
+B22	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C22	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D22	"Range (60/180), Two-Handed, Finesse, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (60/180), Two-Handed, Finesse, ammunition")
+E22	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F22	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G22	"Ranged Weapon"
+H22	"60/180 ft"
+I22	"one target"
+N22	"Sleight of Hand"
+O22	"Dex"
+A23	"Shuriken"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Shuriken")
+B23	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C23	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D23	"Thrown (30/120), Multiattack, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (30/120), Multiattack, ammunition")
+E23	"Thrown/ Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown/ Ammunition")
+F23	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G23	"Ranged Weapon"
+H23	"30/120 ft"
+I23	"one target"
+N23	"Stealth"
+O23	"Dex"
+A24	"Sling"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Sling")
+B24	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C24	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D24	"Range (30/120), ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (30/120), ammunition")
+E24	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F24	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G24	"Ranged Weapon"
+H24	"30/120 ft"
+I24	"one target"
+N24	"Survival"
+O24	"Wis"
+A25	"Light Crossbow"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light Crossbow")
+B25	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C25	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D25	"Range (60/120), Two-Handed, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (60/120), Two-Handed, ammunition")
+E25	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F25	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G25	"Ranged Weapon"
+H25	"60/120 ft"
+I25	"one target"
+A26	"Bola"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bola")
+B26	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C26	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D26	"Thrown, Range (30/60), Trip, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown, Range (30/60), Trip, ammunition")
+E26	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F26	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G26	"Ranged Weapon"
+H26	"30/60 ft"
+I26	"one target"
+A27	"Broadsword"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Broadsword")
+B27	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C27	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D27	"Light, Finesse, Disarming"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Finesse, Disarming")
+E27	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F27	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G27	"Melee Weapon"
+H27	"5 ft"
+I27	"one target"
+A28	"Iron Claw"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Iron Claw")
+B28	"-"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"-")
+C28	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D28	"Unarmed, Finesse, Critical, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Finesse, Critical, Double")
+E28	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F28	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G28	"Melee Weapon"
+H28	"5 ft"
+I28	"one target"
+A29	"Tachi"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tachi")
+B29	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C29	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D29	"Versatile (1d10), Deadly"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Versatile (1d10), Deadly")
+E29	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F29	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G29	"Melee Weapon"
+H29	"5 ft"
+I29	"one target"
+A30	"Katana"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Katana")
+B30	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C30	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D30	"Deadly, Finesse"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly, Finesse")
+E30	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F30	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G30	"Melee Weapon"
+H30	"5 ft"
+I30	"one target"
+A31	"Katana (d10)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Katana (d10)")
+B31	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C31	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D31	"Deadly, Finesse"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly, Finesse")
+E31	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+G31	"Melee Weapon"
+H31	"5 ft"
+I31	"one target"
+A32	"Odachi"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Odachi")
+B32	"2d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"2d6")
+C32	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D32	"Critical, Heavy, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Critical, Heavy, Two-Handed")
+E32	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F32	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G32	"Melee Weapon"
+H32	"5 ft"
+I32	"one target"
+A33	"Knuckle Blades"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Knuckle Blades")
+B33	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C33	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D33	"Light, Finesse, Hidden"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Finesse, Hidden")
+E33	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F33	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G33	"Melee Weapon"
+H33	"5 ft"
+I33	"one target"
+A34	"Hidden Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Hidden Blade")
+B34	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C34	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D34	"Deadly, Lethal 5"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly, Lethal 5")
+E34	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F34	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G34	"Melee Weapon"
+H34	"5 ft"
+I34	"one target"
+A35	"Chained Spear"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Chained Spear")
+B35	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C35	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D35	"Reach 1, Trip, Grapple"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Trip, Grapple")
+E35	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F35	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G35	"Melee Weapon"
+H35	"10 ft"
+I35	"one target"
+A36	"Chigiriki"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Chigiriki")
+B36	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C36	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D36	"Reach 1, Trip, Disarm, Finesse"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Trip, Disarm, Finesse")
+E36	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F36	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G36	"Melee Weapon"
+H36	"10 ft"
+I36	"one target"
+A37	"Whip"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Whip")
+B37	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C37	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D37	"Reach 2, Trip, Finesse, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 2, Trip, Finesse, Winding")
+E37	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F37	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G37	"Melee Weapon"
+H37	"15 ft"
+I37	"one target"
+A38	"Battle Wire"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Battle Wire")
+B38	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C38	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D38	"Reach 2, Trip, Grapple, Finesse, Special*"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 2, Trip, Grapple, Finesse, Special*")
+E38	"Flail"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Flail")
+F38	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G38	"Melee Weapon"
+H38	"15 ft"
+I38	"one target"
+A39	"Naginata"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Naginata")
+B39	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C39	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D39	"Reach 1, Heavy, Trip, Two-Handed, Flexible (Bludgeoning d8)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Heavy, Trip, Two-Handed, Flexible (Bludgeoning d8)")
+E39	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F39	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G39	"Melee Weapon"
+H39	"10 ft"
+I39	"one target"
+A40	"Sasumata"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Sasumata")
+B40	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C40	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D40	"Reach 1, Grapple, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Grapple, Two-Handed")
+E40	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F40	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G40	"Melee Weapon"
+H40	"10 ft"
+I40	"one target"
+A41	"Great Axe"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Great Axe")
+B41	"1d12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d12")
+C41	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D41	"Deadly, Heavy, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly, Heavy, Two-Handed")
+E41	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F41	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G41	"Melee Weapon"
+H41	"5 ft"
+I41	"one target"
+A42	"Scythe"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Scythe")
+B42	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C42	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D42	"Reach 1, Deadly, Heavy, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Deadly, Heavy, Two-Handed")
+E42	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F42	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G42	"Melee Weapon"
+H42	"10 ft"
+I42	"one target"
+A43	"Tinbe Rochin"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tinbe Rochin")
+B43	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C43	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D43	"Blocking, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blocking, Two-Handed")
+E43	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F43	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G43	"Melee Weapon"
+H43	"5 ft"
+I43	"one target"
+A44	"Yari"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Yari")
+B44	"3d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d4")
+C44	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D44	"Reach 1, Heavy, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Heavy, Two-Handed")
+E44	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F44	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G44	"Melee Weapon"
+H44	"10 ft"
+I44	"one target"
+A45	"Hooked Lance"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Hooked Lance")
+B45	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C45	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D45	"Reach 1, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Two-Handed")
+E45	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F45	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G45	"Melee Weapon"
+H45	"10 ft"
+I45	"one target"
+A46	"Tetsubo"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tetsubo")
+B46	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C46	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D46	"Deadly 2, Heavy, Versatile (1d12)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Deadly 2, Heavy, Versatile (1d12)")
+E46	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F46	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G46	"Melee Weapon"
+H46	"5 ft"
+I46	"one target"
+A47	"Tonfa"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Tonfa")
+B47	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C47	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D47	"Light, Blocking, Hidden, Trip, Multiattack"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Blocking, Hidden, Trip, Multiattack")
+E47	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F47	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G47	"Melee Weapon"
+H47	"5 ft"
+I47	"one target"
+A48	"War Club"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"War Club")
+B48	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C48	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D48	"Reach 1, Heavy"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Heavy")
+E48	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F48	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G48	"Melee Weapon"
+H48	"10 ft"
+I48	"one target"
+A49	"Nunchaku"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Nunchaku")
+B49	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C49	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D49	"Light, Disarm, Multiattack, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Disarm, Multiattack, Winding")
+E49	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F49	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G49	"Melee Weapon"
+H49	"5 ft"
+I49	"one target"
+A50	"Combat Bracers"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Combat Bracers")
+B50	"-"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"-")
+C50	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D50	"Unarmed, Disarm, Double"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Disarm, Double")
+E50	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F50	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G50	"Melee Weapon"
+H50	"5 ft"
+I50	"one target"
+A51	"Jitte"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Jitte")
+B51	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C51	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D51	"Light, Blocking, Disarm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Light, Blocking, Disarm")
+E51	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F51	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G51	"Melee Weapon"
+H51	"5 ft"
+I51	"one target"
+A52	"Gunbai Fan"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Gunbai Fan")
+B52	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C52	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D52	"Blocking 2, Trip, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blocking 2, Trip, Two-Handed")
+E52	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F52	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G52	"Melee Weapon"
+H52	"5 ft"
+I52	"one target"
+A53	"Kanabo"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Kanabo")
+B53	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C53	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D53	"Critical, Heavy, Two Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Critical, Heavy, Two Handed")
+E53	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F53	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G53	"Melee Weapon"
+H53	"5 ft"
+I53	"one target"
+A54	"Otsuchi Hammer"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Otsuchi Hammer")
+B54	"3d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d4")
+C54	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D54	"Heavy, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Heavy, Two-Handed")
+E54	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F54	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G54	"Melee Weapon"
+H54	"5 ft"
+I54	"one target"
+A55	"Chakram"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Chakram")
+B55	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C55	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D55	"Thrown, (30/60), Light, Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown, (30/60), Light, Returning")
+E55	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F55	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G55	"Ranged Weapon"
+H55	"30/60 ft"
+I55	"one target"
+A56	"Monster Chakram"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Monster Chakram")
+B56	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C56	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D56	"Thrown, (60/120), Two-Handed, Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown, (60/120), Two-Handed, Returning")
+E56	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F56	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G56	"Ranged Weapon"
+H56	"60/120 ft"
+I56	"one target"
+A57	"Fuma-Shuriken"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Fuma-Shuriken")
+B57	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C57	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D57	"Thrown, (60/120), Hidden, Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown, (60/120), Hidden, Returning")
+E57	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F57	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G57	"Ranged Weapon"
+H57	"60/120 ft"
+I57	"one target"
+A58	"Monster Shuriken"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Monster Shuriken")
+B58	"1d12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d12")
+C58	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D58	"Thrown, (40/80), Heavy, Two-Handed, Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown, (40/80), Heavy, Two-Handed, Returning")
+E58	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F58	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G58	"Ranged Weapon"
+H58	"40/80 ft"
+I58	"one target"
+A59	"Torinawa"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Torinawa")
+B59	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C59	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D59	"Thrown (20/40), Grapple"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (20/40), Grapple")
+E59	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F59	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G59	"Ranged Weapon"
+H59	"20/40 ft"
+I59	"one target"
+A60	"Boomerang"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Boomerang")
+B60	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C60	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D60	"Thrown (60/90), Versatile (1d8), Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (60/90), Versatile (1d8), Returning")
+E60	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F60	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G60	"Ranged Weapon"
+H60	"60/90 ft"
+I60	"one target"
+A61	"Monster Boomerang"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Monster Boomerang")
+B61	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C61	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D61	"Thrown (90/120), Two-Handed, Heavy, Returning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown (90/120), Two-Handed, Heavy, Returning")
+E61	"Thrown"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Thrown")
+F61	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G61	"Ranged Weapon"
+H61	"90/120 ft"
+I61	"one target"
+A62	"Longbow"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Longbow")
+B62	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C62	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D62	"Range (120/180), Finesse, Two-Handed, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (120/180), Finesse, Two-Handed, ammunition")
+E62	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F62	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G62	"Ranged Weapon"
+H62	"120/180 ft"
+I62	"one target"
+A63	"Crossbow, Hand"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Crossbow, Hand")
+B63	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C63	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D63	"Range (30/120), Light, Loading, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (30/120), Light, Loading, ammunition")
+E63	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F63	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G63	"Ranged Weapon"
+H63	"30/120 ft"
+I63	"one target"
+A64	"Crossbow, Heavy"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Crossbow, Heavy")
+B64	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C64	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D64	"Range (30/120), Heavy, Finesse, Loading, ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (30/120), Heavy, Finesse, Loading, ammunition")
+E64	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F64	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G64	"Ranged Weapon"
+H64	"30/120 ft"
+I64	"one target"
+A65	"Blowgun"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blowgun")
+B65	"1d4"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d4")
+C65	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D65	"Range (25/100), ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (25/100), ammunition")
+E65	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F65	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G65	"Ranged Weapon"
+H65	"25/100 ft"
+I65	"one target"
+A66	"Sansetsukon \n (3-Section Staff)"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Sansetsukon 
+ (3-Section Staff)")
+B66	"1d10"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d10")
+C66	"Bludgeoning"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Bludgeoning")
+D66	"Reach 1, Disarm, Trip, Two-Handed, Finesse, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Disarm, Trip, Two-Handed, Finesse, Winding")
+E66	"Power"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Power")
+F66	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G66	"Melee Weapon"
+H66	"10 ft"
+I66	"one target"
+A67	"Triple-Bladed Scythe"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Triple-Bladed Scythe")
+B67	"1d12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d12")
+C67	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D67	"Reach 2, Deadly 2, Two-Handed, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 2, Deadly 2, Two-Handed, Winding")
+E67	"Polearm"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Polearm")
+F67	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G67	"Melee Weapon"
+H67	"15 ft"
+I67	"one target"
+A68	"Cleaver Sword"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Cleaver Sword")
+B68	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C68	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D68	"Finesse, Critical, Deadly"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Finesse, Critical, Deadly")
+E68	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F68	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G68	"Melee Weapon"
+H68	"5 ft"
+I68	"one target"
+A69	"Triple Katar"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Triple Katar")
+B69	"1d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d6")
+C69	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D69	"Unarmed, Light, Blocking 2, Hidden"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Unarmed, Light, Blocking 2, Hidden")
+E69	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F69	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G69	"Melee Weapon"
+H69	"5 ft"
+I69	"one target"
+A70	"Urumi"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Urumi")
+B70	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C70	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D70	"Reach 1, Finesse, Disarm, Trip, Grapple, Winding"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Reach 1, Finesse, Disarm, Trip, Grapple, Winding")
+E70	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F70	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G70	"Melee Weapon"
+H70	"10 ft"
+I70	"one target"
+A71	"Chokuto"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Chokuto")
+B71	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C71	"Slashing/Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing/Piercing")
+D71	"Finesse, Critical, Lethal 2"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Finesse, Critical, Lethal 2")
+E71	"Blade"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Blade")
+F71	"STR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"STR")
+G71	"Melee Weapon"
+H71	"5 ft"
+I71	"one target"
+A72	"Matchlock Pistol"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Matchlock Pistol")
+B72	"3d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d6")
+C72	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D72	"Range (15/60), Light, Loading, ammunition, Volatile 3"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (15/60), Light, Loading, ammunition, Volatile 3")
+E72	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F72	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G72	"Ranged Weapon"
+H72	"15/60 ft"
+I72	"one target"
+A73	"Matchlock Rifle"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Matchlock Rifle")
+B73	"3d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d8")
+C73	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D73	"Range (60/150), Loading, Two-Handed, ammunition, Volatile 4."	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (60/150), Loading, Two-Handed, ammunition, Volatile 4.")
+E73	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F73	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G73	"Ranged Weapon"
+H73	"60/150 ft"
+I73	"one target"
+A74	"Hiya Taihou"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Hiya Taihou")
+B74	"6d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"6d6")
+C74	"Fire"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Fire")
+D74	"Range (60/150), Loading, Two-Handed ammunition, Volatile 5"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (60/150), Loading, Two-Handed ammunition, Volatile 5")
+E74	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F74	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G74	"Ranged Weapon"
+H74	"60/150 ft"
+I74	"one target"
+A75	"Combat Scroll"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Combat Scroll")
+B75	"1d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d8")
+C75	"Variable"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Variable")
+D75	"Range (30/90), Evocation"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (30/90), Evocation")
+E75	"-"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"-")
+F75	"VAR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"VAR")
+G75	"Ranged Weapon"
+H75	"30/90 ft"
+I75	"one target"
+A76	"Giant Combat Scroll"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Giant Combat Scroll")
+B76	"1d12"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"1d12")
+C76	"Variable"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Variable")
+D76	"Range (60/180), Evocation, Two-Handed"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (60/180), Evocation, Two-Handed")
+E76	"-"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"-")
+F76	"VAR"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"VAR")
+G76	"Ranged Weapon"
+H76	"60/180 ft"
+I76	"one target"
+A77	"Ballistic Kunai Gun"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ballistic Kunai Gun")
+B77	"3d6"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d6")
+C77	"Piercing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Piercing")
+D77	"Range (30/60), Loading, ammunition, multiattack, Volatile 3"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (30/60), Loading, ammunition, multiattack, Volatile 3")
+E77	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F77	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G77	"Ranged Weapon"
+H77	"30/60 ft"
+I77	"one target"
+A78	"Ballistic Shuriken Rifle"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ballistic Shuriken Rifle")
+B78	"3d8"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"3d8")
+C78	"Slashing"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Slashing")
+D78	"Range (120), Loading, Two-Handed, ammunition, multiattack, Volatile 5"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Range (120), Loading, Two-Handed, ammunition, multiattack, Volatile 5")
+E78	"Ammunition"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"Ammunition")
+F78	"DEX"	FORMULA: IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),"DEX")
+G78	"Ranged Weapon"
+H78	"120 ft"
+I78	"one target"

@@ -1,0 +1,22 @@
+[
+"• 1 ação de turno completo: quando conjurado, o alcance deste jutsu torna-se Pessoal (raio de 30 pés), e todas as criaturas à sua escolha no alcance recuperam 3d8+5 pontos de vida.",
+"Rank C: 2; rank B: 3; rank A: 4; rank S: 5.) Em cada um dos seus turnos, você pode usar uma ação bônus para comandar mentalmente qualquer criatura criada com este jutsu que esteja a até 60 pés de você.",
+"• Criaturas que começarem seus turnos dentro da névoa vermelha com menos que seus pontos de vida máximos perdem, em chakra, 4 + metade de qualquer dano de Sangramento que sofrerem.",
+"Ao fazer isso, na primeira vez de cada turno em que causar dano com este jutsu, se a criatura tiver qualquer quantidade de ranks de Chocado (Shocked), aumente a margem de ameaça de crítico deste jutsu em +1.",
+"No acerto, relâmpagos explodem de baixo do alvo para cima, causando 4d8 de dano elétrico e lançando-o 20 pés no ar.",
+"Se não houver nenhuma criatura ao seu alcance, a criatura não faz nada neste turno.\n9–10: a criatura pode agir e se mover normalmente.",
+"Uma criatura em Frenesi faz um teste de resistência de Carisma ao fim de cada um de seus turnos, encerrando os efeitos deste jutsu sobre ela no sucesso.",
+"Na falha na resistência, você pode fazer um ataque desarmado contra o alvo, causando duas vezes seu [dano desarmado] no acerto.",
+"Faça dois ataques de Taijutsu contra uma criatura no alcance, causando seu [dano desarmado] no acerto.",
+"Faça um ataque de Taijutsu à distância contra uma criatura no alcance. No acerto, você causa seu [dano da arma] +1d8.",
+"Faça um ataque de Taijutsu à distância; no acerto, você causa seu [dano da arma] +1d6.",
+"No acerto, você causa seu [dano da arma] +2d8 e pode então escolher outra criatura até a qual possa traçar uma linha reta a partir do primeiro alvo, sem exceder o alcance da arma, como se o ataque se originasse no primeiro alvo.",
+"Faça um segundo ataque de Taijutsu à distância, causando [dano da arma] +2d6 no acerto.",
+"Na primeira vez de cada turno em que causar dano com um ataque de arma corpo a corpo ou de Taijutsu feito usando um Bukijutsu com o prefixo Breath of Sound, adicione seu nível ao dano causado.",
+"Faça um ataque corpo a corpo de Taijutsu contra o inimigo mais próximo no alcance, causando duas vezes seu [dano da arma] no acerto.",
+"No sucesso, o alvo sofre metade do dano.",
+"Todas as criaturas à sua escolha em uma linha de 5 pés de largura e 30 pés de comprimento que parte de você devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] + 3d8 de dano de força e ficam Caídas (Prone), Cegas (Blinded) e Surdas (Deafened) por 1 minuto. No sucesso, sofrem metade do dano e nenhum outro efeito.",
+"Golpe Yang: faça um ataque corpo a corpo de Taijutsu, causando seu [dano da arma] no acerto.",
+"No sucesso, o alvo sofre metade do dano.\nQuebra (Break): selecione uma criatura-alvo dentro de uma distância igual ao seu deslocamento completo.",
+"Todas as criaturas no alcance de uma dessas linhas devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dado de dano da arma] + 2d8 de dano do tipo do jutsu que aumenta seu dano. Este jutsu ignora restrições que impeçam bônus de dano de jutsus de se aplicarem várias vezes. No sucesso, sofrem metade do dano."
+]

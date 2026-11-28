@@ -1,0 +1,54 @@
+{
+  "kage_pages": 81,
+  "bingo_pages": 70,
+  "pack1_pages": 29,
+  "jutsus": 1820,
+  "jutsu_distinct_names": 1817,
+  "jutsu_duplicate_names": {
+    "OVERDRIVE": [
+      "xlsx-jutsu-0539",
+      "xlsx-jutsu-1584"
+    ],
+    "STORM": [
+      "xlsx-jutsu-1153",
+      "xlsx-jutsu-1451"
+    ],
+    "PENETRATE": [
+      "xlsx-jutsu-1183",
+      "xlsx-jutsu-1453"
+    ]
+  },
+  "jutsu_ranks_normalized": {
+    "E": 31,
+    "D": 634,
+    "C": 473,
+    "B": 350,
+    "A": 231,
+    "S": 100,
+    "nao_normalizado": 1
+  },
+  "traits_planilha": 899,
+  "traits_excluidos": 15,
+  "traits_por_tipo": {
+    "General": 123,
+    "Role": 149,
+    "Clan": 348,
+    "Class Mod": 65,
+    "Affiliation": 105,
+    "Passives": 108,
+    "Fight": 1
+  },
+  "traits_pack1": 150,
+  "traits_pack1_por_rank": {
+    "D": 50,
+    "C": 40,
+    "B": 30,
+    "A": 20,
+    "S": 10
+  },
+  "xlsx_comments": 144,
+  "xlsx_hyperlinks": 34,
+  "xlsx_sheets": 15,
+  "xlsx_cells": 52978,
+  "xlsx_formulas": 42073
+}

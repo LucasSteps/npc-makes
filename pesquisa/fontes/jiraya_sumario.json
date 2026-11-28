@@ -1,0 +1,8537 @@
+[
+ [
+  1,
+  "Credits",
+  2
+ ],
+ [
+  1,
+  "Table of Content",
+  3
+ ],
+ [
+  1,
+  "Ninjutsu",
+  4
+ ],
+ [
+  2,
+  "Non-Elemental",
+  4
+ ],
+ [
+  3,
+  "E-Rank:",
+  4
+ ],
+ [
+  4,
+  "Chakra Hands",
+  4
+ ],
+ [
+  4,
+  "Chakra Movement",
+  4
+ ],
+ [
+  4,
+  "Chakra Pulse",
+  4
+ ],
+ [
+  4,
+  "Chakra Blow",
+  4
+ ],
+ [
+  4,
+  "Enhanced Defense",
+  4
+ ],
+ [
+  4,
+  "Enhanced Resistance",
+  4
+ ],
+ [
+  4,
+  "Enhanced Skill",
+  5
+ ],
+ [
+  4,
+  "Escape Technique",
+  5
+ ],
+ [
+  4,
+  "Finger Carving Seal",
+  5
+ ],
+ [
+  4,
+  "Firecracker Flash",
+  5
+ ],
+ [
+  4,
+  "Invisibility Cloak",
+  5
+ ],
+ [
+  4,
+  "Light",
+  5
+ ],
+ [
+  4,
+  "Mending",
+  5
+ ],
+ [
+  4,
+  "Sealing Art: String Light Formation",
+  6
+ ],
+ [
+  4,
+  "Medical Release: Virtue",
+  6
+ ],
+ [
+  3,
+  "D-Rank:",
+  6
+ ],
+ [
+  4,
+  "Advanced Transformation",
+  6
+ ],
+ [
+  4,
+  "Alarming Technique",
+  6
+ ],
+ [
+  4,
+  "Arms of Buddha",
+  6
+ ],
+ [
+  4,
+  "Beast Imitating Art: Bat",
+  6
+ ],
+ [
+  4,
+  "Beast Imitating Art: Deer",
+  7
+ ],
+ [
+  4,
+  "Beast Imitating Art: Lizard",
+  7
+ ],
+ [
+  4,
+  "Beast Imitating Art: Pidgeon",
+  7
+ ],
+ [
+  4,
+  "Beast Imitating Art: Rats",
+  7
+ ],
+ [
+  4,
+  "Beast Imitating Art: Retrieval Hawk",
+  8
+ ],
+ [
+  4,
+  "Beast Imitating Art: Snake",
+  8
+ ],
+ [
+  4,
+  "Body Camouflage",
+  8
+ ],
+ [
+  4,
+  "Body Flicker",
+  8
+ ],
+ [
+  4,
+  "Calling on Tears Technique",
+  8
+ ],
+ [
+  4,
+  "Catapult Technique",
+  8
+ ],
+ [
+  4,
+  "Chakra Bolt",
+  9
+ ],
+ [
+  4,
+  "Chakra Leaping",
+  9
+ ],
+ [
+  4,
+  "Chakra Mark",
+  9
+ ],
+ [
+  4,
+  "Chakra Shield",
+  9
+ ],
+ [
+  4,
+  "Chakra Skin",
+  10
+ ],
+ [
+  4,
+  "Darkvision",
+  10
+ ],
+ [
+  4,
+  "Enhanced Reactions",
+  10
+ ],
+ [
+  4,
+  "Hollow Stars",
+  10
+ ],
+ [
+  4,
+  "Ink Clone",
+  11
+ ],
+ [
+  4,
+  "Lock/Release",
+  11
+ ],
+ [
+  4,
+  "Medical Release: Acid Armor",
+  11
+ ],
+ [
+  4,
+  "Medical Release: Acid Beam",
+  11
+ ],
+ [
+  4,
+  "Medical Release: Acid String",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Acid Tail",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Acid Whips",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Acidic Cleanse",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Broken Body",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Corrupt Missile",
+  12
+ ],
+ [
+  4,
+  "Medical Release: Corruption",
+  13
+ ],
+ [
+  4,
+  "Medical Release: Detect Poison and Disease",
+  13
+ ],
+ [
+  4,
+  "Medical Release: Ensnaring Strike",
+  13
+ ],
+ [
+  4,
+  "Medical Release: Goodberry",
+  13
+ ],
+ [
+  4,
+  "Medical Release: Grim Mask",
+  13
+ ],
+ [
+  4,
+  "Medical Release: Grim Siphon",
+  14
+ ],
+ [
+  4,
+  "Medical Release: Grim Weapon",
+  14
+ ],
+ [
+  4,
+  "Medical Release: Healing Elixir",
+  14
+ ],
+ [
+  4,
+  "Medical Release: Adept Healing",
+  14
+ ],
+ [
+  4,
+  "Medical Release: Honey Bee Technique",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Necrosis",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Poison Bullet",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Poison Stinger",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Poisonous Blast",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Toxic Extraction",
+  15
+ ],
+ [
+  4,
+  "Medical Release: Toxic Fangs",
+  16
+ ],
+ [
+  4,
+  "Medical Release: Twisted Healing",
+  16
+ ],
+ [
+  4,
+  "Medical Release: Venom Shock",
+  16
+ ],
+ [
+  4,
+  "Medical Release: Venomous Shards",
+  16
+ ],
+ [
+  4,
+  "Medical Release: Wither and Bloom",
+  16
+ ],
+ [
+  4,
+  "Medical Release: Wounds",
+  16
+ ],
+ [
+  4,
+  "Oppressive Aura",
+  17
+ ],
+ [
+  4,
+  "Sealing Art: Bind",
+  17
+ ],
+ [
+  4,
+  "Sealing Art: Block",
+  17
+ ],
+ [
+  4,
+  "Sealing Art: Fracture",
+  17
+ ],
+ [
+  4,
+  "Sealing Art: Lock",
+  17
+ ],
+ [
+  4,
+  "Sealing Art: Reverberate",
+  18
+ ],
+ [
+  4,
+  "Sensing Technique",
+  18
+ ],
+ [
+  4,
+  "Shadow Snake Bite",
+  18
+ ],
+ [
+  4,
+  "Substitution Technique",
+  18
+ ],
+ [
+  4,
+  "Summoning Technique",
+  18
+ ],
+ [
+  4,
+  "Thunderous Screech",
+  19
+ ],
+ [
+  3,
+  "C-Rank:",
+  19
+ ],
+ [
+  4,
+  "Beast Imitating Art: Bear",
+  19
+ ],
+ [
+  4,
+  "Beast Imitating Art: Lion",
+  19
+ ],
+ [
+  4,
+  "Beast Senses",
+  19
+ ],
+ [
+  4,
+  "Chakra Sphere",
+  20
+ ],
+ [
+  4,
+  "Chakra Tentacles",
+  20
+ ],
+ [
+  4,
+  "Sealing Art: Darkness",
+  20
+ ],
+ [
+  4,
+  "Hair Binding Technique",
+  20
+ ],
+ [
+  4,
+  "Hiding in Shadow Technique",
+  21
+ ],
+ [
+  4,
+  "Living Weapon",
+  21
+ ],
+ [
+  4,
+  "Medical Release: Acid Spray",
+  21
+ ],
+ [
+  4,
+  "Medical Release: Acidic Blast",
+  21
+ ],
+ [
+  4,
+  "Medical Release: Acidic Blood",
+  21
+ ],
+ [
+  4,
+  "Medical Release: Acidic Bolt",
+  21
+ ],
+ [
+  4,
+  "Medical Release: Aid",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Aura of Life",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Aura of Purity",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Chakra Needles",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Chakra Transfer",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Corrupt Wave",
+  22
+ ],
+ [
+  4,
+  "Medical Release: Encroaching Entropy",
+  23
+ ],
+ [
+  4,
+  "Medical Release: Grim Blade",
+  23
+ ],
+ [
+  4,
+  "Medical Release: Grim Legion",
+  23
+ ],
+ [
+  4,
+  "Medical Release: Medical Aura",
+  23
+ ],
+ [
+  4,
+  "Medical Release: Metallic Rust",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Play Dead",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Poison Mist Technique",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Poison Weapon",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Ray of Sickness",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Restorative",
+  24
+ ],
+ [
+  4,
+  "Medical Release: Spore caller",
+  25
+ ],
+ [
+  4,
+  "Medical Release: Stinking Cloud",
+  25
+ ],
+ [
+  4,
+  "Medical Release: Transfer of Life",
+  25
+ ],
+ [
+  4,
+  "Medical Release: Vampiric Touch",
+  25
+ ],
+ [
+  4,
+  "Medical Release: Venomous Haze",
+  25
+ ],
+ [
+  4,
+  "Medical Release: Venomous Reflux",
+  26
+ ],
+ [
+  4,
+  "Medical Release: Wall of Bee’s",
+  26
+ ],
+ [
+  4,
+  "Needle Jizo",
+  26
+ ],
+ [
+  4,
+  "Rasengan",
+  26
+ ],
+ [
+  4,
+  "Sealing Art: Splinter",
+  27
+ ],
+ [
+  4,
+  "Sealing Art: Chakra Dispel",
+  27
+ ],
+ [
+  4,
+  "Sealing Art: Circle of Defiance",
+  27
+ ],
+ [
+  4,
+  "Sealing Art: Curse",
+  27
+ ],
+ [
+  4,
+  "Sealing Art: Inanimate Puppet",
+  28
+ ],
+ [
+  4,
+  "Sealing Art: Mark of Finding",
+  28
+ ],
+ [
+  4,
+  "Sealing Art: Mobility Restriction",
+  28
+ ],
+ [
+  4,
+  "Shadow Clone Technique",
+  29
+ ],
+ [
+  4,
+  "Shadow Shuriken Technique",
+  29
+ ],
+ [
+  4,
+  "Shatter",
+  29
+ ],
+ [
+  3,
+  "B-Rank:",
+  30
+ ],
+ [
+  4,
+  "Beast Imitating Art: Tiger",
+  30
+ ],
+ [
+  4,
+  "Bestial Art: Lycanthrope",
+  30
+ ],
+ [
+  4,
+  "Explosive Substitution Technique",
+  30
+ ],
+ [
+  4,
+  "Kagura’s Mind Eye",
+  31
+ ],
+ [
+  4,
+  "Life Transference",
+  31
+ ],
+ [
+  4,
+  "Lion Mane: Hunting Predator",
+  32
+ ],
+ [
+  4,
+  "Medical Release: Acidic Blade",
+  32
+ ],
+ [
+  4,
+  "Medical Release: Blood Rot Curse",
+  32
+ ],
+ [
+  4,
+  "Medical Release: Body Pathway Derangement",
+  32
+ ],
+ [
+  4,
+  "Medical Release: Contagion",
+  33
+ ],
+ [
+  4,
+  "Medical Release: Dead Heartbeat Technique",
+  33
+ ],
+ [
+  4,
+  "Medical Release: Death Ward",
+  33
+ ],
+ [
+  4,
+  "Medical Release: Grim Calling",
+  33
+ ],
+ [
+  4,
+  "Medical Release: Investiture of Acid",
+  34
+ ],
+ [
+  4,
+  "Medical Release: Reconstructive Hand",
+  34
+ ],
+ [
+  4,
+  "Medical Release: Revival",
+  34
+ ],
+ [
+  4,
+  "Medical Release: Spores of Ruin",
+  34
+ ],
+ [
+  4,
+  "Medical Release: Strength of 100",
+  35
+ ],
+ [
+  4,
+  "Medical Release: Venom Shower",
+  35
+ ],
+ [
+  4,
+  "Medical Release: Vitriolic Sphere",
+  35
+ ],
+ [
+  4,
+  "Medical Release: Water to Acid",
+  35
+ ],
+ [
+  4,
+  "Non-detection",
+  35
+ ],
+ [
+  4,
+  "Sealing Art: Banishing Seal",
+  36
+ ],
+ [
+  4,
+  "Sealing Art: Circle of Authority",
+  36
+ ],
+ [
+  4,
+  "Sealing Art: Commune",
+  36
+ ],
+ [
+  4,
+  "Sealing Art: Curse of the Prey",
+  36
+ ],
+ [
+  4,
+  "Sealing Art: Dimensional Pocket",
+  37
+ ],
+ [
+  4,
+  "Sealing Art: Displacement Sealing Trap",
+  37
+ ],
+ [
+  4,
+  "Sealing Art: Divination Technique",
+  37
+ ],
+ [
+  4,
+  "Sealing Art: Gift of the Apex",
+  37
+ ],
+ [
+  4,
+  "Sealing Art: Warding Seal",
+  38
+ ],
+ [
+  4,
+  "Summoning: Rashomon",
+  38
+ ],
+ [
+  4,
+  "Thousand-Armed Murder",
+  38
+ ],
+ [
+  4,
+  "Tobirama’s Private Sanctum",
+  38
+ ],
+ [
+  3,
+  "A-Rank:",
+  39
+ ],
+ [
+  4,
+  "Animate Objects",
+  39
+ ],
+ [
+  4,
+  "Beast Imitating Art: Oni Twins",
+  39
+ ],
+ [
+  4,
+  "Bestial Art: Predator",
+  40
+ ],
+ [
+  4,
+  "Crown of Stars",
+  40
+ ],
+ [
+  4,
+  "Excellent Chakra Spears",
+  40
+ ],
+ [
+  4,
+  "Fission Technique",
+  41
+ ],
+ [
+  4,
+  "Flying Thunder God",
+  41
+ ],
+ [
+  4,
+  "Lion Mane: Needle Hell",
+  41
+ ],
+ [
+  4,
+  "Medical Release: Aura of Power",
+  41
+ ],
+ [
+  4,
+  "Medical Release: Casualty Puppet",
+  42
+ ],
+ [
+  4,
+  "Medical Release: Corrosive Plume",
+  42
+ ],
+ [
+  4,
+  "Medical Release: Grim Reality",
+  42
+ ],
+ [
+  4,
+  "Medical Release: Healing Wave",
+  42
+ ],
+ [
+  4,
+  "Medical Release: Negative Emotion Sensing",
+  43
+ ],
+ [
+  4,
+  "Medical Release: Regenerate",
+  43
+ ],
+ [
+  4,
+  "Medical Release: Scorpions Sting",
+  43
+ ],
+ [
+  4,
+  "Medical Release: Wilt",
+  43
+ ],
+ [
+  4,
+  "Reverse Seal Summoning",
+  43
+ ],
+ [
+  4,
+  "Sealing Art: Forcecage",
+  43
+ ],
+ [
+  4,
+  "Sealing Art: Seal of Discord",
+  44
+ ],
+ [
+  4,
+  "Sealing Art: Shining Stars, Soaring Strike",
+  44
+ ],
+ [
+  4,
+  "Sealing Art: Tethered Essence",
+  44
+ ],
+ [
+  4,
+  "Sealing Art: Tobirama’s Sword",
+  45
+ ],
+ [
+  4,
+  "Touch of Death",
+  45
+ ],
+ [
+  3,
+  "S-Rank:",
+  45
+ ],
+ [
+  4,
+  "Chakra Distortion Field",
+  45
+ ],
+ [
+  4,
+  "Medical Release: Strength of 1000",
+  45
+ ],
+ [
+  4,
+  "Demiplane",
+  46
+ ],
+ [
+  4,
+  "Flying Thunder God: Guiding Thunder",
+  46
+ ],
+ [
+  4,
+  "Four Yang Formation",
+  46
+ ],
+ [
+  4,
+  "Medical Release: Blood to Acid",
+  46
+ ],
+ [
+  4,
+  "Medical Release: Genocide",
+  47
+ ],
+ [
+  4,
+  "Medical Release: Heal",
+  47
+ ],
+ [
+  4,
+  "Medical Release: Impending End",
+  47
+ ],
+ [
+  4,
+  "Medical Release: Plague",
+  47
+ ],
+ [
+  4,
+  "Medical Release: Supreme Poison Deity",
+  48
+ ],
+ [
+  4,
+  "Plane Shift",
+  48
+ ],
+ [
+  4,
+  "Reality Break",
+  48
+ ],
+ [
+  4,
+  "Reaper Death Seal",
+  49
+ ],
+ [
+  4,
+  "Sealing Art: Gate of the Afterlife",
+  49
+ ],
+ [
+  4,
+  "Sealing Art: Impure World Destruction",
+  49
+ ],
+ [
+  4,
+  "Sealing Art: Void",
+  49
+ ],
+ [
+  2,
+  "Earth Release",
+  50
+ ],
+ [
+  3,
+  "D-Rank:",
+  50
+ ],
+ [
+  4,
+  "Earth Release: Agonizing Thorn",
+  50
+ ],
+ [
+  4,
+  "Earth Release: Bedrock Coffin",
+  50
+ ],
+ [
+  4,
+  "Earth Release: Bedrock Skin",
+  50
+ ],
+ [
+  4,
+  "Earth Release: Dominus Banner",
+  50
+ ],
+ [
+  4,
+  "Earth Release: Calcite: Might",
+  51
+ ],
+ [
+  4,
+  "Earth Release: Earth Flow River",
+  51
+ ],
+ [
+  4,
+  "Earth Release: Earth Spine Grudge",
+  51
+ ],
+ [
+  4,
+  "Earth Release: Earthen Entanglement",
+  51
+ ],
+ [
+  4,
+  "Earth Release: Earthen Grasp",
+  51
+ ],
+ [
+  4,
+  "Earth Release: Earthen Tremor",
+  52
+ ],
+ [
+  4,
+  "Earth Release: Geo Breastplate",
+  52
+ ],
+ [
+  4,
+  "Earth Release: Geo Genesis",
+  52
+ ],
+ [
+  4,
+  "Earth Release: Geo Isotoma",
+  52
+ ],
+ [
+  4,
+  "Earth Release: Geo Resonance",
+  52
+ ],
+ [
+  4,
+  "Earth Release: Geolocation",
+  53
+ ],
+ [
+  4,
+  "Earth Release: Golden Gems",
+  53
+ ],
+ [
+  4,
+  "Earth Release: Headhunter Technique",
+  53
+ ],
+ [
+  4,
+  "Earth Release: Jade Devotion",
+  53
+ ],
+ [
+  4,
+  "Earth Release: Jade Rain",
+  53
+ ],
+ [
+  4,
+  "Earth Release: Jade Screen",
+  54
+ ],
+ [
+  4,
+  "Earth Release: Mole Movement",
+  54
+ ],
+ [
+  4,
+  "Earth Release: Mud Wave",
+  54
+ ],
+ [
+  4,
+  "Earth Release: Rising Rock Technique",
+  54
+ ],
+ [
+  4,
+  "Earth Release: Rock Shuriken",
+  54
+ ],
+ [
+  4,
+  "Earth Release: Stone Fist",
+  55
+ ],
+ [
+  4,
+  "Earth Release: Tectonic Tide",
+  55
+ ],
+ [
+  3,
+  "C-Rank:",
+  55
+ ],
+ [
+  4,
+  "Earth Release: Calcite: Swift",
+  55
+ ],
+ [
+  4,
+  "Earth Release: Crystalized Ascension",
+  55
+ ],
+ [
+  4,
+  "Earth Release: Dark Rock",
+  55
+ ],
+ [
+  4,
+  "Earth Release: Earth Clone",
+  56
+ ],
+ [
+  4,
+  "Earth Release: Earth Dragon Bullet",
+  56
+ ],
+ [
+  4,
+  "Earth Release: Earth Flow Spears",
+  56
+ ],
+ [
+  4,
+  "Earth Release: Geo Progeniture",
+  56
+ ],
+ [
+  4,
+  "Earth Release: Geo Rockblade",
+  57
+ ],
+ [
+  4,
+  "Earth Release: Guide to Resistance",
+  57
+ ],
+ [
+  4,
+  "Earth Release: Moving Earth Core",
+  57
+ ],
+ [
+  4,
+  "Earth Release: Mud Wolf",
+  57
+ ],
+ [
+  4,
+  "Earth Release: Rending Drill Fang",
+  58
+ ],
+ [
+  4,
+  "Earth Release: Rock Tank",
+  58
+ ],
+ [
+  4,
+  "Earth Release: Sand Armor",
+  58
+ ],
+ [
+  4,
+  "Earth Release: Sand Coffin Binding",
+  58
+ ],
+ [
+  4,
+  "Earth Release: Sandstorm",
+  58
+ ],
+ [
+  4,
+  "Earth Release: Tectonic Wave",
+  59
+ ],
+ [
+  4,
+  "Earth Release: Terrashield",
+  59
+ ],
+ [
+  4,
+  "Earth Release: Turning Palm",
+  59
+ ],
+ [
+  3,
+  "B-Rank:",
+  59
+ ],
+ [
+  4,
+  "Earth Release: Antlion Collapse",
+  59
+ ],
+ [
+  4,
+  "Earth Release: Bottomless Swamp",
+  60
+ ],
+ [
+  4,
+  "Earth Release: Calcite: Power",
+  60
+ ],
+ [
+  4,
+  "Earth Release: Cradle of Jade",
+  60
+ ],
+ [
+  4,
+  "Earth Release: Crystallization: Weiss",
+  60
+ ],
+ [
+  4,
+  "Earth Release: Earth Prison Dome",
+  61
+ ],
+ [
+  4,
+  "Earth Release: Earth-Style Wall",
+  61
+ ],
+ [
+  4,
+  "Earth Release: Iron Skinned Spear",
+  61
+ ],
+ [
+  4,
+  "Earth Release: Lapis Dominion",
+  61
+ ],
+ [
+  4,
+  "Earth Release: Lazuli Tusk",
+  62
+ ],
+ [
+  4,
+  "Earth Release: Mausoleum Dumpling",
+  62
+ ],
+ [
+  4,
+  "Earth Release: Sandwich Technique",
+  62
+ ],
+ [
+  4,
+  "Earth Release: Stone Bamboo Shoot",
+  62
+ ],
+ [
+  4,
+  "Earth Release: Unphased Rock",
+  62
+ ],
+ [
+  3,
+  "A-Rank:",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Added/Reduced Weight",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Calcite: Tenacity",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Crystal Arcanum",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Gravity Break",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Ironstone Hardening",
+  63
+ ],
+ [
+  4,
+  "Earth Release: Jade Forest",
+  64
+ ],
+ [
+  4,
+  "Earth Release: Starfall Wake",
+  64
+ ],
+ [
+  4,
+  "Earth Release: Stone Dragon",
+  64
+ ],
+ [
+  4,
+  "Earth Release: Stone Forest",
+  65
+ ],
+ [
+  4,
+  "Earth Release: Stone Needle",
+  65
+ ],
+ [
+  3,
+  "S-Rank:",
+  65
+ ],
+ [
+  4,
+  "Earth Release: Diamond Bone Hardening",
+  65
+ ],
+ [
+  4,
+  "Earth Release: Meteor Fall",
+  65
+ ],
+ [
+  4,
+  "Earth Release: Moon fall",
+  65
+ ],
+ [
+  4,
+  "Earth Release: Partial Assimilation Cylinder",
+  66
+ ],
+ [
+  4,
+  "Earth Release: Particle Assimilation Cube",
+  66
+ ],
+ [
+  4,
+  "Earth Release: Star Shatter",
+  66
+ ],
+ [
+  2,
+  "Wind Release",
+  67
+ ],
+ [
+  3,
+  "D-Rank:",
+  67
+ ],
+ [
+  4,
+  "Wind Release: Air Bullet",
+  67
+ ],
+ [
+  4,
+  "Wind Release: Air Current Dance",
+  67
+ ],
+ [
+  4,
+  "Wind Release: Blurring Wind",
+  67
+ ],
+ [
+  4,
+  "Wind Release: Buffeting Airwaves",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Collective Gale",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Counter breeze",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Dust Wind",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Feather Fall",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Gale Palm",
+  68
+ ],
+ [
+  4,
+  "Wind Release: Gryphons Wing Beat",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Lions Growl",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Palm Vortex",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Passing Typhoon",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Peacock Whirlwind",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Raging Gale",
+  69
+ ],
+ [
+  4,
+  "Wind Release: Raging Vortex",
+  70
+ ],
+ [
+  4,
+  "Wind Release: Second Wind",
+  70
+ ],
+ [
+  4,
+  "Wind Release: Slicing Airwaves",
+  70
+ ],
+ [
+  4,
+  "Wind Release: Splitting Gale",
+  70
+ ],
+ [
+  4,
+  "Wind Release: Supporting Gale",
+  70
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Bomb",
+  71
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Rain",
+  71
+ ],
+ [
+  4,
+  "Wind Release: Violent Whirlwind",
+  71
+ ],
+ [
+  4,
+  "Wind Release: Zephyr Strike",
+  71
+ ],
+ [
+  3,
+  "C-Rank:",
+  72
+ ],
+ [
+  4,
+  "Wind Release: 1,000 Blades of the wind",
+  72
+ ],
+ [
+  4,
+  "Wind Release: Bursting Compressed Air",
+  72
+ ],
+ [
+  4,
+  "Wind Release: Gale Fists",
+  72
+ ],
+ [
+  4,
+  "Wind Release: Great Breakthrough",
+  72
+ ],
+ [
+  4,
+  "Wind Release: Lions Roar",
+  72
+ ],
+ [
+  4,
+  "Wind Release: Pressure Shockwave",
+  73
+ ],
+ [
+  4,
+  "Wind Release: Rakshasa Barrier",
+  73
+ ],
+ [
+  4,
+  "Wind Release: Recovering Breeze",
+  73
+ ],
+ [
+  4,
+  "Wind Release: Rotating Ferocious Wind",
+  74
+ ],
+ [
+  4,
+  "Wind Release: Sickle Weasel",
+  74
+ ],
+ [
+  4,
+  "Wind Release: Tearing Gale Palm",
+  74
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Barrier",
+  74
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Field",
+  74
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Shield",
+  75
+ ],
+ [
+  4,
+  "Wind Release: Wall of Wind",
+  75
+ ],
+ [
+  4,
+  "Wind Release: Whirlwind Movement",
+  75
+ ],
+ [
+  4,
+  "Wind Release: Whirlwind Spear",
+  75
+ ],
+ [
+  4,
+  "Wind Release: Whirlwind Thrust",
+  75
+ ],
+ [
+  4,
+  "Wind Release: Wind Friction Shatter",
+  76
+ ],
+ [
+  4,
+  "Wind Release: Wind Rider",
+  76
+ ],
+ [
+  3,
+  "B-Rank:",
+  76
+ ],
+ [
+  4,
+  "Wind Release: 10,000 Slicing Blades",
+  76
+ ],
+ [
+  4,
+  "Wind Release: Backlash",
+  76
+ ],
+ [
+  4,
+  "Wind Release: Cherishing Breezes",
+  77
+ ],
+ [
+  4,
+  "Wind Release: Divine Mountain Wind",
+  77
+ ],
+ [
+  4,
+  "Wind Release: Gale Blade",
+  77
+ ],
+ [
+  4,
+  "Wind Release: Great Sickle Weasel",
+  77
+ ],
+ [
+  4,
+  "Wind Release: Gryphons Talons",
+  77
+ ],
+ [
+  4,
+  "Wind Release: Gust Surge",
+  78
+ ],
+ [
+  4,
+  "Wind Release: Multilayered Gale",
+  78
+ ],
+ [
+  4,
+  "Wind Release: Thumb of Destruction",
+  78
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Blade",
+  78
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Great Sphere",
+  79
+ ],
+ [
+  4,
+  "Wind Release: Wind Cutter",
+  79
+ ],
+ [
+  4,
+  "Wind Release: Wyverns Surge",
+  79
+ ],
+ [
+  3,
+  "A-Rank:",
+  79
+ ],
+ [
+  4,
+  "Wind Release: Cast Net",
+  79
+ ],
+ [
+  4,
+  "Wind Release: Defiance Storm",
+  80
+ ],
+ [
+  4,
+  "Wind Release: Drilling Wind Bullet",
+  80
+ ],
+ [
+  4,
+  "Wind Release: Eye of the Storm",
+  80
+ ],
+ [
+  4,
+  "Wind Release: Lions Fang Blade",
+  80
+ ],
+ [
+  4,
+  "Wind Release: Never Ending Fall",
+  81
+ ],
+ [
+  4,
+  "Wind Release: Neverending Breath",
+  81
+ ],
+ [
+  4,
+  "Wind Release: Splitting Breeze",
+  81
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Serial Waves",
+  81
+ ],
+ [
+  4,
+  "Wind Release: Vacuum Wall",
+  81
+ ],
+ [
+  3,
+  "S-Rank:",
+  81
+ ],
+ [
+  4,
+  "Wind Release: 1 Million Blade Collision",
+  81
+ ],
+ [
+  4,
+  "Wind Release: Backlash Wave",
+  82
+ ],
+ [
+  4,
+  "Wind Release: Fanned Wind",
+  82
+ ],
+ [
+  4,
+  "Wind Release: Hurricane of Disaster",
+  82
+ ],
+ [
+  4,
+  "Wind Release: Spiraling Tempest",
+  83
+ ],
+ [
+  4,
+  "Wind Release: Tornado Explosion",
+  83
+ ],
+ [
+  2,
+  "Fire Release",
+  84
+ ],
+ [
+  3,
+  "D-Rank:",
+  84
+ ],
+ [
+  4,
+  "Fire Release: Absorb Heat",
+  84
+ ],
+ [
+  4,
+  "Fire Release: Ash Cloud",
+  84
+ ],
+ [
+  4,
+  "Fire Release: Blazing Ember",
+  84
+ ],
+ [
+  4,
+  "Fire Release: Blazing Hands",
+  84
+ ],
+ [
+  4,
+  "Fire Release: Blue Fire",
+  85
+ ],
+ [
+  4,
+  "Fire Release: Crimson Spider",
+  85
+ ],
+ [
+  4,
+  "Fire Release: Demons Lantern",
+  85
+ ],
+ [
+  4,
+  "Fire Release: Erupting Flame",
+  85
+ ],
+ [
+  4,
+  "Fire Release: Fireball",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Flame Bolt",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Flame Coat",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Flame Strike",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Flame Whip",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Fox Fire",
+  86
+ ],
+ [
+  4,
+  "Fire Release: Green Fire",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Hellfire Rejection",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Passionate Flames",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Phoenix Fire",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Rekindled Flames",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Sanguine Spear",
+  87
+ ],
+ [
+  4,
+  "Fire Release: Scorching Ray",
+  88
+ ],
+ [
+  4,
+  "Fire Release: Spark",
+  88
+ ],
+ [
+  4,
+  "Fire Release: Tempered Metals",
+  88
+ ],
+ [
+  4,
+  "Fire Release: White Fire",
+  88
+ ],
+ [
+  4,
+  "Fire Release: Wildfire",
+  88
+ ],
+ [
+  3,
+  "C-Rank:",
+  88
+ ],
+ [
+  4,
+  "Fire Release: Blazing Ash Pile",
+  88
+ ],
+ [
+  4,
+  "Fire Release: Blue Fire Ember",
+  89
+ ],
+ [
+  4,
+  "Fire Release: Burning Gaze",
+  89
+ ],
+ [
+  4,
+  "Fire Release: Dance of Fire",
+  89
+ ],
+ [
+  4,
+  "Fire Release: Dragon Flame Bombs",
+  89
+ ],
+ [
+  4,
+  "Fire Release: Ember",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Everflame Seeds",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Explosive Clone",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Fire Dragon Bullet",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Flame Armor",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Flaming Seals",
+  90
+ ],
+ [
+  4,
+  "Fire Release: Flaming Trap",
+  91
+ ],
+ [
+  4,
+  "Fire Release: Great Fireball",
+  91
+ ],
+ [
+  4,
+  "Fire Release: Greenflame Ember",
+  91
+ ],
+ [
+  4,
+  "Fire Release: Heated Body",
+  91
+ ],
+ [
+  4,
+  "Fire Release: Heated Sight",
+  91
+ ],
+ [
+  4,
+  "Fire Release: Heavenly Prison",
+  92
+ ],
+ [
+  4,
+  "Fire Release: Sanguine Blade",
+  92
+ ],
+ [
+  4,
+  "Fire Release: Searing Rush",
+  92
+ ],
+ [
+  4,
+  "Fire Release: White Fire Ember",
+  92
+ ],
+ [
+  3,
+  "B-Rank:",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Alchemist Flame",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Controlled Burst Movement",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Crossfire",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Dust To Dust",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Everflame Fruit",
+  93
+ ],
+ [
+  4,
+  "Fire Release: Fire Wall",
+  94
+ ],
+ [
+  4,
+  "Fire Release: Great Fire Cage",
+  94
+ ],
+ [
+  4,
+  "Fire Release: Great Flame Bomb",
+  94
+ ],
+ [
+  4,
+  "Fire Release: Heated Sun",
+  94
+ ],
+ [
+  4,
+  "Fire Release: Heavenly Flame",
+  95
+ ],
+ [
+  4,
+  "Fire Release: Investiture of Flame",
+  95
+ ],
+ [
+  4,
+  "Fire Release: Pyronado",
+  96
+ ],
+ [
+  4,
+  "Fire Release: Starfall",
+  96
+ ],
+ [
+  4,
+  "Fire Release: Sunbeam",
+  96
+ ],
+ [
+  3,
+  "A-Rank:",
+  96
+ ],
+ [
+  4,
+  "Fire Release: Blazing Fervor",
+  96
+ ],
+ [
+  4,
+  "Fire Release: Crimson Butterfly",
+  97
+ ],
+ [
+  4,
+  "Fire Release: Delayed Fire Missile",
+  97
+ ],
+ [
+  4,
+  "Fire Release: Fire Devastation",
+  97
+ ],
+ [
+  4,
+  "Fire Release: Fire Storm",
+  97
+ ],
+ [
+  4,
+  "Fire Release: Great Fire Absorption",
+  97
+ ],
+ [
+  4,
+  "Fire Release: Ignition",
+  98
+ ],
+ [
+  4,
+  "Fire Release: Nova",
+  98
+ ],
+ [
+  4,
+  "Fire Release: Relentless Blaze",
+  98
+ ],
+ [
+  4,
+  "Fire Release: Sunburst",
+  98
+ ],
+ [
+  3,
+  "S-Rank:",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Dawn",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Fiery Body",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Heat Snap",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Incinerating Dragon Fire",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Inferno Rain",
+  99
+ ],
+ [
+  4,
+  "Fire Release: Phoenix Blessing",
+  99
+ ],
+ [
+  2,
+  "Water Release",
+  100
+ ],
+ [
+  3,
+  "D-Rank:",
+  100
+ ],
+ [
+  4,
+  "Water Release: Dolphin Break",
+  100
+ ],
+ [
+  4,
+  "Water Release: Encouraging Droplets: Thirst",
+  100
+ ],
+ [
+  4,
+  "Water Release: Healing Waters",
+  101
+ ],
+ [
+  4,
+  "Water Release: Hidden Mist",
+  101
+ ],
+ [
+  4,
+  "Water Release: Mantis Wings",
+  101
+ ],
+ [
+  4,
+  "Water Release: Piranha Swarm",
+  101
+ ],
+ [
+  4,
+  "Water Release: Sensing Water Sphere",
+  101
+ ],
+ [
+  4,
+  "Water Release: Sharks Maw",
+  102
+ ],
+ [
+  4,
+  "Water Release: Starch Syrup Gun",
+  102
+ ],
+ [
+  4,
+  "Water Release: Tsunami Mallet",
+  102
+ ],
+ [
+  4,
+  "Water Release: Viscous Water Mass",
+  102
+ ],
+ [
+  4,
+  "Water Release: Water Blending",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Claws",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Formation: Puddle",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Palm Blade",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Pillar Thrust",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Purification/Putrification",
+  103
+ ],
+ [
+  4,
+  "Water Release: Water Sealing Trap: Submerge",
+  104
+ ],
+ [
+  4,
+  "Water Release: Water Shield",
+  104
+ ],
+ [
+  4,
+  "Water Release: Water Shuriken",
+  104
+ ],
+ [
+  4,
+  "Water Release: Water Whip",
+  104
+ ],
+ [
+  4,
+  "Water Release: Whales Torrent",
+  105
+ ],
+ [
+  4,
+  "Water Release: Whisper",
+  105
+ ],
+ [
+  4,
+  "Water Release: Wild Bubble Wave",
+  105
+ ],
+ [
+  4,
+  "Water Release: Wild Water Wave",
+  105
+ ],
+ [
+  3,
+  "C-Rank:",
+  105
+ ],
+ [
+  4,
+  "Water Release: Cleansing Drop",
+  105
+ ],
+ [
+  4,
+  "Water Release: Crushing Droplets: Spill",
+  106
+ ],
+ [
+  4,
+  "Water Release: Drowning Bubble",
+  106
+ ],
+ [
+  4,
+  "Water Release: Four Shark Rain",
+  106
+ ],
+ [
+  4,
+  "Water Release: Foul Legacy",
+  107
+ ],
+ [
+  4,
+  "Water Release: Heavenly Mirror of Pain",
+  107
+ ],
+ [
+  4,
+  "Water Release: Hiding in Mist",
+  107
+ ],
+ [
+  4,
+  "Water Release: Medical Jellyfish",
+  107
+ ],
+ [
+  4,
+  "Water Release: Scorpion",
+  108
+ ],
+ [
+  4,
+  "Water Release: Raging Tide",
+  108
+ ],
+ [
+  4,
+  "Water Release: Roar of Atlantis",
+  108
+ ],
+ [
+  4,
+  "Water Release: Wall of Water",
+  108
+ ],
+ [
+  4,
+  "Water Release: Water Absorption",
+  109
+ ],
+ [
+  4,
+  "Water Release: Water Breathing",
+  109
+ ],
+ [
+  4,
+  "Water Release: Water Bullet",
+  109
+ ],
+ [
+  4,
+  "Water Release: Water Clone",
+  109
+ ],
+ [
+  4,
+  "Water Release: Water Cutting Sword",
+  109
+ ],
+ [
+  4,
+  "Water Release: Water Formation: Pond",
+  110
+ ],
+ [
+  4,
+  "Water Release: Water Permeation",
+  110
+ ],
+ [
+  4,
+  "Water Release: Water Prison",
+  110
+ ],
+ [
+  4,
+  "Water Release: Water Trumpet",
+  110
+ ],
+ [
+  3,
+  "B-Rank:",
+  110
+ ],
+ [
+  4,
+  "Water Release: Armor of Poseidon",
+  110
+ ],
+ [
+  4,
+  "Water Release: Bloody Mist Absorption",
+  111
+ ],
+ [
+  4,
+  "Water Release: Deep",
+  111
+ ],
+ [
+  4,
+  "Water Release: Explosive Colliding Shockwave",
+  111
+ ],
+ [
+  4,
+  "Water Release: Heavenly Mirror of Hope",
+  111
+ ],
+ [
+  4,
+  "Water Release: Maelstrom",
+  112
+ ],
+ [
+  4,
+  "Water Release: Painful Water",
+  112
+ ],
+ [
+  4,
+  "Water Release: Red Rain",
+  112
+ ],
+ [
+  4,
+  "Water Release: Reflective Droplets: Drip",
+  112
+ ],
+ [
+  4,
+  "Water Release: Shark Bomb",
+  112
+ ],
+ [
+  4,
+  "Water Release: Tsunami Bow",
+  113
+ ],
+ [
+  4,
+  "Water Release: Water Fang",
+  113
+ ],
+ [
+  4,
+  "Water Release: Water Needles of Death",
+  113
+ ],
+ [
+  3,
+  "A-Rank:",
+  113
+ ],
+ [
+  4,
+  "Water Release: Acid Permeation",
+  113
+ ],
+ [
+  4,
+  "Water Release: Falling Rain Needles",
+  114
+ ],
+ [
+  4,
+  "Water Release: Great Hydra Fang",
+  114
+ ],
+ [
+  4,
+  "Water Release: Great Shark Bullet",
+  114
+ ],
+ [
+  4,
+  "Water Release: Rain Tiger at Will",
+  115
+ ],
+ [
+  4,
+  "Water Release: Trident",
+  115
+ ],
+ [
+  4,
+  "Water Release: Water Dragon",
+  115
+ ],
+ [
+  4,
+  "Water Release: Water Formation Wall",
+  115
+ ],
+ [
+  4,
+  "Water Release: Water Severing Wave",
+  115
+ ],
+ [
+  3,
+  "S-Rank:",
+  116
+ ],
+ [
+  4,
+  "Water Release: Drown",
+  116
+ ],
+ [
+  4,
+  "Water Release: Giant Vortex Tsunami",
+  116
+ ],
+ [
+  4,
+  "Water Release: Giant Water Prison Dance",
+  116
+ ],
+ [
+  4,
+  "Water Release: Grudge Rain",
+  116
+ ],
+ [
+  4,
+  "Water Release: Water Heavens Convergence",
+  116
+ ],
+ [
+  4,
+  "Water Release: Supreme Water Lion",
+  117
+ ],
+ [
+  2,
+  "Lightning Release",
+  118
+ ],
+ [
+  3,
+  "D-Rank:",
+  118
+ ],
+ [
+  4,
+  "Lightning Release: Banquet of Lightning",
+  118
+ ],
+ [
+  4,
+  "Lightning Release: Charged Impulse",
+  118
+ ],
+ [
+  4,
+  "Lightning Release: Circuit Breaker",
+  118
+ ],
+ [
+  4,
+  "Lightning Release: Electromagnetic Annoyance",
+  118
+ ],
+ [
+  4,
+  "Lightning Release: Electromagnetic Field",
+  119
+ ],
+ [
+  4,
+  "Lightning Release: Enhanced Ability",
+  119
+ ],
+ [
+  4,
+  "Lightning Release: Guiding Bolt",
+  119
+ ],
+ [
+  4,
+  "Lightning Release: Heaven Step",
+  119
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Ball",
+  120
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Buckler",
+  120
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Knuckle",
+  120
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Reflex",
+  120
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Repel",
+  120
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Speed",
+  121
+ ],
+ [
+  4,
+  "Lightning Release: Mark of Jolts",
+  121
+ ],
+ [
+  4,
+  "Lightning Release: Panther Claw",
+  121
+ ],
+ [
+  4,
+  "Lightning Release: Retribution",
+  121
+ ],
+ [
+  4,
+  "Lightning Release: Shattering Bolt",
+  121
+ ],
+ [
+  4,
+  "Lightning Release: Shock Whip",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Spark",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Static Sense",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Thor’s Mark",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Thunder Tempest",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Thunderbolt",
+  122
+ ],
+ [
+  4,
+  "Lightning Release: Thunderclaw",
+  123
+ ],
+ [
+  3,
+  "C-Rank:",
+  123
+ ],
+ [
+  4,
+  "Lightning Release: Aftershock",
+  123
+ ],
+ [
+  4,
+  "Lightning Release: Chidori",
+  123
+ ],
+ [
+  4,
+  "Lightning Release: Jolt",
+  124
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Current",
+  124
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Fang",
+  124
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Flash",
+  124
+ ],
+ [
+  4,
+  "Lightning Release: Lightning King’s Mantle",
+  124
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Liger",
+  125
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Rod",
+  125
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Rope",
+  125
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Step",
+  125
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Uppercut",
+  126
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Wall",
+  126
+ ],
+ [
+  4,
+  "Lightning Release: Overdrive",
+  126
+ ],
+ [
+  4,
+  "Lightning Release: Redirect Lightning",
+  126
+ ],
+ [
+  4,
+  "Lightning Release: Spider Web",
+  127
+ ],
+ [
+  4,
+  "Lightning Release: Static Falcon",
+  127
+ ],
+ [
+  4,
+  "Lightning Release: Static Weapon",
+  127
+ ],
+ [
+  4,
+  "Lightning Release: Surge",
+  127
+ ],
+ [
+  4,
+  "Lightning Release: Thunder Bomb",
+  128
+ ],
+ [
+  3,
+  "B-Rank:",
+  128
+ ],
+ [
+  4,
+  "Lightning Release: Banquet of Thunder",
+  128
+ ],
+ [
+  4,
+  "Lightning Release: Beast Lightning",
+  128
+ ],
+ [
+  4,
+  "Lightning Release: Chained Lightning",
+  129
+ ],
+ [
+  4,
+  "Lightning Release: False Darkness",
+  129
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Bind",
+  129
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Lily",
+  129
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Spear",
+  129
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Transmission",
+  130
+ ],
+ [
+  4,
+  "Lightning Release: Penance",
+  130
+ ],
+ [
+  4,
+  "Lightning Release: Raging Storm",
+  130
+ ],
+ [
+  4,
+  "Lightning Release: Strike Armor",
+  130
+ ],
+ [
+  4,
+  "Lightning Release: Tenacious Jolts",
+  130
+ ],
+ [
+  4,
+  "Lightning Release: Thunderstorm",
+  131
+ ],
+ [
+  3,
+  "A-Rank:",
+  131
+ ],
+ [
+  4,
+  "Lightning Release: Bang",
+  131
+ ],
+ [
+  4,
+  "Lightning Release: Crackle",
+  131
+ ],
+ [
+  4,
+  "Lightning Release: Keen Storm",
+  131
+ ],
+ [
+  4,
+  "Lightning Release: Kingmaker",
+  131
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Clone",
+  132
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Dragon",
+  132
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Rat",
+  132
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Shield",
+  132
+ ],
+ [
+  4,
+  "Lightning Release: Powerful Bullet Breath",
+  133
+ ],
+ [
+  4,
+  "Lightning Release: Storm Breaker",
+  133
+ ],
+ [
+  3,
+  "S-Rank:",
+  133
+ ],
+ [
+  4,
+  "Lightning Release: Great Snake Lightning",
+  133
+ ],
+ [
+  4,
+  "Lightning Release: Kirin",
+  133
+ ],
+ [
+  4,
+  "Lightning Release: Lightning Chakra Mode",
+  134
+ ],
+ [
+  4,
+  "Lightning Release: Railgun",
+  134
+ ],
+ [
+  4,
+  "Lightning Release: Star breaker",
+  134
+ ],
+ [
+  4,
+  "Lightning Release: Thunderclap Arrow",
+  134
+ ],
+ [
+  1,
+  "Summoning Jutsu",
+  135
+ ],
+ [
+  2,
+  "Signing A Blood Pact",
+  135
+ ],
+ [
+  3,
+  "Finding A Contract",
+  135
+ ],
+ [
+  3,
+  "Tribes and Loyalties",
+  135
+ ],
+ [
+  2,
+  "Determine Rank, Level and Cost",
+  135
+ ],
+ [
+  3,
+  "Rank",
+  135
+ ],
+ [
+  3,
+  "Level",
+  136
+ ],
+ [
+  3,
+  "Cost",
+  136
+ ],
+ [
+  2,
+  "Statistics and Advancement",
+  136
+ ],
+ [
+  3,
+  "Building A Stat Block",
+  136
+ ],
+ [
+  3,
+  "Jutsu Slots and Casting",
+  137
+ ],
+ [
+  3,
+  "Summon Duration",
+  137
+ ],
+ [
+  3,
+  "Summon Hit Point Recovery",
+  137
+ ],
+ [
+  3,
+  "Summon Roles",
+  137
+ ],
+ [
+  3,
+  "Commanding a Summon",
+  138
+ ],
+ [
+  3,
+  "Death and Injury",
+  138
+ ],
+ [
+  3,
+  "Summons Special senses",
+  138
+ ],
+ [
+  2,
+  "Bear",
+  139
+ ],
+ [
+  3,
+  "Roles",
+  139
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  139
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  139
+ ],
+ [
+  3,
+  "Special Features:",
+  139
+ ],
+ [
+  4,
+  "D-Rank",
+  139
+ ],
+ [
+  4,
+  "C-Rank",
+  139
+ ],
+ [
+  4,
+  "B-Rank",
+  139
+ ],
+ [
+  4,
+  "A-Rank",
+  139
+ ],
+ [
+  4,
+  "S-Rank",
+  139
+ ],
+ [
+  3,
+  "Bear Jutsu Specialty",
+  139
+ ],
+ [
+  2,
+  "Boar",
+  140
+ ],
+ [
+  3,
+  "Roles",
+  140
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  140
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  140
+ ],
+ [
+  3,
+  "Special Features:",
+  140
+ ],
+ [
+  4,
+  "D-Rank",
+  140
+ ],
+ [
+  4,
+  "C-Rank",
+  140
+ ],
+ [
+  4,
+  "B-Rank",
+  140
+ ],
+ [
+  4,
+  "A-Rank",
+  140
+ ],
+ [
+  4,
+  "S-Rank",
+  140
+ ],
+ [
+  3,
+  "Boar Jutsu Specialty",
+  140
+ ],
+ [
+  2,
+  "Deer",
+  141
+ ],
+ [
+  3,
+  "Roles",
+  141
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  141
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  141
+ ],
+ [
+  3,
+  "Special Features:",
+  141
+ ],
+ [
+  4,
+  "D-Rank",
+  141
+ ],
+ [
+  4,
+  "C-Rank:",
+  141
+ ],
+ [
+  4,
+  "B-Rank:",
+  141
+ ],
+ [
+  4,
+  "A-Rank",
+  141
+ ],
+ [
+  4,
+  "S-Rank",
+  141
+ ],
+ [
+  3,
+  "Deer Jutsu Specialty",
+  141
+ ],
+ [
+  2,
+  "Dog/Wolf",
+  142
+ ],
+ [
+  3,
+  "Roles",
+  142
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  142
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  142
+ ],
+ [
+  3,
+  "Special Features:",
+  142
+ ],
+ [
+  4,
+  "D-Rank",
+  142
+ ],
+ [
+  4,
+  "C-Rank",
+  142
+ ],
+ [
+  4,
+  "B-Rank",
+  142
+ ],
+ [
+  4,
+  "A-Rank",
+  142
+ ],
+ [
+  4,
+  "S-Rank",
+  142
+ ],
+ [
+  3,
+  "Dog/Wolf Jutsu Specialty",
+  142
+ ],
+ [
+  2,
+  "Fox",
+  143
+ ],
+ [
+  3,
+  "Roles",
+  143
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  143
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  143
+ ],
+ [
+  3,
+  "Special Features:",
+  143
+ ],
+ [
+  4,
+  "D-Rank",
+  143
+ ],
+ [
+  4,
+  "C-Rank",
+  143
+ ],
+ [
+  4,
+  "B-Rank",
+  143
+ ],
+ [
+  4,
+  "A-Rank",
+  143
+ ],
+ [
+  4,
+  "S-Rank",
+  143
+ ],
+ [
+  3,
+  "Fox Jutsu Specialty",
+  143
+ ],
+ [
+  2,
+  "Hare/ Rabbit",
+  144
+ ],
+ [
+  3,
+  "Roles",
+  144
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  144
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  144
+ ],
+ [
+  3,
+  "Special Features:",
+  144
+ ],
+ [
+  4,
+  "D-Rank",
+  144
+ ],
+ [
+  4,
+  "C-Rank",
+  144
+ ],
+ [
+  4,
+  "B-Rank",
+  144
+ ],
+ [
+  4,
+  "A-Rank",
+  144
+ ],
+ [
+  4,
+  "S-Rank",
+  144
+ ],
+ [
+  3,
+  "Hare/Rabbit Jutsu Specialty",
+  144
+ ],
+ [
+  2,
+  "Hawk/ Predator Birds",
+  145
+ ],
+ [
+  3,
+  "Roles",
+  145
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  145
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  145
+ ],
+ [
+  3,
+  "Special Features:",
+  145
+ ],
+ [
+  4,
+  "D-Rank",
+  145
+ ],
+ [
+  4,
+  "C-Rank",
+  145
+ ],
+ [
+  4,
+  "B-Rank",
+  145
+ ],
+ [
+  4,
+  "A-Rank",
+  145
+ ],
+ [
+  4,
+  "S-Rank",
+  145
+ ],
+ [
+  3,
+  "Hawk/Predator Birds Jutsu Specialty",
+  145
+ ],
+ [
+  2,
+  "Insect Swarm",
+  146
+ ],
+ [
+  3,
+  "Roles",
+  146
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  146
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  146
+ ],
+ [
+  3,
+  "Special Features:",
+  146
+ ],
+ [
+  4,
+  "D-Rank",
+  146
+ ],
+ [
+  4,
+  "C-Rank",
+  146
+ ],
+ [
+  4,
+  "B-Rank",
+  146
+ ],
+ [
+  4,
+  "A-Rank",
+  146
+ ],
+ [
+  4,
+  "S-Rank",
+  146
+ ],
+ [
+  3,
+  "Insect Swarm Jutsu Specialty",
+  146
+ ],
+ [
+  2,
+  "Lizard",
+  147
+ ],
+ [
+  3,
+  "Roles",
+  147
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  147
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  147
+ ],
+ [
+  3,
+  "Special Features:",
+  147
+ ],
+ [
+  4,
+  "D-Rank",
+  147
+ ],
+ [
+  4,
+  "C-Rank",
+  147
+ ],
+ [
+  4,
+  "B-Rank",
+  147
+ ],
+ [
+  4,
+  "A-Rank",
+  147
+ ],
+ [
+  4,
+  "S-Rank",
+  147
+ ],
+ [
+  3,
+  "Lizard Jutsu Specialty",
+  147
+ ],
+ [
+  2,
+  "Monkey/ Primate",
+  148
+ ],
+ [
+  3,
+  "Roles",
+  148
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  148
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  148
+ ],
+ [
+  3,
+  "Special Features:",
+  148
+ ],
+ [
+  4,
+  "D-Rank",
+  148
+ ],
+ [
+  4,
+  "C-Rank",
+  148
+ ],
+ [
+  4,
+  "B-Rank",
+  148
+ ],
+ [
+  4,
+  "A-Rank",
+  148
+ ],
+ [
+  4,
+  "S-Rank",
+  148
+ ],
+ [
+  3,
+  "Monkey/Primate Jutsu Specialty",
+  148
+ ],
+ [
+  2,
+  "Ox/Ram",
+  149
+ ],
+ [
+  3,
+  "Roles",
+  149
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  149
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  149
+ ],
+ [
+  3,
+  "Special Features:",
+  149
+ ],
+ [
+  4,
+  "D-Rank",
+  149
+ ],
+ [
+  4,
+  "C-Rank",
+  149
+ ],
+ [
+  4,
+  "B-Rank",
+  149
+ ],
+ [
+  4,
+  "A-Rank",
+  149
+ ],
+ [
+  4,
+  "S-Rank",
+  149
+ ],
+ [
+  3,
+  "Ox/Ram Jutsu Specialty",
+  149
+ ],
+ [
+  2,
+  "Rat",
+  150
+ ],
+ [
+  3,
+  "Roles",
+  150
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  150
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  150
+ ],
+ [
+  3,
+  "Special Features:",
+  150
+ ],
+ [
+  4,
+  "D-Rank",
+  150
+ ],
+ [
+  4,
+  "C-Rank",
+  150
+ ],
+ [
+  4,
+  "B-Rank",
+  150
+ ],
+ [
+  4,
+  "A-Rank",
+  150
+ ],
+ [
+  4,
+  "S-Rank",
+  150
+ ],
+ [
+  3,
+  "Rat Jutsu Specialty",
+  150
+ ],
+ [
+  2,
+  "Shark/Predator Fish",
+  151
+ ],
+ [
+  3,
+  "Roles",
+  151
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  151
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  151
+ ],
+ [
+  3,
+  "Special Features:",
+  151
+ ],
+ [
+  4,
+  "D-Rank",
+  151
+ ],
+ [
+  4,
+  "C-Rank",
+  151
+ ],
+ [
+  4,
+  "B-Rank",
+  151
+ ],
+ [
+  4,
+  "A-Rank",
+  151
+ ],
+ [
+  4,
+  "S-Rank",
+  151
+ ],
+ [
+  3,
+  "Shark Jutsu Specialty",
+  151
+ ],
+ [
+  2,
+  "Slug",
+  152
+ ],
+ [
+  3,
+  "Roles",
+  152
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  152
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  152
+ ],
+ [
+  3,
+  "Special Features:",
+  152
+ ],
+ [
+  4,
+  "D-Rank",
+  152
+ ],
+ [
+  4,
+  "C-Rank",
+  152
+ ],
+ [
+  4,
+  "B-Rank",
+  152
+ ],
+ [
+  4,
+  "A-Rank",
+  152
+ ],
+ [
+  4,
+  "S-Rank",
+  152
+ ],
+ [
+  3,
+  "Slugs Jutsu Specialty",
+  152
+ ],
+ [
+  2,
+  "Snake",
+  153
+ ],
+ [
+  3,
+  "Roles",
+  153
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  153
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  153
+ ],
+ [
+  3,
+  "Special Features:",
+  153
+ ],
+ [
+  4,
+  "D-Rank",
+  153
+ ],
+ [
+  4,
+  "C-Rank",
+  153
+ ],
+ [
+  4,
+  "B-Rank",
+  153
+ ],
+ [
+  4,
+  "A-Rank",
+  153
+ ],
+ [
+  4,
+  "S-Rank",
+  153
+ ],
+ [
+  3,
+  "Snake Jutsu Specialty",
+  153
+ ],
+ [
+  2,
+  "Spider",
+  154
+ ],
+ [
+  3,
+  "Roles",
+  154
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  154
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  154
+ ],
+ [
+  3,
+  "Special Features:",
+  154
+ ],
+ [
+  4,
+  "D-Rank",
+  154
+ ],
+ [
+  4,
+  "C-Rank",
+  154
+ ],
+ [
+  4,
+  "B-Rank",
+  154
+ ],
+ [
+  4,
+  "A-Rank",
+  154
+ ],
+ [
+  4,
+  "S-Rank",
+  154
+ ],
+ [
+  3,
+  "Spider Jutsu Specialty",
+  154
+ ],
+ [
+  2,
+  "Tiger/Lion",
+  155
+ ],
+ [
+  3,
+  "Roles",
+  155
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  155
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  155
+ ],
+ [
+  3,
+  "Special Features:",
+  155
+ ],
+ [
+  4,
+  "D-Rank",
+  155
+ ],
+ [
+  4,
+  "C-Rank",
+  155
+ ],
+ [
+  4,
+  "B-Rank",
+  155
+ ],
+ [
+  4,
+  "A-Rank",
+  155
+ ],
+ [
+  4,
+  "S-Rank",
+  155
+ ],
+ [
+  3,
+  "Tiger/Lion Jutsu Specialty",
+  155
+ ],
+ [
+  2,
+  "Toad",
+  156
+ ],
+ [
+  3,
+  "Roles",
+  156
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  156
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  156
+ ],
+ [
+  3,
+  "Special Features:",
+  156
+ ],
+ [
+  4,
+  "D-Rank",
+  156
+ ],
+ [
+  4,
+  "C-Rank",
+  156
+ ],
+ [
+  4,
+  "B-Rank",
+  156
+ ],
+ [
+  4,
+  "A-Rank",
+  156
+ ],
+ [
+  4,
+  "S-Rank",
+  156
+ ],
+ [
+  3,
+  "Toads Jutsu Specialty",
+  156
+ ],
+ [
+  2,
+  "Turtle",
+  157
+ ],
+ [
+  3,
+  "Roles",
+  157
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  157
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  157
+ ],
+ [
+  3,
+  "Special Features:",
+  157
+ ],
+ [
+  4,
+  "D-Rank",
+  157
+ ],
+ [
+  4,
+  "C-Rank",
+  157
+ ],
+ [
+  4,
+  "B-Rank",
+  157
+ ],
+ [
+  4,
+  "A-Rank",
+  157
+ ],
+ [
+  4,
+  "S-Rank",
+  157
+ ],
+ [
+  3,
+  "Turtle Jutsu Specialty",
+  157
+ ],
+ [
+  2,
+  "Weasel",
+  158
+ ],
+ [
+  3,
+  "Roles",
+  158
+ ],
+ [
+  3,
+  "Natural/Weapons",
+  158
+ ],
+ [
+  3,
+  "Save DC’s & Attack Bonuses:",
+  158
+ ],
+ [
+  3,
+  "Special Features:",
+  158
+ ],
+ [
+  4,
+  "D-Rank",
+  158
+ ],
+ [
+  4,
+  "C-Rank",
+  158
+ ],
+ [
+  4,
+  "B-Rank",
+  158
+ ],
+ [
+  4,
+  "A-Rank",
+  158
+ ],
+ [
+  4,
+  "S-Rank",
+  158
+ ],
+ [
+  3,
+  "Weasel Jutsu Specialty",
+  158
+ ],
+ [
+  1,
+  "Genjutsu",
+  158
+ ],
+ [
+  2,
+  "E-Rank:",
+  159
+ ],
+ [
+  3,
+  "Affection",
+  159
+ ],
+ [
+  3,
+  "Clone Technique",
+  159
+ ],
+ [
+  3,
+  "Distant Echo",
+  159
+ ],
+ [
+  3,
+  "Doubt",
+  159
+ ],
+ [
+  3,
+  "Encode Thoughts",
+  160
+ ],
+ [
+  3,
+  "Enhanced Thoughts",
+  160
+ ],
+ [
+  3,
+  "Feather Burst",
+  160
+ ],
+ [
+  3,
+  "Flash",
+  160
+ ],
+ [
+  3,
+  "Message",
+  160
+ ],
+ [
+  3,
+  "Mind Sliver",
+  160
+ ],
+ [
+  3,
+  "Minor Illusion",
+  161
+ ],
+ [
+  3,
+  "Pain",
+  161
+ ],
+ [
+  3,
+  "Release",
+  161
+ ],
+ [
+  3,
+  "Transform",
+  161
+ ],
+ [
+  3,
+  "True Strike",
+  161
+ ],
+ [
+  3,
+  "Voice Change",
+  161
+ ],
+ [
+  2,
+  "D-Rank:",
+  162
+ ],
+ [
+  3,
+  "Animal Companion",
+  162
+ ],
+ [
+  3,
+  "Bane",
+  162
+ ],
+ [
+  3,
+  "Cause Fear",
+  162
+ ],
+ [
+  3,
+  "Charming Dissonance",
+  162
+ ],
+ [
+  3,
+  "Cloak of Shadows",
+  162
+ ],
+ [
+  3,
+  "Color Spray",
+  163
+ ],
+ [
+  3,
+  "Command",
+  163
+ ],
+ [
+  3,
+  "Compelled Duel",
+  163
+ ],
+ [
+  3,
+  "Comprehend Languages",
+  163
+ ],
+ [
+  3,
+  "Confidence",
+  163
+ ],
+ [
+  3,
+  "Corruption: Animus",
+  164
+ ],
+ [
+  3,
+  "Corruption: Asperity",
+  164
+ ],
+ [
+  3,
+  "Corruption: Audacity",
+  164
+ ],
+ [
+  3,
+  "Corruption: Disdain",
+  164
+ ],
+ [
+  3,
+  "Corruption: Enmity",
+  165
+ ],
+ [
+  3,
+  "Corruption: Gall",
+  165
+ ],
+ [
+  3,
+  "Corruption: Insolence",
+  165
+ ],
+ [
+  3,
+  "Corruption: Spite",
+  165
+ ],
+ [
+  3,
+  "Corruption: Temerity",
+  166
+ ],
+ [
+  3,
+  "Corruption: Vile",
+  166
+ ],
+ [
+  3,
+  "Detect Evil",
+  166
+ ],
+ [
+  3,
+  "Detect Illusions",
+  166
+ ],
+ [
+  3,
+  "Detect Intention",
+  166
+ ],
+ [
+  3,
+  "Distant Words",
+  166
+ ],
+ [
+  3,
+  "Distort Value",
+  167
+ ],
+ [
+  3,
+  "Doubled Pain",
+  167
+ ],
+ [
+  3,
+  "Environmental Affinity",
+  167
+ ],
+ [
+  3,
+  "Extrasensory",
+  167
+ ],
+ [
+  3,
+  "Frenzy: Black",
+  167
+ ],
+ [
+  3,
+  "Frenzy: Blue",
+  168
+ ],
+ [
+  3,
+  "Frenzy: Cyan",
+  168
+ ],
+ [
+  3,
+  "Frenzy: Green",
+  168
+ ],
+ [
+  3,
+  "Frenzy: Magenta",
+  168
+ ],
+ [
+  3,
+  "Frenzy: Orange",
+  169
+ ],
+ [
+  3,
+  "Frenzy: Purple",
+  169
+ ],
+ [
+  3,
+  "Frenzy: Red",
+  169
+ ],
+ [
+  3,
+  "Frenzy: Silver",
+  169
+ ],
+ [
+  3,
+  "Frenzy: Yellow",
+  170
+ ],
+ [
+  3,
+  "Glamor Tongue",
+  170
+ ],
+ [
+  3,
+  "Heroism",
+  170
+ ],
+ [
+  3,
+  "Hypnosis",
+  170
+ ],
+ [
+  3,
+  "Illusionary reinforcement",
+  170
+ ],
+ [
+  3,
+  "Illusory Script",
+  171
+ ],
+ [
+  3,
+  "Imperfect Silence",
+  171
+ ],
+ [
+  3,
+  "Ineptitude",
+  171
+ ],
+ [
+  3,
+  "Insinuation",
+  171
+ ],
+ [
+  3,
+  "Light Blindness",
+  171
+ ],
+ [
+  3,
+  "Lost Lies",
+  171
+ ],
+ [
+  3,
+  "Lotus: Anxious Petals",
+  172
+ ],
+ [
+  3,
+  "Lotus: Bitter Petals",
+  172
+ ],
+ [
+  3,
+  "Lotus: Calming Petals",
+  172
+ ],
+ [
+  3,
+  "Lotus: Dancing Petals",
+  172
+ ],
+ [
+  3,
+  "Lotus: Furious Petals",
+  173
+ ],
+ [
+  3,
+  "Lotus: Gloom Petals",
+  173
+ ],
+ [
+  3,
+  "Lotus: Guilty Petals",
+  173
+ ],
+ [
+  3,
+  "Lotus: Panicked Petals",
+  173
+ ],
+ [
+  3,
+  "Lotus: Reviled Petals",
+  174
+ ],
+ [
+  3,
+  "Lotus: Shameful Petals",
+  174
+ ],
+ [
+  3,
+  "Medical Release: Healed Thoughts",
+  174
+ ],
+ [
+  3,
+  "Mind Mist",
+  174
+ ],
+ [
+  3,
+  "Night: Bitter Darkness",
+  174
+ ],
+ [
+  3,
+  "Night: Bitter Feelings",
+  175
+ ],
+ [
+  3,
+  "Night: Bitter Light",
+  175
+ ],
+ [
+  3,
+  "Night: Bitter Reactions",
+  175
+ ],
+ [
+  3,
+  "Night: Bitter Vengeance",
+  175
+ ],
+ [
+  3,
+  "Night: Frigid Pain",
+  176
+ ],
+ [
+  3,
+  "Night: Frigid Sight",
+  176
+ ],
+ [
+  3,
+  "Night: Frigid Thoughts",
+  176
+ ],
+ [
+  3,
+  "Night: Frigid Touch",
+  176
+ ],
+ [
+  3,
+  "Night: Frigid Words",
+  177
+ ],
+ [
+  3,
+  "Nip at the heels",
+  177
+ ],
+ [
+  3,
+  "Painful Vision",
+  177
+ ],
+ [
+  3,
+  "Painful Voice",
+  178
+ ],
+ [
+  3,
+  "Phantom Light",
+  178
+ ],
+ [
+  3,
+  "Psionics: Assurance!",
+  178
+ ],
+ [
+  3,
+  "Psionics: Brain Lock",
+  178
+ ],
+ [
+  3,
+  "Psionics: Confusion!",
+  178
+ ],
+ [
+  3,
+  "Psionics: Cut!",
+  179
+ ],
+ [
+  3,
+  "Psionics: Delay!",
+  179
+ ],
+ [
+  3,
+  "Psionics: Drain!",
+  179
+ ],
+ [
+  3,
+  "Psionics: Expose Weakness",
+  179
+ ],
+ [
+  3,
+  "Psionics: False Future",
+  179
+ ],
+ [
+  3,
+  "Psionics: Fortress",
+  180
+ ],
+ [
+  3,
+  "Psionics: Hostile Transfer",
+  180
+ ],
+ [
+  3,
+  "Psionics: Meditate!",
+  180
+ ],
+ [
+  3,
+  "Psionics: Migraine!",
+  180
+ ],
+ [
+  3,
+  "Psionics: Mind Blank!",
+  181
+ ],
+ [
+  3,
+  "Psionics: Psycho Wave!",
+  181
+ ],
+ [
+  3,
+  "Psionics: Pulse",
+  181
+ ],
+ [
+  3,
+  "Psionics: Range Crippling",
+  181
+ ],
+ [
+  3,
+  "Psionics: Shared Thoughts",
+  182
+ ],
+ [
+  3,
+  "Psionics: Shock!",
+  182
+ ],
+ [
+  3,
+  "Psionics: Strike!",
+  182
+ ],
+ [
+  3,
+  "Psionics: Suppress Focus",
+  182
+ ],
+ [
+  3,
+  "Puppets of Darkness",
+  183
+ ],
+ [
+  3,
+  "Sanctuary",
+  183
+ ],
+ [
+  3,
+  "Sealing Art: Delusions",
+  183
+ ],
+ [
+  3,
+  "Sealing Art: Sweet Dreams",
+  183
+ ],
+ [
+  3,
+  "Semblance of Dread",
+  183
+ ],
+ [
+  3,
+  "Shadow Bite",
+  184
+ ],
+ [
+  3,
+  "Silent Image",
+  184
+ ],
+ [
+  3,
+  "Silhouette",
+  184
+ ],
+ [
+  3,
+  "Soft Spoken Song",
+  184
+ ],
+ [
+  3,
+  "Song of the Ancients",
+  184
+ ],
+ [
+  3,
+  "Soundless, Blinding Echo",
+  185
+ ],
+ [
+  3,
+  "Startle",
+  185
+ ],
+ [
+  3,
+  "Thought Film",
+  185
+ ],
+ [
+  3,
+  "Thought Rejection",
+  185
+ ],
+ [
+  3,
+  "Unbound laughter",
+  185
+ ],
+ [
+  3,
+  "Unglamorous Face",
+  186
+ ],
+ [
+  3,
+  "Vipers Grip",
+  186
+ ],
+ [
+  3,
+  "Weapons of Darkness",
+  186
+ ],
+ [
+  2,
+  "C-Rank:",
+  186
+ ],
+ [
+  3,
+  "Abhorrent Apparition",
+  186
+ ],
+ [
+  3,
+  "Alienation",
+  187
+ ],
+ [
+  3,
+  "Battle Sense",
+  187
+ ],
+ [
+  3,
+  "Blur",
+  187
+ ],
+ [
+  3,
+  "Cajolery of Glamour",
+  187
+ ],
+ [
+  3,
+  "Catnap",
+  187
+ ],
+ [
+  3,
+  "Chakra Shatter",
+  188
+ ],
+ [
+  3,
+  "Circular Movement",
+  188
+ ],
+ [
+  3,
+  "Closing In",
+  188
+ ],
+ [
+  3,
+  "Corruption: Baleful Inceptions",
+  188
+ ],
+ [
+  3,
+  "Corruption: Cruelty",
+  189
+ ],
+ [
+  3,
+  "Corruption: Hatred",
+  189
+ ],
+ [
+  3,
+  "Corruption: Hostility",
+  189
+ ],
+ [
+  3,
+  "Corruption: Loathing",
+  189
+ ],
+ [
+  3,
+  "Corruption: Malfeasance",
+  190
+ ],
+ [
+  3,
+  "Dancing Blades",
+  190
+ ],
+ [
+  3,
+  "Dark Dementing",
+  190
+ ],
+ [
+  3,
+  "Enthrall",
+  191
+ ],
+ [
+  3,
+  "False Pain",
+  191
+ ],
+ [
+  3,
+  "False Visions",
+  191
+ ],
+ [
+  3,
+  "Flower Petal Escape",
+  191
+ ],
+ [
+  3,
+  "Fog of War",
+  192
+ ],
+ [
+  3,
+  "Genjutsu Break",
+  192
+ ],
+ [
+  3,
+  "Hallucinatory Terrain",
+  192
+ ],
+ [
+  3,
+  "Haze Clone",
+  192
+ ],
+ [
+  3,
+  "Hypnotic Patterns",
+  193
+ ],
+ [
+  3,
+  "Illusory Bamboozlement",
+  193
+ ],
+ [
+  3,
+  "Illusory misdirection",
+  193
+ ],
+ [
+  3,
+  "Innocuous Aspect",
+  193
+ ],
+ [
+  3,
+  "Medical Release: Shared Pain",
+  194
+ ],
+ [
+  3,
+  "Mental Barrier",
+  194
+ ],
+ [
+  3,
+  "Mental Shield",
+  194
+ ],
+ [
+  3,
+  "Mental Taunt",
+  194
+ ],
+ [
+  3,
+  "Mind Spike",
+  194
+ ],
+ [
+  3,
+  "Mind Thrust",
+  195
+ ],
+ [
+  3,
+  "Mind-Body recovery",
+  195
+ ],
+ [
+  3,
+  "Night Terrors",
+  195
+ ],
+ [
+  3,
+  "Outflank",
+  195
+ ],
+ [
+  3,
+  "Phantom Dragon",
+  195
+ ],
+ [
+  3,
+  "Poison Lotus Field",
+  196
+ ],
+ [
+  3,
+  "Power Trip",
+  196
+ ],
+ [
+  3,
+  "Powerful Calm",
+  196
+ ],
+ [
+  3,
+  "Psionics: Beam!",
+  197
+ ],
+ [
+  3,
+  "Psionics: Dark Daze!",
+  197
+ ],
+ [
+  3,
+  "Psionics: Dark Pulse!",
+  197
+ ],
+ [
+  3,
+  "Psionics: Mind Crunch!",
+  197
+ ],
+ [
+  3,
+  "Psionics: Pause!",
+  197
+ ],
+ [
+  3,
+  "Psionics: Psycho Cut!",
+  198
+ ],
+ [
+  3,
+  "Rabenda: Enigmatic Reduction",
+  198
+ ],
+ [
+  3,
+  "Rabenda: Enigmatic Storm",
+  198
+ ],
+ [
+  3,
+  "Ringing Bell Distortion",
+  198
+ ],
+ [
+  3,
+  "Shadow Monsters",
+  199
+ ],
+ [
+  3,
+  "Sleep of the Deep",
+  199
+ ],
+ [
+  3,
+  "Song of Courage",
+  199
+ ],
+ [
+  3,
+  "Song of Pain",
+  199
+ ],
+ [
+  3,
+  "Song of Respite",
+  200
+ ],
+ [
+  3,
+  "Suggestion",
+  200
+ ],
+ [
+  3,
+  "Thought Shield",
+  200
+ ],
+ [
+  3,
+  "True Light",
+  201
+ ],
+ [
+  3,
+  "Zone of Truth",
+  201
+ ],
+ [
+  2,
+  "B-Rank:",
+  201
+ ],
+ [
+  3,
+  "Bless",
+  201
+ ],
+ [
+  3,
+  "Chaotic World",
+  201
+ ],
+ [
+  3,
+  "Command of the found",
+  202
+ ],
+ [
+  3,
+  "Compulsion",
+  202
+ ],
+ [
+  3,
+  "Confusion",
+  202
+ ],
+ [
+  3,
+  "Dark Lotus Field",
+  203
+ ],
+ [
+  3,
+  "Detrimental Environment",
+  203
+ ],
+ [
+  3,
+  "Effortless Paralysis",
+  203
+ ],
+ [
+  3,
+  "Encroaching Darkness",
+  204
+ ],
+ [
+  3,
+  "Enemies Abound",
+  204
+ ],
+ [
+  3,
+  "Eyes of Truth",
+  204
+ ],
+ [
+  3,
+  "Fear",
+  204
+ ],
+ [
+  3,
+  "Forget Me Not",
+  204
+ ],
+ [
+  3,
+  "Frenzy: Blades",
+  205
+ ],
+ [
+  3,
+  "Frenzy: Burst",
+  205
+ ],
+ [
+  3,
+  "Frenzy: Cackle",
+  205
+ ],
+ [
+  3,
+  "Invisibility",
+  205
+ ],
+ [
+  3,
+  "Keen Thoughts",
+  205
+ ],
+ [
+  3,
+  "Labyrinthine Howl",
+  206
+ ],
+ [
+  3,
+  "Maddening Shadows",
+  206
+ ],
+ [
+  3,
+  "Major Image",
+  206
+ ],
+ [
+  3,
+  "Medical Release: Psionic Guard",
+  206
+ ],
+ [
+  3,
+  "Memory Domination",
+  207
+ ],
+ [
+  3,
+  "Mental Schism",
+  207
+ ],
+ [
+  3,
+  "Misleading Duplicate",
+  207
+ ],
+ [
+  3,
+  "Parasitic Rider",
+  207
+ ],
+ [
+  3,
+  "Phantasmal Killer",
+  208
+ ],
+ [
+  3,
+  "Programmed Illusions",
+  208
+ ],
+ [
+  3,
+  "Psionics: Crush!",
+  208
+ ],
+ [
+  3,
+  "Psionics: Sensory Overload",
+  208
+ ],
+ [
+  3,
+  "Psionics: Torment!",
+  209
+ ],
+ [
+  3,
+  "Psionics: Trick Room",
+  209
+ ],
+ [
+  3,
+  "Psychic Blast",
+  209
+ ],
+ [
+  3,
+  "Request of the Damned",
+  209
+ ],
+ [
+  3,
+  "Rubber Mind",
+  209
+ ],
+ [
+  3,
+  "Sealing Art: Cursed Tongue Seal",
+  210
+ ],
+ [
+  3,
+  "Sealing Art: Imprisoned Thoughts",
+  210
+ ],
+ [
+  3,
+  "Slow",
+  210
+ ],
+ [
+  3,
+  "Song of Retreat",
+  210
+ ],
+ [
+  3,
+  "Song of Reversal",
+  211
+ ],
+ [
+  3,
+  "Song of War",
+  211
+ ],
+ [
+  3,
+  "Tree Binding Death",
+  211
+ ],
+ [
+  3,
+  "Unlimited Focus",
+  211
+ ],
+ [
+  3,
+  "Unmistakable Fear",
+  212
+ ],
+ [
+  3,
+  "Unrelenting Pain",
+  212
+ ],
+ [
+  3,
+  "Word of the lost",
+  212
+ ],
+ [
+  2,
+  "A-Rank:",
+  213
+ ],
+ [
+  3,
+  "Black Sunshine",
+  213
+ ],
+ [
+  3,
+  "Bringer of Darkness",
+  213
+ ],
+ [
+  3,
+  "Dance Macabre",
+  213
+ ],
+ [
+  3,
+  "Devil Sight",
+  214
+ ],
+ [
+  3,
+  "Devils Ambition",
+  214
+ ],
+ [
+  3,
+  "Devils Assaults",
+  214
+ ],
+ [
+  3,
+  "Devils Fears",
+  214
+ ],
+ [
+  3,
+  "Die",
+  215
+ ],
+ [
+  3,
+  "Dominate Man",
+  215
+ ],
+ [
+  3,
+  "Geas",
+  215
+ ],
+ [
+  3,
+  "Glibness",
+  215
+ ],
+ [
+  3,
+  "Keen Focus",
+  215
+ ],
+ [
+  3,
+  "Lackluster Thoughts",
+  216
+ ],
+ [
+  3,
+  "Mental Clone",
+  216
+ ],
+ [
+  3,
+  "Mind Break",
+  216
+ ],
+ [
+  3,
+  "Mirage",
+  216
+ ],
+ [
+  3,
+  "Poison Forest",
+  217
+ ],
+ [
+  3,
+  "Psychic Crush",
+  217
+ ],
+ [
+  3,
+  "Seeming",
+  217
+ ],
+ [
+  3,
+  "Unlimited Pain",
+  217
+ ],
+ [
+  3,
+  "Unlimited Pleasure",
+  218
+ ],
+ [
+  3,
+  "Will Breaker",
+  218
+ ],
+ [
+  2,
+  "S-Rank:",
+  218
+ ],
+ [
+  3,
+  "Antipathy/Sympathy",
+  218
+ ],
+ [
+  3,
+  "Eagle’s Eye",
+  219
+ ],
+ [
+  3,
+  "Feeblemind",
+  219
+ ],
+ [
+  3,
+  "Lions Presence",
+  219
+ ],
+ [
+  3,
+  "Maze",
+  219
+ ],
+ [
+  3,
+  "Mental Prison",
+  219
+ ],
+ [
+  3,
+  "Neverending Dream",
+  220
+ ],
+ [
+  3,
+  "Rabbits Frenzy",
+  220
+ ],
+ [
+  3,
+  "Slug Dance",
+  220
+ ],
+ [
+  3,
+  "Snake Play",
+  220
+ ],
+ [
+  3,
+  "Toad Song",
+  220
+ ],
+ [
+  3,
+  "Wolves Companionship",
+  221
+ ],
+ [
+  3,
+  "Worst Fear",
+  221
+ ],
+ [
+  1,
+  "Taijutsu",
+  222
+ ],
+ [
+  2,
+  "D-Rank:",
+  222
+ ],
+ [
+  3,
+  "1000 Years of Death",
+  222
+ ],
+ [
+  3,
+  "Avalanche Dance",
+  222
+ ],
+ [
+  3,
+  "Bestial Fury Kick",
+  222
+ ],
+ [
+  3,
+  "Bolting Blossom",
+  222
+ ],
+ [
+  3,
+  "Brace",
+  222
+ ],
+ [
+  3,
+  "Butterfly Kick",
+  223
+ ],
+ [
+  3,
+  "Cerberus Strike",
+  223
+ ],
+ [
+  3,
+  "Clawing Swift Fang",
+  223
+ ],
+ [
+  3,
+  "Crane Wing Formation",
+  223
+ ],
+ [
+  3,
+  "Cyclone Surge",
+  224
+ ],
+ [
+  3,
+  "Deep Dive",
+  224
+ ],
+ [
+  3,
+  "Demon Fist",
+  224
+ ],
+ [
+  3,
+  "Dempsey Roll",
+  224
+ ],
+ [
+  3,
+  "Dragging Full Rotation",
+  224
+ ],
+ [
+  3,
+  "Dragon Palm Strike",
+  225
+ ],
+ [
+  3,
+  "Draw!",
+  225
+ ],
+ [
+  3,
+  "Dynamic Entry",
+  225
+ ],
+ [
+  3,
+  "Erratic Combo",
+  225
+ ],
+ [
+  3,
+  "Exorcism",
+  225
+ ],
+ [
+  3,
+  "Falling Dragon",
+  226
+ ],
+ [
+  3,
+  "Feather Combo",
+  226
+ ],
+ [
+  3,
+  "First Heavenly Breath: Inhale",
+  226
+ ],
+ [
+  3,
+  "Forceful Bull",
+  226
+ ],
+ [
+  3,
+  "Graceful Cat",
+  226
+ ],
+ [
+  3,
+  "Hammer",
+  226
+ ],
+ [
+  3,
+  "Heat Up",
+  227
+ ],
+ [
+  3,
+  "High Monk",
+  227
+ ],
+ [
+  3,
+  "Howling Knuckle",
+  227
+ ],
+ [
+  3,
+  "Iron Knuckle",
+  227
+ ],
+ [
+  3,
+  "Iron Strike",
+  227
+ ],
+ [
+  3,
+  "Leaf Gale",
+  228
+ ],
+ [
+  3,
+  "Leaf Kick",
+  228
+ ],
+ [
+  3,
+  "Leaf Uppercut",
+  228
+ ],
+ [
+  3,
+  "Leaping Strike",
+  228
+ ],
+ [
+  3,
+  "Mirage Blitz",
+  228
+ ],
+ [
+  3,
+  "Moonlight High",
+  228
+ ],
+ [
+  3,
+  "Neck Chop",
+  229
+ ],
+ [
+  3,
+  "Noble Impact",
+  229
+ ],
+ [
+  3,
+  "Ostrich Whirlwind",
+  229
+ ],
+ [
+  3,
+  "Praying Strike",
+  229
+ ],
+ [
+  3,
+  "Prideful Assault",
+  229
+ ],
+ [
+  3,
+  "Rabbit Fury",
+  229
+ ],
+ [
+  3,
+  "Rising Dragon",
+  230
+ ],
+ [
+  3,
+  "Royal Guard",
+  230
+ ],
+ [
+  3,
+  "Rushing Lion",
+  230
+ ],
+ [
+  3,
+  "Second Heavenly Breath: Panting",
+  230
+ ],
+ [
+  3,
+  "Serpent Fang Double",
+  230
+ ],
+ [
+  3,
+  "Silent Movement",
+  231
+ ],
+ [
+  3,
+  "Snake Constricting Grip",
+  231
+ ],
+ [
+  3,
+  "Straight Impact",
+  231
+ ],
+ [
+  3,
+  "Swallow Dance",
+  231
+ ],
+ [
+  3,
+  "Switch Kick",
+  231
+ ],
+ [
+  3,
+  "Wild Dance",
+  231
+ ],
+ [
+  3,
+  "Wise Turtle",
+  232
+ ],
+ [
+  2,
+  "C-Rank:",
+  232
+ ],
+ [
+  3,
+  "10-Count",
+  232
+ ],
+ [
+  3,
+  "Adamantine Acala",
+  232
+ ],
+ [
+  3,
+  "Beast",
+  232
+ ],
+ [
+  3,
+  "Break Spiral",
+  232
+ ],
+ [
+  3,
+  "Burning Fire: Drum",
+  233
+ ],
+ [
+  3,
+  "Collier Shoot",
+  233
+ ],
+ [
+  3,
+  "Combat Clone",
+  233
+ ],
+ [
+  3,
+  "Dragon Tail Foot",
+  233
+ ],
+ [
+  3,
+  "Early Sacrifice",
+  233
+ ],
+ [
+  3,
+  "Elementania",
+  234
+ ],
+ [
+  3,
+  "Erupting Falling Stomp",
+  234
+ ],
+ [
+  3,
+  "Evening Heavenly Crush",
+  234
+ ],
+ [
+  3,
+  "Falcon Drop",
+  234
+ ],
+ [
+  3,
+  "Fierce Snake",
+  234
+ ],
+ [
+  3,
+  "Fist Slam",
+  235
+ ],
+ [
+  3,
+  "Flowing water",
+  235
+ ],
+ [
+  3,
+  "Flowing Water: No Beat",
+  235
+ ],
+ [
+  3,
+  "Fourth Heavenly Breath: Wheeze",
+  235
+ ],
+ [
+  3,
+  "Friction",
+  235
+ ],
+ [
+  3,
+  "Grass Palm",
+  236
+ ],
+ [
+  3,
+  "Heavy Jolt",
+  236
+ ],
+ [
+  3,
+  "Intersection Counter",
+  236
+ ],
+ [
+  3,
+  "Jolting Lightning: Strum",
+  236
+ ],
+ [
+  3,
+  "Lagging",
+  236
+ ],
+ [
+  3,
+  "Late Death",
+  237
+ ],
+ [
+  3,
+  "Leaf Great Flash",
+  237
+ ],
+ [
+  3,
+  "Leaf Hurricane",
+  237
+ ],
+ [
+  3,
+  "Leaf Sky Breaker",
+  237
+ ],
+ [
+  3,
+  "Limit Release",
+  237
+ ],
+ [
+  3,
+  "Lions Barrage",
+  238
+ ],
+ [
+  3,
+  "Pressure Point Barrage",
+  238
+ ],
+ [
+  3,
+  "Rakshasa’s Palm",
+  238
+ ],
+ [
+  3,
+  "Rakshasa’s Sole",
+  238
+ ],
+ [
+  3,
+  "Rising Falcon",
+  238
+ ],
+ [
+  3,
+  "Royal Flush",
+  239
+ ],
+ [
+  3,
+  "Safety Release",
+  239
+ ],
+ [
+  3,
+  "Scattering Wave",
+  239
+ ],
+ [
+  3,
+  "Seikuken",
+  240
+ ],
+ [
+  3,
+  "Shadow Dancing Leaf",
+  240
+ ],
+ [
+  3,
+  "Third Heavenly Breath: Breathe",
+  240
+ ],
+ [
+  3,
+  "Twin Heavenly Swallow",
+  240
+ ],
+ [
+  3,
+  "Welter Move",
+  240
+ ],
+ [
+  3,
+  "Whirlwind Death Drop",
+  241
+ ],
+ [
+  3,
+  "Whirlwind Snap",
+  241
+ ],
+ [
+  2,
+  "B-Rank:",
+  241
+ ],
+ [
+  3,
+  "After Image Technique",
+  241
+ ],
+ [
+  3,
+  "Asakujaku: Morning Peacock",
+  241
+ ],
+ [
+  3,
+  "Asakujaku: Morning Dove",
+  241
+ ],
+ [
+  3,
+  "Breaker Fist",
+  242
+ ],
+ [
+  3,
+  "Cherry Blossom Impact",
+  242
+ ],
+ [
+  3,
+  "Dragon Break",
+  242
+ ],
+ [
+  3,
+  "Dragon Crush",
+  242
+ ],
+ [
+  3,
+  "Fifth Heavenly Breath: Respire",
+  242
+ ],
+ [
+  3,
+  "Force Wave",
+  243
+ ],
+ [
+  3,
+  "Full House",
+  243
+ ],
+ [
+  3,
+  "Glimmer Dragon",
+  243
+ ],
+ [
+  3,
+  "Heavenly Foot of Pain",
+  243
+ ],
+ [
+  3,
+  "Hunter’s Feast",
+  243
+ ],
+ [
+  3,
+  "King’s Fang",
+  244
+ ],
+ [
+  3,
+  "Incursion of Clarity",
+  244
+ ],
+ [
+  3,
+  "Leaf Earth Crush",
+  244
+ ],
+ [
+  3,
+  "Leaf Gust",
+  244
+ ],
+ [
+  3,
+  "Leaf Hot Wind",
+  244
+ ],
+ [
+  3,
+  "Leaf Hurricane Bullet",
+  245
+ ],
+ [
+  3,
+  "Machine Gun Punch!",
+  245
+ ],
+ [
+  3,
+  "Maximum Entry",
+  245
+ ],
+ [
+  3,
+  "One Man Front Lotud",
+  245
+ ],
+ [
+  3,
+  "Owl Drop",
+  245
+ ],
+ [
+  3,
+  "Pack Aggression",
+  246
+ ],
+ [
+  3,
+  "Passionate Dancing Leaf",
+  246
+ ],
+ [
+  3,
+  "Piston Fist",
+  246
+ ],
+ [
+  3,
+  "Predators Fang",
+  246
+ ],
+ [
+  3,
+  "Quaking Leg",
+  246
+ ],
+ [
+  3,
+  "Rabbit Boss Stomp",
+  247
+ ],
+ [
+  3,
+  "Reverse Guard",
+  247
+ ],
+ [
+  3,
+  "Royal Revenge",
+  247
+ ],
+ [
+  3,
+  "Star Shower",
+  247
+ ],
+ [
+  3,
+  "Steel",
+  247
+ ],
+ [
+  3,
+  "Steel Knuckle",
+  247
+ ],
+ [
+  3,
+  "Still Earth: Reverb",
+  248
+ ],
+ [
+  3,
+  "Triple Double",
+  248
+ ],
+ [
+  3,
+  "Twin Front Lotus",
+  248
+ ],
+ [
+  3,
+  "Unpredictable Blows",
+  249
+ ],
+ [
+  2,
+  "A-Rank:",
+  249
+ ],
+ [
+  3,
+  "Amphibious Gout",
+  249
+ ],
+ [
+  3,
+  "Combo Break",
+  249
+ ],
+ [
+  3,
+  "Combo Extender",
+  249
+ ],
+ [
+  3,
+  "Death Blossom",
+  249
+ ],
+ [
+  3,
+  "Disabling Blow",
+  250
+ ],
+ [
+  3,
+  "Draconic Drive",
+  250
+ ],
+ [
+  3,
+  "Final Lotus",
+  250
+ ],
+ [
+  3,
+  "Heaven Killer",
+  250
+ ],
+ [
+  3,
+  "Iron Guard",
+  250
+ ],
+ [
+  3,
+  "Landslide",
+  251
+ ],
+ [
+  3,
+  "Magnum Knuckle",
+  251
+ ],
+ [
+  3,
+  "Phantom Mobility",
+  251
+ ],
+ [
+  3,
+  "Real Impact",
+  251
+ ],
+ [
+  3,
+  "Savage Roar",
+  252
+ ],
+ [
+  3,
+  "Seidou Goitsu",
+  252
+ ],
+ [
+  3,
+  "Sixth Heavenly Breath: Gasp",
+  252
+ ],
+ [
+  3,
+  "Supreme Pacification",
+  252
+ ],
+ [
+  3,
+  "Supreme Violence",
+  253
+ ],
+ [
+  3,
+  "Tenebrous Claw",
+  253
+ ],
+ [
+  3,
+  "Tiger Lily",
+  253
+ ],
+ [
+  3,
+  "True Rakshasa’s Palm",
+  253
+ ],
+ [
+  3,
+  "Violent Leaf Adamantine-Strength Whirlwind",
+  253
+ ],
+ [
+  3,
+  "Violent Strangling",
+  254
+ ],
+ [
+  3,
+  "World Breaker",
+  254
+ ],
+ [
+  2,
+  "S-Rank:",
+  254
+ ],
+ [
+  3,
+  "Black Nerium",
+  254
+ ],
+ [
+  3,
+  "Blue Rose",
+  254
+ ],
+ [
+  3,
+  "Crimson Skies",
+  254
+ ],
+ [
+  3,
+  "Daytime Tiger",
+  255
+ ],
+ [
+  3,
+  "Dreadnaught Guard",
+  255
+ ],
+ [
+  3,
+  "Evening Elephant",
+  255
+ ],
+ [
+  3,
+  "Final Fury",
+  255
+ ],
+ [
+  3,
+  "Hell On Earth",
+  256
+ ],
+ [
+  3,
+  "Leaf Dragon God",
+  256
+ ],
+ [
+  3,
+  "Night Guy",
+  256
+ ],
+ [
+  3,
+  "Red Lotus",
+  256
+ ],
+ [
+  3,
+  "Seventh Heavenly Breath: Exhale",
+  257
+ ],
+ [
+  3,
+  "SSStylish Compliments",
+  257
+ ],
+ [
+  3,
+  "The Last Waltz",
+  257
+ ],
+ [
+  3,
+  "White Lily",
+  257
+ ],
+ [
+  1,
+  "Bukijutsu",
+  258
+ ],
+ [
+  2,
+  "D-Rank:",
+  258
+ ],
+ [
+  3,
+  "1 -Shot Crushing Blow",
+  258
+ ],
+ [
+  3,
+  "1-Strike Slash",
+  258
+ ],
+ [
+  3,
+  "2-Cross Strike",
+  258
+ ],
+ [
+  3,
+  "2-Point Penetrate",
+  258
+ ],
+ [
+  3,
+  "36 Psi Air Cannon",
+  259
+ ],
+ [
+  3,
+  "3-Lateral Slash",
+  259
+ ],
+ [
+  3,
+  "3-Point Pierce",
+  259
+ ],
+ [
+  3,
+  "Achilles Heel",
+  259
+ ],
+ [
+  3,
+  "Arrow Notch Slash",
+  259
+ ],
+ [
+  3,
+  "Biding Fury Stance",
+  259
+ ],
+ [
+  3,
+  "Biding Fury: Dragon Flurry",
+  260
+ ],
+ [
+  3,
+  "Biding Fury: Horizontal Block",
+  260
+ ],
+ [
+  3,
+  "Blade of Sin: Sloth",
+  260
+ ],
+ [
+  3,
+  "Blunt Strike",
+  260
+ ],
+ [
+  3,
+  "Bounce Chain Ricochet",
+  260
+ ],
+ [
+  3,
+  "Breath of Ash: Scorch",
+  261
+ ],
+ [
+  3,
+  "Breath of Beasts: Fang",
+  261
+ ],
+ [
+  3,
+  "Breath of Dust: Sokusei",
+  261
+ ],
+ [
+  3,
+  "Breath of Earth: Smash",
+  261
+ ],
+ [
+  3,
+  "Breath of Echo: Reverb",
+  262
+ ],
+ [
+  3,
+  "Breath of Enoki: Infest",
+  262
+ ],
+ [
+  3,
+  "Breath of Flame: Unknowing",
+  262
+ ],
+ [
+  3,
+  "Breath of Rain: Cumulous",
+  262
+ ],
+ [
+  3,
+  "Breath of Roses: Plum",
+  263
+ ],
+ [
+  3,
+  "Breath of Skies: Cloud Fall",
+  263
+ ],
+ [
+  3,
+  "Breath of Sound: Roar",
+  263
+ ],
+ [
+  3,
+  "Breath of Sparks: Jolt",
+  263
+ ],
+ [
+  3,
+  "Breath of Thunder: Flash",
+  264
+ ],
+ [
+  3,
+  "Breath of Water: Surface",
+  264
+ ],
+ [
+  3,
+  "Breath of Wind: Cutter",
+  264
+ ],
+ [
+  3,
+  "Burst Fire",
+  264
+ ],
+ [
+  3,
+  "Bursting Fling",
+  264
+ ],
+ [
+  3,
+  "Carpet of steel",
+  265
+ ],
+ [
+  3,
+  "Chain Pull",
+  265
+ ],
+ [
+  3,
+  "Chakra Touched Ammunition",
+  265
+ ],
+ [
+  3,
+  "Crippling Strike",
+  265
+ ],
+ [
+  3,
+  "Curved Slash",
+  265
+ ],
+ [
+  3,
+  "Cutting Vibrations",
+  266
+ ],
+ [
+  3,
+  "Dance Performance: Neutral Stance",
+  266
+ ],
+ [
+  3,
+  "Dancing Fool’s Dance",
+  266
+ ],
+ [
+  3,
+  "Dancing Fool’s Whip",
+  266
+ ],
+ [
+  3,
+  "Danger Zone",
+  266
+ ],
+ [
+  3,
+  "Debilitating Shot",
+  266
+ ],
+ [
+  3,
+  "Demonic Dance",
+  267
+ ],
+ [
+  3,
+  "Devils Gambit",
+  267
+ ],
+ [
+  3,
+  "Double Shot",
+  267
+ ],
+ [
+  3,
+  "Double Trouble",
+  267
+ ],
+ [
+  3,
+  "Dragon Fly Dash",
+  267
+ ],
+ [
+  3,
+  "Dragon slayer thrust",
+  268
+ ],
+ [
+  3,
+  "Dragon’s Far-Reaching Fist",
+  268
+ ],
+ [
+  3,
+  "Dragonfly Landing",
+  268
+ ],
+ [
+  3,
+  "Echo-Thrust",
+  268
+ ],
+ [
+  3,
+  "Enhanced Blocking",
+  268
+ ],
+ [
+  3,
+  "Eternal edge",
+  268
+ ],
+ [
+  3,
+  "eXterminate",
+  269
+ ],
+ [
+  3,
+  "Far-Reaching Fang",
+  269
+ ],
+ [
+  3,
+  "Flashing Streaks",
+  269
+ ],
+ [
+  3,
+  "Flying Swallow: Cross Cut",
+  269
+ ],
+ [
+  3,
+  "Flying Swallow: Spinning Top",
+  269
+ ],
+ [
+  3,
+  "Flying Swallow: Straight Line",
+  270
+ ],
+ [
+  3,
+  "Grass-Cutting Strike",
+  270
+ ],
+ [
+  3,
+  "Great Dragon Shockwave",
+  270
+ ],
+ [
+  3,
+  "Heavenly Uproar",
+  270
+ ],
+ [
+  3,
+  "Hidden Shadow Shot",
+  270
+ ],
+ [
+  3,
+  "Hidden Weapon",
+  271
+ ],
+ [
+  3,
+  "Holes of Despair",
+  271
+ ],
+ [
+  3,
+  "Iaijutsu: Lion’s Song",
+  271
+ ],
+ [
+  3,
+  "Impaler Stab",
+  271
+ ],
+ [
+  3,
+  "Iron Web Deflection",
+  271
+ ],
+ [
+  3,
+  "Kiss of the Moon",
+  272
+ ],
+ [
+  3,
+  "Knee Breaker",
+  272
+ ],
+ [
+  3,
+  "Linear Drive",
+  272
+ ],
+ [
+  3,
+  "Manipulated Tools: Binding Meteor",
+  272
+ ],
+ [
+  3,
+  "Manipulated Tools: Blade Kick",
+  272
+ ],
+ [
+  3,
+  "Manipulated Tools: Blade Rain",
+  273
+ ],
+ [
+  3,
+  "Manipulated Tools: Blade Wall",
+  273
+ ],
+ [
+  3,
+  "Monkey King’s Stance",
+  273
+ ],
+ [
+  3,
+  "Monkey Kings 10,000 Hairs",
+  273
+ ],
+ [
+  3,
+  "Monkey Kings Fang",
+  274
+ ],
+ [
+  3,
+  "Monkey Kings Tail",
+  274
+ ],
+ [
+  3,
+  "Monkey Kings Weight",
+  274
+ ],
+ [
+  3,
+  "Multipoint Strike",
+  274
+ ],
+ [
+  3,
+  "Nobunaga’s Courage",
+  275
+ ],
+ [
+  3,
+  "Offensive Dodge",
+  275
+ ],
+ [
+  3,
+  "Pain Assault",
+  275
+ ],
+ [
+  3,
+  "Pain Barrage",
+  276
+ ],
+ [
+  3,
+  "Pain Dance",
+  276
+ ],
+ [
+  3,
+  "Paper Bomb Barrage",
+  276
+ ],
+ [
+  3,
+  "Pinning Shot",
+  276
+ ],
+ [
+  3,
+  "Prepared Shot",
+  276
+ ],
+ [
+  3,
+  "Push Shot",
+  276
+ ],
+ [
+  3,
+  "Range Extender",
+  277
+ ],
+ [
+  3,
+  "Rebound Swing",
+  277
+ ],
+ [
+  3,
+  "Shadowed Shot",
+  277
+ ],
+ [
+  3,
+  "Shatter Shot",
+  277
+ ],
+ [
+  3,
+  "Shooting Star",
+  277
+ ],
+ [
+  3,
+  "Shot Put Crash",
+  277
+ ],
+ [
+  3,
+  "Soaring Dragon",
+  278
+ ],
+ [
+  3,
+  "Soul Hunt",
+  278
+ ],
+ [
+  3,
+  "Soul Mark",
+  278
+ ],
+ [
+  3,
+  "Soul Rend",
+  278
+ ],
+ [
+  3,
+  "Soul Steal",
+  278
+ ],
+ [
+  3,
+  "Still Pond, Racing River",
+  278
+ ],
+ [
+  3,
+  "Stone Form",
+  279
+ ],
+ [
+  3,
+  "Storm of Steel",
+  279
+ ],
+ [
+  3,
+  "Sundering Spear",
+  279
+ ],
+ [
+  3,
+  "Sword Aura: Red",
+  279
+ ],
+ [
+  3,
+  "Toads Whipping Tongue",
+  279
+ ],
+ [
+  3,
+  "Tyger Claws",
+  280
+ ],
+ [
+  3,
+  "Weapon Break",
+  280
+ ],
+ [
+  3,
+  "Weapon Deflect",
+  280
+ ],
+ [
+  3,
+  "Wire Trap",
+  280
+ ],
+ [
+  3,
+  "Wounding Slice",
+  280
+ ],
+ [
+  3,
+  "Yosaku Strike",
+  280
+ ],
+ [
+  2,
+  "C-Rank:",
+  281
+ ],
+ [
+  3,
+  "1080 Psi Air Cannon",
+  281
+ ],
+ [
+  3,
+  "Affligam",
+  281
+ ],
+ [
+  3,
+  "Afterglow",
+  281
+ ],
+ [
+  3,
+  "Augmented Lethality",
+  281
+ ],
+ [
+  3,
+  "Biding Fury: Liver Blow",
+  281
+ ],
+ [
+  3,
+  "Biding Fury: Tiger Barrage",
+  281
+ ],
+ [
+  3,
+  "Bite of the Viper",
+  282
+ ],
+ [
+  3,
+  "Blade of Sin: Greed",
+  282
+ ],
+ [
+  3,
+  "Blunt Force Connection",
+  282
+ ],
+ [
+  3,
+  "Bolting Sakura",
+  282
+ ],
+ [
+  3,
+  "Bounding Blossom",
+  282
+ ],
+ [
+  3,
+  "Bowling Spare Shot",
+  283
+ ],
+ [
+  3,
+  "Bowling Strike Shot",
+  283
+ ],
+ [
+  3,
+  "Breath of Ash: Chimney Clearing",
+  283
+ ],
+ [
+  3,
+  "Breath of Beasts: Devour",
+  283
+ ],
+ [
+  3,
+  "Breath of Dust: Instability",
+  284
+ ],
+ [
+  3,
+  "Breath of Earth: Bipolar",
+  284
+ ],
+ [
+  3,
+  "Breath of Echo: Roar",
+  284
+ ],
+ [
+  3,
+  "Breath of Enoki: Invasive",
+  284
+ ],
+ [
+  3,
+  "Breath of Flame: Undulation",
+  285
+ ],
+ [
+  3,
+  "Breath of Fog: Smog",
+  285
+ ],
+ [
+  3,
+  "Breath of Mist: Haze",
+  285
+ ],
+ [
+  3,
+  "Breath of Rain: Drizzle",
+  286
+ ],
+ [
+  3,
+  "Breath of Roses: Hanagoromo",
+  286
+ ],
+ [
+  3,
+  "Breath of Skies: Storm",
+  286
+ ],
+ [
+  3,
+  "Breath of Sound: Score",
+  287
+ ],
+ [
+  3,
+  "Breath of Sparks: Surge [ New]",
+  287
+ ],
+ [
+  3,
+  "Breath of Thunder: Swarm",
+  287
+ ],
+ [
+  3,
+  "Breath of Water: Wheel",
+  287
+ ],
+ [
+  3,
+  "Breath of Wind: Claws",
+  288
+ ],
+ [
+  3,
+  "Brutal Block",
+  288
+ ],
+ [
+  3,
+  "Buzzsaw Blitz",
+  288
+ ],
+ [
+  3,
+  "Centipede Dance",
+  288
+ ],
+ [
+  3,
+  "Chain Kill",
+  288
+ ],
+ [
+  3,
+  "Chakra Sabre",
+  289
+ ],
+ [
+  3,
+  "Chakra-Seeking Rounds",
+  289
+ ],
+ [
+  3,
+  "Coiling Strike",
+  289
+ ],
+ [
+  3,
+  "Coin Toss",
+  289
+ ],
+ [
+  3,
+  "Collateral Point Strikes",
+  289
+ ],
+ [
+  3,
+  "Crescent Moon Beheading",
+  290
+ ],
+ [
+  3,
+  "Crescent Moon Crippling",
+  290
+ ],
+ [
+  3,
+  "Crescent Moon Impact",
+  290
+ ],
+ [
+  3,
+  "Crescent Moon Penetration",
+  290
+ ],
+ [
+  3,
+  "Crimson Mask",
+  290
+ ],
+ [
+  3,
+  "Crushing Thoughts",
+  290
+ ],
+ [
+  3,
+  "Cypress Impact",
+  291
+ ],
+ [
+  3,
+  "Dance Performance: Gambit",
+  291
+ ],
+ [
+  3,
+  "Dance Performance: Flamenco",
+  291
+ ],
+ [
+  3,
+  "Dance Performance: Preparation",
+  291
+ ],
+ [
+  3,
+  "Dance Performance: Second Step",
+  291
+ ],
+ [
+  3,
+  "Dancing Fool Twister",
+  291
+ ],
+ [
+  3,
+  "Dancing Fool’s Embrace",
+  292
+ ],
+ [
+  3,
+  "Disarming Riposte",
+  292
+ ],
+ [
+  3,
+  "Draupnir Javelin",
+  292
+ ],
+ [
+  3,
+  "Earth Breaker",
+  292
+ ],
+ [
+  3,
+  "Executioner’s Swing",
+  293
+ ],
+ [
+  3,
+  "Falling Blade",
+  293
+ ],
+ [
+  3,
+  "Flying Swallow: Penetrate",
+  293
+ ],
+ [
+  3,
+  "Front Beheading",
+  293
+ ],
+ [
+  3,
+  "Fuma Kotaro’s Skill",
+  293
+ ],
+ [
+  3,
+  "Grand Slam",
+  294
+ ],
+ [
+  3,
+  "Guan Yu’s Loyalty",
+  294
+ ],
+ [
+  3,
+  "Guardian Knight",
+  294
+ ],
+ [
+  3,
+  "Heaven Cutter",
+  294
+ ],
+ [
+  3,
+  "Heavenly Punishment",
+  294
+ ],
+ [
+  3,
+  "Heavy Metal",
+  295
+ ],
+ [
+  3,
+  "Hollow Silhouette",
+  295
+ ],
+ [
+  3,
+  "Hurricane Dance",
+  295
+ ],
+ [
+  3,
+  "Iron Web Dome",
+  295
+ ],
+ [
+  3,
+  "Lethal Ammo Technique",
+  295
+ ],
+ [
+  3,
+  "Light Weight",
+  295
+ ],
+ [
+  3,
+  "Mikiri Counter",
+  296
+ ],
+ [
+  3,
+  "Moderate Reflexes",
+  296
+ ],
+ [
+  3,
+  "Monkey Kings Arrogance",
+  296
+ ],
+ [
+  3,
+  "Monkey Kings Cunning",
+  296
+ ],
+ [
+  3,
+  "Multishot Bow Technique",
+  297
+ ],
+ [
+  3,
+  "Murderous Stabbing link",
+  297
+ ],
+ [
+  3,
+  "Musashi’s Will",
+  297
+ ],
+ [
+  3,
+  "Nobunaga’s Fury",
+  297
+ ],
+ [
+  3,
+  "Nobunaga’s Rage",
+  297
+ ],
+ [
+  3,
+  "Post Setter",
+  297
+ ],
+ [
+  3,
+  "Pride of Leto",
+  298
+ ],
+ [
+  3,
+  "Retreating Throw",
+  298
+ ],
+ [
+  3,
+  "Ripping Lunge",
+  298
+ ],
+ [
+  3,
+  "Seeking Arrow",
+  298
+ ],
+ [
+  3,
+  "Serration Wave",
+  298
+ ],
+ [
+  3,
+  "Shockwave Slash",
+  298
+ ],
+ [
+  3,
+  "Spear Assault",
+  299
+ ],
+ [
+  3,
+  "Spinning Steel Ball",
+  299
+ ],
+ [
+  3,
+  "Squall's Fury",
+  299
+ ],
+ [
+  3,
+  "Straight Return",
+  299
+ ],
+ [
+  3,
+  "Surprise Attack",
+  299
+ ],
+ [
+  3,
+  "Swift Justice",
+  300
+ ],
+ [
+  3,
+  "Sword Aura: Orange",
+  300
+ ],
+ [
+  3,
+  "Sword Aura: Yellow",
+  300
+ ],
+ [
+  3,
+  "Tametomo’s Accuracy",
+  300
+ ],
+ [
+  3,
+  "Tanuki’s Trickery",
+  300
+ ],
+ [
+  3,
+  "Thousand Scattered Blossoms",
+  301
+ ],
+ [
+  3,
+  "Tokugawa’s Pride",
+  301
+ ],
+ [
+  3,
+  "Toriyama’s Genius",
+  301
+ ],
+ [
+  3,
+  "Triple Windmill Blades",
+  301
+ ],
+ [
+  3,
+  "Viper’s Retreat",
+  301
+ ],
+ [
+  3,
+  "Wrecking Ball",
+  302
+ ],
+ [
+  3,
+  "Yasuke’s Legacy",
+  302
+ ],
+ [
+  3,
+  "Yoichi’s Focus",
+  302
+ ],
+ [
+  2,
+  "B-Rank:",
+  302
+ ],
+ [
+  3,
+  "1-Strike Piercing Blow",
+  302
+ ],
+ [
+  3,
+  "Abyssal Aura",
+  302
+ ],
+ [
+  3,
+  "Air Snatcher",
+  303
+ ],
+ [
+  3,
+  "All-In Attack",
+  303
+ ],
+ [
+  3,
+  "Ammo Heart [Name/ Changed]",
+  303
+ ],
+ [
+  3,
+  "Amputation Punishment",
+  303
+ ],
+ [
+  3,
+  "Arrow of Apollo",
+  304
+ ],
+ [
+  3,
+  "Arrow of Artemis",
+  304
+ ],
+ [
+  3,
+  "Arrow Rain",
+  304
+ ],
+ [
+  3,
+  "Baton Pass",
+  304
+ ],
+ [
+  3,
+  "Biding Fury: Velocity Untold",
+  305
+ ],
+ [
+  3,
+  "Binding Shot",
+  305
+ ],
+ [
+  3,
+  "Blade Heart",
+  305
+ ],
+ [
+  3,
+  "Blade of Sin: Pride",
+  305
+ ],
+ [
+  3,
+  "Blue Moon",
+  305
+ ],
+ [
+  3,
+  "Blunt Force Trauma",
+  306
+ ],
+ [
+  3,
+  "Bomb Arrows",
+  306
+ ],
+ [
+  3,
+  "Bone Breaker",
+  306
+ ],
+ [
+  3,
+  "Branding Punishment",
+  306
+ ],
+ [
+  3,
+  "Breach-N-Clear",
+  306
+ ],
+ [
+  3,
+  "Breath of Ash: Dust",
+  307
+ ],
+ [
+  3,
+  "Breath of Dust: Peacekeeper",
+  307
+ ],
+ [
+  3,
+  "Breath of Earth: Justice",
+  307
+ ],
+ [
+  3,
+  "Breath of Echo: Crescendo",
+  307
+ ],
+ [
+  3,
+  "Breath of Enoki: Eradicate",
+  308
+ ],
+ [
+  3,
+  "Breath of Flame: Rengoku",
+  308
+ ],
+ [
+  3,
+  "Breath of Rain: Downpour",
+  308
+ ],
+ [
+  3,
+  "Breath of Rose: Futility",
+  308
+ ],
+ [
+  3,
+  "Breath of Skies: Twister",
+  309
+ ],
+ [
+  3,
+  "Breath of Sound: Performance",
+  309
+ ],
+ [
+  3,
+  "Breath of Sparks: Overload",
+  309
+ ],
+ [
+  3,
+  "Breath of Thunder: Kami",
+  309
+ ],
+ [
+  3,
+  "Breath of Water: Flux",
+  310
+ ],
+ [
+  3,
+  "Breath of Wind: Gusts",
+  310
+ ],
+ [
+  3,
+  "Castle Crasher",
+  310
+ ],
+ [
+  3,
+  "Combo Vault",
+  310
+ ],
+ [
+  3,
+  "Counter-Strike",
+  310
+ ],
+ [
+  3,
+  "Cross Slash",
+  311
+ ],
+ [
+  3,
+  "CTE Trigger",
+  311
+ ],
+ [
+  3,
+  "Dance Performance: Third Step",
+  311
+ ],
+ [
+  3,
+  "Dancer's Grace",
+  311
+ ],
+ [
+  3,
+  "Demonic Culling: Eye Basket",
+  311
+ ],
+ [
+  3,
+  "Dual Ring",
+  311
+ ],
+ [
+  3,
+  "Earth Spider Sewing",
+  312
+ ],
+ [
+  3,
+  "Eclipse",
+  312
+ ],
+ [
+  3,
+  "Fangs of Medusa",
+  312
+ ],
+ [
+  3,
+  "Fangs of Python",
+  312
+ ],
+ [
+  3,
+  "Fists of Helios",
+  313
+ ],
+ [
+  3,
+  "Fists of Selene",
+  313
+ ],
+ [
+  3,
+  "Flying Swallow: Flurry Guard",
+  313
+ ],
+ [
+  3,
+  "Flying Swallow: Penultimate",
+  313
+ ],
+ [
+  3,
+  "Hazy Night",
+  313
+ ],
+ [
+  3,
+  "Heaven Earth Impact",
+  314
+ ],
+ [
+  3,
+  "Hexa Harmony",
+  314
+ ],
+ [
+  3,
+  "Ichimonji",
+  314
+ ],
+ [
+  3,
+  "Judgement Cut",
+  314
+ ],
+ [
+  3,
+  "Lashing Attack",
+  315
+ ],
+ [
+  3,
+  "Lethal Momentum",
+  315
+ ],
+ [
+  3,
+  "Long Kiss",
+  315
+ ],
+ [
+  3,
+  "Monkey Kings Crown",
+  315
+ ],
+ [
+  3,
+  "Monkey King's Gift",
+  316
+ ],
+ [
+  3,
+  "Moonlight",
+  316
+ ],
+ [
+  3,
+  "Ocean Parter",
+  316
+ ],
+ [
+  3,
+  "Oni's Might",
+  316
+ ],
+ [
+  3,
+  "Polearm Heart",
+  316
+ ],
+ [
+  3,
+  "Power Heart",
+  317
+ ],
+ [
+  3,
+  "Quick Draw",
+  317
+ ],
+ [
+  3,
+  "Recurve Stance",
+  317
+ ],
+ [
+  3,
+  "Relentless Barrage",
+  317
+ ],
+ [
+  3,
+  "Riot Javelin",
+  318
+ ],
+ [
+  3,
+  "Rupture Gale Orb",
+  318
+ ],
+ [
+  3,
+  "Shattering Will",
+  318
+ ],
+ [
+  3,
+  "Silent Killing",
+  318
+ ],
+ [
+  3,
+  "Soul Scatter",
+  318
+ ],
+ [
+  3,
+  "Stamina Strike",
+  319
+ ],
+ [
+  3,
+  "Suicide Bombing",
+  319
+ ],
+ [
+  3,
+  "Sun Spear",
+  319
+ ],
+ [
+  3,
+  "Sunwing Shot",
+  319
+ ],
+ [
+  3,
+  "Sword Aura: Green",
+  319
+ ],
+ [
+  3,
+  "Tendon Shot",
+  319
+ ],
+ [
+  3,
+  "Three Thousand Worlds",
+  320
+ ],
+ [
+  3,
+  "Twin Rising Dragons",
+  320
+ ],
+ [
+  3,
+  "Whirlwind Catapult",
+  320
+ ],
+ [
+  3,
+  "Whirlwind Strike",
+  320
+ ],
+ [
+  3,
+  "Wire Crucifixion",
+  321
+ ],
+ [
+  3,
+  "Witch Hunter",
+  321
+ ],
+ [
+  3,
+  "Yin-Yang Inversion",
+  321
+ ],
+ [
+  2,
+  "A-Rank:",
+  322
+ ],
+ [
+  3,
+  "1-Shot Pierce",
+  322
+ ],
+ [
+  3,
+  "Afterimage Storm",
+  322
+ ],
+ [
+  3,
+  "Armor Pierce",
+  322
+ ],
+ [
+  3,
+  "Assassin’s Breath",
+  322
+ ],
+ [
+  3,
+  "Benthic Descent",
+  323
+ ],
+ [
+  3,
+  "Bestowal",
+  323
+ ],
+ [
+  3,
+  "Binding Fury: Meteor",
+  323
+ ],
+ [
+  3,
+  "Blade of Sin: Envy",
+  323
+ ],
+ [
+  3,
+  "Blistering Edge",
+  323
+ ],
+ [
+  3,
+  "Blood Shot",
+  324
+ ],
+ [
+  3,
+  "Breath of Moon: Catastrophe",
+  324
+ ],
+ [
+  3,
+  "Breath of Moon: Evening Palace",
+  324
+ ],
+ [
+  3,
+  "Breath of Moon: Moongazing",
+  324
+ ],
+ [
+  3,
+  "Burst Ammo",
+  325
+ ],
+ [
+  3,
+  "Chasing Fang",
+  325
+ ],
+ [
+  3,
+  "Collateral Damage",
+  325
+ ],
+ [
+  3,
+  "Counter Shot",
+  325
+ ],
+ [
+  3,
+  "Crescent Moon Dance",
+  325
+ ],
+ [
+  3,
+  "Crescent Moon Shot",
+  326
+ ],
+ [
+  3,
+  "Dance Performance: Groove",
+  326
+ ],
+ [
+  3,
+  "Dark Night",
+  326
+ ],
+ [
+  3,
+  "Deadly Ranged Connection",
+  326
+ ],
+ [
+  3,
+  "Demon Hunter",
+  326
+ ],
+ [
+  3,
+  "Dragon-Blade",
+  327
+ ],
+ [
+  3,
+  "Dragon-Strike",
+  327
+ ],
+ [
+  3,
+  "Dreadful Wail",
+  327
+ ],
+ [
+  3,
+  "Earth Shatter",
+  327
+ ],
+ [
+  3,
+  "Eclipsed Sun Impacts",
+  328
+ ],
+ [
+  3,
+  "Elemental Backlash",
+  328
+ ],
+ [
+  3,
+  "Fatal Blow",
+  328
+ ],
+ [
+  3,
+  "Fatal Instincts",
+  328
+ ],
+ [
+  3,
+  "Final Shot",
+  329
+ ],
+ [
+  3,
+  "Flayed Awakening",
+  329
+ ],
+ [
+  3,
+  "Infernal Slash",
+  329
+ ],
+ [
+  3,
+  "Iron Grasp",
+  329
+ ],
+ [
+  3,
+  "Iron Vanguard",
+  329
+ ],
+ [
+  3,
+  "Killer Bee",
+  330
+ ],
+ [
+  3,
+  "Moonbane's Wrath",
+  330
+ ],
+ [
+  3,
+  "Moon-Fang Piercer",
+  330
+ ],
+ [
+  3,
+  "Nadegiri",
+  330
+ ],
+ [
+  3,
+  "Onibi",
+  330
+ ],
+ [
+  3,
+  "Overcomer",
+  331
+ ],
+ [
+  3,
+  "Overlord's Decree",
+  331
+ ],
+ [
+  3,
+  "Piercing Moon Shot",
+  331
+ ],
+ [
+  3,
+  "Point Blank Burst",
+  331
+ ],
+ [
+  3,
+  "Pride's Fall",
+  331
+ ],
+ [
+  3,
+  "Projected Force",
+  332
+ ],
+ [
+  3,
+  "Reversal",
+  332
+ ],
+ [
+  3,
+  "Sakura Twister",
+  332
+ ],
+ [
+  3,
+  "Shadow Eclipse",
+  332
+ ],
+ [
+  3,
+  "Shadow Rush",
+  332
+ ],
+ [
+  3,
+  "Shinobi Cross",
+  332
+ ],
+ [
+  3,
+  "Sniper’s Focus",
+  333
+ ],
+ [
+  3,
+  "Stanchion Sky Pillar",
+  333
+ ],
+ [
+  3,
+  "Starstream",
+  333
+ ],
+ [
+  3,
+  "Sword Aura: Blue",
+  333
+ ],
+ [
+  3,
+  "Sword Aura: Indigo",
+  334
+ ],
+ [
+  3,
+  "Thunderstorm",
+  334
+ ],
+ [
+  3,
+  "Twinshot",
+  334
+ ],
+ [
+  3,
+  "Universe Slash",
+  334
+ ],
+ [
+  3,
+  "Warriors Pace",
+  335
+ ],
+ [
+  3,
+  "Whip Like Strikes",
+  335
+ ],
+ [
+  2,
+  "S-Rank:",
+  335
+ ],
+ [
+  3,
+  "Annihilation",
+  335
+ ],
+ [
+  3,
+  "Binding Fury: Dragon's Roar",
+  335
+ ],
+ [
+  3,
+  "Black Blade",
+  336
+ ],
+ [
+  3,
+  "Breath of Sun: Fake Rainbow",
+  336
+ ],
+ [
+  3,
+  "Breath of Sun: Heat Haze",
+  336
+ ],
+ [
+  3,
+  "Breath of Sun: Raging Sun",
+  336
+ ],
+ [
+  3,
+  "Dance Performance: Final Step",
+  337
+ ],
+ [
+  3,
+  "Detonating Rounds",
+  337
+ ],
+ [
+  3,
+  "Devil Hunter",
+  337
+ ],
+ [
+  3,
+  "Heartstopper",
+  337
+ ],
+ [
+  3,
+  "Instant Eclipse",
+  337
+ ],
+ [
+  3,
+  "Juggernaut",
+  338
+ ],
+ [
+  3,
+  "Living Force",
+  338
+ ],
+ [
+  3,
+  "Merciless Havoc",
+  338
+ ],
+ [
+  3,
+  "Mortal Defiance",
+  338
+ ],
+ [
+  3,
+  "Mortal Draw",
+  338
+ ],
+ [
+  3,
+  "Phoenix Blast",
+  339
+ ],
+ [
+  3,
+  "Razor's Swift",
+  339
+ ],
+ [
+  3,
+  "Scattershot",
+  339
+ ],
+ [
+  3,
+  "Shadowfall",
+  339
+ ],
+ [
+  3,
+  "Sky Splitter",
+  339
+ ],
+ [
+  3,
+  "Skyforce",
+  340
+ ],
+ [
+  3,
+  "Spiral Cloud Passage",
+  340
+ ],
+ [
+  3,
+  "Sword Aura: Violet",
+  340
+ ],
+ [
+  3,
+  "The Zone",
+  340
+ ]
+]

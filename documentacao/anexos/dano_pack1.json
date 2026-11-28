@@ -1,0 +1,2287 @@
+{
+  "strikes": [
+    {
+      "level": 1,
+      "low": "1d4",
+      "medium": "1d6",
+      "high": "—"
+    },
+    {
+      "level": 2,
+      "low": "1d4+1",
+      "medium": "1d8",
+      "high": "—"
+    },
+    {
+      "level": 3,
+      "low": "1d4+2",
+      "medium": "1d10+1",
+      "high": "1d8+3 (x2)"
+    },
+    {
+      "level": 4,
+      "low": "1d6+1",
+      "medium": "1d12+1",
+      "high": "1d10+3 (x2)"
+    },
+    {
+      "level": 5,
+      "low": "1d6+2",
+      "medium": "2d6+2",
+      "high": "1d12+4 (x2)"
+    },
+    {
+      "level": 6,
+      "low": "1d8+2",
+      "medium": "1d6+2 (x2)",
+      "high": "1d8+5 (x3)"
+    },
+    {
+      "level": 7,
+      "low": "2d4+4",
+      "medium": "1d8+2 (x2)",
+      "high": "1d8+7 (x3)"
+    },
+    {
+      "level": 8,
+      "low": "2d6+3",
+      "medium": "1d10+2 (x2)",
+      "high": "1d10+5 (x3)"
+    },
+    {
+      "level": 9,
+      "low": "2d6+4",
+      "medium": "1d12+2 (x2)",
+      "high": "1d10+6 (x3)"
+    },
+    {
+      "level": 10,
+      "low": "3d4+3",
+      "medium": "2d6+2(x2)",
+      "high": "1d12+6 (x3)"
+    },
+    {
+      "level": 11,
+      "low": "2d6+6",
+      "medium": "1d6+3 (x3)",
+      "high": "2d6+2 (x4)"
+    },
+    {
+      "level": 12,
+      "low": "2d6+6",
+      "medium": "1d8+3 (x3)",
+      "high": "2d8+1 (x4)"
+    },
+    {
+      "level": 13,
+      "low": "2d8+4",
+      "medium": "1d10+3 (x3)",
+      "high": "1d10+5 (x4)"
+    },
+    {
+      "level": 14,
+      "low": "2d8+5",
+      "medium": "1d12+3 (x3)",
+      "high": "1d12+5 (x4)"
+    },
+    {
+      "level": 15,
+      "low": "2d10+4",
+      "medium": "2d6+3 (x3)",
+      "high": "2d6+5 (x4)"
+    },
+    {
+      "level": 16,
+      "low": "2d10+5",
+      "medium": "1d8+6 (x3)",
+      "high": "2d8+4 (x4)"
+    },
+    {
+      "level": 17,
+      "low": "2d12+4",
+      "medium": "2d10 (x3)",
+      "high": "2d10+3 (x4)"
+    },
+    {
+      "level": 18,
+      "low": "2d12+5",
+      "medium": "1d12+5 (x3)",
+      "high": "2d12+2 (x4)"
+    },
+    {
+      "level": 19,
+      "low": "2d12+5",
+      "medium": "2d6+5 (x3)",
+      "high": "3d8+3 (x4)"
+    },
+    {
+      "level": 20,
+      "low": "2d12+5",
+      "medium": "1d8+8 (x3)",
+      "high": "2d10+5 (x4)"
+    },
+    {
+      "level": 21,
+      "low": "2d12+5",
+      "medium": "2d10+2 (x3)",
+      "high": "2d10+6 (x4)"
+    },
+    {
+      "level": 22,
+      "low": "2d12+5",
+      "medium": "1d12+7 (x3)",
+      "high": "2d12+5 (x4)"
+    },
+    {
+      "level": 23,
+      "low": "2d12+5",
+      "medium": "2d6+7 (x3)",
+      "high": "3d6+8 (x4)"
+    },
+    {
+      "level": 24,
+      "low": "2d12+5",
+      "medium": "1d8+10 (x3)",
+      "high": "2d8+10 (x4)"
+    },
+    {
+      "level": 25,
+      "low": "2d12+5",
+      "medium": "2d10+4 (x3)",
+      "high": "2d10+9 (x4)"
+    },
+    {
+      "level": 26,
+      "low": "2d12+5",
+      "medium": "1d12+9 (x3)",
+      "high": "2d12+8 (x4)"
+    },
+    {
+      "level": 27,
+      "low": "2d12+5",
+      "medium": "2d6+9 (x3)",
+      "high": "4d6+8 (x4)"
+    },
+    {
+      "level": 28,
+      "low": "2d12+5",
+      "medium": "1d8+12 (x3)",
+      "high": "4d8+5 (x4)"
+    },
+    {
+      "level": 29,
+      "low": "2d12+5",
+      "medium": "2d10+6 (x3)",
+      "high": "3d10+7 (x4)"
+    },
+    {
+      "level": 30,
+      "low": "2d12+5",
+      "medium": "1d12+11 (x3)",
+      "high": "3d12+5 (x4)"
+    }
+  ],
+  "jutsu": [
+    {
+      "group": "minion_standard",
+      "level": 1,
+      "pdf_page": 9,
+      "D": {
+        "dice": "1d4+2",
+        "printed_mean": 5,
+        "exact_mean": 4.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "2d6+1",
+        "printed_mean": 8,
+        "exact_mean": 8.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "2d8+1",
+        "printed_mean": 10,
+        "exact_mean": 10.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "2d10+1",
+        "printed_mean": 12,
+        "exact_mean": 12.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "2d12+2",
+        "printed_mean": 15,
+        "exact_mean": 15.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 2,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+1",
+        "printed_mean": 6,
+        "exact_mean": 6.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "2d6+3",
+        "printed_mean": 10,
+        "exact_mean": 10.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "2d8+3",
+        "printed_mean": 12,
+        "exact_mean": 12.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "2d10+4",
+        "printed_mean": 15,
+        "exact_mean": 15.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "2d12+5",
+        "printed_mean": 18,
+        "exact_mean": 18.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 3,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+2",
+        "printed_mean": 7,
+        "exact_mean": 7.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "3d6+2",
+        "printed_mean": 13,
+        "exact_mean": 12.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "2d8+5",
+        "printed_mean": 14,
+        "exact_mean": 14.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "2d10+6",
+        "printed_mean": 17,
+        "exact_mean": 17.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "2d12+8",
+        "printed_mean": 21,
+        "exact_mean": 21.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 4,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+3",
+        "printed_mean": 8,
+        "exact_mean": 8.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "3d6+2",
+        "printed_mean": 13,
+        "exact_mean": 12.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "3d8+2",
+        "printed_mean": 16,
+        "exact_mean": 15.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "3d10+4",
+        "printed_mean": 21,
+        "exact_mean": 20.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "3d12+4",
+        "printed_mean": 24,
+        "exact_mean": 23.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 5,
+      "pdf_page": 9,
+      "D": {
+        "dice": "3d4+2",
+        "printed_mean": 10,
+        "exact_mean": 9.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "3d6+4",
+        "printed_mean": 15,
+        "exact_mean": 14.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "3d8+4",
+        "printed_mean": 18,
+        "exact_mean": 17.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "3d10+6",
+        "printed_mean": 23,
+        "exact_mean": 22.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "3d12+8",
+        "printed_mean": 28,
+        "exact_mean": 27.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 6,
+      "pdf_page": 9,
+      "D": {
+        "dice": "3d4+2",
+        "printed_mean": 10,
+        "exact_mean": 9.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "3d6+6",
+        "printed_mean": 17,
+        "exact_mean": 16.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "3d8+6",
+        "printed_mean": 20,
+        "exact_mean": 19.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "3d10+8",
+        "printed_mean": 25,
+        "exact_mean": 24.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "3d12+10",
+        "printed_mean": 30,
+        "exact_mean": 29.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 7,
+      "pdf_page": 9,
+      "D": {
+        "dice": "3d4+4",
+        "printed_mean": 12,
+        "exact_mean": 11.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "4d6+4",
+        "printed_mean": 18,
+        "exact_mean": 18.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "4d8+4",
+        "printed_mean": 22,
+        "exact_mean": 22.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "4d10+5",
+        "printed_mean": 27,
+        "exact_mean": 27.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "4d12+7",
+        "printed_mean": 33,
+        "exact_mean": 33.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 8,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+2",
+        "printed_mean": 12,
+        "exact_mean": 12.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "4d6+6",
+        "printed_mean": 20,
+        "exact_mean": 20.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "4d8+6",
+        "printed_mean": 24,
+        "exact_mean": 24.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "4d10+7",
+        "printed_mean": 29,
+        "exact_mean": 29.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "4d12+10",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 9,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+3",
+        "printed_mean": 13,
+        "exact_mean": 13.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "4d6+7",
+        "printed_mean": 21,
+        "exact_mean": 21.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "4d8+8",
+        "printed_mean": 26,
+        "exact_mean": 26.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "4d10+10",
+        "printed_mean": 32,
+        "exact_mean": 32.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "4d12+13",
+        "printed_mean": 39,
+        "exact_mean": 39.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 10,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+4",
+        "printed_mean": 14,
+        "exact_mean": 14.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "5d6+6",
+        "printed_mean": 24,
+        "exact_mean": 23.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "5d8+6",
+        "printed_mean": 29,
+        "exact_mean": 28.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "5d10+6",
+        "printed_mean": 34,
+        "exact_mean": 33.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "5d12+10",
+        "printed_mean": 43,
+        "exact_mean": 42.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 11,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+5",
+        "printed_mean": 15,
+        "exact_mean": 15.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "5d6+6",
+        "printed_mean": 24,
+        "exact_mean": 23.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "5d8+8",
+        "printed_mean": 31,
+        "exact_mean": 30.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "5d10+8",
+        "printed_mean": 36,
+        "exact_mean": 35.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "5d12+12",
+        "printed_mean": 45,
+        "exact_mean": 44.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 12,
+      "pdf_page": 9,
+      "D": {
+        "dice": "5d4+4",
+        "printed_mean": 17,
+        "exact_mean": 16.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "6d6+5",
+        "printed_mean": 26,
+        "exact_mean": 26.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "5d8+10",
+        "printed_mean": 33,
+        "exact_mean": 32.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "5d10+12",
+        "printed_mean": 40,
+        "exact_mean": 39.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "6d12+9",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 13,
+      "pdf_page": 9,
+      "D": {
+        "dice": "5d4+4",
+        "printed_mean": 17,
+        "exact_mean": 16.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "6d6+7",
+        "printed_mean": 28,
+        "exact_mean": 28.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "6d8+7",
+        "printed_mean": 34,
+        "exact_mean": 34.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "6d10+8",
+        "printed_mean": 41,
+        "exact_mean": 41.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "6d12+12",
+        "printed_mean": 51,
+        "exact_mean": 51.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 14,
+      "pdf_page": 9,
+      "D": {
+        "dice": "5d4+6",
+        "printed_mean": 19,
+        "exact_mean": 18.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "6d6+8",
+        "printed_mean": 29,
+        "exact_mean": 29.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "6d8+9",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "6d10+11",
+        "printed_mean": 44,
+        "exact_mean": 44.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "6d12+15",
+        "printed_mean": 54,
+        "exact_mean": 54.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 15,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+4",
+        "printed_mean": 19,
+        "exact_mean": 19.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "7d6+6",
+        "printed_mean": 31,
+        "exact_mean": 30.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "6d8+11",
+        "printed_mean": 38,
+        "exact_mean": 38.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "6d10+13",
+        "printed_mean": 46,
+        "exact_mean": 46.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "7d12+12",
+        "printed_mean": 58,
+        "exact_mean": 57.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 16,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+5",
+        "printed_mean": 20,
+        "exact_mean": 20.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "7d6+8",
+        "printed_mean": 33,
+        "exact_mean": 32.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "7d8+8",
+        "printed_mean": 40,
+        "exact_mean": 39.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "7d10+10",
+        "printed_mean": 49,
+        "exact_mean": 48.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "7d12+14",
+        "printed_mean": 60,
+        "exact_mean": 59.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 17,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+6",
+        "printed_mean": 21,
+        "exact_mean": 21.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "7d6+10",
+        "printed_mean": 35,
+        "exact_mean": 34.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "7d8+10",
+        "printed_mean": 42,
+        "exact_mean": 41.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "7d10+12",
+        "printed_mean": 51,
+        "exact_mean": 50.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "7d12+18",
+        "printed_mean": 64,
+        "exact_mean": 63.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 18,
+      "pdf_page": 9,
+      "D": {
+        "dice": "7d4+4",
+        "printed_mean": 22,
+        "exact_mean": 21.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "8d6+8",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "7d8+12",
+        "printed_mean": 44,
+        "exact_mean": 43.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "7d10+14",
+        "printed_mean": 53,
+        "exact_mean": 52.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "8d12+14",
+        "printed_mean": 66,
+        "exact_mean": 66.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 19,
+      "pdf_page": 9,
+      "D": {
+        "dice": "7d4+6",
+        "printed_mean": 24,
+        "exact_mean": 23.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "8d6+9",
+        "printed_mean": 37,
+        "exact_mean": 37.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d8+10",
+        "printed_mean": 46,
+        "exact_mean": 46.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d10+12",
+        "printed_mean": 56,
+        "exact_mean": 56.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d12+17",
+        "printed_mean": 69,
+        "exact_mean": 69.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 20,
+      "pdf_page": 9,
+      "D": {
+        "dice": "7d4+6",
+        "printed_mean": 24,
+        "exact_mean": 23.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "8d6+11",
+        "printed_mean": 39,
+        "exact_mean": 39.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d8+12",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d10+14",
+        "printed_mean": 58,
+        "exact_mean": 58.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d12+20",
+        "printed_mean": 72,
+        "exact_mean": 72.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 21,
+      "pdf_page": 9,
+      "D": {
+        "dice": "7d4+8",
+        "printed_mean": 26,
+        "exact_mean": 25.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "9d6+8",
+        "printed_mean": 40,
+        "exact_mean": 39.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "8d8+14",
+        "printed_mean": 50,
+        "exact_mean": 50.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d10+16",
+        "printed_mean": 60,
+        "exact_mean": 60.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "9d12+16",
+        "printed_mean": 75,
+        "exact_mean": 74.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 22,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d4+6",
+        "printed_mean": 26,
+        "exact_mean": 26.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "9d6+10",
+        "printed_mean": 42,
+        "exact_mean": 41.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "9d8+12",
+        "printed_mean": 53,
+        "exact_mean": 52.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "9d10+14",
+        "printed_mean": 64,
+        "exact_mean": 63.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "9d12+20",
+        "printed_mean": 79,
+        "exact_mean": 78.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 23,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d4+7",
+        "printed_mean": 27,
+        "exact_mean": 27.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "9d6+12",
+        "printed_mean": 44,
+        "exact_mean": 43.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "9d8+14",
+        "printed_mean": 55,
+        "exact_mean": 54.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "9d10+16",
+        "printed_mean": 66,
+        "exact_mean": 65.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "9d12+22",
+        "printed_mean": 81,
+        "exact_mean": 80.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 24,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d4+8",
+        "printed_mean": 28,
+        "exact_mean": 28.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "10d6+10",
+        "printed_mean": 45,
+        "exact_mean": 45.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "9d8+16",
+        "printed_mean": 57,
+        "exact_mean": 56.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "9d10+18",
+        "printed_mean": 68,
+        "exact_mean": 67.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "10d12+19",
+        "printed_mean": 84,
+        "exact_mean": 84.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 25,
+      "pdf_page": 9,
+      "D": {
+        "dice": "9d4+6",
+        "printed_mean": 29,
+        "exact_mean": 28.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "10d6+12",
+        "printed_mean": 47,
+        "exact_mean": 47.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d8+13",
+        "printed_mean": 58,
+        "exact_mean": 58.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "10d10+15",
+        "printed_mean": 70,
+        "exact_mean": 70.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "10d12+22",
+        "printed_mean": 87,
+        "exact_mean": 87.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 26,
+      "pdf_page": 9,
+      "D": {
+        "dice": "9d4+8",
+        "printed_mean": 31,
+        "exact_mean": 30.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "10d6+13",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d8+15",
+        "printed_mean": 60,
+        "exact_mean": 60.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "10d10+17",
+        "printed_mean": 72,
+        "exact_mean": 72.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "10d12+25",
+        "printed_mean": 90,
+        "exact_mean": 90.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 27,
+      "pdf_page": 9,
+      "D": {
+        "dice": "9d4+8",
+        "printed_mean": 31,
+        "exact_mean": 30.5,
+        "difference": 0.5
+      },
+      "C": {
+        "dice": "11d6+12",
+        "printed_mean": 51,
+        "exact_mean": 50.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "10d8+17",
+        "printed_mean": 62,
+        "exact_mean": 62.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "10d10+20",
+        "printed_mean": 75,
+        "exact_mean": 75.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "11d12+22",
+        "printed_mean": 94,
+        "exact_mean": 93.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 28,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d4+7",
+        "printed_mean": 32,
+        "exact_mean": 32.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "11d6+14",
+        "printed_mean": 53,
+        "exact_mean": 52.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "11d8+14",
+        "printed_mean": 64,
+        "exact_mean": 63.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "10d10+22",
+        "printed_mean": 77,
+        "exact_mean": 77.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "11d12+24",
+        "printed_mean": 96,
+        "exact_mean": 95.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 29,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d4+8",
+        "printed_mean": 33,
+        "exact_mean": 33.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "11d6+14",
+        "printed_mean": 53,
+        "exact_mean": 52.5,
+        "difference": 0.5
+      },
+      "B": {
+        "dice": "11d8+16",
+        "printed_mean": 66,
+        "exact_mean": 65.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "11d10+20",
+        "printed_mean": 81,
+        "exact_mean": 80.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "11d12+28",
+        "printed_mean": 100,
+        "exact_mean": 99.5,
+        "difference": 0.5
+      }
+    },
+    {
+      "group": "minion_standard",
+      "level": 30,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d4+9",
+        "printed_mean": 34,
+        "exact_mean": 34.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d6+13",
+        "printed_mean": 55,
+        "exact_mean": 55.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "11d8+18",
+        "printed_mean": 68,
+        "exact_mean": 67.5,
+        "difference": 0.5
+      },
+      "A": {
+        "dice": "11d10+22",
+        "printed_mean": 83,
+        "exact_mean": 82.5,
+        "difference": 0.5
+      },
+      "S": {
+        "dice": "12d12+24",
+        "printed_mean": 102,
+        "exact_mean": 102.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 1,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+1",
+        "printed_mean": 6,
+        "exact_mean": 6.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "2d4+5",
+        "printed_mean": 10,
+        "exact_mean": 10.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "3d6+2",
+        "printed_mean": 12,
+        "exact_mean": 12.5,
+        "difference": -0.5
+      },
+      "A": {
+        "dice": "4d6",
+        "printed_mean": 14,
+        "exact_mean": 14.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "2d12+5",
+        "printed_mean": 18,
+        "exact_mean": 18.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 2,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+3",
+        "printed_mean": 8,
+        "exact_mean": 8.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "3d4+6",
+        "printed_mean": 13,
+        "exact_mean": 13.5,
+        "difference": -0.5
+      },
+      "B": {
+        "dice": "4d4+6",
+        "printed_mean": 16,
+        "exact_mean": 16.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "3d8+6",
+        "printed_mean": 19,
+        "exact_mean": 19.5,
+        "difference": -0.5
+      },
+      "S": {
+        "dice": "3d12+5",
+        "printed_mean": 24,
+        "exact_mean": 24.5,
+        "difference": -0.5
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 3,
+      "pdf_page": 9,
+      "D": {
+        "dice": "2d4+5",
+        "printed_mean": 10,
+        "exact_mean": 10.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "4d4+6",
+        "printed_mean": 16,
+        "exact_mean": 16.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "4d6+6",
+        "printed_mean": 20,
+        "exact_mean": 20.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "4d8+6",
+        "printed_mean": 24,
+        "exact_mean": 24.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "4d10+8",
+        "printed_mean": 30,
+        "exact_mean": 30.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 4,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+2",
+        "printed_mean": 12,
+        "exact_mean": 12.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "6d4+5",
+        "printed_mean": 20,
+        "exact_mean": 20.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "6d6+3",
+        "printed_mean": 24,
+        "exact_mean": 24.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "4d8+11",
+        "printed_mean": 29,
+        "exact_mean": 29.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "4d10+14",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 5,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d4+4",
+        "printed_mean": 14,
+        "exact_mean": 14.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "6d4+8",
+        "printed_mean": 23,
+        "exact_mean": 23.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "6d6+7",
+        "printed_mean": 28,
+        "exact_mean": 28.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "6d8+7",
+        "printed_mean": 34,
+        "exact_mean": 34.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "6d10+9",
+        "printed_mean": 42,
+        "exact_mean": 42.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 6,
+      "pdf_page": 9,
+      "D": {
+        "dice": "4d6+2",
+        "printed_mean": 16,
+        "exact_mean": 16.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "6d6+5",
+        "printed_mean": 26,
+        "exact_mean": 26.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "6d8+5",
+        "printed_mean": 32,
+        "exact_mean": 32.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "6d10+6",
+        "printed_mean": 39,
+        "exact_mean": 39.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "6d12+9",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 7,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+3",
+        "printed_mean": 18,
+        "exact_mean": 18.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "8d4+9",
+        "printed_mean": 29,
+        "exact_mean": 29.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d6+8",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d8+8",
+        "printed_mean": 44,
+        "exact_mean": 44.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d10+10",
+        "printed_mean": 54,
+        "exact_mean": 54.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 8,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+5",
+        "printed_mean": 20,
+        "exact_mean": 20.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "10d4+7",
+        "printed_mean": 32,
+        "exact_mean": 32.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d6+12",
+        "printed_mean": 40,
+        "exact_mean": 40.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d8+12",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d10+16",
+        "printed_mean": 60,
+        "exact_mean": 60.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 9,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d4+7",
+        "printed_mean": 22,
+        "exact_mean": 22.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "10d4+11",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d6+9",
+        "printed_mean": 44,
+        "exact_mean": 44.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d8+17",
+        "printed_mean": 53,
+        "exact_mean": 53.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d10+22",
+        "printed_mean": 66,
+        "exact_mean": 66.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 10,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d6+3",
+        "printed_mean": 24,
+        "exact_mean": 24.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "8d6+11",
+        "printed_mean": 39,
+        "exact_mean": 39.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d8+12",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d10+14",
+        "printed_mean": 58,
+        "exact_mean": 58.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d12+20",
+        "printed_mean": 72,
+        "exact_mean": 72.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 11,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d6+5",
+        "printed_mean": 26,
+        "exact_mean": 26.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "8d6+14",
+        "printed_mean": 42,
+        "exact_mean": 42.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "8d8+16",
+        "printed_mean": 52,
+        "exact_mean": 52.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "8d10+19",
+        "printed_mean": 63,
+        "exact_mean": 63.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "8d12+26",
+        "printed_mean": 78,
+        "exact_mean": 78.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 12,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d6+7",
+        "printed_mean": 28,
+        "exact_mean": 28.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "10d6+10",
+        "printed_mean": 45,
+        "exact_mean": 45.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d8+11",
+        "printed_mean": 56,
+        "exact_mean": 56.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "10d10+13",
+        "printed_mean": 68,
+        "exact_mean": 68.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "10d12+19",
+        "printed_mean": 84,
+        "exact_mean": 84.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 13,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d4+10",
+        "printed_mean": 30,
+        "exact_mean": 30.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "14d4+13",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "12d6+18",
+        "printed_mean": 60,
+        "exact_mean": 60.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d8+18",
+        "printed_mean": 72,
+        "exact_mean": 72.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "12d10+24",
+        "printed_mean": 90,
+        "exact_mean": 90.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 14,
+      "pdf_page": 9,
+      "D": {
+        "dice": "6d6+11",
+        "printed_mean": 32,
+        "exact_mean": 32.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d6+10",
+        "printed_mean": 52,
+        "exact_mean": 52.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d8+19",
+        "printed_mean": 64,
+        "exact_mean": 64.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "10d10+22",
+        "printed_mean": 77,
+        "exact_mean": 77.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "12d12+18",
+        "printed_mean": 96,
+        "exact_mean": 96.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 15,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d6+6",
+        "printed_mean": 34,
+        "exact_mean": 34.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d6+13",
+        "printed_mean": 55,
+        "exact_mean": 55.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "12d8+14",
+        "printed_mean": 68,
+        "exact_mean": 68.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d10+16",
+        "printed_mean": 82,
+        "exact_mean": 82.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "12d12+24",
+        "printed_mean": 102,
+        "exact_mean": 102.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 16,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d6+8",
+        "printed_mean": 36,
+        "exact_mean": 36.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d6+16",
+        "printed_mean": 58,
+        "exact_mean": 58.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "12d8+18",
+        "printed_mean": 72,
+        "exact_mean": 72.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d10+21",
+        "printed_mean": 87,
+        "exact_mean": 87.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "12d12+30",
+        "printed_mean": 108,
+        "exact_mean": 108.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 17,
+      "pdf_page": 9,
+      "D": {
+        "dice": "12d4+8",
+        "printed_mean": 38,
+        "exact_mean": 38.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "18d4+16",
+        "printed_mean": 61,
+        "exact_mean": 61.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "16d6+20",
+        "printed_mean": 76,
+        "exact_mean": 76.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "16d8+20",
+        "printed_mean": 92,
+        "exact_mean": 92.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "16d10+26",
+        "printed_mean": 114,
+        "exact_mean": 114.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 18,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d6+12",
+        "printed_mean": 40,
+        "exact_mean": 40.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "10d8+19",
+        "printed_mean": 64,
+        "exact_mean": 64.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "10d10+25",
+        "printed_mean": 80,
+        "exact_mean": 80.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d12+18",
+        "printed_mean": 96,
+        "exact_mean": 96.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "14d12+29",
+        "printed_mean": 120,
+        "exact_mean": 120.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 19,
+      "pdf_page": 9,
+      "D": {
+        "dice": "8d6+14",
+        "printed_mean": 42,
+        "exact_mean": 42.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d8+14",
+        "printed_mean": 68,
+        "exact_mean": 68.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "12d10+18",
+        "printed_mean": 84,
+        "exact_mean": 84.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d12+23",
+        "printed_mean": 101,
+        "exact_mean": 101.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "14d12+35",
+        "printed_mean": 126,
+        "exact_mean": 126.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 20,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d6+9",
+        "printed_mean": 44,
+        "exact_mean": 44.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d8+17",
+        "printed_mean": 71,
+        "exact_mean": 71.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "12d10+22",
+        "printed_mean": 88,
+        "exact_mean": 88.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "12d12+28",
+        "printed_mean": 106,
+        "exact_mean": 106.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "16d12+28",
+        "printed_mean": 132,
+        "exact_mean": 132.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 21,
+      "pdf_page": 9,
+      "D": {
+        "dice": "14d4+11",
+        "printed_mean": 46,
+        "exact_mean": 46.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "20d4+24",
+        "printed_mean": 74,
+        "exact_mean": 74.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "20d6+22",
+        "printed_mean": 92,
+        "exact_mean": 92.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "18d8+30",
+        "printed_mean": 111,
+        "exact_mean": 111.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "18d10+39",
+        "printed_mean": 138,
+        "exact_mean": 138.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 22,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d6+13",
+        "printed_mean": 48,
+        "exact_mean": 48.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "12d8+23",
+        "printed_mean": 77,
+        "exact_mean": 77.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "14d10+19",
+        "printed_mean": 96,
+        "exact_mean": 96.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "14d12+25",
+        "printed_mean": 116,
+        "exact_mean": 116.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "16d12+40",
+        "printed_mean": 144,
+        "exact_mean": 144.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 23,
+      "pdf_page": 9,
+      "D": {
+        "dice": "10d6+15",
+        "printed_mean": 50,
+        "exact_mean": 50.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "14d8+17",
+        "printed_mean": 80,
+        "exact_mean": 80.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "14d10+23",
+        "printed_mean": 100,
+        "exact_mean": 100.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "14d12+29",
+        "printed_mean": 120,
+        "exact_mean": 120.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "18d12+33",
+        "printed_mean": 150,
+        "exact_mean": 150.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 24,
+      "pdf_page": 9,
+      "D": {
+        "dice": "12d6+10",
+        "printed_mean": 52,
+        "exact_mean": 52.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "14d8+21",
+        "printed_mean": 84,
+        "exact_mean": 84.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "14d10+27",
+        "printed_mean": 104,
+        "exact_mean": 104.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "14d12+34",
+        "printed_mean": 125,
+        "exact_mean": 125.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "18d12+39",
+        "printed_mean": 156,
+        "exact_mean": 156.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 25,
+      "pdf_page": 9,
+      "D": {
+        "dice": "16d4+14",
+        "printed_mean": 54,
+        "exact_mean": 54.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "20d4+37",
+        "printed_mean": 87,
+        "exact_mean": 87.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "20d6+38",
+        "printed_mean": 108,
+        "exact_mean": 108.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "20d8+40",
+        "printed_mean": 130,
+        "exact_mean": 130.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d10+52",
+        "printed_mean": 162,
+        "exact_mean": 162.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 26,
+      "pdf_page": 9,
+      "D": {
+        "dice": "12d6+14",
+        "printed_mean": 56,
+        "exact_mean": 56.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "14d8+27",
+        "printed_mean": 90,
+        "exact_mean": 90.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "16d10+24",
+        "printed_mean": 112,
+        "exact_mean": 112.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "16d12+31",
+        "printed_mean": 135,
+        "exact_mean": 135.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d12+38",
+        "printed_mean": 168,
+        "exact_mean": 168.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 27,
+      "pdf_page": 9,
+      "D": {
+        "dice": "12d6+16",
+        "printed_mean": 58,
+        "exact_mean": 58.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "16d8+21",
+        "printed_mean": 93,
+        "exact_mean": 93.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "16d10+28",
+        "printed_mean": 116,
+        "exact_mean": 116.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "16d12+36",
+        "printed_mean": 140,
+        "exact_mean": 140.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d12+44",
+        "printed_mean": 174,
+        "exact_mean": 174.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 28,
+      "pdf_page": 9,
+      "D": {
+        "dice": "12d6+18",
+        "printed_mean": 60,
+        "exact_mean": 60.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "16d8+24",
+        "printed_mean": 96,
+        "exact_mean": 96.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "16d10+32",
+        "printed_mean": 120,
+        "exact_mean": 120.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "16d12+40",
+        "printed_mean": 144,
+        "exact_mean": 144.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d12+50",
+        "printed_mean": 180,
+        "exact_mean": 180.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 29,
+      "pdf_page": 9,
+      "D": {
+        "dice": "18d4+17",
+        "printed_mean": 62,
+        "exact_mean": 62.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "20d4+50",
+        "printed_mean": 100,
+        "exact_mean": 100.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "20d6+54",
+        "printed_mean": 124,
+        "exact_mean": 124.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "20d8+59",
+        "printed_mean": 149,
+        "exact_mean": 149.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d10+76",
+        "printed_mean": 186,
+        "exact_mean": 186.0,
+        "difference": 0.0
+      }
+    },
+    {
+      "group": "elite_solo",
+      "level": 30,
+      "pdf_page": 9,
+      "D": {
+        "dice": "14d6+15",
+        "printed_mean": 64,
+        "exact_mean": 64.0,
+        "difference": 0.0
+      },
+      "C": {
+        "dice": "18d8+22",
+        "printed_mean": 103,
+        "exact_mean": 103.0,
+        "difference": 0.0
+      },
+      "B": {
+        "dice": "18d10+29",
+        "printed_mean": 128,
+        "exact_mean": 128.0,
+        "difference": 0.0
+      },
+      "A": {
+        "dice": "18d12+37",
+        "printed_mean": 154,
+        "exact_mean": 154.0,
+        "difference": 0.0
+      },
+      "S": {
+        "dice": "20d12+62",
+        "printed_mean": 192,
+        "exact_mean": 192.0,
+        "difference": 0.0
+      }
+    }
+  ],
+  "policy": "Dados literais; médias exatas calculadas separadamente. Não extrapolar tabelas."
+}

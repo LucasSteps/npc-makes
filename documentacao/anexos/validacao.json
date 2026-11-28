@@ -1,0 +1,16 @@
+{
+  "scope": "Integridade documental e exemplos matemáticos, não validação funcional da planilha ou de todos os efeitos.",
+  "checks": [
+    "Hashes de 4 originais conferidos",
+    "jutsus: 1820",
+    "traits_planilha: 899",
+    "traits_planilha_excluidos: 15",
+    "traits_pack1: 150",
+    "fichas_bingo: 57",
+    "condicoes_notas: 31",
+    "pericias_notas: 20",
+    "90 linhas de tabelas de dano; médias e exemplos334/24/REL8 conferidos",
+    "16 Markdown; 3608 links locais/âncoras verificados"
+  ],
+  "failures": []
+}

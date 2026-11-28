@@ -1,0 +1,1056 @@
+{
+  "sheet": "CustomTraits",
+  "state": "visible",
+  "cells": [
+    {
+      "cell": "B1",
+      "type": "s",
+      "value": "Adversary Generic Traits"
+    },
+    {
+      "cell": "A2",
+      "type": "s",
+      "value": "Role/Clan/Class"
+    },
+    {
+      "cell": "B2",
+      "type": "s",
+      "value": "Name"
+    },
+    {
+      "cell": "C2",
+      "type": "s",
+      "value": "Rank"
+    },
+    {
+      "cell": "D2",
+      "type": "s",
+      "value": "Description"
+    },
+    {
+      "cell": "E2",
+      "type": "s",
+      "value": "Category/Keywords"
+    },
+    {
+      "cell": "F2",
+      "type": "s",
+      "value": "Trait Type"
+    },
+    {
+      "cell": "L2",
+      "type": "s",
+      "value": "Role/Clan/Class"
+    },
+    {
+      "cell": "M2",
+      "type": "s",
+      "value": "Rank"
+    },
+    {
+      "cell": "A3",
+      "type": "s",
+      "value": "Generic"
+    },
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "Test"
+    },
+    {
+      "cell": "C3",
+      "type": "s",
+      "value": "D-Rank"
+    },
+    {
+      "cell": "D3",
+      "type": "s",
+      "value": "murderize the fucker"
+    },
+    {
+      "cell": "E3",
+      "type": "s",
+      "value": "Attack"
+    },
+    {
+      "cell": "F3",
+      "type": "s",
+      "value": "General"
+    },
+    {
+      "cell": "L3",
+      "type": "s",
+      "value": "Generic"
+    },
+    {
+      "cell": "M3",
+      "type": "s",
+      "value": "D-Rank"
+    },
+    {
+      "cell": "A4",
+      "type": "s",
+      "value": "Fight"
+    },
+    {
+      "cell": "B4",
+      "type": "s",
+      "value": "The House"
+    },
+    {
+      "cell": "C4",
+      "type": "s",
+      "value": "Field"
+    },
+    {
+      "cell": "D4",
+      "type": "s",
+      "value": "This field sucks and hates your players"
+    },
+    {
+      "cell": "E4",
+      "type": "s",
+      "value": "Control"
+    },
+    {
+      "cell": "F4",
+      "type": "s",
+      "value": "Fight"
+    },
+    {
+      "cell": "L4",
+      "type": "s",
+      "value": "Controller"
+    },
+    {
+      "cell": "M4",
+      "type": "s",
+      "value": "C-Rank"
+    },
+    {
+      "cell": "A5",
+      "type": "s",
+      "value": "Test"
+    },
+    {
+      "cell": "B5",
+      "type": "s",
+      "value": "Blah"
+    },
+    {
+      "cell": "C5",
+      "type": "s",
+      "value": "D-Rank"
+    },
+    {
+      "cell": "F5",
+      "type": "s",
+      "value": "Clan"
+    },
+    {
+      "cell": "L5",
+      "type": "s",
+      "value": "Defender"
+    },
+    {
+      "cell": "M5",
+      "type": "s",
+      "value": "B-Rank"
+    },
+    {
+      "cell": "L6",
+      "type": "s",
+      "value": "Lurker"
+    },
+    {
+      "cell": "M6",
+      "type": "s",
+      "value": "A-Rank"
+    },
+    {
+      "cell": "L7",
+      "type": "s",
+      "value": "Generalist"
+    },
+    {
+      "cell": "M7",
+      "type": "s",
+      "value": "S-Rank"
+    },
+    {
+      "cell": "L8",
+      "type": "s",
+      "value": "Caster (Ninjutsu)"
+    },
+    {
+      "cell": "M8",
+      "type": "s",
+      "value": "Sage-Rank"
+    },
+    {
+      "cell": "L9",
+      "type": "s",
+      "value": "Caster (Genjutsu)"
+    },
+    {
+      "cell": "M9",
+      "type": "s",
+      "value": "Twisted Cloak, Stage 2"
+    },
+    {
+      "cell": "L10",
+      "type": "s",
+      "value": "Caster (Taijutsu)"
+    },
+    {
+      "cell": "M10",
+      "type": "s",
+      "value": "Twisted Cloak, Stage 3"
+    },
+    {
+      "cell": "L11",
+      "type": "s",
+      "value": "Striker (Ninjutsu)"
+    },
+    {
+      "cell": "M11",
+      "type": "s",
+      "value": "Twisted Cloak, Stage 4"
+    },
+    {
+      "cell": "L12",
+      "type": "s",
+      "value": "Striker (Genjutsu)"
+    },
+    {
+      "cell": "M12",
+      "type": "s",
+      "value": "Twisted Cloak, Stage 5"
+    },
+    {
+      "cell": "L13",
+      "type": "s",
+      "value": "Striker (Taijutsu)"
+    },
+    {
+      "cell": "M13",
+      "type": "s",
+      "value": "Tenseigan"
+    },
+    {
+      "cell": "L14",
+      "type": "s",
+      "value": "Supporter"
+    },
+    {
+      "cell": "M14",
+      "type": "s",
+      "value": "Celestial Chakra Mode, Stage 1"
+    },
+    {
+      "cell": "L15",
+      "type": "s",
+      "value": "Iconic"
+    },
+    {
+      "cell": "M15",
+      "type": "s",
+      "value": "Reincarnation Eye"
+    },
+    {
+      "cell": "L16",
+      "type": "s",
+      "value": "Aburame"
+    },
+    {
+      "cell": "M16",
+      "type": "s",
+      "value": "Celestial Truth Orbs"
+    },
+    {
+      "cell": "L17",
+      "type": "s",
+      "value": "Akimichi"
+    },
+    {
+      "cell": "M17",
+      "type": "s",
+      "value": "Cosmic Focus"
+    },
+    {
+      "cell": "L18",
+      "type": "s",
+      "value": "Fuma"
+    },
+    {
+      "cell": "M18",
+      "type": "s",
+      "value": "Celestial Empowerment"
+    },
+    {
+      "cell": "L19",
+      "type": "s",
+      "value": "Hatake"
+    },
+    {
+      "cell": "M19",
+      "type": "s",
+      "value": "Cosmic Backlash"
+    },
+    {
+      "cell": "L20",
+      "type": "s",
+      "value": "Hebi"
+    },
+    {
+      "cell": "M20",
+      "type": "s",
+      "value": "Celestial Oversight"
+    },
+    {
+      "cell": "L21",
+      "type": "s",
+      "value": "Hoshigaki"
+    },
+    {
+      "cell": "M21",
+      "type": "s",
+      "value": "Celestial Chakra Mode, Stage 2"
+    },
+    {
+      "cell": "L22",
+      "type": "s",
+      "value": "Hyuga"
+    },
+    {
+      "cell": "M22",
+      "type": "s",
+      "value": "None"
+    },
+    {
+      "cell": "L23",
+      "type": "s",
+      "value": "Inuzuka"
+    },
+    {
+      "cell": "M23",
+      "type": "s",
+      "value": "Cursed Seal"
+    },
+    {
+      "cell": "L24",
+      "type": "s",
+      "value": "Kaguya"
+    },
+    {
+      "cell": "M24",
+      "type": "s",
+      "value": "Corrupted Arts"
+    },
+    {
+      "cell": "L25",
+      "type": "s",
+      "value": "Kurama"
+    },
+    {
+      "cell": "M25",
+      "type": "s",
+      "value": "Corrupted Mind"
+    },
+    {
+      "cell": "L26",
+      "type": "s",
+      "value": "Kuru"
+    },
+    {
+      "cell": "M26",
+      "type": "s",
+      "value": "Corrupted Body"
+    },
+    {
+      "cell": "L27",
+      "type": "s",
+      "value": "Nara"
+    },
+    {
+      "cell": "M27",
+      "type": "s",
+      "value": "Corrupted Soul"
+    },
+    {
+      "cell": "L28",
+      "type": "s",
+      "value": "Non_Clan"
+    },
+    {
+      "cell": "M28",
+      "type": "s",
+      "value": "Cursed Seal, Stage 1"
+    },
+    {
+      "cell": "L29",
+      "type": "s",
+      "value": "Ryu"
+    },
+    {
+      "cell": "M29",
+      "type": "s",
+      "value": "Cursed Seal, Stage 2"
+    },
+    {
+      "cell": "L30",
+      "type": "s",
+      "value": "Sarutobi"
+    },
+    {
+      "cell": "M30",
+      "type": "s",
+      "value": "Cursed Seal, Stage 3"
+    },
+    {
+      "cell": "L31",
+      "type": "s",
+      "value": "Tsuchigumo"
+    },
+    {
+      "cell": "M31",
+      "type": "s",
+      "value": "Dark Release"
+    },
+    {
+      "cell": "L32",
+      "type": "s",
+      "value": "Uchiha"
+    },
+    {
+      "cell": "M32",
+      "type": "s",
+      "value": "Bane of Light"
+    },
+    {
+      "cell": "L33",
+      "type": "s",
+      "value": "Uzumaki"
+    },
+    {
+      "cell": "M33",
+      "type": "s",
+      "value": "Chimera Technique"
+    },
+    {
+      "cell": "L34",
+      "type": "s",
+      "value": "Yamanaka"
+    },
+    {
+      "cell": "M34",
+      "type": "s",
+      "value": "Dark Bribe"
+    },
+    {
+      "cell": "L35",
+      "type": "s",
+      "value": "Yuki"
+    },
+    {
+      "cell": "M35",
+      "type": "s",
+      "value": "Dark Chakra Cloak"
+    },
+    {
+      "cell": "L36",
+      "type": "s",
+      "value": "Bakuton"
+    },
+    {
+      "cell": "M36",
+      "type": "s",
+      "value": "The Darkness"
+    },
+    {
+      "cell": "L37",
+      "type": "s",
+      "value": "Futton"
+    },
+    {
+      "cell": "M37",
+      "type": "s",
+      "value": "The Taker"
+    },
+    {
+      "cell": "L38",
+      "type": "s",
+      "value": "Hozuki"
+    },
+    {
+      "cell": "M38",
+      "type": "s",
+      "value": "Whats yours is mine"
+    },
+    {
+      "cell": "L39",
+      "type": "s",
+      "value": "Jiton"
+    },
+    {
+      "cell": "M39",
+      "type": "s",
+      "value": "Light Release"
+    },
+    {
+      "cell": "L40",
+      "type": "s",
+      "value": "Namikaze"
+    },
+    {
+      "cell": "M40",
+      "type": "s",
+      "value": "Bane of Dark"
+    },
+    {
+      "cell": "L41",
+      "type": "s",
+      "value": "Ranton"
+    },
+    {
+      "cell": "M41",
+      "type": "s",
+      "value": "Duality"
+    },
+    {
+      "cell": "L42",
+      "type": "s",
+      "value": "Senju"
+    },
+    {
+      "cell": "M42",
+      "type": "s",
+      "value": "Light Chakra Cloak"
+    },
+    {
+      "cell": "L43",
+      "type": "s",
+      "value": "Shakuton"
+    },
+    {
+      "cell": "M43",
+      "type": "s",
+      "value": "Light Gift"
+    },
+    {
+      "cell": "L44",
+      "type": "s",
+      "value": "Shikigami"
+    },
+    {
+      "cell": "M44",
+      "type": "s",
+      "value": "The Giver"
+    },
+    {
+      "cell": "L45",
+      "type": "s",
+      "value": "Yoton"
+    },
+    {
+      "cell": "M45",
+      "type": "s",
+      "value": "The Light"
+    },
+    {
+      "cell": "L46",
+      "type": "s",
+      "value": "Demon"
+    },
+    {
+      "cell": "M46",
+      "type": "s",
+      "value": "Whats mine is yours"
+    },
+    {
+      "cell": "L47",
+      "type": "s",
+      "value": "Beast"
+    },
+    {
+      "cell": "M47",
+      "type": "s",
+      "value": "Mangekyou Sharingan"
+    },
+    {
+      "cell": "L48",
+      "type": "s",
+      "value": "Construct"
+    },
+    {
+      "cell": "M48",
+      "type": "s",
+      "value": "Instinctual Sharingan"
+    },
+    {
+      "cell": "L49",
+      "type": "s",
+      "value": "Plant"
+    },
+    {
+      "cell": "M49",
+      "type": "s",
+      "value": "Susanoo: Partial Manifestation"
+    },
+    {
+      "cell": "L50",
+      "type": "s",
+      "value": "Undead"
+    },
+    {
+      "cell": "M50",
+      "type": "s",
+      "value": "Susanoo: Half-Body Manifestation"
+    },
+    {
+      "cell": "L51",
+      "type": "s",
+      "value": "Monstrosity"
+    },
+    {
+      "cell": "M51",
+      "type": "s",
+      "value": "Susanoo: Full-Body Manifestation"
+    },
+    {
+      "cell": "L52",
+      "type": "s",
+      "value": "Sage Creature"
+    },
+    {
+      "cell": "M52",
+      "type": "s",
+      "value": "Sharingan Dodge 4"
+    },
+    {
+      "cell": "L53",
+      "type": "s",
+      "value": "Mutant"
+    },
+    {
+      "cell": "M53",
+      "type": "s",
+      "value": "Ultimate Uchiha"
+    },
+    {
+      "cell": "L54",
+      "type": "s",
+      "value": "Aberration"
+    },
+    {
+      "cell": "M54",
+      "type": "s",
+      "value": "Eternal Mangekyou Sharingan"
+    },
+    {
+      "cell": "L55",
+      "type": "s",
+      "value": "Shoton"
+    },
+    {
+      "cell": "M55",
+      "type": "s",
+      "value": "Rinnegan"
+    },
+    {
+      "cell": "L56",
+      "type": "s",
+      "value": "Otsutsuki"
+    },
+    {
+      "cell": "M56",
+      "type": "s",
+      "value": "Outer Arts"
+    },
+    {
+      "cell": "L57",
+      "type": "s",
+      "value": "Jugo"
+    },
+    {
+      "cell": "M57",
+      "type": "s",
+      "value": "Destruction Arts"
+    },
+    {
+      "cell": "L58",
+      "type": "s",
+      "value": "Chinoike"
+    },
+    {
+      "cell": "M58",
+      "type": "s",
+      "value": "Creation Arts"
+    },
+    {
+      "cell": "L59",
+      "type": "s",
+      "value": "Fushin"
+    },
+    {
+      "cell": "M59",
+      "type": "s",
+      "value": "Paths of Creation"
+    },
+    {
+      "cell": "L60",
+      "type": "s",
+      "value": "Genwa"
+    },
+    {
+      "cell": "M60",
+      "type": "s",
+      "value": "Paths of Destruction"
+    },
+    {
+      "cell": "L61",
+      "type": "s",
+      "value": "Hanami"
+    },
+    {
+      "cell": "M61",
+      "type": "s",
+      "value": "Gods Law"
+    },
+    {
+      "cell": "L62",
+      "type": "s",
+      "value": "Hoshi"
+    },
+    {
+      "cell": "M62",
+      "type": "s",
+      "value": "Adjudication of God"
+    },
+    {
+      "cell": "L63",
+      "type": "s",
+      "value": "Iburi"
+    },
+    {
+      "cell": "M63",
+      "type": "s",
+      "value": "-"
+    },
+    {
+      "cell": "L64",
+      "type": "s",
+      "value": "Keton"
+    },
+    {
+      "cell": "M64",
+      "type": "s",
+      "value": "No rank"
+    },
+    {
+      "cell": "L65",
+      "type": "s",
+      "value": "Konjiki"
+    },
+    {
+      "cell": "M65",
+      "type": "s",
+      "value": "No Role Rank"
+    },
+    {
+      "cell": "L66",
+      "type": "s",
+      "value": "Shi Hou"
+    },
+    {
+      "cell": "M66",
+      "type": "s",
+      "value": "No Affiliation Passive Rank"
+    },
+    {
+      "cell": "L67",
+      "type": "s",
+      "value": "Synthetic Human"
+    },
+    {
+      "cell": "L68",
+      "type": "s",
+      "value": "Vesper"
+    },
+    {
+      "cell": "L69",
+      "type": "s",
+      "value": "Yamada (T7)"
+    },
+    {
+      "cell": "L70",
+      "type": "s",
+      "value": "Cerealian (T7)"
+    },
+    {
+      "cell": "L71",
+      "type": "s",
+      "value": "Gansuringa (T7)"
+    },
+    {
+      "cell": "L72",
+      "type": "s",
+      "value": "Hakaiton (T7)"
+    },
+    {
+      "cell": "L73",
+      "type": "s",
+      "value": "Kageyama (T7)"
+    },
+    {
+      "cell": "L74",
+      "type": "s",
+      "value": "Kato (T7)"
+    },
+    {
+      "cell": "L75",
+      "type": "s",
+      "value": "Kozu (T7)"
+    },
+    {
+      "cell": "L76",
+      "type": "s",
+      "value": "Polendina (T7)"
+    },
+    {
+      "cell": "L77",
+      "type": "s",
+      "value": "Mugen (T7)"
+    },
+    {
+      "cell": "L78",
+      "type": "s",
+      "value": "Ninneko (T7)"
+    },
+    {
+      "cell": "L79",
+      "type": "s",
+      "value": "Synthetic Human (T7)"
+    },
+    {
+      "cell": "L80",
+      "type": "s",
+      "value": "Ouyoku (T7)"
+    },
+    {
+      "cell": "L81",
+      "type": "s",
+      "value": "Shinigami (T7)"
+    },
+    {
+      "cell": "L82",
+      "type": "s",
+      "value": "Tayuya (T7)"
+    },
+    {
+      "cell": "L83",
+      "type": "s",
+      "value": "Variant Senju (T7)"
+    },
+    {
+      "cell": "L84",
+      "type": "s",
+      "value": "Wukong, Low Class (T7)"
+    },
+    {
+      "cell": "L85",
+      "type": "s",
+      "value": "Adversary Class Mod Traits"
+    },
+    {
+      "cell": "L86",
+      "type": "s",
+      "value": "Classmod"
+    },
+    {
+      "cell": "L87",
+      "type": "s",
+      "value": "Lesser Sage Mode"
+    },
+    {
+      "cell": "L88",
+      "type": "s",
+      "value": "Greater Sage Mode"
+    },
+    {
+      "cell": "L89",
+      "type": "s",
+      "value": "Legendary Sage Mode"
+    },
+    {
+      "cell": "L90",
+      "type": "s",
+      "value": "Cursed Seal"
+    },
+    {
+      "cell": "L91",
+      "type": "s",
+      "value": "Sage Mode"
+    },
+    {
+      "cell": "L92",
+      "type": "s",
+      "value": "Leaf Shinobi"
+    },
+    {
+      "cell": "L93",
+      "type": "s",
+      "value": "Sand Shinobi"
+    },
+    {
+      "cell": "L94",
+      "type": "s",
+      "value": "Earth Shinobi"
+    },
+    {
+      "cell": "L95",
+      "type": "s",
+      "value": "Cloud Shinobi"
+    },
+    {
+      "cell": "L96",
+      "type": "s",
+      "value": "Mist Shinobi"
+    },
+    {
+      "cell": "L97",
+      "type": "s",
+      "value": "Grass Shinobi"
+    },
+    {
+      "cell": "L98",
+      "type": "s",
+      "value": "Sound Shinobi"
+    },
+    {
+      "cell": "L99",
+      "type": "s",
+      "value": "Waterfall Shinobi"
+    },
+    {
+      "cell": "L100",
+      "type": "s",
+      "value": "Rain Shinobi"
+    },
+    {
+      "cell": "L101",
+      "type": "s",
+      "value": "Snow Shinobi"
+    },
+    {
+      "cell": "L102",
+      "type": "s",
+      "value": "Iron Samurai"
+    },
+    {
+      "cell": "L103",
+      "type": "s",
+      "value": "Sky Shinobi"
+    },
+    {
+      "cell": "L104",
+      "type": "s",
+      "value": "Jashin Follower"
+    },
+    {
+      "cell": "L105",
+      "type": "s",
+      "value": "Silent Shinobi"
+    },
+    {
+      "cell": "L106",
+      "type": "s",
+      "value": "Akatsuki Subordinate"
+    },
+    {
+      "cell": "L107",
+      "type": "s",
+      "value": "Kara Subordinate"
+    },
+    {
+      "cell": "L108",
+      "type": "s",
+      "value": "Cultist"
+    },
+    {
+      "cell": "L109",
+      "type": "s",
+      "value": "Star Shinobi"
+    },
+    {
+      "cell": "L110",
+      "type": "s",
+      "value": "Wolf Shinobi"
+    },
+    {
+      "cell": "L111",
+      "type": "s",
+      "value": "Key Shinobi"
+    },
+    {
+      "cell": "L112",
+      "type": "s",
+      "value": "Moon Shinobi"
+    },
+    {
+      "cell": "L113",
+      "type": "s",
+      "value": "Factionless"
+    },
+    {
+      "cell": "L114",
+      "type": "s",
+      "value": "Bandit"
+    },
+    {
+      "cell": "L115",
+      "type": "s",
+      "value": "Puppet Tool"
+    },
+    {
+      "cell": "L116",
+      "type": "s",
+      "value": "Adversary Clan Passives"
+    },
+    {
+      "cell": "L117",
+      "type": "s",
+      "value": "Yamada"
+    },
+    {
+      "cell": "L118",
+      "type": "s",
+      "value": "Celestial"
+    }
+  ],
+  "validations": [
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showErrorMessage": "1",
+        "sqref": "F3:F300"
+      },
+      "formula1": "\"General,Role,Clan,Class Mod,Affiliation,Passive,Fight\"",
+      "formula2": ""
+    },
+    {
+      "attributes": {
+        "type": "list",
+        "allowBlank": "1",
+        "showErrorMessage": "1",
+        "sqref": "C3:C100"
+      },
+      "formula1": "\"D-Rank,C-Rank,B-Rank,A-Rank,S-Rank,Field,Aura,External,CM Passive\"",
+      "formula2": ""
+    }
+  ],
+  "merged_cells": [
+    "B1:D1"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "jiraya-0001": {
+    "nome_pt": "Mãos de Chakra",
+    "descricao_pt": "Uma mão espectral e flutuante surge em um ponto à sua escolha dentro do alcance. Ela permanece pela duração ou até você dispensá-la como uma ação. A mão desaparece se ficar a mais de 30 pés de você ou se você dispensar o jutsu.\n\nVocê pode usar sua ação para controlar a mão: manipular um objeto, abrir uma porta ou recipiente destrancado, guardar ou retirar um item de um recipiente aberto, ou despejar o conteúdo de um frasco. Pode movê-la até 30 pés a cada uso.\n\nA mão não pode atacar, ativar itens de chakra nem carregar mais de 10 libras."
+  },
+  "jiraya-0055": {
+    "nome_pt": "Liberação Médica: Elixir de Cura",
+    "descricao_pt": "Você usa seu kit médico para ajudar a criar um elixir de cura em um frasco simples que aparece em sua mão. O elixir mantém sua potência pela duração ou até ser consumido.\n\nComo uma ação, uma criatura pode beber o elixir ou administrá-lo a outra criatura. Quem beber recupera 4d6+6 pontos de vida e remove imediatamente 2 ranks de Sangramento (Bleeding) ou Intoxicado (Envenomed).",
+    "upcast_pt": "Em ranks superiores: para cada rank acima de D, aumente o custo deste jutsu em 3. No rank B, quem beber recupera 4d8+12 pontos de vida e encerra imediatamente as condições Envenenado (Poisoned), Desorientado (Dazed) ou Enfraquecido (Weakened), ou remove 4 ranks de Sangramento (Bleeding). No rank S, recupera 4d12+24 e encerra uma única condição, exceto Exaustão (Exhaustion), Caído (Prone) ou Invisível (Invisible)."
+  },
+  "jiraya-0084": {
+    "nome_pt": "Tentáculos de Chakra",
+    "descricao_pt": "Você cria tentáculos de chakra que se contorcem e preenchem um cubo de 20 pés em uma superfície que consiga ver dentro do alcance.\n\nQuando uma criatura entra na área afetada pela primeira vez ou começa seu turno nela, deve fazer um teste de resistência de Força. Na falha, sofre 3d6 de dano contundente e fica Restrita (Restrained) pela duração.\n\nUma criatura presa por este jutsu sofre 3d6 de dano contundente no início de cada um de seus turnos. Ela pode usar sua ação para repetir o teste de resistência; no sucesso, se liberta.",
+    "upcast_pt": "Em ranks superiores: para cada rank acima de C, aumente o custo deste jutsu em 3, o dano em 1d6 e o tamanho do cubo em 5 pés."
+  },
+  "jiraya-0360": {
+    "nome_pt": "Liberação de Fogo: Bola de Fogo",
+    "descricao_pt": "Você sopra um jato de fogo na área-alvo, que se expande em uma bola de fogo e queima tudo em seu alcance.\n\nAs criaturas na área fazem um teste de resistência de Destreza (REF). Na falha, sofrem 4d6+4 de dano de fogo; no sucesso, sofrem metade desse dano.\n\nObjetos inflamáveis dentro do raio pegam fogo se não estiverem sendo segurados ou carregados.",
+    "upcast_pt": "Em ranks superiores: para cada rank acima de D, aumente o custo deste jutsu em 3, o dano em 1d6+1 e o raio em 5 pés."
+  },
+  "jiraya-0361": {
+    "nome_pt": "Liberação de Fogo: Projétil de Chamas",
+    "descricao_pt": "Você sopra um projétil de chamas contra uma criatura ou objeto dentro do alcance. Faça um ataque de Ninjutsu à distância contra o alvo.\n\nNo acerto, o alvo sofre 3d10+3 de dano de fogo. Um objeto inflamável atingido por este jutsu pega fogo se não estiver sendo vestido ou carregado.",
+    "upcast_pt": "Em ranks superiores: para cada rank acima de D, aumente o custo deste jutsu em 3 e o dano em 1d10+1."
+  },
+  "jiraya-1163": {
+    "nome_pt": "Bloqueio Brutal",
+    "descricao_pt": "Você ergue sua arma para bloquear o dano na origem. Quando fosse sofrer dano, levanta a arma em uma guarda cruzada.\n\nVocê reduz a primeira instância de dano recebido em cada turno em [dano da arma] + 3d6. Ao fazer isso, usa a força recebida para reforçar seu próximo ataque. Até o fim do seu próximo turno, cada vez que reduzir o dano de um ataque recebido em qualquer quantidade, aumenta em +1 a margem de ameaça de crítico do seu próximo ataque.",
+    "upcast_pt": "Em ranks superiores: para cada rank acima de C, aumente o custo deste jutsu em 3 e o dano reduzido em 1d6."
+  },
+  "jiraya-0056": {
+    "descricao_pt": "Você cobre suas mãos com chakra de brilho verde, reativando a reprodução das células de uma criatura para fechar suas feridas. Este jutsu pode ser conjurado em três variações, com tempos de conjuração diferentes. Não afeta mortos-vivos nem constructos.\n\n• 1 ação: o alcance torna-se Toque; a criatura afetada recupera 3d8 pontos de vida.\n• 1 ação bônus: o alcance torna-se Pessoal (raio de 15 pés); todas as criaturas à sua escolha no alcance recuperam 8 pontos de vida.\n• 1 ação de turno completo: o alcance torna-se Pessoal (raio de 30 pés); todas as criaturas à sua escolha no alcance recuperam 3d8+5 pontos de vida."
+  },
+  "jiraya-0275": {
+    "descricao_pt": "Ao conjurar este jutsu, e como uma ação nos turnos seguintes durante sua duração, você pode formar um cilindro de 10 pés de diâmetro e 25 pés de comprimento, usando chakra para gerar partículas de terra de tamanho molecular.\n\nQuem estiver no cilindro começa a ser desintegrado em nível molecular. Criaturas que iniciarem o turno dentro dele devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem 14d10 de dano de força. Se esse dano reduzir uma criatura a menos da metade de seus pontos de vida, o usuário decide qual membro ela perde: braço ou perna. Se a criatura for reduzida a 0 pontos de vida, vira pó e morre imediatamente."
+  },
+  "jiraya-0276": {
+    "descricao_pt": "Você forma um cubo de 5 pés de diâmetro usando chakra para gerar partículas de terra de tamanho molecular. O cubo brilha em branco. Você pode arremessá-lo a até 30 pés ou tentar atingir alguém com ele. Quem for atingido começa a ser desintegrado em nível molecular.\n\nFaça um ataque de Ninjutsu corpo a corpo ou à distância. No acerto, a criatura sofre 16d12 de dano de força. Se esse dano reduzir uma criatura a menos da metade de seus pontos de vida, o usuário decide qual membro ela perde: braço ou perna. Se a criatura for reduzida a 0 pontos de vida, vira pó e morre imediatamente."
+  },
+  "jiraya-0915": {
+    "descricao_pt": "Para ativar este jutsu, você deve estar com Third Heavenly Breath: Breathe ativo. Você encerra a concentração nessa técnica e a substitui por esta, mantendo o mesmo limite de duração e as restrições à conjuração de jutsus. Você conserva todos os efeitos e a duração da técnica anterior, acumulando-os com os efeitos desta.\n\nSua capacidade pulmonar aumenta dezesseis vezes. Seu fluxo sanguíneo aumenta, uma aura amarela envolve seu corpo e seus músculos e órgãos ficam muito mais resistentes a dano. Aumente seu bônus de ataque de Taijutsu em +2 e seu dano de Taijutsu em 1d8 duas vezes por turno. Você recebe +15 pontos de vida temporários, cumulativos com outros pontos de vida temporários obtidos por este jutsu.\n\nAo fim da duração, você recebe 1 rank de Enfraquecido (Weakened) até o próximo descanso; esse efeito não pode ser removido por jutsus de rank B ou inferior."
+  },
+  "jiraya-0947": {
+    "descricao_pt": "Este jutsu só pode ser conjurado como um finalizador de Taijutsu (Finisher). Você deve estar sob os efeitos da Postura do Dragão (Dragon Stance) ao conjurá-lo.\n\nVocê entrelaça as mãos e desfere um golpe poderoso no tronco do alvo, imitando as metades superior e inferior da mandíbula de um dragão.\n\nFaça dois ataques de Taijutsu corpo a corpo, causando seu [dano desarmado] + 3d8. A cada acerto, o alvo deve fazer um teste de resistência de Força. Em cada falha, a criatura sofre uma penalidade de 1d4 nos ataques corpo a corpo e nos testes de perícia que usem Força ou Destreza até o fim do seu próximo turno.\n\nSe usado como finalizador, faça três ataques de Taijutsu corpo a corpo em vez de dois."
+  },
+  "jiraya-1405": {
+    "descricao_pt": "Você amplia o alcance da arma com chakra e dispara uma linha larga de destruição. Todas as criaturas no alcance devem fazer um teste de resistência de Destreza (REF). Na falha, sofrem seu [dano da arma] + 5d4 e ficam Atordoadas (Stunned) até o início do seu próximo turno. No sucesso, sofrem metade do dano e nenhum efeito adicional.\n\nTodos os constructos e estruturas sem reforço de chakra são destruídos imediatamente. Os reforçados com chakra sofrem o dano máximo. Se uma criatura fosse sofrer 0 de dano por passar na resistência deste jutsu, ela sofre um quarto do dano em vez disso.\n\nSe conjurado como Chain 2, aumente o dado de dano em +5. Se conjurado como Chain 3, aumente o dado de dano em mais +2; as criaturas sofrem uma penalidade de -1d4 na resistência."
+  }
+}

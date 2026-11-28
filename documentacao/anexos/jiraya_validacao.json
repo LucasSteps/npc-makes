@@ -1,0 +1,66 @@
+{
+  "source": "Jutsus-Jiraya.pdf",
+  "sha256": "57a90f677cdf4eeb03c52ddcaaeaa354f6ba0f3a66f59c852531bbe811c7d4bd",
+  "pdf_pages": 341,
+  "classification_headers": 1413,
+  "entries": 1413,
+  "toc_name_matches": 1411,
+  "classes": {
+    "Ninjutsu": 574,
+    "Genjutsu": 269,
+    "Taijutsu": 175,
+    "Bukijutsu": 395
+  },
+  "ranks": {
+    "E": 31,
+    "D": 469,
+    "C": 357,
+    "B": 273,
+    "A": 183,
+    "S": 100
+  },
+  "duplicate_names": {},
+  "source_label_notes": [
+    {
+      "id": "jiraya-0317",
+      "name": "Wind Release: Whirlwind Movement",
+      "page": 75,
+      "notes": [
+        "Rótulo sem dois-pontos no PDF; campos normalizados sem alterar seus valores."
+      ]
+    },
+    {
+      "id": "jiraya-0410",
+      "name": "Fire Release: Sunbeam",
+      "page": 96,
+      "notes": [
+        "PDF 96: o segundo rótulo Keywords introduz a descrição; normalizado no catálogo, original preservado."
+      ]
+    },
+    {
+      "id": "jiraya-1305",
+      "name": "Recurve Stance",
+      "page": 317,
+      "notes": [
+        "Rótulo sem dois-pontos no PDF; campos normalizados sem alterar seus valores."
+      ]
+    },
+    {
+      "id": "jiraya-1317",
+      "name": "Tendon Shot",
+      "page": 319,
+      "notes": [
+        "Rótulo sem dois-pontos no PDF; campos normalizados sem alterar seus valores."
+      ]
+    },
+    {
+      "id": "jiraya-1347",
+      "name": "Dark Night",
+      "page": 326,
+      "notes": [
+        "Rótulo sem dois-pontos no PDF; campos normalizados sem alterar seus valores."
+      ]
+    }
+  ],
+  "warnings": []
+}

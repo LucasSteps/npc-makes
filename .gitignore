@@ -1,0 +1,27 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+
+# Local application data, backups and logs
+/dados/
+*.log
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Downloaded translation models and generated test captures
+/pesquisa/modelos/
+/criador/tests/resultados/
+
+# Operating system files
+Thumbs.db
+.DS_Store

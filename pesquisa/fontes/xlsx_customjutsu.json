@@ -1,0 +1,173 @@
+{
+  "sheet": "CustomJutsu",
+  "state": "hidden",
+  "cells": [
+    {
+      "cell": "A2",
+      "type": "s",
+      "value": "Jutsu name"
+    },
+    {
+      "cell": "B2",
+      "type": "s",
+      "value": "Type"
+    },
+    {
+      "cell": "C2",
+      "type": "s",
+      "value": "Rank"
+    },
+    {
+      "cell": "D2",
+      "type": "s",
+      "value": "Casting Time"
+    },
+    {
+      "cell": "E2",
+      "type": "s",
+      "value": "Range"
+    },
+    {
+      "cell": "F2",
+      "type": "s",
+      "value": "Duration"
+    },
+    {
+      "cell": "G2",
+      "type": "s",
+      "value": "Components"
+    },
+    {
+      "cell": "H2",
+      "type": "s",
+      "value": "Cost"
+    },
+    {
+      "cell": "I2",
+      "type": "s",
+      "value": "Keywords"
+    },
+    {
+      "cell": "J2",
+      "type": "s",
+      "value": "Description"
+    },
+    {
+      "cell": "K2",
+      "type": "s",
+      "value": "At Higher Ranks"
+    },
+    {
+      "cell": "A3",
+      "type": "s",
+      "value": "Example Jutsu Name"
+    },
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "Non-Elemental Ninjutsu"
+    },
+    {
+      "cell": "C3",
+      "type": "s",
+      "value": "D-Rank"
+    },
+    {
+      "cell": "D3",
+      "type": "s",
+      "value": "1 Action"
+    },
+    {
+      "cell": "E3",
+      "type": "s",
+      "value": "30 feet"
+    },
+    {
+      "cell": "F3",
+      "type": "s",
+      "value": "30 seconds"
+    },
+    {
+      "cell": "G3",
+      "type": "s",
+      "value": "Hands"
+    },
+    {
+      "cell": "H3",
+      "type": "s",
+      "value": "5 chakra"
+    },
+    {
+      "cell": "I3",
+      "type": "s",
+      "value": "Ninjutsu"
+    },
+    {
+      "cell": "J3",
+      "type": "s",
+      "value": "Its hawter than an Amaterasu!"
+    },
+    {
+      "cell": "K3",
+      "type": "s",
+      "value": "Double Amaterasu??"
+    },
+    {
+      "cell": "A4",
+      "type": "s",
+      "value": "Testing CS Art"
+    },
+    {
+      "cell": "B4",
+      "type": "s",
+      "value": "Cursed Seal"
+    },
+    {
+      "cell": "C4",
+      "type": "s",
+      "value": "Art"
+    },
+    {
+      "cell": "D4",
+      "type": "s",
+      "value": "1 Action"
+    },
+    {
+      "cell": "E4",
+      "type": "s",
+      "value": "Melee"
+    },
+    {
+      "cell": "F4",
+      "type": "s",
+      "value": "Inst"
+    },
+    {
+      "cell": "G4",
+      "type": "s",
+      "value": "HS"
+    },
+    {
+      "cell": "H4",
+      "type": "s",
+      "value": "5 Childsblood"
+    },
+    {
+      "cell": "I4",
+      "type": "s",
+      "value": "Ninjutsu, Art"
+    },
+    {
+      "cell": "J4",
+      "type": "s",
+      "value": "Dont worry about it"
+    },
+    {
+      "cell": "K4",
+      "type": "s",
+      "value": "eh"
+    }
+  ],
+  "validations": [],
+  "merged_cells": []
+}

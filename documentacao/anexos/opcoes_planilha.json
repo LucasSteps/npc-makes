@@ -1,0 +1,1283 @@
+[
+  {
+    "name": "Role",
+    "cell": "Adversary!W4",
+    "reference": "Roles",
+    "options": [
+      {
+        "value": "Caster (Ninjutsu)",
+        "source": "ChartsMain!AB3"
+      },
+      {
+        "value": "Caster (Genjutsu)",
+        "source": "ChartsMain!AB4"
+      },
+      {
+        "value": "Caster (Taijutsu)",
+        "source": "ChartsMain!AB5"
+      },
+      {
+        "value": "Controller",
+        "source": "ChartsMain!AB6"
+      },
+      {
+        "value": "Defender",
+        "source": "ChartsMain!AB7"
+      },
+      {
+        "value": "Lurker",
+        "source": "ChartsMain!AB8"
+      },
+      {
+        "value": "Generalist",
+        "source": "ChartsMain!AB9"
+      },
+      {
+        "value": "Striker (Ninjutsu)",
+        "source": "ChartsMain!AB10"
+      },
+      {
+        "value": "Striker (Genjutsu)",
+        "source": "ChartsMain!AB11"
+      },
+      {
+        "value": "Striker (Taijutsu)",
+        "source": "ChartsMain!AB12"
+      },
+      {
+        "value": "Supporter",
+        "source": "ChartsMain!AB13"
+      },
+      {
+        "value": "(Base)",
+        "source": "ChartsMain!AB17"
+      }
+    ]
+  },
+  {
+    "name": "Nível",
+    "cell": "Adversary!AA4",
+    "reference": "AdvrLevel",
+    "options": [
+      {
+        "value": "-3",
+        "source": "ChartsMain!B3"
+      },
+      {
+        "value": "-2",
+        "source": "ChartsMain!B4"
+      },
+      {
+        "value": "-1",
+        "source": "ChartsMain!B5"
+      },
+      {
+        "value": "0",
+        "source": "ChartsMain!B6"
+      },
+      {
+        "value": "1",
+        "source": "ChartsMain!B7"
+      },
+      {
+        "value": "2",
+        "source": "ChartsMain!B8"
+      },
+      {
+        "value": "3",
+        "source": "ChartsMain!B9"
+      },
+      {
+        "value": "4",
+        "source": "ChartsMain!B10"
+      },
+      {
+        "value": "5",
+        "source": "ChartsMain!B11"
+      },
+      {
+        "value": "6",
+        "source": "ChartsMain!B12"
+      },
+      {
+        "value": "7",
+        "source": "ChartsMain!B13"
+      },
+      {
+        "value": "8",
+        "source": "ChartsMain!B14"
+      },
+      {
+        "value": "9",
+        "source": "ChartsMain!B15"
+      },
+      {
+        "value": "10",
+        "source": "ChartsMain!B16"
+      },
+      {
+        "value": "11",
+        "source": "ChartsMain!B17"
+      },
+      {
+        "value": "12",
+        "source": "ChartsMain!B18"
+      },
+      {
+        "value": "13",
+        "source": "ChartsMain!B19"
+      },
+      {
+        "value": "14",
+        "source": "ChartsMain!B20"
+      },
+      {
+        "value": "15",
+        "source": "ChartsMain!B21"
+      },
+      {
+        "value": "16",
+        "source": "ChartsMain!B22"
+      },
+      {
+        "value": "17",
+        "source": "ChartsMain!B23"
+      },
+      {
+        "value": "18",
+        "source": "ChartsMain!B24"
+      },
+      {
+        "value": "19",
+        "source": "ChartsMain!B25"
+      },
+      {
+        "value": "20",
+        "source": "ChartsMain!B26"
+      },
+      {
+        "value": "21",
+        "source": "ChartsMain!B27"
+      },
+      {
+        "value": "22",
+        "source": "ChartsMain!B28"
+      },
+      {
+        "value": "23",
+        "source": "ChartsMain!B29"
+      },
+      {
+        "value": "24",
+        "source": "ChartsMain!B30"
+      },
+      {
+        "value": "25",
+        "source": "ChartsMain!B31"
+      },
+      {
+        "value": "26",
+        "source": "ChartsMain!B32"
+      },
+      {
+        "value": "27",
+        "source": "ChartsMain!B33"
+      },
+      {
+        "value": "28",
+        "source": "ChartsMain!B34"
+      },
+      {
+        "value": "29",
+        "source": "ChartsMain!B35"
+      },
+      {
+        "value": "30",
+        "source": "ChartsMain!B36"
+      }
+    ]
+  },
+  {
+    "name": "Armadura",
+    "cell": "Adversary!N14",
+    "reference": "\"L. Armor,M. Armor,H. Armor,C. Armor (Int),C. Armor (Wis),C. Armor (Cha)\"",
+    "options": [
+      {
+        "value": "L. Armor",
+        "source": "lista literal"
+      },
+      {
+        "value": "M. Armor",
+        "source": "lista literal"
+      },
+      {
+        "value": "H. Armor",
+        "source": "lista literal"
+      },
+      {
+        "value": "C. Armor (Int)",
+        "source": "lista literal"
+      },
+      {
+        "value": "C. Armor (Wis)",
+        "source": "lista literal"
+      },
+      {
+        "value": "C. Armor (Cha)",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Clã/tipo",
+    "cell": "Adversary!O4",
+    "reference": "TraitsMain!$J$3:$J1311",
+    "options": [
+      {
+        "value": "Aburame",
+        "source": "TraitsMain!J3"
+      },
+      {
+        "value": "Akimichi",
+        "source": "TraitsMain!J4"
+      },
+      {
+        "value": "Fuma",
+        "source": "TraitsMain!J5"
+      },
+      {
+        "value": "Hatake",
+        "source": "TraitsMain!J6"
+      },
+      {
+        "value": "Hebi",
+        "source": "TraitsMain!J7"
+      },
+      {
+        "value": "Hoshigaki",
+        "source": "TraitsMain!J8"
+      },
+      {
+        "value": "Hyuga",
+        "source": "TraitsMain!J9"
+      },
+      {
+        "value": "Inuzuka",
+        "source": "TraitsMain!J10"
+      },
+      {
+        "value": "Kaguya",
+        "source": "TraitsMain!J11"
+      },
+      {
+        "value": "Kurama",
+        "source": "TraitsMain!J12"
+      },
+      {
+        "value": "Kuru",
+        "source": "TraitsMain!J13"
+      },
+      {
+        "value": "Nara",
+        "source": "TraitsMain!J14"
+      },
+      {
+        "value": "Non_Clan",
+        "source": "TraitsMain!J15"
+      },
+      {
+        "value": "Ryu",
+        "source": "TraitsMain!J16"
+      },
+      {
+        "value": "Sarutobi",
+        "source": "TraitsMain!J17"
+      },
+      {
+        "value": "Tsuchigumo",
+        "source": "TraitsMain!J18"
+      },
+      {
+        "value": "Uchiha",
+        "source": "TraitsMain!J19"
+      },
+      {
+        "value": "Uzumaki",
+        "source": "TraitsMain!J20"
+      },
+      {
+        "value": "Yamanaka",
+        "source": "TraitsMain!J21"
+      },
+      {
+        "value": "Yuki",
+        "source": "TraitsMain!J22"
+      },
+      {
+        "value": "Bakuton",
+        "source": "TraitsMain!J23"
+      },
+      {
+        "value": "Futton",
+        "source": "TraitsMain!J24"
+      },
+      {
+        "value": "Hozuki",
+        "source": "TraitsMain!J25"
+      },
+      {
+        "value": "Jiton",
+        "source": "TraitsMain!J26"
+      },
+      {
+        "value": "Namikaze",
+        "source": "TraitsMain!J27"
+      },
+      {
+        "value": "Ranton",
+        "source": "TraitsMain!J28"
+      },
+      {
+        "value": "Senju",
+        "source": "TraitsMain!J29"
+      },
+      {
+        "value": "Shakuton",
+        "source": "TraitsMain!J30"
+      },
+      {
+        "value": "Shikigami",
+        "source": "TraitsMain!J31"
+      },
+      {
+        "value": "Yoton",
+        "source": "TraitsMain!J32"
+      },
+      {
+        "value": "Demon",
+        "source": "TraitsMain!J33"
+      },
+      {
+        "value": "Beast",
+        "source": "TraitsMain!J34"
+      },
+      {
+        "value": "Construct",
+        "source": "TraitsMain!J35"
+      },
+      {
+        "value": "Plant",
+        "source": "TraitsMain!J36"
+      },
+      {
+        "value": "Undead",
+        "source": "TraitsMain!J37"
+      },
+      {
+        "value": "Monstrosity",
+        "source": "TraitsMain!J38"
+      },
+      {
+        "value": "Sage Creature",
+        "source": "TraitsMain!J39"
+      },
+      {
+        "value": "Mutant",
+        "source": "TraitsMain!J40"
+      },
+      {
+        "value": "Aberration",
+        "source": "TraitsMain!J41"
+      },
+      {
+        "value": "Shoton",
+        "source": "TraitsMain!J42"
+      },
+      {
+        "value": "Otsutsuki",
+        "source": "TraitsMain!J43"
+      },
+      {
+        "value": "Jugo",
+        "source": "TraitsMain!J44"
+      },
+      {
+        "value": "Chinoike",
+        "source": "TraitsMain!J45"
+      },
+      {
+        "value": "Fushin",
+        "source": "TraitsMain!J46"
+      },
+      {
+        "value": "Genwa",
+        "source": "TraitsMain!J47"
+      },
+      {
+        "value": "Hanami",
+        "source": "TraitsMain!J48"
+      },
+      {
+        "value": "Hoshi",
+        "source": "TraitsMain!J49"
+      },
+      {
+        "value": "Iburi",
+        "source": "TraitsMain!J50"
+      },
+      {
+        "value": "Keton",
+        "source": "TraitsMain!J51"
+      },
+      {
+        "value": "Konjiki",
+        "source": "TraitsMain!J52"
+      },
+      {
+        "value": "Shi Hou",
+        "source": "TraitsMain!J53"
+      },
+      {
+        "value": "Synthetic Human",
+        "source": "TraitsMain!J54"
+      },
+      {
+        "value": "Vesper",
+        "source": "TraitsMain!J55"
+      },
+      {
+        "value": "Yamada T7",
+        "source": "TraitsMain!J56"
+      },
+      {
+        "value": "Cerealian T7",
+        "source": "TraitsMain!J57"
+      },
+      {
+        "value": "Gansuringa T7",
+        "source": "TraitsMain!J58"
+      },
+      {
+        "value": "Hakaiton T7",
+        "source": "TraitsMain!J59"
+      },
+      {
+        "value": "Kageyama T7",
+        "source": "TraitsMain!J60"
+      },
+      {
+        "value": "Kato T7",
+        "source": "TraitsMain!J61"
+      },
+      {
+        "value": "Kozu T7",
+        "source": "TraitsMain!J62"
+      },
+      {
+        "value": "Polendina T7",
+        "source": "TraitsMain!J63"
+      },
+      {
+        "value": "Mugen T7",
+        "source": "TraitsMain!J64"
+      },
+      {
+        "value": "Ninneko T7",
+        "source": "TraitsMain!J65"
+      },
+      {
+        "value": "Synthetic Human T7",
+        "source": "TraitsMain!J66"
+      },
+      {
+        "value": "Ouyoku T7",
+        "source": "TraitsMain!J67"
+      },
+      {
+        "value": "Shinigami T7",
+        "source": "TraitsMain!J68"
+      },
+      {
+        "value": "Tayuya T7",
+        "source": "TraitsMain!J69"
+      },
+      {
+        "value": "Variant Senju T7",
+        "source": "TraitsMain!J70"
+      },
+      {
+        "value": "Wukong, Low Class T7",
+        "source": "TraitsMain!J71"
+      },
+      {
+        "value": "Test",
+        "source": "TraitsMain!J72"
+      }
+    ]
+  },
+  {
+    "name": "Afiliação",
+    "cell": "Adversary!AI4",
+    "reference": "TraitsMain!$L$3:$L1311",
+    "options": [
+      {
+        "value": "Leaf Shinobi",
+        "source": "TraitsMain!L3"
+      },
+      {
+        "value": "Sand Shinobi",
+        "source": "TraitsMain!L4"
+      },
+      {
+        "value": "Earth Shinobi",
+        "source": "TraitsMain!L5"
+      },
+      {
+        "value": "Cloud Shinobi",
+        "source": "TraitsMain!L6"
+      },
+      {
+        "value": "Mist Shinobi",
+        "source": "TraitsMain!L7"
+      },
+      {
+        "value": "Grass Shinobi",
+        "source": "TraitsMain!L8"
+      },
+      {
+        "value": "Sound Shinobi",
+        "source": "TraitsMain!L9"
+      },
+      {
+        "value": "Waterfall Shinobi",
+        "source": "TraitsMain!L10"
+      },
+      {
+        "value": "Rain Shinobi",
+        "source": "TraitsMain!L11"
+      },
+      {
+        "value": "Snow Shinobi",
+        "source": "TraitsMain!L12"
+      },
+      {
+        "value": "Iron Samurai",
+        "source": "TraitsMain!L13"
+      },
+      {
+        "value": "Sky Shinobi",
+        "source": "TraitsMain!L14"
+      },
+      {
+        "value": "Jashin Follower",
+        "source": "TraitsMain!L15"
+      },
+      {
+        "value": "Silent Shinobi",
+        "source": "TraitsMain!L16"
+      },
+      {
+        "value": "Akatsuki Subordinate",
+        "source": "TraitsMain!L17"
+      },
+      {
+        "value": "Kara Subordinate",
+        "source": "TraitsMain!L18"
+      },
+      {
+        "value": "Cultist",
+        "source": "TraitsMain!L19"
+      },
+      {
+        "value": "Star Shinobi",
+        "source": "TraitsMain!L20"
+      },
+      {
+        "value": "Wolf Shinobi",
+        "source": "TraitsMain!L21"
+      },
+      {
+        "value": "Key Shinobi",
+        "source": "TraitsMain!L22"
+      },
+      {
+        "value": "Moon Shinobi",
+        "source": "TraitsMain!L23"
+      },
+      {
+        "value": "Factionless",
+        "source": "TraitsMain!L24"
+      },
+      {
+        "value": "Bandit",
+        "source": "TraitsMain!L25"
+      },
+      {
+        "value": "Puppet Tool",
+        "source": "TraitsMain!L26"
+      }
+    ]
+  },
+  {
+    "name": "Tamanho",
+    "cell": "Adversary!G4",
+    "reference": "\"Tiny,Small,Medium,Large,Huge,Gargantuan,Colossal,Behemoth,Titanic\"",
+    "options": [
+      {
+        "value": "Tiny",
+        "source": "lista literal"
+      },
+      {
+        "value": "Small",
+        "source": "lista literal"
+      },
+      {
+        "value": "Medium",
+        "source": "lista literal"
+      },
+      {
+        "value": "Large",
+        "source": "lista literal"
+      },
+      {
+        "value": "Huge",
+        "source": "lista literal"
+      },
+      {
+        "value": "Gargantuan",
+        "source": "lista literal"
+      },
+      {
+        "value": "Colossal",
+        "source": "lista literal"
+      },
+      {
+        "value": "Behemoth",
+        "source": "lista literal"
+      },
+      {
+        "value": "Titanic",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Rank de adversário",
+    "cell": "Adversary!S4",
+    "reference": "\"S-Rank,A-Rank,B-Rank,C-Rank,D-Rank,E-Rank\"",
+    "options": [
+      {
+        "value": "S-Rank",
+        "source": "lista literal"
+      },
+      {
+        "value": "A-Rank",
+        "source": "lista literal"
+      },
+      {
+        "value": "B-Rank",
+        "source": "lista literal"
+      },
+      {
+        "value": "C-Rank",
+        "source": "lista literal"
+      },
+      {
+        "value": "D-Rank",
+        "source": "lista literal"
+      },
+      {
+        "value": "E-Rank",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Class Mod",
+    "cell": "Adversary!AO4",
+    "reference": "ChartsMain!$BL$2:$BL1311",
+    "options": [
+      {
+        "value": "Cursed Seal",
+        "source": "ChartsMain!BL2"
+      },
+      {
+        "value": "Dark Release",
+        "source": "ChartsMain!BL3"
+      },
+      {
+        "value": "Light Release",
+        "source": "ChartsMain!BL4"
+      },
+      {
+        "value": "Mangekyou Sharingan",
+        "source": "ChartsMain!BL5"
+      },
+      {
+        "value": "Rinnegan",
+        "source": "ChartsMain!BL6"
+      },
+      {
+        "value": "Sage Mode",
+        "source": "ChartsMain!BL7"
+      },
+      {
+        "value": "Sealed Beast",
+        "source": "ChartsMain!BL8"
+      },
+      {
+        "value": "Tenseigan",
+        "source": "ChartsMain!BL9"
+      },
+      {
+        "value": "None",
+        "source": "ChartsMain!BL10"
+      },
+      {
+        "value": "Testing God",
+        "source": "ChartsMain!BL11"
+      },
+      {
+        "value": "Tersting God",
+        "source": "ChartsMain!BL12"
+      }
+    ]
+  },
+  {
+    "name": "Perícias",
+    "cell": "Adversary!C19:C24 C101:C106",
+    "reference": "Skills",
+    "options": [
+      {
+        "value": "Acrobatics",
+        "source": "WeapMain!N4"
+      },
+      {
+        "value": "Animal Handling",
+        "source": "WeapMain!N5"
+      },
+      {
+        "value": "Athletics",
+        "source": "WeapMain!N6"
+      },
+      {
+        "value": "Chakra Control",
+        "source": "WeapMain!N7"
+      },
+      {
+        "value": "Crafting",
+        "source": "WeapMain!N8"
+      },
+      {
+        "value": "Deception",
+        "source": "WeapMain!N9"
+      },
+      {
+        "value": "History",
+        "source": "WeapMain!N10"
+      },
+      {
+        "value": "Illusions",
+        "source": "WeapMain!N11"
+      },
+      {
+        "value": "Insight",
+        "source": "WeapMain!N12"
+      },
+      {
+        "value": "Intimidation",
+        "source": "WeapMain!N13"
+      },
+      {
+        "value": "Investigation",
+        "source": "WeapMain!N14"
+      },
+      {
+        "value": "Martial Arts",
+        "source": "WeapMain!N15"
+      },
+      {
+        "value": "Medicine",
+        "source": "WeapMain!N16"
+      },
+      {
+        "value": "Nature",
+        "source": "WeapMain!N17"
+      },
+      {
+        "value": "Ninshou",
+        "source": "WeapMain!N18"
+      },
+      {
+        "value": "Perception",
+        "source": "WeapMain!N19"
+      },
+      {
+        "value": "Performance",
+        "source": "WeapMain!N20"
+      },
+      {
+        "value": "Persuasion",
+        "source": "WeapMain!N21"
+      },
+      {
+        "value": "Sleight of Hand",
+        "source": "WeapMain!N22"
+      },
+      {
+        "value": "Stealth",
+        "source": "WeapMain!N23"
+      },
+      {
+        "value": "Survival",
+        "source": "WeapMain!N24"
+      }
+    ]
+  },
+  {
+    "name": "Quantidade de participantes",
+    "cell": "Adversary!AE4",
+    "reference": "\"10,9,8,7,6,5,4,3,2,1\"",
+    "options": [
+      {
+        "value": "10",
+        "source": "lista literal"
+      },
+      {
+        "value": "9",
+        "source": "lista literal"
+      },
+      {
+        "value": "8",
+        "source": "lista literal"
+      },
+      {
+        "value": "7",
+        "source": "lista literal"
+      },
+      {
+        "value": "6",
+        "source": "lista literal"
+      },
+      {
+        "value": "5",
+        "source": "lista literal"
+      },
+      {
+        "value": "4",
+        "source": "lista literal"
+      },
+      {
+        "value": "3",
+        "source": "lista literal"
+      },
+      {
+        "value": "2",
+        "source": "lista literal"
+      },
+      {
+        "value": "1",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Atributo de ataque/conjuração",
+    "cell": "Adversary!AJ9:AJ11 AL13:AL15",
+    "reference": "\"Str,Dex,Con,Int,Wis,Cha\"",
+    "options": [
+      {
+        "value": "Str",
+        "source": "lista literal"
+      },
+      {
+        "value": "Dex",
+        "source": "lista literal"
+      },
+      {
+        "value": "Con",
+        "source": "lista literal"
+      },
+      {
+        "value": "Int",
+        "source": "lista literal"
+      },
+      {
+        "value": "Wis",
+        "source": "lista literal"
+      },
+      {
+        "value": "Cha",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Classe de adversário",
+    "cell": "Adversary!K4",
+    "reference": "\"Minion,Standard,Elite,Solo\"",
+    "options": [
+      {
+        "value": "Minion",
+        "source": "lista literal"
+      },
+      {
+        "value": "Standard",
+        "source": "lista literal"
+      },
+      {
+        "value": "Elite",
+        "source": "lista literal"
+      },
+      {
+        "value": "Solo",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Grau de opção especial",
+    "cell": "Adversary!V92",
+    "reference": "\"Lesser,Greater,Legendary\"",
+    "options": [
+      {
+        "value": "Lesser",
+        "source": "lista literal"
+      },
+      {
+        "value": "Greater",
+        "source": "lista literal"
+      },
+      {
+        "value": "Legendary",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Tema visual da ficha",
+    "cell": "Adversary!AW4",
+    "reference": "\"Default,Blue,Green,Red\"",
+    "options": [
+      {
+        "value": "Default",
+        "source": "lista literal"
+      },
+      {
+        "value": "Blue",
+        "source": "lista literal"
+      },
+      {
+        "value": "Green",
+        "source": "lista literal"
+      },
+      {
+        "value": "Red",
+        "source": "lista literal"
+      }
+    ]
+  },
+  {
+    "name": "Armas",
+    "cell": "Adversary!AK9:AK11",
+    "reference": "Weapons",
+    "options": [
+      {
+        "value": "Kunai",
+        "source": "WeapMain!A5"
+      },
+      {
+        "value": "Hand Axe",
+        "source": "WeapMain!A6"
+      },
+      {
+        "value": "Sai",
+        "source": "WeapMain!A7"
+      },
+      {
+        "value": "Tanto",
+        "source": "WeapMain!A8"
+      },
+      {
+        "value": "Kama",
+        "source": "WeapMain!A9"
+      },
+      {
+        "value": "Gunsen",
+        "source": "WeapMain!A10"
+      },
+      {
+        "value": "Quarterstaff",
+        "source": "WeapMain!A11"
+      },
+      {
+        "value": "Spear",
+        "source": "WeapMain!A12"
+      },
+      {
+        "value": "Weighted Chain",
+        "source": "WeapMain!A13"
+      },
+      {
+        "value": "Kusarigama ",
+        "source": "WeapMain!A14"
+      },
+      {
+        "value": "Tekko (D4)",
+        "source": "WeapMain!A15"
+      },
+      {
+        "value": "Tekko (D6)",
+        "source": "WeapMain!A16"
+      },
+      {
+        "value": "Tekko (D8)",
+        "source": "WeapMain!A17"
+      },
+      {
+        "value": "Tekko (D10)",
+        "source": "WeapMain!A18"
+      },
+      {
+        "value": "Tekko (D12)",
+        "source": "WeapMain!A19"
+      },
+      {
+        "value": "Tekko (2D6)",
+        "source": "WeapMain!A20"
+      },
+      {
+        "value": "Senbon",
+        "source": "WeapMain!A21"
+      },
+      {
+        "value": "Short Bow",
+        "source": "WeapMain!A22"
+      },
+      {
+        "value": "Shuriken",
+        "source": "WeapMain!A23"
+      },
+      {
+        "value": "Sling",
+        "source": "WeapMain!A24"
+      },
+      {
+        "value": "Light Crossbow",
+        "source": "WeapMain!A25"
+      },
+      {
+        "value": "Bola",
+        "source": "WeapMain!A26"
+      },
+      {
+        "value": "Broadsword",
+        "source": "WeapMain!A27"
+      },
+      {
+        "value": "Iron Claw",
+        "source": "WeapMain!A28"
+      },
+      {
+        "value": "Tachi",
+        "source": "WeapMain!A29"
+      },
+      {
+        "value": "Katana",
+        "source": "WeapMain!A30"
+      },
+      {
+        "value": "Katana (d10)",
+        "source": "WeapMain!A31"
+      },
+      {
+        "value": "Odachi",
+        "source": "WeapMain!A32"
+      },
+      {
+        "value": "Knuckle Blades",
+        "source": "WeapMain!A33"
+      },
+      {
+        "value": "Hidden Blade",
+        "source": "WeapMain!A34"
+      },
+      {
+        "value": "Chained Spear",
+        "source": "WeapMain!A35"
+      },
+      {
+        "value": "Chigiriki",
+        "source": "WeapMain!A36"
+      },
+      {
+        "value": "Whip",
+        "source": "WeapMain!A37"
+      },
+      {
+        "value": "Battle Wire",
+        "source": "WeapMain!A38"
+      },
+      {
+        "value": "Naginata",
+        "source": "WeapMain!A39"
+      },
+      {
+        "value": "Sasumata",
+        "source": "WeapMain!A40"
+      },
+      {
+        "value": "Great Axe",
+        "source": "WeapMain!A41"
+      },
+      {
+        "value": "Scythe",
+        "source": "WeapMain!A42"
+      },
+      {
+        "value": "Tinbe Rochin",
+        "source": "WeapMain!A43"
+      },
+      {
+        "value": "Yari",
+        "source": "WeapMain!A44"
+      },
+      {
+        "value": "Hooked Lance",
+        "source": "WeapMain!A45"
+      },
+      {
+        "value": "Tetsubo",
+        "source": "WeapMain!A46"
+      },
+      {
+        "value": "Tonfa",
+        "source": "WeapMain!A47"
+      },
+      {
+        "value": "War Club",
+        "source": "WeapMain!A48"
+      },
+      {
+        "value": "Nunchaku",
+        "source": "WeapMain!A49"
+      },
+      {
+        "value": "Combat Bracers",
+        "source": "WeapMain!A50"
+      },
+      {
+        "value": "Jitte",
+        "source": "WeapMain!A51"
+      },
+      {
+        "value": "Gunbai Fan",
+        "source": "WeapMain!A52"
+      },
+      {
+        "value": "Kanabo",
+        "source": "WeapMain!A53"
+      },
+      {
+        "value": "Otsuchi Hammer",
+        "source": "WeapMain!A54"
+      },
+      {
+        "value": "Chakram",
+        "source": "WeapMain!A55"
+      },
+      {
+        "value": "Monster Chakram",
+        "source": "WeapMain!A56"
+      },
+      {
+        "value": "Fuma-Shuriken",
+        "source": "WeapMain!A57"
+      },
+      {
+        "value": "Monster Shuriken",
+        "source": "WeapMain!A58"
+      },
+      {
+        "value": "Torinawa",
+        "source": "WeapMain!A59"
+      },
+      {
+        "value": "Boomerang",
+        "source": "WeapMain!A60"
+      },
+      {
+        "value": "Monster Boomerang",
+        "source": "WeapMain!A61"
+      },
+      {
+        "value": "Longbow",
+        "source": "WeapMain!A62"
+      },
+      {
+        "value": "Crossbow, Hand",
+        "source": "WeapMain!A63"
+      },
+      {
+        "value": "Crossbow, Heavy",
+        "source": "WeapMain!A64"
+      },
+      {
+        "value": "Blowgun",
+        "source": "WeapMain!A65"
+      },
+      {
+        "value": "Sansetsukon \n (3-Section Staff)",
+        "source": "WeapMain!A66"
+      },
+      {
+        "value": "Triple-Bladed Scythe",
+        "source": "WeapMain!A67"
+      },
+      {
+        "value": "Cleaver Sword",
+        "source": "WeapMain!A68"
+      },
+      {
+        "value": "Triple Katar",
+        "source": "WeapMain!A69"
+      },
+      {
+        "value": "Urumi",
+        "source": "WeapMain!A70"
+      },
+      {
+        "value": "Chokuto",
+        "source": "WeapMain!A71"
+      },
+      {
+        "value": "Matchlock Pistol",
+        "source": "WeapMain!A72"
+      },
+      {
+        "value": "Matchlock Rifle",
+        "source": "WeapMain!A73"
+      },
+      {
+        "value": "Hiya Taihou",
+        "source": "WeapMain!A74"
+      },
+      {
+        "value": "Combat Scroll",
+        "source": "WeapMain!A75"
+      },
+      {
+        "value": "Giant Combat Scroll",
+        "source": "WeapMain!A76"
+      },
+      {
+        "value": "Ballistic Kunai Gun",
+        "source": "WeapMain!A77"
+      },
+      {
+        "value": "Ballistic Shuriken Rifle",
+        "source": "WeapMain!A78"
+      }
+    ]
+  }
+]

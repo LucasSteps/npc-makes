@@ -1,0 +1,308 @@
+[
+  {
+    "id": "xlsx-trait-0002",
+    "fonte": "TraitsMain!A2:J2",
+    "grupo": "Role/Clan/Class",
+    "nome": "Name",
+    "rank_original": "Rank",
+    "rank_normalizado": null,
+    "descricao": "Description",
+    "categoria": "Category/Keywords",
+    "tipo": "Trait Type",
+    "colunas_originais": {
+      "A": "Role/Clan/Class",
+      "B": "Name",
+      "C": "Rank",
+      "D": "Description",
+      "E": "Category/Keywords",
+      "F": "Trait Type",
+      "I": "Rank #",
+      "J": "Clans",
+      "K": "Roles",
+      "L": "Affiliations",
+      "M": "Class Mod"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0605",
+    "fonte": "TraitsMain!A605:J605",
+    "grupo": "Classmod",
+    "nome": "Name",
+    "rank_original": "Rank",
+    "rank_normalizado": null,
+    "descricao": "Description",
+    "categoria": "Coder 1, Category",
+    "tipo": null,
+    "colunas_originais": {
+      "A": "Classmod",
+      "B": "Name",
+      "C": "Rank",
+      "D": "Description",
+      "E": "Coder 1, Category",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0673",
+    "fonte": "TraitsMain!A673:J673",
+    "grupo": "Affiliation",
+    "nome": "Trait Name",
+    "rank_original": "Rank",
+    "rank_normalizado": null,
+    "descricao": "Description",
+    "categoria": "Coder 1",
+    "tipo": null,
+    "colunas_originais": {
+      "A": "Affiliation",
+      "B": "Trait Name",
+      "C": "Rank",
+      "D": "Description",
+      "E": "Coder 1",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0780",
+    "fonte": "TraitsMain!A780:J780",
+    "grupo": "Factionless",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "None",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Factionless",
+      "B": "None",
+      "C": "-",
+      "D": "None",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0781",
+    "fonte": "TraitsMain!A781:J781",
+    "grupo": "Factionless",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Factionless",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0782",
+    "fonte": "TraitsMain!A782:J782",
+    "grupo": "Factionless",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Factionless",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0783",
+    "fonte": "TraitsMain!A783:J783",
+    "grupo": "Factionless",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Factionless",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0784",
+    "fonte": "TraitsMain!A784:J784",
+    "grupo": "Factionless",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Factionless",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0785",
+    "fonte": "TraitsMain!A785:J785",
+    "grupo": "Bandit",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "None",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Bandit",
+      "B": "None",
+      "C": "-",
+      "D": "None",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0786",
+    "fonte": "TraitsMain!A786:J786",
+    "grupo": "Bandit",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Bandit",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0787",
+    "fonte": "TraitsMain!A787:J787",
+    "grupo": "Bandit",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Bandit",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0788",
+    "fonte": "TraitsMain!A788:J788",
+    "grupo": "Bandit",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Bandit",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0789",
+    "fonte": "TraitsMain!A789:J789",
+    "grupo": "Bandit",
+    "nome": "None",
+    "rank_original": "-",
+    "rank_normalizado": null,
+    "descricao": "none",
+    "categoria": null,
+    "tipo": "Affiliation",
+    "colunas_originais": {
+      "A": "Bandit",
+      "B": "None",
+      "C": "-",
+      "D": "none",
+      "F": "Affiliation",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0796",
+    "fonte": "TraitsMain!A796:J796",
+    "grupo": "Clan",
+    "nome": "Name",
+    "rank_original": "Rank",
+    "rank_normalizado": null,
+    "descricao": "Description",
+    "categoria": "Coder 1, Category",
+    "tipo": null,
+    "colunas_originais": {
+      "A": "Clan",
+      "B": "Name",
+      "C": "Rank",
+      "D": "Description",
+      "E": "Coder 1, Category",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  },
+  {
+    "id": "xlsx-trait-0902",
+    "fonte": "TraitsMain!A902:J902",
+    "grupo": "Affiliation",
+    "nome": "Name",
+    "rank_original": "Rank",
+    "rank_normalizado": null,
+    "descricao": "Passive Description",
+    "categoria": "Coder 1, Category",
+    "tipo": "Passives",
+    "colunas_originais": {
+      "A": "Affiliation",
+      "B": "Name",
+      "C": "Rank",
+      "D": "Passive Description",
+      "E": "Coder 1, Category",
+      "F": "Passives",
+      "I": "0"
+    },
+    "motivo": "Cabeçalho ou opção vazia; não é trait selecionável."
+  }
+]

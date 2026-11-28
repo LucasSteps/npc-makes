@@ -1,0 +1,26 @@
+{
+  "entries": 1413,
+  "normalization": "f00t no original = foot, erro tipográfico documentado.",
+  "differences": [
+    {
+      "id": "jiraya-1332",
+      "field": "descricao",
+      "lost": {},
+      "added": {
+        "4": 1
+      },
+      "review": "A revisão repete d4 para esclarecer o benefício substituído por d6."
+    },
+    {
+      "id": "jiraya-1382",
+      "field": "descricao",
+      "lost": {},
+      "added": {
+        "10": 1,
+        "5": 1
+      },
+      "review": "A nota repete 5d10 para explicar a ausência de operador no original."
+    }
+  ],
+  "unreviewed": 0
+}

@@ -1,0 +1,237 @@
+{
+  "sheet": "Scratch Sheet",
+  "state": "hidden",
+  "cells": [
+    {
+      "cell": "B3",
+      "type": "s",
+      "value": "Max HP"
+    },
+    {
+      "cell": "C3",
+      "type": "str",
+      "value": "Uchiha",
+      "formula": "Adversary!O4"
+    },
+    {
+      "cell": "F3",
+      "type": "n",
+      "value": "0",
+      "formula": "IFERROR(__xludf.DUMMYFUNCTION(\"sum(filter(filter(FullChart,index(FullChart,1,0)=B9),(index(FullChart,0,1)=C3)+(index(FullChart,0,1)=C4)+(index(FullChart,0,1)=C5)))\"),0.0)"
+    },
+    {
+      "cell": "B4",
+      "type": "s",
+      "value": "Max Chakra"
+    },
+    {
+      "cell": "C4",
+      "type": "str",
+      "value": "Generalist",
+      "formula": "Adversary!W4"
+    },
+    {
+      "cell": "B5",
+      "type": "s",
+      "value": "HP Adjust"
+    },
+    {
+      "cell": "C5",
+      "type": "str",
+      "value": "None",
+      "formula": "Adversary!AO4"
+    },
+    {
+      "cell": "B6",
+      "type": "s",
+      "value": "CP Adjust"
+    },
+    {
+      "cell": "B7",
+      "type": "s",
+      "value": "AC"
+    },
+    {
+      "cell": "B8",
+      "type": "s",
+      "value": "Init"
+    },
+    {
+      "cell": "B9",
+      "type": "s",
+      "value": "Speed (flat)"
+    },
+    {
+      "cell": "B10",
+      "type": "s",
+      "value": "Prof"
+    },
+    {
+      "cell": "B11",
+      "type": "s",
+      "value": "STR"
+    },
+    {
+      "cell": "B12",
+      "type": "s",
+      "value": "STR set"
+    },
+    {
+      "cell": "B13",
+      "type": "s",
+      "value": "DEX"
+    },
+    {
+      "cell": "B14",
+      "type": "s",
+      "value": "DEX set"
+    },
+    {
+      "cell": "B15",
+      "type": "s",
+      "value": "CON"
+    },
+    {
+      "cell": "B16",
+      "type": "s",
+      "value": "CON set"
+    },
+    {
+      "cell": "B17",
+      "type": "s",
+      "value": "INT"
+    },
+    {
+      "cell": "B18",
+      "type": "s",
+      "value": "INT set"
+    },
+    {
+      "cell": "B19",
+      "type": "s",
+      "value": "WIS"
+    },
+    {
+      "cell": "B20",
+      "type": "s",
+      "value": "WIS set"
+    },
+    {
+      "cell": "B21",
+      "type": "s",
+      "value": "CHA"
+    },
+    {
+      "cell": "B22",
+      "type": "s",
+      "value": "CHA set"
+    },
+    {
+      "cell": "B23",
+      "type": "s",
+      "value": "STR save"
+    },
+    {
+      "cell": "B24",
+      "type": "s",
+      "value": "DEX save"
+    },
+    {
+      "cell": "B25",
+      "type": "s",
+      "value": "CON save"
+    },
+    {
+      "cell": "B26",
+      "type": "s",
+      "value": "INT save"
+    },
+    {
+      "cell": "B27",
+      "type": "s",
+      "value": "WIS save"
+    },
+    {
+      "cell": "B28",
+      "type": "s",
+      "value": "CHA save"
+    },
+    {
+      "cell": "B29",
+      "type": "s",
+      "value": "All Saves"
+    },
+    {
+      "cell": "B30",
+      "type": "s",
+      "value": "Weapon Attack"
+    },
+    {
+      "cell": "B31",
+      "type": "s",
+      "value": "Weapon DMG"
+    },
+    {
+      "cell": "B32",
+      "type": "s",
+      "value": "Unarmed Attack"
+    },
+    {
+      "cell": "B33",
+      "type": "s",
+      "value": "Unarmed DMG f"
+    },
+    {
+      "cell": "B34",
+      "type": "s",
+      "value": "Ninjutsu Atk"
+    },
+    {
+      "cell": "B35",
+      "type": "s",
+      "value": "Ninjutsu DC"
+    },
+    {
+      "cell": "B36",
+      "type": "s",
+      "value": "Genjutsu Atk"
+    },
+    {
+      "cell": "B37",
+      "type": "s",
+      "value": "Genjutsu DC"
+    },
+    {
+      "cell": "B38",
+      "type": "s",
+      "value": "Taijutsu Atk"
+    },
+    {
+      "cell": "B39",
+      "type": "s",
+      "value": "Taijutsu DC"
+    },
+    {
+      "cell": "B40",
+      "type": "s",
+      "value": "DR"
+    },
+    {
+      "cell": "B41",
+      "type": "s",
+      "value": "All Skills"
+    },
+    {
+      "cell": "B42",
+      "type": "s",
+      "value": "Bonus Stats"
+    },
+    {
+      "cell": "B43",
+      "type": "s",
+      "value": "Role Display"
+    }
+  ],
+  "validations": [],
+  "merged_cells": []
+}

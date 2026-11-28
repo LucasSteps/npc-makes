@@ -1,0 +1,216 @@
+[
+  {
+    "id": "pack1",
+    "file": "Bingo Book Pack 1 - Adversaries - Class, Freeform, Roles, Role Traits.pdf",
+    "bytes": 1230713,
+    "sha256": "5252ec86db8ed9b5af81bf2441753913810e2a17c08469496207252400feb3db",
+    "pages": 29,
+    "text_chars": 141425,
+    "low_text_pages": [],
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "Tommie cobb",
+      "subject": "",
+      "keywords": "",
+      "creator": "Microsoft® Word LTSC",
+      "producer": "Microsoft® Word LTSC",
+      "creationDate": "D:20260727152240-04'00'",
+      "modDate": "D:20260727152240-04'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  {
+    "id": "bingo",
+    "file": "Naruto 5e - Bingo Book - Copia.pdf",
+    "bytes": 17947369,
+    "sha256": "275fbb3f89379cfff5899839ee6d19b03dab29ec0fee8fef3d27f6911e0ebb7a",
+    "pages": 70,
+    "text_chars": 232512,
+    "low_text_pages": [
+      1
+    ],
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "Bingo Book Beta - The Homebrewery",
+      "author": "ryan bilyea",
+      "subject": "",
+      "keywords": "",
+      "creator": "",
+      "producer": "iLovePDF",
+      "creationDate": "D:20250630143523-04'00'",
+      "modDate": "D:20250702163359Z",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  {
+    "id": "kage",
+    "file": "Official Naruto 5e Kage Guide - Copia.pdf",
+    "bytes": 13469183,
+    "sha256": "c45f9b9333d9123a1f36765056e403ad6aee9d72a0d00b35f1adcdca0cdf5f5a",
+    "pages": 81,
+    "text_chars": 314727,
+    "low_text_pages": [
+      1,
+      9
+    ],
+    "metadata": {
+      "format": "PDF 1.6",
+      "title": "",
+      "author": "Tommie cobb",
+      "subject": "",
+      "keywords": "",
+      "creator": "Acrobat PDFMaker 25 for Word",
+      "producer": "Adobe PDF Library 25.1.51",
+      "creationDate": "D:20250704192806-04'00'",
+      "modDate": "D:20250704192900-04'00'",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  {
+    "id": "xlsx",
+    "file": "N5E 2025 Adversary Builder (Make a copy) - Copia.xlsx",
+    "bytes": 8281938,
+    "sha256": "0fb8901406247a0109d7ca3e80b3d8ebbd0600fcc574aecbcfb252647cd5707e",
+    "sheets": [
+      {
+        "sheet": "Front Page",
+        "slug": "front_page",
+        "state": "visible",
+        "cells": 199,
+        "formulas": 199,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "Build advice & Toggles",
+        "slug": "build_advice_toggles",
+        "state": "visible",
+        "cells": 383,
+        "formulas": 166,
+        "errors": [],
+        "validations": 2
+      },
+      {
+        "sheet": "Encounter Tracker",
+        "slug": "encounter_tracker",
+        "state": "visible",
+        "cells": 3979,
+        "formulas": 1820,
+        "errors": [],
+        "validations": 20
+      },
+      {
+        "sheet": "Adversary",
+        "slug": "adversary",
+        "state": "visible",
+        "cells": 3496,
+        "formulas": 2549,
+        "errors": [],
+        "validations": 51
+      },
+      {
+        "sheet": "CustomTraits",
+        "slug": "customtraits",
+        "state": "visible",
+        "cells": 205,
+        "formulas": 0,
+        "errors": [],
+        "validations": 2
+      },
+      {
+        "sheet": "CustomJutsu",
+        "slug": "customjutsu",
+        "state": "hidden",
+        "cells": 33,
+        "formulas": 0,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "CustomAtks&Clans",
+        "slug": "customatks_clans",
+        "state": "visible",
+        "cells": 19,
+        "formulas": 1,
+        "errors": [],
+        "validations": 1
+      },
+      {
+        "sheet": "CustomOpen",
+        "slug": "customopen",
+        "state": "hidden",
+        "cells": 60,
+        "formulas": 0,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "TraitsMain",
+        "slug": "traitsmain",
+        "state": "visible",
+        "cells": 6843,
+        "formulas": 6831,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "JutsuMain",
+        "slug": "jutsumain",
+        "state": "visible",
+        "cells": 20003,
+        "formulas": 20003,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "ChartsMain",
+        "slug": "chartsmain",
+        "state": "visible",
+        "cells": 1444,
+        "formulas": 1444,
+        "errors": [],
+        "validations": 0
+      },
+      {
+        "sheet": "WeapMain",
+        "slug": "weapmain",
+        "state": "hidden",
+        "cells": 719,
+        "formulas": 443,
+        "errors": [],
+        "validations": 1
+      },
+      {
+        "sheet": "Jutsu Lookup",
+        "slug": "jutsu_lookup",
+        "state": "visible",
+        "cells": 14217,
+        "formulas": 7514,
+        "errors": [],
+        "validations": 2
+      },
+      {
+        "sheet": "Jutsu Randomizer",
+        "slug": "jutsu_randomizer",
+        "state": "visible",
+        "cells": 1333,
+        "formulas": 1099,
+        "errors": [],
+        "validations": 2
+      },
+      {
+        "sheet": "Scratch Sheet",
+        "slug": "scratch_sheet",
+        "state": "hidden",
+        "cells": 45,
+        "formulas": 4,
+        "errors": [],
+        "validations": 0
+      }
+    ]
+  }
+]

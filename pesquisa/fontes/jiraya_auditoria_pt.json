@@ -1,0 +1,1640 @@
+{
+  "numbers": [
+    [
+      "jiraya-0002",
+      "upcast",
+      {},
+      {
+        "5": 1,
+        "15": 1,
+        "20": 1,
+        "25": 1
+      }
+    ],
+    [
+      "jiraya-0018",
+      "alcance",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0024",
+      "descricao",
+      {},
+      {
+        "45": 1
+      }
+    ],
+    [
+      "jiraya-0029",
+      "upcast",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0033",
+      "descricao",
+      {},
+      {
+        "5": 2
+      }
+    ],
+    [
+      "jiraya-0075",
+      "upcast",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0079",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0084",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0117",
+      "descricao",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0131",
+      "descricao",
+      {},
+      {
+        "120": 1
+      }
+    ],
+    [
+      "jiraya-0173",
+      "descricao",
+      {
+        "18": 1,
+        "20": 1
+      },
+      {
+        "1820": 1
+      }
+    ],
+    [
+      "jiraya-0177",
+      "descricao",
+      {
+        "19": 1,
+        "20": 1
+      },
+      {
+        "1920": 1
+      }
+    ],
+    [
+      "jiraya-0208",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0239",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0275",
+      "descricao",
+      {},
+      {
+        "12": 1
+      }
+    ],
+    [
+      "jiraya-0276",
+      "descricao",
+      {},
+      {
+        "12": 1
+      }
+    ],
+    [
+      "jiraya-0284",
+      "upcast",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0300",
+      "upcast",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0305",
+      "upcast",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0315",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0321",
+      "descricao",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0321",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0322",
+      "descricao",
+      {},
+      {
+        "20": 1
+      }
+    ],
+    [
+      "jiraya-0360",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0389",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0396",
+      "descricao",
+      {
+        "1": 1,
+        "5": 1
+      },
+      {
+        "15": 1
+      }
+    ],
+    [
+      "jiraya-0398",
+      "descricao",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0403",
+      "alcance",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0494",
+      "alcance",
+      {},
+      {
+        "60": 1
+      }
+    ],
+    [
+      "jiraya-0516",
+      "descricao",
+      {
+        "19": 1,
+        "20": 1
+      },
+      {
+        "1920": 1
+      }
+    ],
+    [
+      "jiraya-0519",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0523",
+      "upcast",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-0539",
+      "upcast",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0546",
+      "descricao",
+      {},
+      {
+        "60": 1
+      }
+    ],
+    [
+      "jiraya-0574",
+      "descricao",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0665",
+      "alcance",
+      {},
+      {
+        "60": 1
+      }
+    ],
+    [
+      "jiraya-0808",
+      "descricao",
+      {
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1,
+        "10": 1
+      },
+      {
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-0825",
+      "descricao",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-0875",
+      "descricao",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-0915",
+      "descricao",
+      {},
+      {
+        "16": 1
+      }
+    ],
+    [
+      "jiraya-0947",
+      "descricao",
+      {},
+      {
+        "3": 1
+      }
+    ],
+    [
+      "jiraya-0950",
+      "descricao",
+      {
+        "5": 1,
+        "1": 1,
+        "4": 1,
+        "9": 1,
+        "10": 1
+      },
+      {
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-0987",
+      "descricao",
+      {
+        "5": 1,
+        "1": 1,
+        "4": 1,
+        "9": 1
+      },
+      {
+        "14": 1,
+        "59": 1
+      }
+    ],
+    [
+      "jiraya-1050",
+      "descricao",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-1070",
+      "descricao",
+      {},
+      {
+        "5": 1
+      }
+    ],
+    [
+      "jiraya-1106",
+      "descricao",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-1130",
+      "alcance",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-1138",
+      "descricao",
+      {},
+      {
+        "15": 1
+      }
+    ],
+    [
+      "jiraya-1141",
+      "alcance",
+      {},
+      {
+        "10": 1
+      }
+    ],
+    [
+      "jiraya-1146",
+      "descricao",
+      {
+        "10": 1,
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1
+      },
+      {
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-1151",
+      "descricao",
+      {
+        "10": 1,
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1
+      },
+      {
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-1152",
+      "descricao",
+      {
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1,
+        "10": 1
+      },
+      {
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-1156",
+      "descricao",
+      {
+        "0": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1,
+        "10": 1,
+        "14": 1
+      },
+      {
+        "04": 1,
+        "59": 1,
+        "1014": 1
+      }
+    ],
+    [
+      "jiraya-1174",
+      "descricao",
+      {
+        "4": 1
+      },
+      {}
+    ],
+    [
+      "jiraya-1219",
+      "alcance",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-1233",
+      "alcance",
+      {},
+      {
+        "60": 1
+      }
+    ],
+    [
+      "jiraya-1302",
+      "descricao",
+      {},
+      {
+        "15": 1
+      }
+    ],
+    [
+      "jiraya-1304",
+      "alcance",
+      {},
+      {
+        "15": 1
+      }
+    ],
+    [
+      "jiraya-1358",
+      "descricao",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-1365",
+      "descricao",
+      {},
+      {
+        "15": 1
+      }
+    ],
+    [
+      "jiraya-1365",
+      "alcance",
+      {},
+      {
+        "60": 1
+      }
+    ],
+    [
+      "jiraya-1373",
+      "alcance",
+      {},
+      {
+        "30": 1
+      }
+    ],
+    [
+      "jiraya-1405",
+      "descricao",
+      {},
+      {
+        "14": 1
+      }
+    ]
+  ],
+  "headers": [
+    {
+      "source": "• Fire: Each creature within a 5-foot radius sphere of the target creature must make a Dexterity saving throw, being burned on a failed save.",
+      "header": "Fire",
+      "pt": "Cada criatura dentro de uma esfera de raio 5-pé da criatura alvo deve fazer um teste de resistência de Destreza (REF), sendo Queimado (Burned) em uma falha na resistência."
+    },
+    {
+      "source": "• Cold: Each creature within a 5-foot radius sphere of the target creature must make a Constitution saving throw, being chilled on a failed save.",
+      "header": "Cold",
+      "pt": "Cada criatura dentro de uma esfera de raio 5-pé da criatura alvo deve fazer um teste de resistência de Constituição, sendo Resfriado (Chilled) em uma falha na resistência."
+    },
+    {
+      "source": "• Earth: This jutsu gains the Construct keyword.",
+      "header": "Earth",
+      "pt": "Este jutsu ganha a palavra-chave Construct."
+    },
+    {
+      "source": "• Water: Your shield has resistance to fire damage, vulnerability to earth damage and if this jutsu is cast near a sufficient source of water, reduce the cost of this jutsu by -2.",
+      "header": "Water",
+      "pt": "Seu escudo tem resistência ao dano de fogo, vulnerabilidade ao dano de terra e se este jutsu for lançado perto de uma fonte suficiente de água, reduza o custo deste jutsu pelo -2."
+    },
+    {
+      "source": "• Wind: Each creature within 5 feet of the selected space makes a Strength saving throw.",
+      "header": "Wind",
+      "pt": "Cada criatura dentro do 5 pés do espaço selecionado faz um teste de resistência de Força."
+    },
+    {
+      "source": "• Fire: Each creature within 5 feet of the selected space makes a Dexterity saving throw.",
+      "header": "Fire",
+      "pt": "Cada criatura dentro do 5 pés do espaço selecionado faz um teste de resistência de Destreza (REF)."
+    },
+    {
+      "source": "Hit: 2d8 + 4 Slashing damage.",
+      "header": "Hit",
+      "pt": "2d8 + 4 dano cortante."
+    },
+    {
+      "source": "• Wind: Each creature hit by a sphere must make a Strength saving throw being knocked back 20 feet on a failed save.",
+      "header": "Wind",
+      "pt": "Cada criatura atingida por uma esfera deve fazer um teste de resistência de Força ser derrubado 20 pés em uma falha na resistência."
+    },
+    {
+      "source": "• Water: Your sphere can move through allied spaces.",
+      "header": "Water",
+      "pt": "Sua esfera pode se mover através de espaços aliados."
+    },
+    {
+      "source": "• Lightning: Each creature hit by a sphere must make a Constitution saving throw, being shocked.",
+      "header": "Lightning",
+      "pt": "Cada criatura atingida por uma esfera deve fazer um teste de resistência de Constituição, sendo Chocado (Shocked)."
+    },
+    {
+      "source": "• Fire: The target takes fire damage and 1 rank of burned, and all creatures in a 30-foot cone behind the target creature must make a Constitution saving throw, gaining the burned condition on a failed save.",
+      "header": "Fire",
+      "pt": "O alvo leva dano de fogo e 1 rank de Queimado (Burned), e todas as criaturas em um cone 30-pé atrás da criatura alvo devem fazer um teste de resistência de Constituição, ganhando a condição Queimado (Burned) em uma falha na resistência."
+    },
+    {
+      "source": "Hit: 1d8 + 4 Bludgeoning damage.",
+      "header": "Hit",
+      "pt": "1d8 + 4 dano contundente."
+    },
+    {
+      "source": "Hit: 3d6 + 4 Slashing damage.",
+      "header": "Hit",
+      "pt": "3d6 + 4 dano cortante."
+    },
+    {
+      "source": "Lion Mane: Hunting Predator",
+      "header": "Lion Mane",
+      "pt": "Predador de caça"
+    },
+    {
+      "source": "• Wrap: You command your hair to lash out grabbing a creature you can see within 90 feet of you.",
+      "header": "Wrap",
+      "pt": "Você comanda seu cabelo para atacar agarrando uma criatura que você pode ver dentro 90 pés de você."
+    },
+    {
+      "source": "Swallows Endurance: The creatures bones begin to feel hollow and brittle as their heart begins to beat furiously as their blood begins to thin.",
+      "header": "Swallows Endurance",
+      "pt": "Os ossos das criaturas começam a se sentir ocos e quebradiços quando seu coração começa a bater furiosamente quando seu sangue começa a diluir."
+    },
+    {
+      "source": "Sloth’s Grace: The creatures reflexes are shot as they become unable to move gracefully or even carry themselves correctly.",
+      "header": "Sloth’s Grace",
+      "pt": "Os reflexos das criaturas são disparados quando se tornam incapazes de se mover graciosamente ou mesmo se carregar corretamente."
+    },
+    {
+      "source": "Turkey’s Cunning: The creatures ability to think through complex matters and concepts becomes muddled.",
+      "header": "Turkey’s Cunning",
+      "pt": "A habilidade das criaturas de pensar através de assuntos e conceitos complexos fica confusa."
+    },
+    {
+      "source": "Sealing Art: Displacement Sealing Trap",
+      "header": "Sealing Art",
+      "pt": "Armadilha de vedação de deslocamento"
+    },
+    {
+      "source": "Cat’s Grace: You gain a +4 Bonus to your Dexterity ability score and advantage on Dexterity saving throws.",
+      "header": "Cat’s Grace",
+      "pt": "Você ganha um bônus +4 para sua pontuação de habilidade Destreza e vantagem no testes de resistência de Destreza (REF)."
+    },
+    {
+      "source": "Summoning: Rashomon",
+      "header": "Summoning",
+      "pt": "Rashomon."
+    },
+    {
+      "source": "Hit: 2d10 + 7 Bludgeoning damage.",
+      "header": "Hit",
+      "pt": "2d10 + 7 dano contundente."
+    },
+    {
+      "source": "Bestial Art: Predator",
+      "header": "Bestial Art",
+      "pt": "Predador"
+    },
+    {
+      "source": "• Fire: On a failed save, a creature gains 2 ranks of Burned.",
+      "header": "Fire",
+      "pt": "em uma falha na resistência, uma criatura ganha 2 ranks de Queimado (Burned)."
+    },
+    {
+      "source": "• Water: On a failed save, a creature gains 2 ranks of chilled.",
+      "header": "Water",
+      "pt": "em uma falha na resistência, uma criatura ganha 2 ranks de Resfriado (Chilled)."
+    },
+    {
+      "source": "• Lightning: On a failed save, a creature gains 2 ranks of shocked.",
+      "header": "Lightning",
+      "pt": "em uma falha na resistência, uma criatura ganha 2 ranks de Chocado (Shocked)."
+    },
+    {
+      "source": "Lion Mane: Needle Hell",
+      "header": "Lion Mane",
+      "pt": "Agulha do inferno"
+    },
+    {
+      "source": "Sealing Art: Tobirama’s Sword",
+      "header": "Sealing Art",
+      "pt": "A Espada de Tobirama"
+    },
+    {
+      "source": "Melee Weapon Attack: Reach 15 ft., one creature.",
+      "header": "Melee Weapon Attack",
+      "pt": "Alcance 15 ft., uma criatura."
+    },
+    {
+      "source": "Hit: 5d8 + 8 Poison damage.",
+      "header": "Hit",
+      "pt": "5d8 + 8 dano de veneno."
+    },
+    {
+      "source": "Melee Weapon Attack: Reach 10 ft., one creature.",
+      "header": "Melee Weapon Attack",
+      "pt": "Alcance 10 ft., uma criatura."
+    },
+    {
+      "source": "Hit: 2d10 + 8 Poison damage.",
+      "header": "Hit",
+      "pt": "2d10 + 8 dano de veneno."
+    },
+    {
+      "source": "• Harden: If the jutsu cast would grant a creature temporary hit points, increase the amount gained by 1 dice.",
+      "header": "Harden",
+      "pt": "Se o elenco de jutsu conceder a criatura pontos de vida temporários, aumente a quantidade ganha pelos dados do 1."
+    },
+    {
+      "source": "• Solidify: If the jutsu cast would deal damage, increase the damage dealt by 1 damage die.",
+      "header": "Solidify",
+      "pt": "Se o elenco de jutsu negociar dano, aumente o dano tratado por 1 dano morrer."
+    },
+    {
+      "source": "Hit: 2d10 + 5 Earth damage.",
+      "header": "Hit",
+      "pt": "2d10 + 5 dano de terra."
+    },
+    {
+      "source": "Fire: This Jutsu ignites and becomes a flaming whirlwind instead dealing 3d12 fire damage instead of 3d10 Wind Damage.",
+      "header": "Fire",
+      "pt": "Este Jutsu se inflama e se torna um redemoinho flamejante em vez de 3d12 dano de fogo em vez de 3d10 dano de vento."
+    },
+    {
+      "source": "Hit: 2d4 + 2 Fire damage.",
+      "header": "Hit",
+      "pt": "2d4 + 2 dano de fogo."
+    },
+    {
+      "source": "No Delay: Creatures who are within 60 feet of the target location must make a saving throw.",
+      "header": "No Delay",
+      "pt": "Criaturas que estão dentro de 60 pés do local de destino devem fazer um teste de resistência."
+    },
+    {
+      "source": "Hit: 2d6 Cold damage.",
+      "header": "Hit",
+      "pt": "2d6 dano de frio."
+    },
+    {
+      "source": "Hit: 6d6 + 6 Cold damage.",
+      "header": "Hit",
+      "pt": "6d6 + 6 dano de frio."
+    },
+    {
+      "source": "Hit: 3d8 + 6 Cold damage.",
+      "header": "Hit",
+      "pt": "3d8 + 6 dano de frio."
+    },
+    {
+      "source": "Lightning Release: Circuit Breaker",
+      "header": "Lightning Release",
+      "pt": "Disjuntor Liberação de Relâmpago"
+    },
+    {
+      "source": "Hit: 5d8 Lightning damage.",
+      "header": "Hit",
+      "pt": "5d8 dano elétrico."
+    },
+    {
+      "source": "Failure: Affected creatures gains one rank of fear against the caster until this jutsu ends.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas ganham um rank de medo contra o rodízio até este jutsu acabar."
+    },
+    {
+      "source": "Success: Affected creature ignores this jutsu and suffers no effects.",
+      "header": "Success",
+      "pt": "A criatura afetada ignora este jutsu e não sofre efeitos."
+    },
+    {
+      "source": "Corruption: Gall",
+      "header": "Corruption",
+      "pt": "Gall."
+    },
+    {
+      "source": "Failure: Affected creatures cannot upcast their jutsu for the duration.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas não podem vomitar seu jutsu por toda a duração."
+    },
+    {
+      "source": "Success: Affected creature is suffering a 1d4 penalty to their next attack roll.",
+      "header": "Success",
+      "pt": "A criatura afetada está sofrendo uma penalidade 1d4 para o próximo rolagem de ataque."
+    },
+    {
+      "source": "Failure: Affected creature gains 2 ranks of Dazzled.",
+      "header": "Failure",
+      "pt": "A criatura afetada ganha 2 ranks de Deslumbrado."
+    },
+    {
+      "source": "Frenzy: Black",
+      "header": "Frenzy",
+      "pt": "Preta."
+    },
+    {
+      "source": "Failure: Affected creatures begins to suffer mental black outs.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas começam a sofrer apagões mentais."
+    },
+    {
+      "source": "Frenzy: Blue",
+      "header": "Frenzy",
+      "pt": "Azuis"
+    },
+    {
+      "source": "Success: Affected creature is able to resist this jutsu’s effects.",
+      "header": "Success",
+      "pt": "A criatura afetada é capaz de resistir aos efeitos deste jutsu."
+    },
+    {
+      "source": "Frenzy: Cyan",
+      "header": "Frenzy",
+      "pt": "Cyan."
+    },
+    {
+      "source": "Frenzy: Green",
+      "header": "Frenzy",
+      "pt": "Verde."
+    },
+    {
+      "source": "Failure: Affected creatures succumbs to your aspect of madness.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas sucumbem ao seu aspecto de loucura."
+    },
+    {
+      "source": "Frenzy: Magenta",
+      "header": "Frenzy",
+      "pt": "Magenta."
+    },
+    {
+      "source": "Frenzy: Orange",
+      "header": "Frenzy",
+      "pt": "Laranja."
+    },
+    {
+      "source": "Frenzy: Purple",
+      "header": "Frenzy",
+      "pt": "Roxo."
+    },
+    {
+      "source": "Failure: Affected creatures falls into a momentary madness.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas caem em uma loucura momentânea."
+    },
+    {
+      "source": "Frenzy: Red",
+      "header": "Frenzy",
+      "pt": "Vermelho."
+    },
+    {
+      "source": "Failure: Affected creature gains a rank of Berserk.",
+      "header": "Failure",
+      "pt": "A criatura afetada ganha um rank de Frenesi (Berserk)."
+    },
+    {
+      "source": "Frenzy: Silver",
+      "header": "Frenzy",
+      "pt": "Prateado"
+    },
+    {
+      "source": "Frenzy: Yellow",
+      "header": "Frenzy",
+      "pt": "Amarelo."
+    },
+    {
+      "source": "Failure: Affected creature begins to daydream.",
+      "header": "Failure",
+      "pt": "A criatura afetada começa a sonhar acordado."
+    },
+    {
+      "source": "Failure: Affected creatures becomes deafened and unable to hear other creatures who are also inside the spheres radius.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas tornam-se Surdo (Deafened) e incapazes de ouvir outras criaturas que também estão dentro do raio das esferas."
+    },
+    {
+      "source": "Success: Affected creature is able to resist this Jutsu's effect.",
+      "header": "Success",
+      "pt": "A criatura afetada é capaz de resistir ao efeito do Jutsu."
+    },
+    {
+      "source": "Failure: Affected creature suffers a 1d6 penalty to attack rolls.",
+      "header": "Failure",
+      "pt": "A criatura afetada sofre uma penalidade 1d6 para rolagens de ataque."
+    },
+    {
+      "source": "Failure: Affected creature treats Bright light as Dim light, and Dim light as total darkness for the duration.",
+      "header": "Failure",
+      "pt": "A criatura afetada trata a luz brilhante como luz Dim, e a luz Dim como escuridão total por toda a duração."
+    },
+    {
+      "source": "Lotus: Anxious Petals",
+      "header": "Lotus",
+      "pt": "Pétalas ansiosas"
+    },
+    {
+      "source": "Failure: Affected creatures enters a state of panic.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas entram em pânico."
+    },
+    {
+      "source": "Lotus: Bitter Petals",
+      "header": "Lotus",
+      "pt": "Pétalas Amargas"
+    },
+    {
+      "source": "Lotus: Calming Petals",
+      "header": "Lotus",
+      "pt": "Pétalas calmantes"
+    },
+    {
+      "source": "Lotus: Dancing Petals",
+      "header": "Lotus",
+      "pt": "Pétalas dançantes"
+    },
+    {
+      "source": "Lotus: Furious Petals",
+      "header": "Lotus",
+      "pt": "Pétalas Furiosas"
+    },
+    {
+      "source": "Failure: Affected creature enters an enraged state, full of anger and fury.",
+      "header": "Failure",
+      "pt": "A criatura afetada entra em um estado enfurecido, cheio de raiva e fúria."
+    },
+    {
+      "source": "Lotus: Gloom Petals",
+      "header": "Lotus",
+      "pt": "Pétalas luminosas"
+    },
+    {
+      "source": "Lotus: Guilty Petals",
+      "header": "Lotus",
+      "pt": "Pétalas Culpadas"
+    },
+    {
+      "source": "Failure: Affected creature enters a guilty state of self-loathing.",
+      "header": "Failure",
+      "pt": "A criatura afetada entra em um estado culpado de auto-aversão."
+    },
+    {
+      "source": "Lotus: Panicked Petals",
+      "header": "Lotus",
+      "pt": "Pétalas em pânico"
+    },
+    {
+      "source": "Lotus: Reviled Petals",
+      "header": "Lotus",
+      "pt": "Pétalas Revilizadas"
+    },
+    {
+      "source": "Failure: Affected creature enters a state of repulsion.",
+      "header": "Failure",
+      "pt": "A criatura afetada entra em estado de repulsa."
+    },
+    {
+      "source": "Lotus: Shameful Petals",
+      "header": "Lotus",
+      "pt": "Pétalas Vergonhas"
+    },
+    {
+      "source": "Failure: Affected creatures gains 1 additional rank of the same condition.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas ganham 1 adicional rank da mesma condição."
+    },
+    {
+      "source": "Failure: Affected creatures thought speed is reduced.",
+      "header": "Failure",
+      "pt": "A velocidade do pensamento das criaturas afetadas é reduzida."
+    },
+    {
+      "source": "Night: Bitter Vengeance",
+      "header": "Night",
+      "pt": "Vingança Amarga"
+    },
+    {
+      "source": "Failure: Affected creature suffers a small but painful feedback, taking 2d6 psychic damage.",
+      "header": "Failure",
+      "pt": "A criatura afetada sofre um pequeno mas doloroso feedback, tomando 2d6 dano psíquico."
+    },
+    {
+      "source": "Night: Frigid Pain",
+      "header": "Night",
+      "pt": "Dor frígida"
+    },
+    {
+      "source": "Failure: Affected creatures senses are damaged.",
+      "header": "Failure",
+      "pt": "Os sentidos das criaturas afetadas estão danificados."
+    },
+    {
+      "source": "Night: Frigid Thoughts",
+      "header": "Night",
+      "pt": "Pensamentos frígidos"
+    },
+    {
+      "source": "Night: Frigid Touch",
+      "header": "Night",
+      "pt": "Toque Frigid"
+    },
+    {
+      "source": "Failure: Affected creature has disadvantage on Attack rolls and skill checks against one other creature of your choice as it becomes distracted by the attacking dogs.",
+      "header": "Failure",
+      "pt": "A criatura afetada tem desvantagem em rolagens de ataque e habilidade verifica contra uma outra criatura de sua escolha como se torna distraído pelos cães atacantes."
+    },
+    {
+      "source": "Failure: Affected creature takes 4d6 psychic damage.",
+      "header": "Failure",
+      "pt": "A criatura afetada leva 4d6 dano psíquico."
+    },
+    {
+      "source": "Psionics: Assurance!",
+      "header": "Psionics",
+      "pt": "Garantido!"
+    },
+    {
+      "source": "Psionics: Brain Lock",
+      "header": "Psionics",
+      "pt": "Fechamento cerebral"
+    },
+    {
+      "source": "Psionics: Confusion!",
+      "header": "Psionics",
+      "pt": "Confusão!"
+    },
+    {
+      "source": "Failure: Affected creature gains 1 rank of Confusion.",
+      "header": "Failure",
+      "pt": "A criatura afetada ganha 1 rank de confusão."
+    },
+    {
+      "source": "Psionics: Cut!",
+      "header": "Psionics",
+      "pt": "Cortem!"
+    },
+    {
+      "source": "Psionics: Delay!",
+      "header": "Psionics",
+      "pt": "Atraso!"
+    },
+    {
+      "source": "Psionics: Drain!",
+      "header": "Psionics",
+      "pt": "Drenar!"
+    },
+    {
+      "source": "Psionics: Expose Weakness",
+      "header": "Psionics",
+      "pt": "Exponha a fraqueza"
+    },
+    {
+      "source": "Psionics: False Future",
+      "header": "Psionics",
+      "pt": "Falso Futuro"
+    },
+    {
+      "source": "Psionics: Fortress",
+      "header": "Psionics",
+      "pt": "Fortress"
+    },
+    {
+      "source": "Failure: Affected creature immediately falls prone and drops their weapon, if any.",
+      "header": "Failure",
+      "pt": "A criatura afetada imediatamente cai Caído (Prone) e deixa cair a arma, se houver."
+    },
+    {
+      "source": "Psionics: Hostile Transfer",
+      "header": "Psionics",
+      "pt": "Transferência hostil"
+    },
+    {
+      "source": "Psionics: Meditate!",
+      "header": "Psionics",
+      "pt": "Medite!"
+    },
+    {
+      "source": "Psionics: Migraine!",
+      "header": "Psionics",
+      "pt": "Enxaqueca!"
+    },
+    {
+      "source": "Failure: Affected creature sees their body swell and experience an extraordinary amount of pain as their head feels like it will explode.",
+      "header": "Failure",
+      "pt": "A criatura afetada vê seu corpo inchar e experimentar uma quantidade extraordinária de dor enquanto sua cabeça sente que vai explodir."
+    },
+    {
+      "source": "Psionics: Mind Blank!",
+      "header": "Psionics",
+      "pt": "Mente em branco!"
+    },
+    {
+      "source": "Psionics: Psycho Wave!",
+      "header": "Psionics",
+      "pt": "Psycho Wave!"
+    },
+    {
+      "source": "Failure: Affected creature is Dazzled and Confused.",
+      "header": "Failure",
+      "pt": "A criatura afetada é Dazzled e Confuso (Confused)."
+    },
+    {
+      "source": "Psionics: Shared Thoughts",
+      "header": "Psionics",
+      "pt": "Pensamentos Compartilhados"
+    },
+    {
+      "source": "Failure: The hostile creature begins to unknowingly share their thoughts with you.",
+      "header": "Failure",
+      "pt": "A criatura hostil começa a compartilhar seus pensamentos com você sem saber."
+    },
+    {
+      "source": "Psionics: Shock!",
+      "header": "Psionics",
+      "pt": "Choque!"
+    },
+    {
+      "source": "Failure: Affected creature takes 6d4 psychic damage.",
+      "header": "Failure",
+      "pt": "A criatura afetada leva 6d4 dano psíquico."
+    },
+    {
+      "source": "Psionics: Strike!",
+      "header": "Psionics",
+      "pt": "Greve!"
+    },
+    {
+      "source": "Psionics: Suppress Focus",
+      "header": "Psionics",
+      "pt": "Suprimir o foco"
+    },
+    {
+      "source": "Critical Failure: Affected creature becomes blind on a failed save.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada torna-se cega em uma falha na resistência."
+    },
+    {
+      "source": "Failure: Affected creature is spooked ending concentration on one jutsu it is concentrating on with the highest base cost.",
+      "header": "Failure",
+      "pt": "A criatura afetada está assustada terminando concentração em um jutsu, concentrando-se com o maior custo base."
+    },
+    {
+      "source": "Critical Failure: Affected creature falls into a fit of laughter falling prone and becoming incapacitated.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada cai em um ataque de riso caindo Caído (Prone) e se tornando Incapacitado (Incapacitated)."
+    },
+    {
+      "source": "Corruption: Cruelty",
+      "header": "Corruption",
+      "pt": "Crueldade."
+    },
+    {
+      "source": "Corruption: Malfeasance",
+      "header": "Corruption",
+      "pt": "Malfeitoria."
+    },
+    {
+      "source": "Failure: Affected creature becomes blinded, but begins to hallucinate seeing only what you declare they see.",
+      "header": "Failure",
+      "pt": "A criatura afetada se torna Cego (Blinded), mas começa a alucinar vendo apenas o que você declara que vê."
+    },
+    {
+      "source": "Success: Affected creature is able to see through this illusory trap, rendering it useless against them.",
+      "header": "Success",
+      "pt": "A criatura afetada é capaz de ver através dessa armadilha ilusória, tornando-a inútil contra eles."
+    },
+    {
+      "source": "Failure: Affected creature believes the object contains a trap.",
+      "header": "Failure",
+      "pt": "A criatura afetada acredita que o objeto contém uma armadilha."
+    },
+    {
+      "source": "Failure: Affected creature’s location is always known by the caster.",
+      "header": "Failure",
+      "pt": "A localização da criatura afetada é sempre conhecida pelo rodízio."
+    },
+    {
+      "source": "Psionics: Beam!",
+      "header": "Psionics",
+      "pt": "Feixe!"
+    },
+    {
+      "source": "Psionics: Dark Daze!",
+      "header": "Psionics",
+      "pt": "Daze escuro!"
+    },
+    {
+      "source": "Failure: Affected creature takes 3d8 psychic damage and becomes dazzled.",
+      "header": "Failure",
+      "pt": "A criatura afetada pega 3d8 dano psíquico e fica deslumbrada."
+    },
+    {
+      "source": "Psionics: Dark Pulse!",
+      "header": "Psionics",
+      "pt": "Pulso escuro!"
+    },
+    {
+      "source": "Psionics: Mind Crunch!",
+      "header": "Psionics",
+      "pt": "Mind Crunch!"
+    },
+    {
+      "source": "Psionics: Pause!",
+      "header": "Psionics",
+      "pt": "Pausa!"
+    },
+    {
+      "source": "Psionics: Psycho Cut!",
+      "header": "Psionics",
+      "pt": "Psycho Cut!"
+    },
+    {
+      "source": "Rabenda: Enigmatic Reduction",
+      "header": "Rabenda",
+      "pt": "Redução Enigmática"
+    },
+    {
+      "source": "Rabenda: Enigmatic Storm",
+      "header": "Rabenda",
+      "pt": "Tempestade Enigmática"
+    },
+    {
+      "source": "Failure: Affected creature becomes berserk, seeing all of its allies become shadowy monsters in a horrific fashion of your description.",
+      "header": "Failure",
+      "pt": "A criatura afetada se torna Frenesi (Berserk), vendo todos os seus aliados se tornarem monstros sombrios de uma forma horrível de sua descrição."
+    },
+    {
+      "source": "Failure: Affected creature immediately follows your suggestion.",
+      "header": "Failure",
+      "pt": "A criatura afetada imediatamente segue sua sugestão."
+    },
+    {
+      "source": "Failure: Affected creature becomes blinded, deafened and falls prone.",
+      "header": "Failure",
+      "pt": "A criatura afetada se torna Cego (Blinded), Surdo (Deafened) e cai Caído (Prone)."
+    },
+    {
+      "source": "Failure: Affected creature becomes stunned for the duration.",
+      "header": "Failure",
+      "pt": "A criatura afetada se torna Atordoado (Stunned) por toda a duração."
+    },
+    {
+      "source": "Frenzy: Blades",
+      "header": "Frenzy",
+      "pt": "Lâminas"
+    },
+    {
+      "source": "Frenzy: Burst",
+      "header": "Frenzy",
+      "pt": "Burst."
+    },
+    {
+      "source": "Failure: Affected creatures falls prone and falls into a bit of insanity.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas caem Caído (Prone) e caem em um pouco de insanidade."
+    },
+    {
+      "source": "Critical Failure: Affected creature falls prone and falls into a bout of insanity.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada cai Caído (Prone) e cai em um ataque de insanidade."
+    },
+    {
+      "source": "Frenzy: Cackle",
+      "header": "Frenzy",
+      "pt": "Cackle"
+    },
+    {
+      "source": "Failure: Affected creature takes 6d8 psychic damage.",
+      "header": "Failure",
+      "pt": "A criatura afetada leva 6d8 dano psíquico."
+    },
+    {
+      "source": "Critical Failure: Affected creature takes 8d8 psychic damage.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada leva 8d8 dano psíquico."
+    },
+    {
+      "source": "Failure: You enter the mind of the target creature.",
+      "header": "Failure",
+      "pt": "Você entra na mente da criatura-alvo."
+    },
+    {
+      "source": "Psionics: Crush!",
+      "header": "Psionics",
+      "pt": "Esmague!"
+    },
+    {
+      "source": "Psionics: Sensory Overload",
+      "header": "Psionics",
+      "pt": "Sobrecarga sensorial"
+    },
+    {
+      "source": "Success: Affected creature is able to resist this Jutsu's effects.",
+      "header": "Success",
+      "pt": "A criatura afetada é capaz de resistir aos efeitos deste Jutsu."
+    },
+    {
+      "source": "Psionics: Torment!",
+      "header": "Psionics",
+      "pt": "Tormento!"
+    },
+    {
+      "source": "Psionics: Trick Room",
+      "header": "Psionics",
+      "pt": "Sala de truques"
+    },
+    {
+      "source": "Success: Affected creature takes 4d8 psychic damage.",
+      "header": "Success",
+      "pt": "A criatura afetada leva 4d8 dano psíquico."
+    },
+    {
+      "source": "Failure: Affected creature has their thoughts sealed.",
+      "header": "Failure",
+      "pt": "A criatura afetada tem seus pensamentos selados."
+    },
+    {
+      "source": "Failure: Affected creatures gains 1 rank of slow for the next minute.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas ganham 1 rank de lentidão no minuto seguinte."
+    },
+    {
+      "source": "Hostile: If you select a hostile creature to experience this feeling, they must make a Wisdom saving throw.",
+      "header": "Hostile",
+      "pt": "Se você selecionar uma criatura hostil para experimentar esse sentimento, eles devem fazer um teste de resistência de Sabedoria."
+    },
+    {
+      "source": "Allied: If you select an Allied Creature to experience this feeling, they gain the benefits of the Dash and Disengage action when attempting to move away from a hostile creature.",
+      "header": "Allied",
+      "pt": "Se você selecionar uma criatura aliada para experimentar esse sentimento, eles ganham os benefícios do Dash e desengajar ação ao tentar se afastar de uma criatura hostil."
+    },
+    {
+      "source": "Success: Affected creature drops whatever it is holding.",
+      "header": "Success",
+      "pt": "A criatura afetada deixa cair o que quer que esteja segurando."
+    },
+    {
+      "source": "Success: Affected creature takes 4d6 psychic damage.",
+      "header": "Success",
+      "pt": "A criatura afetada leva 4d6 dano psíquico."
+    },
+    {
+      "source": "Failure: Affected creatures takes 13d6 psychic damage.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas tomam 13d6 dano psíquico."
+    },
+    {
+      "source": "Failure: Affected creatures takes 3d10 Psychic damage for each rank of fear they have.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas levam 3d10 dano psíquico para cada rank de medo que eles têm."
+    },
+    {
+      "source": "Success: Affected creature takes 5d12 psychic damage.",
+      "header": "Success",
+      "pt": "A criatura afetada leva 5d12 dano psíquico."
+    },
+    {
+      "source": "Failure: Affected creature takes 10d12 psychic damage.",
+      "header": "Failure",
+      "pt": "A criatura afetada leva 10d12 dano psíquico."
+    },
+    {
+      "source": "Critical Failure: Affected creature takes 13d12 psychic damage.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada leva 13d12 dano psíquico."
+    },
+    {
+      "source": "Success: Affected creature takes 6d6 psychic damage.",
+      "header": "Success",
+      "pt": "A criatura afetada leva 6d6 dano psíquico."
+    },
+    {
+      "source": "• Earth: The ground and earth around you shakes and upheaves.",
+      "header": "Earth",
+      "pt": "O chão e a terra ao seu redor tremem e sobem."
+    },
+    {
+      "source": "• Water: Your attack becomes graceful, like flowing water, allowing you to strike far more effectively.",
+      "header": "Water",
+      "pt": "Seu ataque se torna gracioso, como água corrente, permitindo que você ataque de forma muito mais eficaz."
+    },
+    {
+      "source": "• Lightning: Your attack is swift, decisive and powerful, like lightning.",
+      "header": "Lightning",
+      "pt": "Seu ataque é rápido, decisivo e poderoso, como um raio."
+    },
+    {
+      "source": "Asakujaku: Morning Peacock",
+      "header": "Asakujaku",
+      "pt": "Manhã Pavão"
+    },
+    {
+      "source": "Asakujaku: Morning Dove",
+      "header": "Asakujaku",
+      "pt": "Dove matinal"
+    },
+    {
+      "source": "Biding Fury: Dragon Flurry",
+      "header": "Biding Fury",
+      "pt": "\"Dragon Flurry\""
+    },
+    {
+      "source": "Biding Fury: Horizontal Block",
+      "header": "Biding Fury",
+      "pt": "Bloqueio Horizontal"
+    },
+    {
+      "source": "Breath of Dust: Sokusei",
+      "header": "Breath of Dust",
+      "pt": "Sokusei."
+    },
+    {
+      "source": "• Slashing: Affected creatures gain 1 rank of the bleeding condition.",
+      "header": "Slashing",
+      "pt": "Criaturas afetadas ganham 1 rank da condição Sangramento (Bleeding)."
+    },
+    {
+      "source": "Biding Fury: Tiger Barrage",
+      "header": "Biding Fury",
+      "pt": "Barragem de Tigres"
+    },
+    {
+      "source": "Breath of Ash: Chimney Clearing",
+      "header": "Breath of Ash",
+      "pt": "Chimney Clearing (limpeza da chaminé)"
+    },
+    {
+      "source": "• Slashing: The creature must make a Dexterity saving throw, gaining 2 ranks of bleeding on a failed save.",
+      "header": "Slashing",
+      "pt": "A criatura deve fazer um teste de resistência de Destreza (REF), ganhando 2 ranks de Sangramento (Bleeding) em uma falha na resistência."
+    },
+    {
+      "source": "• Curved: You fire off a curved shot, capable of bypassing defenses.",
+      "header": "Curved",
+      "pt": "Você dispara um tiro curvo, capaz de contornar as defesas."
+    },
+    {
+      "source": "• Allegretto: Breath of Sound bukijutsu you cast has their save DC increased by +1d4.",
+      "header": "Allegretto",
+      "pt": "O sopro de som Bukijutsu que você lança tem seu CD de resistência aumentado por +1d4."
+    },
+    {
+      "source": "Breath of Wind: Claws",
+      "header": "Breath of Wind",
+      "pt": "Fechaduras"
+    },
+    {
+      "source": "Biding Fury: Velocity Untold",
+      "header": "Biding Fury",
+      "pt": "Velocidade não contada"
+    },
+    {
+      "source": "Shin: Target creature takes 1d6 force damage for every 5 feet they willingly move.",
+      "header": "Shin",
+      "pt": "A criatura alvo leva 1d6 dano de força para cada 5 pés que eles voluntariamente se movem."
+    },
+    {
+      "source": "Breath of Dust: Peacekeeper",
+      "header": "Breath of Dust",
+      "pt": "Peacekeeper"
+    },
+    {
+      "source": "Demonic Culling: Eye Basket",
+      "header": "Demonic Culling",
+      "pt": "Cesta de Olhos"
+    },
+    {
+      "source": "Flying Swallow: Flurry Guard",
+      "header": "Flying Swallow",
+      "pt": "Guarda Flurry"
+    },
+    {
+      "source": "Sword Aura: Orange ends and you replace the effects with this jutsu.",
+      "header": "Sword Aura",
+      "pt": "Laranja termina e você substitui os efeitos por este jutsu."
+    },
+    {
+      "source": "Binding Fury: Meteor",
+      "header": "Binding Fury",
+      "pt": "Meteoro."
+    },
+    {
+      "source": "Breath of Moon: Evening Palace",
+      "header": "Breath of Moon",
+      "pt": "\"Palácio da Noite\""
+    },
+    {
+      "source": "BREATH OF MOON: MOONSWATHS",
+      "header": "BREATH OF MOON",
+      "pt": "A LUZ DA LUA"
+    },
+    {
+      "source": "Breath of Sun: Fake Rainbow",
+      "header": "Breath of Sun",
+      "pt": "Arco-íris falso"
+    },
+    {
+      "source": "• Lightning: The target must make a Constitution saving throw, being shocked until the end of their next turn.",
+      "header": "Lightning",
+      "pt": "O alvo deve fazer um teste de resistência de Constituição, sendo Chocado (Shocked) até o final de seu próximo turno."
+    },
+    {
+      "source": "• Earth: As an action on your turn or when the jutsu ends, you can cause one or more spheres to explode.",
+      "header": "Earth",
+      "pt": "Como um ação em seu turno ou quando o jutsu termina, você pode fazer com que uma ou mais esferas explodam."
+    },
+    {
+      "source": "Impede: As a reaction action on your turn, the shark can attempt to impose disadvantage on a target creature by swiftly attacking and getting in the way of their next attack.",
+      "header": "Impede",
+      "pt": "Como um reação ação em seu turno, o tubarão pode tentar impor desvantagem em uma criatura-alvo atacando rapidamente e atrapalhando seu próximo ataque."
+    },
+    {
+      "source": "Explode: As an action on your turn, the shark can explode creating a powerful shockwave of water in a 15-foot cube.",
+      "header": "Explode",
+      "pt": "Como um ação em seu turno, o tubarão pode explodir criando uma poderosa onda de choque de água em um cubo 15-pé."
+    },
+    {
+      "source": "Jolts: All creatures except you, within a 10-foot radius sphere centered on your Kanji takes lightning damage equal to 1d6 + Your Ninjutsu ability Modifier at the end of each of your turns.",
+      "header": "Jolts",
+      "pt": "Todas as criaturas, exceto você, dentro de uma esfera de raio 10-pé centrada em seu Kanji leva dano elétrico igual a 1d6 + seu modificador de habilidade de Ninjutsu no final de cada um de seus turnos."
+    },
+    {
+      "source": "Failure: Affected creatures Blinded until the end of their next turn.",
+      "header": "Failure",
+      "pt": "Afetou criaturas Cego (Blinded) até o final de seu próximo turno."
+    },
+    {
+      "source": "• Drop: The creature drops whatever it is holding and then ends its turn.",
+      "header": "Drop",
+      "pt": "A criatura deixa cair o que quer que esteja segurando e então termina o turno dela."
+    },
+    {
+      "source": "• Grovel: The target falls prone and then ends its turn.",
+      "header": "Grovel",
+      "pt": "O alvo cai Caído (Prone) e então termina o turno dela."
+    },
+    {
+      "source": "• Flee: The target turns and spends its turn moving away from you by the fastest means available.",
+      "header": "Flee",
+      "pt": "O alvo vira e passa o turno dela se afastando de você pelos meios mais rápidos disponíveis."
+    },
+    {
+      "source": "Failure: Affected creature gains the madness condition until the end of their next turn.",
+      "header": "Failure",
+      "pt": "A criatura afetada ganha a condição de loucura até o final de seu próximo turno."
+    },
+    {
+      "source": "Critical Failure: Affected creature gains the madness condition for 1d4 of their turns.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada ganha a condição de loucura para a 1d4 da os turnos delas."
+    },
+    {
+      "source": "Failure: Affected creatures AC is reduced by 2, until the end of their next turn.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas CA são reduzidas por 2, até o final de seu próximo turno."
+    },
+    {
+      "source": "Failure: For the duration, you can spend a bonus action on each of your turns to designate a direction.",
+      "header": "Failure",
+      "pt": "Para a duração, você pode gastar um ação bônus em cada um de seus turnos para designar uma direção."
+    },
+    {
+      "source": "Failure: Affected creature begin to see and hear the environment begin to turn on them, grappling and holding them in place.",
+      "header": "Failure",
+      "pt": "A criatura afetada começa a ver e ouvir o ambiente começar a se virar contra eles, lutando e segurando-os no lugar."
+    },
+    {
+      "source": "• Piercing: Affected creatures gain 1 ranks of weakened until the end of their next turn.",
+      "header": "Piercing",
+      "pt": "Criaturas afetadas ganham 1 ranks de Enfraquecido (Weakened) até o final de seu próximo turno."
+    },
+    {
+      "source": "• Earth: The target must make a Strength saving throw being Bruised on a failed Save.",
+      "header": "Earth",
+      "pt": "O alvo deve fazer um teste de resistência de Força ser Contundido (Bruised) em uma falha na resistência."
+    },
+    {
+      "source": "Critical Failure: Affected creature is Dazzled, Confused and Concussed.",
+      "header": "Critical Failure",
+      "pt": "A criatura afetada é Dazzled, Confuso (Confused) e Concussão (Concussed)."
+    },
+    {
+      "source": "Failure: Affected creatures are marked with a seal of cruelty, corrupting and burning through their psyche.",
+      "header": "Failure",
+      "pt": "As criaturas afetadas são marcadas com um selo de crueldade, corrompendo e queimando sua psique."
+    },
+    {
+      "source": "Failure: Affected creatures becomes concussed.",
+      "header": "Failure",
+      "pt": "Criaturas afetadas se tornam Concussão (Concussed)."
+    },
+    {
+      "source": "• Bludgeoning: Target creature makes a Strength saving throw, becoming bruised and gaining 1 rank of the weakened condition until the end of their next turn on a failed save.",
+      "header": "Bludgeoning",
+      "pt": "A criatura alvo faz um teste de resistência de Força, tornando-se Contundido (Bruised) e ganhando 1 rank da condição Enfraquecido (Weakened) até o final de seu próximo turno em uma falha na resistência."
+    },
+    {
+      "source": "• Zigzag: Make one ranged Taijutsu attack against a creature in your weapons range.",
+      "header": "Zigzag",
+      "pt": "Faça um ataque de Taijutsu à distância contra uma criatura em seu alcance de armas."
+    },
+    {
+      "source": "• Lateral Spin: Make one melee Taijutsu attack against a creature in your weapons range.",
+      "header": "Lateral Spin",
+      "pt": "Faça um ataque de Taijutsu corpo a corpo contra uma criatura em seu alcance de armas."
+    },
+    {
+      "source": "Yin Strike: Make a Melee Taijutsu attack, dealing your [weapons damage] on a hit.",
+      "header": "Yin Strike",
+      "pt": "Faça um ataque de Taijutsu corpo a corpo, despachando suas armas dano no acerto."
+    }
+  ]
+}
